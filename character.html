@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
 
-```
+
 <meta
     name="viewport"
     content="width=device-width, initial-scale=1.0"
@@ -17,7 +17,7 @@
     rel="stylesheet"
     href="css/characters.css"
 >
-```
+
 
 </head>
 
@@ -47,18 +47,497 @@
 
         </div>
 
+        <button
+            type="button"
+            id="edit-character-button"
+        >
+            ✏ EDITAR PERSONAGEM
+        </button>
+
     </header>
 
+    <section
+    id="edit-character-section"
+    class="edit-character-section"
+    hidden
+>
+
+    <h2>EDITAR PERSONAGEM</h2>
+
+    <form id="edit-character-form">
+
+
+        <!-- INFORMAÇÕES BÁSICAS -->
+
+        <h3>Informações Básicas</h3>
+
+        <label>
+            Classe
+
+            <input
+                type="text"
+                id="edit-character-class"
+            >
+        </label>
+
+
+        <label>
+            Nível
+
+            <input
+                type="number"
+                id="edit-character-level"
+                min="1"
+            >
+        </label>
+
+
+        <label>
+            Antecedente
+
+            <input
+                type="text"
+                id="edit-character-background"
+            >
+        </label>
+
+
+        <label>
+            XP
+
+            <input
+                type="number"
+                id="edit-character-experience"
+                min="0"
+            >
+        </label>
+
+
+
+        <!-- ATRIBUTOS -->
+
+        <h3>Atributos</h3>
+
+
+        <label>
+            Força
+
+            <input
+                type="number"
+                id="edit-strength"
+            >
+        </label>
+
+
+        <label>
+            Destreza
+
+            <input
+                type="number"
+                id="edit-dexterity"
+            >
+        </label>
+
+
+        <label>
+            Constituição
+
+            <input
+                type="number"
+                id="edit-constitution"
+            >
+        </label>
+
+
+        <label>
+            Inteligência
+
+            <input
+                type="number"
+                id="edit-intelligence"
+            >
+        </label>
+
+
+        <label>
+            Sabedoria
+
+            <input
+                type="number"
+                id="edit-wisdom"
+            >
+        </label>
+
+
+        <label>
+            Carisma
+
+            <input
+                type="number"
+                id="edit-charisma"
+            >
+        </label>
+
+
+
+        <!-- RECURSOS -->
+
+        <h3>Recursos</h3>
+
+
+        <label>
+            Vida Atual
+
+            <input
+                type="number"
+                id="edit-current-hp"
+                min="0"
+            >
+        </label>
+
+
+        <label>
+            Vida Máxima
+
+            <input
+                type="number"
+                id="edit-max-hp"
+                min="1"
+            >
+        </label>
+
+
+        <label>
+            Mana Atual
+
+            <input
+                type="number"
+                id="edit-current-mana"
+                min="0"
+            >
+        </label>
+
+
+        <label>
+            Mana Máxima
+
+            <input
+                type="number"
+                id="edit-max-mana"
+                min="0"
+            >
+        </label>
+
+
+        <label>
+            CA
+
+            <input
+                type="number"
+                id="edit-armor-class"
+                min="0"
+            >
+        </label>
+
+
+        <label>
+            Bônus de Proficiência
+
+            <input
+                type="number"
+                id="edit-proficiency-bonus"
+            >
+        </label>
+
+
+        <label>
+            Iniciativa
+
+            <input
+                type="number"
+                id="edit-initiative-bonus"
+            >
+        </label>
+
+
+        <label>
+            Percepção Passiva
+
+            <input
+                type="number"
+                id="edit-passive-perception"
+                min="0"
+            >
+        </label>
+
+
+        <button
+            type="submit"
+        >
+            SALVAR ALTERAÇÕES
+        </button>
+
+
+        <button
+            type="button"
+            id="cancel-edit-character"
+        >
+            CANCELAR
+        </button>
+
+    </form>
+
+</section>
 
     <section class="character-content">
 
-        <div class="character-loading">
+    <!-- INFORMAÇÕES BÁSICAS -->
+    <section class="character-section">
 
-            <p>
-                Carregando ficha do personagem...
-            </p>
+        <h2>PERSONAGEM</h2>
+
+        <div class="character-basic-info">
+
+            <div class="info-item">
+                <span>CLASSE</span>
+                <strong id="character-class">—</strong>
+            </div>
+
+            <div class="info-item">
+                <span>NÍVEL</span>
+                <strong id="character-level">1</strong>
+            </div>
+
+            <div class="info-item">
+                <span>ANTECEDENTE</span>
+                <strong id="character-background">—</strong>
+            </div>
+
+            <div class="info-item">
+                <span>XP</span>
+                <strong id="character-experience">0</strong>
+            </div>
 
         </div>
+
+    </section>
+
+
+    <!-- ATRIBUTOS -->
+    <section class="character-section">
+
+        <h2>ATRIBUTOS</h2>
+
+        <div class="attributes-grid">
+
+            <article class="attribute-card">
+
+                <span>FORÇA</span>
+
+                <strong
+                    class="attribute-value"
+                    id="strength-value"
+                >
+                    10
+                </strong>
+
+                <span
+                    class="attribute-modifier"
+                    id="strength-modifier"
+                >
+                    +0
+                </span>
+
+            </article>
+
+
+            <article class="attribute-card">
+
+                <span>DESTREZA</span>
+
+                <strong
+                    class="attribute-value"
+                    id="dexterity-value"
+                >
+                    10
+                </strong>
+
+                <span
+                    class="attribute-modifier"
+                    id="dexterity-modifier"
+                >
+                    +0
+                </span>
+
+            </article>
+
+
+            <article class="attribute-card">
+
+                <span>CONSTITUIÇÃO</span>
+
+                <strong
+                    class="attribute-value"
+                    id="constitution-value"
+                >
+                    10
+                </strong>
+
+                <span
+                    class="attribute-modifier"
+                    id="constitution-modifier"
+                >
+                    +0
+                </span>
+
+            </article>
+
+
+            <article class="attribute-card">
+
+                <span>INTELIGÊNCIA</span>
+
+                <strong
+                    class="attribute-value"
+                    id="intelligence-value"
+                >
+                    10
+                </strong>
+
+                <span
+                    class="attribute-modifier"
+                    id="intelligence-modifier"
+                >
+                    +0
+                </span>
+
+            </article>
+
+
+            <article class="attribute-card">
+
+                <span>SABEDORIA</span>
+
+                <strong
+                    class="attribute-value"
+                    id="wisdom-value"
+                >
+                    10
+                </strong>
+
+                <span
+                    class="attribute-modifier"
+                    id="wisdom-modifier"
+                >
+                    +0
+                </span>
+
+            </article>
+
+
+            <article class="attribute-card">
+
+                <span>CARISMA</span>
+
+                <strong
+                    class="attribute-value"
+                    id="charisma-value"
+                >
+                    10
+                </strong>
+
+                <span
+                    class="attribute-modifier"
+                    id="charisma-modifier"
+                >
+                    +0
+                </span>
+
+            </article>
+
+        </div>
+
+        </section>
+
+            <!-- RECURSOS -->
+    <section class="character-section">
+
+        <h2>RECURSOS</h2>
+
+        <div class="resources-grid">
+
+            <article class="resource-card">
+
+                <span>VIDA</span>
+
+                <strong>
+                    <span id="current-hp">1</span>
+                    /
+                    <span id="max-hp">1</span>
+                </strong>
+
+            </article>
+
+
+            <article class="resource-card">
+
+                <span>MANA</span>
+
+                <strong>
+                    <span id="current-mana">0</span>
+                    /
+                    <span id="max-mana">0</span>
+                </strong>
+
+            </article>
+
+
+            <article class="resource-card">
+
+                <span>CA</span>
+
+                <strong id="armor-class">
+                    10
+                </strong>
+
+            </article>
+
+
+            <article class="resource-card">
+
+                <span>PROFICIÊNCIA</span>
+
+                <strong id="proficiency-bonus">
+                    +0
+                </strong>
+
+            </article>
+
+
+            <article class="resource-card">
+
+                <span>INICIATIVA</span>
+
+                <strong id="initiative-bonus">
+                    +0
+                </strong>
+
+            </article>
+
+
+            <article class="resource-card">
+
+                <span>PERCEPÇÃO PASSIVA</span>
+
+                <strong id="passive-perception">
+                    10
+                </strong>
+
+            </article>
+
+        </div>
+
+    </section>
 
     </section>
 

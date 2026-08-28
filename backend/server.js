@@ -697,6 +697,8 @@ app.post("/api/characters", async (req, res) => {
 
     const token = authHeader.split(" ")[1];
 
+    let client;
+
     try {
         const decoded = jwt.verify(
             token,
@@ -713,13 +715,23 @@ app.post("/api/characters", async (req, res) => {
 
         const normalizedName = name.trim();
 
-        const result = await pool.query(
+        client = await pool.connect();
+
+        await client.query("BEGIN");
+
+        const characterResult = await client.query(
             `INSERT INTO characters (user_id, name)
              VALUES ($1, $2)
              RETURNING
                 id,
                 user_id,
                 name,
+                character_class,
+                background,
+                level,
+                experience,
+                description,
+                image_url,
                 created_at,
                 updated_at`,
             [
@@ -728,22 +740,150 @@ app.post("/api/characters", async (req, res) => {
             ]
         );
 
+        const character =
+            characterResult.rows[0];
+
+        await client.query(
+            `INSERT INTO character_attributes (
+                character_id
+            )
+            VALUES ($1)`,
+            [character.id]
+        );
+
+        await client.query(
+            `INSERT INTO character_resources (
+                character_id
+            )
+            VALUES ($1)`,
+            [character.id]
+        );
+
+        await client.query("COMMIT");
+
         return res.status(201).json({
             mensagem: "Personagem criado com sucesso!",
-            character: result.rows[0]
+            character
         });
 
     } catch (error) {
-        console.error("Erro ao criar personagem:", error);
+        if (client) {
+            await client.query("ROLLBACK");
+        }
+
+        console.error(
+            "Erro ao criar personagem:",
+            error
+        );
 
         return res.status(500).json({
             erro: "Não foi possível criar o personagem."
         });
+
+    } finally {
+        if (client) {
+            client.release();
+        }
     }
 });
 
 
 app.get("/api/characters/:id", async (req, res) => {
+    const authHeader = req.headers.authorization;
+
+    if (!authHeader || !authHeader.startsWith("Bearer ")) {
+        return res.status(401).json({
+            erro: "Token não fornecido."
+        });
+    }
+
+    const token = authHeader.split(" ")[1];
+
+    try {
+        const decoded = jwt.verify(
+            token,
+            process.env.JWT_SECRET
+        );
+
+        const characterId = parseInt(
+            req.params.id
+        );
+
+        if (
+            !Number.isInteger(characterId) ||
+            characterId <= 0
+        ) {
+            return res.status(400).json({
+                erro: "ID do personagem inválido."
+            });
+        }
+
+        const result = await pool.query(
+            `SELECT
+                id,
+                user_id,
+                name,
+
+                character_class,
+                background,
+                level,
+                experience,
+                description,
+                image_url,
+
+                strength,
+                dexterity,
+                constitution,
+                intelligence,
+                wisdom,
+                charisma,
+
+                current_hp,
+                max_hp,
+                current_mana,
+                max_mana,
+
+                armor_class,
+                proficiency_bonus,
+                initiative_bonus,
+                passive_perception,
+
+                created_at,
+                updated_at
+
+             FROM characters
+
+             WHERE id = $1
+             AND user_id = $2`,
+            [
+                characterId,
+                decoded.id
+            ]
+        );
+
+        if (result.rows.length === 0) {
+            return res.status(404).json({
+                erro: "Personagem não encontrado."
+            });
+        }
+
+        return res.status(200).json({
+            character: result.rows[0]
+        });
+
+    } catch (error) {
+        console.error(
+            "Erro ao buscar personagem:",
+            error
+        );
+
+        return res.status(500).json({
+            erro: "Não foi possível buscar o personagem."
+        });
+    }
+});
+
+app.put("/api/characters/:id", async (req, res) => {
     const authHeader = req.headers.authorization;
 
     if (!authHeader || !authHeader.startsWith("Bearer ")) {
@@ -771,17 +911,87 @@ app.get("/api/characters/:id", async (req, res) => {
             });
         }
 
+        const {
+            character_class,
+            level,
+            background,
+            experience,
+
+            strength,
+            dexterity,
+            constitution,
+            intelligence,
+            wisdom,
+            charisma,
+
+            current_hp,
+            max_hp,
+
+            current_mana,
+            max_mana,
+
+            armor_class,
+            proficiency_bonus,
+            initiative_bonus,
+            passive_perception
+        } = req.body;
+
         const result = await pool.query(
-            `SELECT
-                id,
-                user_id,
-                name,
-                created_at,
-                updated_at
-             FROM characters
-             WHERE id = $1
-             AND user_id = $2`,
+            `UPDATE characters
+             SET
+                character_class = $1,
+                level = $2,
+                background = $3,
+                experience = $4,
+
+                strength = $5,
+                dexterity = $6,
+                constitution = $7,
+                intelligence = $8,
+                wisdom = $9,
+                charisma = $10,
+
+                current_hp = $11,
+                max_hp = $12,
+
+                current_mana = $13,
+                max_mana = $14,
+
+                armor_class = $15,
+                proficiency_bonus = $16,
+                initiative_bonus = $17,
+                passive_perception = $18,
+
+                updated_at = CURRENT_TIMESTAMP
+
+             WHERE id = $19
+             AND user_id = $20
+
+             RETURNING *`,
             [
+                character_class,
+                level,
+                background,
+                experience,
+
+                strength,
+                dexterity,
+                constitution,
+                intelligence,
+                wisdom,
+                charisma,
+
+                current_hp,
+                max_hp,
+
+                current_mana,
+                max_mana,
+
+                armor_class,
+                proficiency_bonus,
+                initiative_bonus,
+                passive_perception,
+
                 characterId,
                 decoded.id
             ]
@@ -794,14 +1004,18 @@ app.get("/api/characters/:id", async (req, res) => {
         }
 
         return res.status(200).json({
+            mensagem: "Personagem atualizado com sucesso!",
             character: result.rows[0]
         });
 
     } catch (error) {
-        console.error("Erro ao buscar personagem:", error);
+        console.error(
+            "Erro ao atualizar personagem:",
+            error
+        );
 
         return res.status(500).json({
-            erro: "Não foi possível buscar o personagem."
+            erro: "Não foi possível atualizar o personagem."
         });
     }
 });
