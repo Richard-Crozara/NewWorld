@@ -751,8 +751,18 @@ app.post("/api/characters", async (req, res) => {
             [character.id]
         );
 
+
         await client.query(
             `INSERT INTO character_resources (
+                character_id
+            )
+            VALUES ($1)`,
+            [character.id]
+        );
+
+
+        await client.query(
+            `INSERT INTO character_saving_throws (
                 character_id
             )
             VALUES ($1)`,
@@ -791,7 +801,10 @@ app.post("/api/characters", async (req, res) => {
 app.get("/api/characters/:id", async (req, res) => {
     const authHeader = req.headers.authorization;
 
-    if (!authHeader || !authHeader.startsWith("Bearer ")) {
+    if (
+        !authHeader ||
+        !authHeader.startsWith("Bearer ")
+    ) {
         return res.status(401).json({
             erro: "Token não fornecido."
         });
@@ -820,41 +833,79 @@ app.get("/api/characters/:id", async (req, res) => {
 
         const result = await pool.query(
             `SELECT
-                id,
-                user_id,
-                name,
+                c.id,
+                c.user_id,
+                c.name,
 
-                character_class,
-                background,
-                level,
-                experience,
-                description,
-                image_url,
+                c.character_class,
+                c.background,
+                c.level,
+                c.experience,
+                c.description,
+                c.image_url,
 
-                strength,
-                dexterity,
-                constitution,
-                intelligence,
-                wisdom,
-                charisma,
+                ca.strength,
+                ca.dexterity,
+                ca.constitution,
+                ca.intelligence,
+                ca.wisdom,
+                ca.charisma,
 
-                current_hp,
-                max_hp,
-                current_mana,
-                max_mana,
+                cr.current_hp,
+                cr.max_hp,
+                cr.current_mana,
+                cr.max_mana,
+                cr.armor_class,
+                cr.proficiency_bonus,
+                cr.initiative_bonus,
+                cr.passive_perception,
 
-                armor_class,
-                proficiency_bonus,
-                initiative_bonus,
-                passive_perception,
+                COALESCE(
+                    cs.strength_proficient,
+                    false
+                ) AS strength_proficient,
 
-                created_at,
-                updated_at
+                COALESCE(
+                    cs.dexterity_proficient,
+                    false
+                ) AS dexterity_proficient,
 
-             FROM characters
+                COALESCE(
+                    cs.constitution_proficient,
+                    false
+                ) AS constitution_proficient,
 
-             WHERE id = $1
-             AND user_id = $2`,
+                COALESCE(
+                    cs.intelligence_proficient,
+                    false
+                ) AS intelligence_proficient,
+
+                COALESCE(
+                    cs.wisdom_proficient,
+                    false
+                ) AS wisdom_proficient,
+
+                COALESCE(
+                    cs.charisma_proficient,
+                    false
+                ) AS charisma_proficient,
+
+                c.created_at,
+                c.updated_at
+
+             FROM characters c
+
+             LEFT JOIN character_attributes ca
+                ON ca.character_id = c.id
+
+             LEFT JOIN character_resources cr
+                ON cr.character_id = c.id
+
+             LEFT JOIN character_saving_throws cs
+                ON cs.character_id = c.id
+
+             WHERE c.id = $1
+             AND c.user_id = $2`,
             [
                 characterId,
                 decoded.id
@@ -872,21 +923,27 @@ app.get("/api/characters/:id", async (req, res) => {
         });
 
     } catch (error) {
+
         console.error(
             "Erro ao buscar personagem:",
             error
         );
 
         return res.status(500).json({
-            erro: "Não foi possível buscar o personagem."
+            erro:
+                "Não foi possível buscar o personagem."
         });
     }
 });
 
 app.put("/api/characters/:id", async (req, res) => {
+
     const authHeader = req.headers.authorization;
 
-    if (!authHeader || !authHeader.startsWith("Bearer ")) {
+    if (
+        !authHeader ||
+        !authHeader.startsWith("Bearer ")
+    ) {
         return res.status(401).json({
             erro: "Token não fornecido."
         });
@@ -894,13 +951,18 @@ app.put("/api/characters/:id", async (req, res) => {
 
     const token = authHeader.split(" ")[1];
 
+    let client;
+
     try {
+
         const decoded = jwt.verify(
             token,
             process.env.JWT_SECRET
         );
 
-        const characterId = parseInt(req.params.id);
+        const characterId = parseInt(
+            req.params.id
+        );
 
         if (
             !Number.isInteger(characterId) ||
@@ -911,7 +973,9 @@ app.put("/api/characters/:id", async (req, res) => {
             });
         }
 
+
         const {
+
             character_class,
             level,
             background,
@@ -924,6 +988,13 @@ app.put("/api/characters/:id", async (req, res) => {
             wisdom,
             charisma,
 
+            strength_proficient,
+            dexterity_proficient,
+            constitution_proficient,
+            intelligence_proficient,
+            wisdom_proficient,
+            charisma_proficient,
+
             current_hp,
             max_hp,
 
@@ -934,45 +1005,98 @@ app.put("/api/characters/:id", async (req, res) => {
             proficiency_bonus,
             initiative_bonus,
             passive_perception
+
         } = req.body;
 
-        const result = await pool.query(
+
+        /* =========================
+           INICIAR TRANSAÇÃO
+        ========================= */
+
+        client = await pool.connect();
+
+        await client.query("BEGIN");
+
+
+        /* =========================
+           VERIFICAR PERSONAGEM
+        ========================= */
+
+        const characterResult =
+            await client.query(
+                `SELECT id
+                 FROM characters
+                 WHERE id = $1
+                 AND user_id = $2`,
+                [
+                    characterId,
+                    decoded.id
+                ]
+            );
+
+
+        if (
+            characterResult.rows.length === 0
+        ) {
+            await client.query("ROLLBACK");
+
+            return res.status(404).json({
+                erro:
+                    "Personagem não encontrado."
+            });
+        }
+
+
+        /* =========================
+           ATUALIZAR INFORMAÇÕES
+           BÁSICAS
+        ========================= */
+
+        await client.query(
             `UPDATE characters
              SET
+
                 character_class = $1,
                 level = $2,
                 background = $3,
                 experience = $4,
 
-                strength = $5,
-                dexterity = $6,
-                constitution = $7,
-                intelligence = $8,
-                wisdom = $9,
-                charisma = $10,
+                updated_at =
+                    CURRENT_TIMESTAMP
 
-                current_hp = $11,
-                max_hp = $12,
-
-                current_mana = $13,
-                max_mana = $14,
-
-                armor_class = $15,
-                proficiency_bonus = $16,
-                initiative_bonus = $17,
-                passive_perception = $18,
-
-                updated_at = CURRENT_TIMESTAMP
-
-             WHERE id = $19
-             AND user_id = $20
-
-             RETURNING *`,
+             WHERE id = $5
+             AND user_id = $6`,
             [
+
                 character_class,
                 level,
                 background,
                 experience,
+
+                characterId,
+                decoded.id
+
+            ]
+        );
+
+
+        /* =========================
+           ATUALIZAR ATRIBUTOS
+        ========================= */
+
+        await client.query(
+            `UPDATE character_attributes
+             SET
+
+                strength = $1,
+                dexterity = $2,
+                constitution = $3,
+                intelligence = $4,
+                wisdom = $5,
+                charisma = $6
+
+             WHERE character_id = $7`,
+            [
 
                 strength,
                 dexterity,
@@ -980,6 +1104,61 @@ app.put("/api/characters/:id", async (req, res) => {
                 intelligence,
                 wisdom,
                 charisma,
+
+                characterId
+
+            ]
+        );
+
+
+        /* =========================
+           ATUALIZAR SALVAGUARDAS
+        ========================= */
+
+                await client.query(
+            `UPDATE character_saving_throws
+            SET
+                strength_proficient = $1,
+                dexterity_proficient = $2,
+                constitution_proficient = $3,
+                intelligence_proficient = $4,
+                wisdom_proficient = $5,
+                charisma_proficient = $6
+
+            WHERE character_id = $7`,
+            [
+                strength_proficient,
+                dexterity_proficient,
+                constitution_proficient,
+                intelligence_proficient,
+                wisdom_proficient,
+                charisma_proficient,
+                characterId
+            ]
+        );
+
+
+        /* =========================
+           ATUALIZAR RECURSOS
+        ========================= */
+
+        await client.query(
+            `UPDATE character_resources
+             SET
+
+                current_hp = $1,
+                max_hp = $2,
+
+                current_mana = $3,
+                max_mana = $4,
+
+                armor_class = $5,
+                proficiency_bonus = $6,
+                initiative_bonus = $7,
+                passive_perception = $8
+
+             WHERE character_id = $9`,
+            [
 
                 current_hp,
                 max_hp,
@@ -992,33 +1171,321 @@ app.put("/api/characters/:id", async (req, res) => {
                 initiative_bonus,
                 passive_perception,
 
-                characterId,
-                decoded.id
+                characterId
+
             ]
         );
 
-        if (result.rows.length === 0) {
-            return res.status(404).json({
-                erro: "Personagem não encontrado."
-            });
-        }
+
+        /* =========================
+           FINALIZAR TRANSAÇÃO
+        ========================= */
+
+        await client.query("COMMIT");
+
 
         return res.status(200).json({
-            mensagem: "Personagem atualizado com sucesso!",
-            character: result.rows[0]
+
+            mensagem:
+                "Personagem atualizado com sucesso!"
+
         });
 
+
     } catch (error) {
+
+        if (client) {
+
+            await client.query(
+                "ROLLBACK"
+            );
+
+        }
+
         console.error(
             "Erro ao atualizar personagem:",
             error
         );
 
         return res.status(500).json({
-            erro: "Não foi possível atualizar o personagem."
+
+            erro:
+                "Não foi possível atualizar o personagem."
+
         });
+
+
+    } finally {
+
+        if (client) {
+
+            client.release();
+
+        }
+
     }
+
 });
+
+app.post("/api/characters/:id/weapons", async (req, res) => {
+
+        const authHeader =
+            req.headers.authorization;
+
+        if (
+            !authHeader ||
+            !authHeader.startsWith("Bearer ")
+        ) {
+            return res.status(401).json({
+                erro: "Token não fornecido."
+            });
+        }
+
+        const token =
+            authHeader.split(" ")[1];
+
+        try {
+
+            const decoded =
+                jwt.verify(
+                    token,
+                    process.env.JWT_SECRET
+                );
+
+            const characterId =
+                parseInt(req.params.id);
+
+            if (
+                !Number.isInteger(characterId) ||
+                characterId <= 0
+            ) {
+                return res.status(400).json({
+                    erro: "ID do personagem inválido."
+                });
+            }
+
+
+            /* =========================
+               VERIFICAR PERSONAGEM
+               ========================= */
+
+            const characterResult =
+                await pool.query(
+                    `SELECT id
+                     FROM characters
+                     WHERE id = $1
+                     AND user_id = $2`,
+                    [
+                        characterId,
+                        decoded.id
+                    ]
+                );
+
+            if (
+                characterResult.rows.length === 0
+            ) {
+                return res.status(404).json({
+                    erro: "Personagem não encontrado."
+                });
+            }
+
+
+            /* =========================
+               DADOS DA ARMA
+               ========================= */
+
+            const {
+                name,
+                attack_bonus,
+                damage_dice,
+                damage_bonus,
+                damage_type,
+                modifier_attribute
+            } = req.body;
+
+
+            if (
+                !name ||
+                !name.trim()
+            ) {
+                return res.status(400).json({
+                    erro: "O nome da arma é obrigatório."
+                });
+            }
+
+
+            if (!damage_dice) {
+                return res.status(400).json({
+                    erro: "O dado de dano é obrigatório."
+                });
+            }
+
+
+            /* =========================
+               CRIAR ARMA
+               ========================= */
+
+            const result =
+                await pool.query(
+                    `INSERT INTO character_weapons (
+                        character_id,
+                        name,
+                        attack_bonus,
+                        damage_dice,
+                        damage_bonus,
+                        damage_type,
+                        modifier_attribute
+                    )
+                    VALUES (
+                        $1, $2, $3, $4, $5, $6, $7
+                    )
+                    RETURNING *`,
+                    [
+                        characterId,
+                        name.trim(),
+                        Number(attack_bonus) || 0,
+                        damage_dice.trim(),
+                        Number(damage_bonus) || 0,
+                        damage_type?.trim() || null,
+                        modifier_attribute?.trim() || null
+                    ]
+                );
+
+
+            return res.status(201).json({
+                mensagem:
+                    "Arma adicionada com sucesso!",
+
+                weapon:
+                    result.rows[0]
+            });
+
+        } catch (error) {
+
+            console.error(
+                "Erro ao adicionar arma:",
+                error
+            );
+
+            return res.status(500).json({
+                erro:
+                    "Não foi possível adicionar a arma."
+            });
+
+        }
+
+    }
+);
+
+app.get("/api/characters/:id/weapons", async (req, res) => {
+
+        const authHeader =
+            req.headers.authorization;
+
+        if (
+            !authHeader ||
+            !authHeader.startsWith("Bearer ")
+        ) {
+            return res.status(401).json({
+                erro: "Token não fornecido."
+            });
+        }
+
+        const token =
+            authHeader.split(" ")[1];
+
+        try {
+
+            const decoded =
+                jwt.verify(
+                    token,
+                    process.env.JWT_SECRET
+                );
+
+            const characterId =
+                parseInt(req.params.id);
+
+            if (
+                !Number.isInteger(characterId) ||
+                characterId <= 0
+            ) {
+                return res.status(400).json({
+                    erro: "ID do personagem inválido."
+                });
+            }
+
+
+            /* =========================
+               VERIFICAR PERSONAGEM
+               ========================= */
+
+            const characterResult =
+                await pool.query(
+                    `SELECT id
+                     FROM characters
+                     WHERE id = $1
+                     AND user_id = $2`,
+                    [
+                        characterId,
+                        decoded.id
+                    ]
+                );
+
+            if (
+                characterResult.rows.length === 0
+            ) {
+                return res.status(404).json({
+                    erro: "Personagem não encontrado."
+                });
+            }
+
+
+            /* =========================
+               BUSCAR ARMAS
+               ========================= */
+
+            const result =
+                await pool.query(
+                    `SELECT
+                        id,
+                        character_id,
+                        name,
+                        attack_bonus,
+                        damage_dice,
+                        damage_bonus,
+                        damage_type,
+                        modifier_attribute,
+                        created_at
+                     FROM character_weapons
+                     WHERE character_id = $1
+                     ORDER BY id ASC`,
+                    [
+                        characterId
+                    ]
+                );
+
+
+            return res.status(200).json({
+                weapons:
+                    result.rows
+            });
+
+        } catch (error) {
+
+            console.error(
+                "Erro ao buscar armas:",
+                error
+            );
+
+            return res.status(500).json({
+                erro:
+                    "Não foi possível buscar as armas."
+            });
+
+        }
+
+    }
+);
 
 app.listen(PORT, () => {
     console.log(`Servidor rodando em http://localhost:${PORT}`);

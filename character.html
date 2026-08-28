@@ -3,8 +3,8 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
 
+<meta charset="UTF-8">
 
 <meta
     name="viewport"
@@ -15,54 +15,65 @@
 
 <link
     rel="stylesheet"
-    href="css/characters.css"
+    href="css/style.css"
 >
 
+<link
+    rel="stylesheet"
+    href="css/character.css"
+>
 
 </head>
 
 <body>
 
-```
 <main class="character-page">
 
-    <header class="character-header">
+<!-- CABEÇALHO -->
 
-        <button
-            type="button"
-            id="back-to-characters"
-        >
-            ← VOLTAR
-        </button>
+<header class="character-header">
 
-        <div>
+    <button
+        type="button"
+        id="back-to-characters"
+    >
+        ← VOLTAR
+    </button>
 
-            <span>
-                NEW WORLD RPG
-            </span>
 
-            <h1 id="character-name">
-                Carregando personagem...
-            </h1>
+    <div>
 
-        </div>
+        <span>
+            NEW WORLD RPG
+        </span>
 
-        <button
-            type="button"
-            id="edit-character-button"
-        >
-            ✏ EDITAR PERSONAGEM
-        </button>
+        <h1 id="character-name">
+            Carregando personagem...
+        </h1>
 
-    </header>
+    </div>
 
-    <section
+
+    <button
+        type="button"
+        id="edit-character-button"
+    >
+        ✏ EDITAR PERSONAGEM
+    </button>
+
+</header>
+
+
+<!-- EDITAR PERSONAGEM -->
+
+<section
     id="edit-character-section"
     class="edit-character-section"
     hidden
 >
 
     <h2>EDITAR PERSONAGEM</h2>
+
 
     <form id="edit-character-form">
 
@@ -71,17 +82,21 @@
 
         <h3>Informações Básicas</h3>
 
+
         <label>
+
             Classe
 
             <input
                 type="text"
                 id="edit-character-class"
             >
+
         </label>
 
 
         <label>
+
             Nível
 
             <input
@@ -89,20 +104,24 @@
                 id="edit-character-level"
                 min="1"
             >
+
         </label>
 
 
         <label>
+
             Antecedente
 
             <input
                 type="text"
                 id="edit-character-background"
             >
+
         </label>
 
 
         <label>
+
             XP
 
             <input
@@ -110,8 +129,8 @@
                 id="edit-character-experience"
                 min="0"
             >
-        </label>
 
+        </label>
 
 
         <!-- ATRIBUTOS -->
@@ -120,64 +139,152 @@
 
 
         <label>
+
             Força
 
             <input
                 type="number"
                 id="edit-strength"
             >
+
         </label>
 
 
         <label>
+
             Destreza
 
             <input
                 type="number"
                 id="edit-dexterity"
             >
+
         </label>
 
 
         <label>
+
             Constituição
 
             <input
                 type="number"
                 id="edit-constitution"
             >
+
         </label>
 
 
         <label>
+
             Inteligência
 
             <input
                 type="number"
                 id="edit-intelligence"
             >
+
         </label>
 
 
         <label>
+
             Sabedoria
 
             <input
                 type="number"
                 id="edit-wisdom"
             >
+
         </label>
 
 
         <label>
+
             Carisma
 
             <input
                 type="number"
                 id="edit-charisma"
             >
+
         </label>
 
+
+        <!-- PROFICIÊNCIA EM SALVAGUARDAS -->
+
+        <h3>Proficiência em Salvaguardas</h3>
+
+
+        <label>
+
+            <input
+                type="checkbox"
+                id="edit-strength-proficient"
+            >
+
+            Força
+
+        </label>
+
+
+        <label>
+
+            <input
+                type="checkbox"
+                id="edit-dexterity-proficient"
+            >
+
+            Destreza
+
+        </label>
+
+
+        <label>
+
+            <input
+                type="checkbox"
+                id="edit-constitution-proficient"
+            >
+
+            Constituição
+
+        </label>
+
+
+        <label>
+
+            <input
+                type="checkbox"
+                id="edit-intelligence-proficient"
+            >
+
+            Inteligência
+
+        </label>
+
+
+        <label>
+
+            <input
+                type="checkbox"
+                id="edit-wisdom-proficient"
+            >
+
+            Sabedoria
+
+        </label>
+
+
+        <label>
+
+            <input
+                type="checkbox"
+                id="edit-charisma-proficient"
+            >
+
+            Carisma
+
+        </label>
 
 
         <!-- RECURSOS -->
@@ -186,6 +293,7 @@
 
 
         <label>
+
             Vida Atual
 
             <input
@@ -193,10 +301,12 @@
                 id="edit-current-hp"
                 min="0"
             >
+
         </label>
 
 
         <label>
+
             Vida Máxima
 
             <input
@@ -204,10 +314,12 @@
                 id="edit-max-hp"
                 min="1"
             >
+
         </label>
 
 
         <label>
+
             Mana Atual
 
             <input
@@ -215,10 +327,12 @@
                 id="edit-current-mana"
                 min="0"
             >
+
         </label>
 
 
         <label>
+
             Mana Máxima
 
             <input
@@ -226,10 +340,12 @@
                 id="edit-max-mana"
                 min="0"
             >
+
         </label>
 
 
         <label>
+
             CA
 
             <input
@@ -237,30 +353,36 @@
                 id="edit-armor-class"
                 min="0"
             >
+
         </label>
 
 
         <label>
+
             Bônus de Proficiência
 
             <input
                 type="number"
                 id="edit-proficiency-bonus"
             >
+
         </label>
 
 
         <label>
+
             Iniciativa
 
             <input
                 type="number"
                 id="edit-initiative-bonus"
             >
+
         </label>
 
 
         <label>
+
             Percepção Passiva
 
             <input
@@ -268,8 +390,11 @@
                 id="edit-passive-perception"
                 min="0"
             >
+
         </label>
 
+
+        <!-- BOTÕES -->
 
         <button
             type="submit"
@@ -285,38 +410,70 @@
             CANCELAR
         </button>
 
+
     </form>
 
 </section>
 
-    <section class="character-content">
+
+<!-- CONTEÚDO DA FICHA -->
+
+<section class="character-content">
+
 
     <!-- INFORMAÇÕES BÁSICAS -->
+
     <section class="character-section">
 
         <h2>PERSONAGEM</h2>
 
+
         <div class="character-basic-info">
 
+
             <div class="info-item">
+
                 <span>CLASSE</span>
-                <strong id="character-class">—</strong>
+
+                <strong id="character-class">
+                    —
+                </strong>
+
             </div>
 
+
             <div class="info-item">
+
                 <span>NÍVEL</span>
-                <strong id="character-level">1</strong>
+
+                <strong id="character-level">
+                    1
+                </strong>
+
             </div>
 
+
             <div class="info-item">
+
                 <span>ANTECEDENTE</span>
-                <strong id="character-background">—</strong>
+
+                <strong id="character-background">
+                    —
+                </strong>
+
             </div>
 
+
             <div class="info-item">
+
                 <span>XP</span>
-                <strong id="character-experience">0</strong>
+
+                <strong id="character-experience">
+                    0
+                </strong>
+
             </div>
+
 
         </div>
 
@@ -324,11 +481,16 @@
 
 
     <!-- ATRIBUTOS -->
+
     <section class="character-section">
 
         <h2>ATRIBUTOS</h2>
 
+
         <div class="attributes-grid">
+
+
+            <!-- FORÇA -->
 
             <article class="attribute-card">
 
@@ -351,6 +513,8 @@
             </article>
 
 
+            <!-- DESTREZA -->
+
             <article class="attribute-card">
 
                 <span>DESTREZA</span>
@@ -371,6 +535,8 @@
 
             </article>
 
+
+            <!-- CONSTITUIÇÃO -->
 
             <article class="attribute-card">
 
@@ -393,6 +559,8 @@
             </article>
 
 
+            <!-- INTELIGÊNCIA -->
+
             <article class="attribute-card">
 
                 <span>INTELIGÊNCIA</span>
@@ -413,6 +581,8 @@
 
             </article>
 
+
+            <!-- SABEDORIA -->
 
             <article class="attribute-card">
 
@@ -435,6 +605,8 @@
             </article>
 
 
+            <!-- CARISMA -->
+
             <article class="attribute-card">
 
                 <span>CARISMA</span>
@@ -455,25 +627,167 @@
 
             </article>
 
+
         </div>
 
-        </section>
+    </section>
 
-            <!-- RECURSOS -->
+
+    <!-- SALVAGUARDAS -->
+
+    <section class="character-section">
+
+        <h2>SALVAGUARDAS</h2>
+
+
+        <div class="saving-throws-grid">
+
+
+            <article class="saving-throw-card">
+
+                <span>FORÇA</span>
+
+                <strong id="strength-saving-throw">
+                    +0
+                </strong>
+
+                <button
+                    type="button"
+                    class="saving-throw-button"
+                    data-attribute="strength"
+                >
+                    🎲 ROLAR
+                </button>
+
+            </article>
+
+
+            <article class="saving-throw-card">
+
+                <span>DESTREZA</span>
+
+                <strong id="dexterity-saving-throw">
+                    +0
+                </strong>
+
+                <button
+                    type="button"
+                    class="saving-throw-button"
+                    data-attribute="dexterity"
+                >
+                    🎲 ROLAR
+                </button>
+
+            </article>
+
+
+            <article class="saving-throw-card">
+
+                <span>CONSTITUIÇÃO</span>
+
+                <strong id="constitution-saving-throw">
+                    +0
+                </strong>
+
+                <button
+                    type="button"
+                    class="saving-throw-button"
+                    data-attribute="constitution"
+                >
+                    🎲 ROLAR
+                </button>
+
+            </article>
+
+
+            <article class="saving-throw-card">
+
+                <span>INTELIGÊNCIA</span>
+
+                <strong id="intelligence-saving-throw">
+                    +0
+                </strong>
+
+                <button
+                    type="button"
+                    class="saving-throw-button"
+                    data-attribute="intelligence"
+                >
+                    🎲 ROLAR
+                </button>
+
+            </article>
+
+
+            <article class="saving-throw-card">
+
+                <span>SABEDORIA</span>
+
+                <strong id="wisdom-saving-throw">
+                    +0
+                </strong>
+
+                <button
+                    type="button"
+                    class="saving-throw-button"
+                    data-attribute="wisdom"
+                >
+                    🎲 ROLAR
+                </button>
+
+            </article>
+
+
+            <article class="saving-throw-card">
+
+                <span>CARISMA</span>
+
+                <strong id="charisma-saving-throw">
+                    +0
+                </strong>
+
+                <button
+                    type="button"
+                    class="saving-throw-button"
+                    data-attribute="charisma"
+                >
+                    🎲 ROLAR
+                </button>
+
+            </article>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- RECURSOS -->
+
     <section class="character-section">
 
         <h2>RECURSOS</h2>
 
+
         <div class="resources-grid">
+
 
             <article class="resource-card">
 
                 <span>VIDA</span>
 
                 <strong>
-                    <span id="current-hp">1</span>
+
+                    <span id="current-hp">
+                        1
+                    </span>
+
                     /
-                    <span id="max-hp">1</span>
+
+                    <span id="max-hp">
+                        1
+                    </span>
+
                 </strong>
 
             </article>
@@ -484,9 +798,17 @@
                 <span>MANA</span>
 
                 <strong>
-                    <span id="current-mana">0</span>
+
+                    <span id="current-mana">
+                        0
+                    </span>
+
                     /
-                    <span id="max-mana">0</span>
+
+                    <span id="max-mana">
+                        0
+                    </span>
+
                 </strong>
 
             </article>
@@ -535,17 +857,54 @@
 
             </article>
 
+
         </div>
 
     </section>
 
+
+    <!-- ARMAS E ATAQUES -->
+
+    <section class="character-section">
+
+
+        <div class="section-header">
+
+            <h2>ARMAS E ATAQUES</h2>
+
+
+            <button
+                type="button"
+                id="add-weapon-button"
+            >
+                + ADICIONAR ARMA
+            </button>
+
+
+        </div>
+
+
+        <div
+            id="weapons-container"
+            class="weapons-container"
+        >
+
+            <p class="empty-weapons">
+                Nenhuma arma cadastrada.
+            </p>
+
+        </div>
+
+
     </section>
+
+
+</section>
+
 
 </main>
 
-
 <script src="js/character.js"></script>
-```
 
 </body>
 
