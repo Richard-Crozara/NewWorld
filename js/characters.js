@@ -237,9 +237,8 @@ charactersGrid.addEventListener(
         const characterId =
             openButton.dataset.characterId;
 
-        alert(
-            `A ficha do personagem ${characterId} será aberta aqui.`
-        );
+        window.location.href =
+            `character.html?id=${characterId}`;
     }
 );
 
