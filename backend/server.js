@@ -1481,9 +1481,7 @@ app.put("/api/characters/:id", async (req, res) => {
    CRIAR ARMA
 ========================= */
 
-app.post(
-    "/api/characters/:id/weapons",
-    async (req, res) => {
+app.post("/api/characters/:id/weapons", async (req, res) => {
 
         let client;
 
@@ -1737,9 +1735,7 @@ app.post(
    BUSCAR ARMAS
 ========================= */
 
-app.get(
-    "/api/characters/:id/weapons",
-    async (req, res) => {
+app.get("/api/characters/:id/weapons", async (req, res) => {
 
         try {
 
@@ -1856,9 +1852,7 @@ app.get(
    ADICIONAR ATAQUE
 ========================= */
 
-app.post(
-    "/api/weapons/:weaponId/attacks",
-    async (req, res) => {
+app.post("/api/weapons/:weaponId/attacks", async (req, res) => {
 
         try {
 
@@ -2064,9 +2058,7 @@ app.post(
    BUSCAR ATAQUES DA ARMA
 ========================= */
 
-app.get(
-    "/api/weapons/:weaponId/attacks",
-    async (req, res) => {
+app.get("/api/weapons/:weaponId/attacks", async (req, res) => {
 
         try {
 
@@ -2175,9 +2167,7 @@ app.get(
    EDITAR ARMA
 ========================= */
 
-app.put(
-    "/api/characters/:id/weapons/:weaponId",
-    async (req, res) => {
+app.put("/api/characters/:id/weapons/:weaponId", async (req, res) => {
 
         try {
 
@@ -2322,9 +2312,7 @@ app.put(
    EXCLUIR ARMA
 ========================= */
 
-app.delete(
-    "/api/characters/:id/weapons/:weaponId",
-    async (req, res) => {
+app.delete("/api/characters/:id/weapons/:weaponId", async (req, res) => {
 
         let client;
 
@@ -2471,9 +2459,7 @@ app.delete(
    EDITAR ATAQUE
 ========================= */
 
-app.put(
-    "/api/weapons/:weaponId/attacks/:attackId",
-    async (req, res) => {
+app.put("/api/weapons/:weaponId/attacks/:attackId", async (req, res) => {
 
         try {
 
@@ -2642,9 +2628,7 @@ app.put(
    EXCLUIR ATAQUE
 ========================= */
 
-app.delete(
-    "/api/weapons/:weaponId/attacks/:attackId",
-    async (req, res) => {
+app.delete("/api/weapons/:weaponId/attacks/:attackId", async (req, res) => {
 
         try {
 

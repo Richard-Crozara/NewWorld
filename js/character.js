@@ -26,6 +26,7 @@ const characterExperience =
     document.getElementById("character-experience");
 
 
+
 /* =========================
 ATRIBUTOS
 ========================= */
@@ -65,6 +66,7 @@ const attributes = {
 };
 
 
+
 /* =========================
 RECURSOS
 ========================= */
@@ -92,6 +94,7 @@ const initiativeBonus =
 
 const passivePerception =
     document.getElementById("passive-perception");
+
 
 
 /* =========================
@@ -133,6 +136,7 @@ const savingThrows = {
 };
 
 
+
 /* =========================
 BOTÕES DE EDIÇÃO
 ========================= */
@@ -156,6 +160,7 @@ const cancelEditCharacterButton =
     document.getElementById(
         "cancel-edit-character"
     );
+
 
 
 /* =========================
@@ -183,6 +188,7 @@ const editCharacterExperience =
     );
 
 
+
 /* =========================
 CAMPOS DE ATRIBUTOS
 ========================= */
@@ -204,6 +210,7 @@ const editWisdom =
 
 const editCharisma =
     document.getElementById("edit-charisma");
+
 
 
 /* =========================
@@ -233,6 +240,7 @@ const editInitiativeBonus =
 
 const editPassivePerception =
     document.getElementById("edit-passive-perception");
+
 
 
 /* =========================
@@ -270,6 +278,7 @@ const editCharismaProficient =
     );
 
 
+
 /* =========================
 ARMAS
 ========================= */
@@ -295,6 +304,7 @@ const cancelAddWeaponButton =
     );
 
 
+
 /* =========================
 AUTENTICAÇÃO
 ========================= */
@@ -305,6 +315,7 @@ if (!token) {
         "login.html";
 
 }
+
 
 
 /* =========================
@@ -320,6 +331,7 @@ const characterId =
     urlParams.get("id");
 
 
+
 if (!characterId) {
 
     alert(
@@ -332,6 +344,7 @@ if (!characterId) {
 }
 
 
+
 /* =========================
 CALCULAR MODIFICADOR
 ========================= */
@@ -339,10 +352,11 @@ CALCULAR MODIFICADOR
 function calculateModifier(attributeValue) {
 
     return Math.floor(
-        (attributeValue - 10) / 2
+        (Number(attributeValue) - 10) / 2
     );
 
 }
+
 
 
 /* =========================
@@ -360,20 +374,367 @@ function calculateSavingThrow(
             attributeValue
         );
 
-
     if (proficient) {
 
         return (
             modifier +
-            proficiencyBonusValue
+            Number(proficiencyBonusValue)
         );
 
     }
 
-
     return modifier;
 
 }
+
+
+
+/* =========================
+ROLAR DADO
+========================= */
+
+function rollDice(
+    diceCount,
+    diceSides
+) {
+
+    const rolls = [];
+
+    let total = 0;
+
+    for (
+        let i = 0;
+        i < Number(diceCount);
+        i++
+    ) {
+
+        const roll =
+            Math.floor(
+                Math.random() *
+                Number(diceSides)
+            ) + 1;
+
+        rolls.push(roll);
+
+        total += roll;
+
+    }
+
+    return {
+        rolls,
+        total
+    };
+
+}
+
+
+
+/* =========================
+OBTER MODIFICADOR DA ARMA
+========================= */
+
+function getWeaponAttributeModifier(
+    attributeRule
+) {
+
+    if (!currentCharacter) {
+
+        return {
+            modifier: 0,
+            attributeName: "Nenhum"
+        };
+
+    }
+
+
+    const normalizedRule =
+        attributeRule
+            ? attributeRule
+                .trim()
+                .toUpperCase()
+            : "";
+
+
+    const strengthModifier =
+        calculateModifier(
+            currentCharacter.strength
+        );
+
+    const dexterityModifier =
+        calculateModifier(
+            currentCharacter.dexterity
+        );
+
+
+    /* FORÇA */
+
+    if (
+        normalizedRule === "STRENGTH" ||
+        normalizedRule === "FORÇA" ||
+        normalizedRule === "FORCA"
+    ) {
+
+        return {
+            modifier: strengthModifier,
+            attributeName: "Força"
+        };
+
+    }
+
+
+    /* DESTREZA */
+
+    if (
+        normalizedRule === "DEXTERITY" ||
+        normalizedRule === "DESTREZA"
+    ) {
+
+        return {
+            modifier: dexterityModifier,
+            attributeName: "Destreza"
+        };
+
+    }
+
+
+    /* FINESSE
+       Escolhe automaticamente
+       o maior modificador */
+
+    if (
+        normalizedRule === "FINESSE" ||
+        normalizedRule ===
+            "STRENGTH_OR_DEXTERITY"
+    ) {
+
+        if (
+            dexterityModifier >
+            strengthModifier
+        ) {
+
+            return {
+                modifier: dexterityModifier,
+                attributeName: "Destreza"
+            };
+
+        }
+
+
+        return {
+            modifier: strengthModifier,
+            attributeName: "Força"
+        };
+
+    }
+
+
+    return {
+        modifier: 0,
+        attributeName: "Nenhum"
+    };
+
+}
+
+
+
+/* =========================
+FORMATAR BÔNUS
+========================= */
+
+function formatBonus(value) {
+
+    const number =
+        Number(value) || 0;
+
+    return number >= 0
+        ? `+${number}`
+        : `${number}`;
+
+}
+
+
+
+/* =========================
+ROLAR ATAQUE DA ARMA
+========================= */
+
+function rollWeaponAttack(weapon) {
+
+    if (!currentCharacter) {
+
+        return;
+
+    }
+
+
+    const attribute =
+        getWeaponAttributeModifier(
+            weapon.attribute_rule
+        );
+
+
+    const diceRoll =
+        Math.floor(
+            Math.random() * 20
+        ) + 1;
+
+
+    let attackBonus =
+        attribute.modifier;
+
+
+    if (weapon.is_proficient) {
+
+        attackBonus +=
+            Number(
+                currentCharacter
+                    .proficiency_bonus
+            ) || 0;
+
+    }
+
+
+    const total =
+        diceRoll +
+        attackBonus;
+
+
+    let criticalMessage = "";
+
+
+    if (diceRoll === 20) {
+
+        criticalMessage =
+            "\n\n🔥 ACERTO CRÍTICO! 🔥";
+
+    } else if (diceRoll === 1) {
+
+        criticalMessage =
+            "\n\n💀 FALHA CRÍTICA! 💀";
+
+    }
+
+
+    alert(
+
+        `⚔️ ${weapon.weapon_name || weapon.attack_name}\n\n` +
+
+        `🎲 D20: ${diceRoll}\n` +
+
+        `${attribute.attributeName}: ${formatBonus(
+            attribute.modifier
+        )}\n` +
+
+        `Proficiência: ${
+            weapon.is_proficient
+                ? formatBonus(
+                    currentCharacter
+                        .proficiency_bonus
+                )
+                : "+0"
+        }\n\n` +
+
+        `TOTAL DO ATAQUE: ${total}` +
+
+        criticalMessage
+
+    );
+
+}
+
+
+
+/* =========================
+ROLAR DANO DA ARMA
+========================= */
+
+function rollWeaponDamage(weapon) {
+
+    if (!currentCharacter) {
+
+        return;
+
+    }
+
+
+    const diceResult =
+        rollDice(
+            weapon.damage_dice_count,
+            weapon.damage_dice_sides
+        );
+
+
+    let damageBonus =
+        Number(
+            weapon.damage_bonus
+        ) || 0;
+
+
+    let attributeModifier = 0;
+
+    let attributeName =
+        "Nenhum";
+
+
+    if (
+        weapon.uses_attribute_for_damage
+    ) {
+
+        const attribute =
+            getWeaponAttributeModifier(
+                weapon.attribute_rule
+            );
+
+        attributeModifier =
+            attribute.modifier;
+
+        attributeName =
+            attribute.attributeName;
+
+    }
+
+
+    const total =
+        diceResult.total +
+        damageBonus +
+        attributeModifier;
+
+
+    const diceText =
+        diceResult.rolls.join(
+            " + "
+        );
+
+
+    alert(
+
+        `💥 DANO — ${weapon.weapon_name || weapon.attack_name}\n\n` +
+
+        `🎲 Rolagem: ${diceText}\n` +
+
+        `Dados: ${weapon.damage_dice_count}d${weapon.damage_dice_sides}\n` +
+
+        `Resultado dos dados: ${diceResult.total}\n` +
+
+        `Bônus da arma: ${formatBonus(
+            damageBonus
+        )}\n` +
+
+        `${attributeName}: ${formatBonus(
+            attributeModifier
+        )}\n\n` +
+
+        `⚔️ DANO TOTAL: ${total}\n` +
+
+        `Tipo: ${
+            weapon.damage_type ||
+            "Não informado"
+        }`
+
+    );
+
+}
+
 
 
 /* =========================
@@ -423,12 +784,14 @@ async function loadCharacter() {
             character;
 
 
+
         /* =========================
         NOME
         ========================= */
 
         characterName.textContent =
             character.name;
+
 
 
         /* =========================
@@ -450,6 +813,7 @@ async function loadCharacter() {
             ).toLocaleString(
                 "pt-BR"
             );
+
 
 
         /* =========================
@@ -477,12 +841,13 @@ async function loadCharacter() {
                 attributes[
                     attributeName
                 ].modifier.textContent =
-                    modifier >= 0
-                        ? `+${modifier}`
-                        : modifier;
+                    formatBonus(
+                        modifier
+                    );
 
             }
         );
+
 
 
         /* =========================
@@ -513,12 +878,13 @@ async function loadCharacter() {
                 savingThrows[
                     attributeName
                 ].textContent =
-                    savingThrowValue >= 0
-                        ? `+${savingThrowValue}`
-                        : savingThrowValue;
+                    formatBonus(
+                        savingThrowValue
+                    );
 
             }
         );
+
 
 
         /* =========================
@@ -541,14 +907,14 @@ async function loadCharacter() {
             character.armor_class;
 
         proficiencyBonus.textContent =
-            character.proficiency_bonus >= 0
-                ? `+${character.proficiency_bonus}`
-                : character.proficiency_bonus;
+            formatBonus(
+                character.proficiency_bonus
+            );
 
         initiativeBonus.textContent =
-            character.initiative_bonus >= 0
-                ? `+${character.initiative_bonus}`
-                : character.initiative_bonus;
+            formatBonus(
+                character.initiative_bonus
+            );
 
         passivePerception.textContent =
             character.passive_perception;
@@ -570,6 +936,7 @@ async function loadCharacter() {
 }
 
 
+
 /* =========================
 ABRIR EDIÇÃO
 ========================= */
@@ -581,6 +948,7 @@ function openEditCharacter() {
         return;
 
     }
+
 
 
     /* =========================
@@ -598,6 +966,7 @@ function openEditCharacter() {
 
     editCharacterExperience.value =
         currentCharacter.experience;
+
 
 
     /* =========================
@@ -621,6 +990,7 @@ function openEditCharacter() {
 
     editCharisma.value =
         currentCharacter.charisma;
+
 
 
     /* =========================
@@ -652,6 +1022,7 @@ function openEditCharacter() {
         currentCharacter.passive_perception;
 
 
+
     /* =========================
     PROFICIÊNCIA EM SALVAGUARDAS
     ========================= */
@@ -675,9 +1046,6 @@ function openEditCharacter() {
         currentCharacter.charisma_proficient === true;
 
 
-    /* =========================
-    MOSTRAR EDIÇÃO
-    ========================= */
 
     editCharacterSection.hidden =
         false;
@@ -690,6 +1058,7 @@ function openEditCharacter() {
 }
 
 
+
 /* =========================
 BOTÃO EDITAR
 ========================= */
@@ -698,6 +1067,7 @@ editCharacterButton.addEventListener(
     "click",
     openEditCharacter
 );
+
 
 
 /* =========================
@@ -713,6 +1083,7 @@ cancelEditCharacterButton.addEventListener(
 
     }
 );
+
 
 
 /* =========================
@@ -748,9 +1119,6 @@ editCharacterForm.addEventListener(
 
                         body: JSON.stringify({
 
-
-                            /* INFORMAÇÕES BÁSICAS */
-
                             character_class:
                                 editCharacterClass
                                     .value
@@ -773,8 +1141,6 @@ editCharacterForm.addEventListener(
                                         .value
                                 ),
 
-
-                            /* ATRIBUTOS */
 
                             strength:
                                 Number(
@@ -806,8 +1172,6 @@ editCharacterForm.addEventListener(
                                     editCharisma.value
                                 ),
 
-
-                            /* RECURSOS */
 
                             current_hp:
                                 Number(
@@ -852,8 +1216,6 @@ editCharacterForm.addEventListener(
                                         .value
                                 ),
 
-
-                            /* PROFICIÊNCIA EM SALVAGUARDAS */
 
                             strength_proficient:
                                 editStrengthProficient
@@ -930,6 +1292,7 @@ editCharacterForm.addEventListener(
 );
 
 
+
 /* =========================
 BOTÕES DE ROLAR SALVAGUARDAS
 ========================= */
@@ -938,7 +1301,6 @@ document.querySelectorAll(
     ".saving-throw-button"
 ).forEach(
     (button) => {
-
 
         button.addEventListener(
             "click",
@@ -988,11 +1350,9 @@ document.querySelectorAll(
                 alert(
                     `🎲 ${attributeName.toUpperCase()}\n\n` +
                     `D20: ${diceRoll}\n` +
-                    `Bônus: ${
-                        savingThrowBonus >= 0
-                            ? "+"
-                            : ""
-                    }${savingThrowBonus}\n\n` +
+                    `Bônus: ${formatBonus(
+                        savingThrowBonus
+                    )}\n\n` +
                     `TOTAL: ${total}`
                 );
 
@@ -1001,6 +1361,7 @@ document.querySelectorAll(
 
     }
 );
+
 
 
 /* =========================
@@ -1016,6 +1377,7 @@ backButton.addEventListener(
 
     }
 );
+
 
 
 /* =========================
@@ -1038,6 +1400,7 @@ addWeaponButton.addEventListener(
 );
 
 
+
 /* =========================
 CANCELAR ADIÇÃO DE ARMA
 ========================= */
@@ -1053,6 +1416,7 @@ cancelAddWeaponButton.addEventListener(
 
     }
 );
+
 
 
 /* =========================
@@ -1219,6 +1583,7 @@ addWeaponForm.addEventListener(
 );
 
 
+
 /* =========================
 CARREGAR ARMAS
 ========================= */
@@ -1304,12 +1669,12 @@ async function loadWeapons() {
 
                     <p>
                         <strong>Ataque:</strong>
-                        ${weapon.attack_type}
+                        ${weapon.attack_type || "—"}
                     </p>
 
                     <p>
                         <strong>Atributo:</strong>
-                        ${weapon.attribute_rule}
+                        ${weapon.attribute_rule || "—"}
                     </p>
 
                     <p>
@@ -1327,7 +1692,61 @@ async function loadWeapons() {
                         }
                     </p>
 
+                    <div class="weapon-actions">
+
+                        <button
+                            type="button"
+                            class="roll-weapon-attack"
+                        >
+                            🎲 Rolar Ataque
+                        </button>
+
+                        <button
+                            type="button"
+                            class="roll-weapon-damage"
+                        >
+                            💥 Rolar Dano
+                        </button>
+
+                    </div>
+
                 `;
+
+
+                const attackButton =
+                    weaponCard.querySelector(
+                        ".roll-weapon-attack"
+                    );
+
+
+                const damageButton =
+                    weaponCard.querySelector(
+                        ".roll-weapon-damage"
+                    );
+
+
+                attackButton.addEventListener(
+                    "click",
+                    () => {
+
+                        rollWeaponAttack(
+                            weapon
+                        );
+
+                    }
+                );
+
+
+                damageButton.addEventListener(
+                    "click",
+                    () => {
+
+                        rollWeaponDamage(
+                            weapon
+                        );
+
+                    }
+                );
 
 
                 weaponsContainer.appendChild(
@@ -1348,6 +1767,7 @@ async function loadWeapons() {
     }
 
 }
+
 
 
 /* =========================
