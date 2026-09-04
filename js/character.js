@@ -2,59 +2,168 @@ const token = localStorage.getItem("newworld_token");
 
 let currentCharacter = null;
 
-const characterId = new URLSearchParams(window.location.search).get("id");
+const characterId =
+    new URLSearchParams(window.location.search).get("id");
 
 // ============================================================
 // ELEMENTOS DA PÁGINA
 // ============================================================
 
-const characterNameElement = document.getElementById("character-name");
-const characterClassElement = document.getElementById("character-class");
-const characterLevelElement = document.getElementById("character-level");
+const characterNameElement =
+    document.getElementById("character-name");
 
-const strengthElement = document.getElementById("strength");
-const dexterityElement = document.getElementById("dexterity");
-const constitutionElement = document.getElementById("constitution");
-const intelligenceElement = document.getElementById("intelligence");
-const wisdomElement = document.getElementById("wisdom");
-const charismaElement = document.getElementById("charisma");
+const characterClassElement =
+    document.getElementById("character-class");
 
-const hpElement = document.getElementById("hp");
-const maxHpElement = document.getElementById("max-hp");
-const armorClassElement = document.getElementById("armor-class");
-const speedElement = document.getElementById("speed");
+const characterLevelElement =
+    document.getElementById("character-level");
 
-const strengthSaveElement = document.getElementById("strength-save");
-const dexteritySaveElement = document.getElementById("dexterity-save");
-const constitutionSaveElement = document.getElementById("constitution-save");
-const intelligenceSaveElement = document.getElementById("intelligence-save");
-const wisdomSaveElement = document.getElementById("wisdom-save");
-const charismaSaveElement = document.getElementById("charisma-save");
+const characterBackgroundElement =
+    document.getElementById("character-background");
 
-const editCharacterSection = document.getElementById("edit-character-section");
-const editCharacterForm = document.getElementById("edit-character-form");
+const characterExperienceElement =
+    document.getElementById("character-experience");
 
-const backButton = document.getElementById("back-button");
-const editCharacterButton = document.getElementById("edit-character-button");
+const strengthValueElement =
+    document.getElementById("strength-value");
 
-const addWeaponButton = document.getElementById("add-weapon-button");
-const addWeaponSection = document.getElementById("add-weapon-section");
-const addWeaponForm = document.getElementById("add-weapon-form");
-const cancelAddWeaponButton = document.getElementById("cancel-add-weapon");
+const dexterityValueElement =
+    document.getElementById("dexterity-value");
 
-const editWeaponSection = document.getElementById("edit-weapon-section");
-const editWeaponForm = document.getElementById("edit-weapon-form");
-const cancelEditWeaponButton = document.getElementById("cancel-edit-weapon");
+const constitutionValueElement =
+    document.getElementById("constitution-value");
 
-const addAttackSection = document.getElementById("add-attack-section");
-const addAttackForm = document.getElementById("add-attack-form");
-const cancelAddAttackButton = document.getElementById("cancel-add-attack");
+const intelligenceValueElement =
+    document.getElementById("intelligence-value");
 
-const editAttackSection = document.getElementById("edit-attack-section");
-const editAttackForm = document.getElementById("edit-attack-form");
-const cancelEditAttackButton = document.getElementById("cancel-edit-attack");
+const wisdomValueElement =
+    document.getElementById("wisdom-value");
 
-const weaponsContainer = document.getElementById("weapons-container");
+const charismaValueElement =
+    document.getElementById("charisma-value");
+
+const strengthModifierElement =
+    document.getElementById("strength-modifier");
+
+const dexterityModifierElement =
+    document.getElementById("dexterity-modifier");
+
+const constitutionModifierElement =
+    document.getElementById("constitution-modifier");
+
+const intelligenceModifierElement =
+    document.getElementById("intelligence-modifier");
+
+const wisdomModifierElement =
+    document.getElementById("wisdom-modifier");
+
+const charismaModifierElement =
+    document.getElementById("charisma-modifier");
+
+const strengthSaveElement =
+    document.getElementById("strength-saving-throw");
+
+const dexteritySaveElement =
+    document.getElementById("dexterity-saving-throw");
+
+const constitutionSaveElement =
+    document.getElementById("constitution-saving-throw");
+
+const intelligenceSaveElement =
+    document.getElementById("intelligence-saving-throw");
+
+const wisdomSaveElement =
+    document.getElementById("wisdom-saving-throw");
+
+const charismaSaveElement =
+    document.getElementById("charisma-saving-throw");
+
+const currentHpElement =
+    document.getElementById("current-hp");
+
+const maxHpElement =
+    document.getElementById("max-hp");
+
+const currentManaElement =
+    document.getElementById("current-mana");
+
+const maxManaElement =
+    document.getElementById("max-mana");
+
+const armorClassElement =
+    document.getElementById("armor-class");
+
+const proficiencyBonusElement =
+    document.getElementById("proficiency-bonus");
+
+const initiativeBonusElement =
+    document.getElementById("initiative-bonus");
+
+const passivePerceptionElement =
+    document.getElementById("passive-perception");
+
+const editCharacterSection =
+    document.getElementById("edit-character-section");
+
+const editCharacterForm =
+    document.getElementById("edit-character-form");
+
+const cancelEditCharacterButton =
+    document.getElementById("cancel-edit-character");
+
+const backButton =
+    document.getElementById("back-to-characters");
+
+const editCharacterButton =
+    document.getElementById("edit-character-button");
+
+
+// ============================================================
+// ELEMENTOS DAS ARMAS
+// ============================================================
+
+const addWeaponButton =
+    document.getElementById("add-weapon-button");
+
+const addWeaponSection =
+    document.getElementById("add-weapon-section");
+
+const addWeaponForm =
+    document.getElementById("add-weapon-form");
+
+const cancelAddWeaponButton =
+    document.getElementById("cancel-add-weapon");
+
+const editWeaponSection =
+    document.getElementById("edit-weapon-section");
+
+const editWeaponForm =
+    document.getElementById("edit-weapon-form");
+
+const cancelEditWeaponButton =
+    document.getElementById("cancel-edit-weapon");
+
+const addAttackSection =
+    document.getElementById("add-attack-section");
+
+const addAttackForm =
+    document.getElementById("add-attack-form");
+
+const cancelAddAttackButton =
+    document.getElementById("cancel-add-attack");
+
+const editAttackSection =
+    document.getElementById("edit-attack-section");
+
+const editAttackForm =
+    document.getElementById("edit-attack-form");
+
+const cancelEditAttackButton =
+    document.getElementById("cancel-edit-attack");
+
+const weaponsContainer =
+    document.getElementById("weapons-container");
+
 
 // ============================================================
 // AUTENTICAÇÃO / VALIDAÇÃO
@@ -68,672 +177,1335 @@ if (!characterId) {
     window.location.href = "characters.html";
 }
 
+
 // ============================================================
 // FUNÇÕES DE CÁLCULO
 // ============================================================
 
 function calculateModifier(attributeValue) {
-    return Math.floor((Number(attributeValue) - 10) / 2);
+
+    return Math.floor(
+        (Number(attributeValue) - 10) / 2
+    );
+
 }
+
 
 function calculateSavingThrow(
     attributeValue,
     proficient,
     proficiencyBonusValue
 ) {
-    const modifier = calculateModifier(attributeValue);
+
+    const modifier =
+        calculateModifier(attributeValue);
 
     if (proficient) {
-        return modifier + Number(proficiencyBonusValue || 0);
+
+        return (
+            modifier +
+            Number(proficiencyBonusValue || 0)
+        );
+
     }
 
     return modifier;
+
 }
 
+
 function formatBonus(value) {
-    const number = Number(value || 0);
+
+    const number =
+        Number(value || 0);
 
     if (number >= 0) {
         return `+${number}`;
     }
 
     return `${number}`;
+
+}
+
+
+// ============================================================
+// ROLAGEM DE DADOS
+// ============================================================
+
+function rollDice(sides) {
+
+    return Math.floor(
+        Math.random() * sides
+    ) + 1;
+
 }
 
 // ============================================================
-// DADOS / ROLAGENS
+// ROLAGEM DE SALVAGUARDAS
 // ============================================================
 
-function rollDice(count, sides) {
-    const rolls = [];
-    let total = 0;
-
-    for (let i = 0; i < count; i++) {
-        const roll = Math.floor(Math.random() * sides) + 1;
-
-        rolls.push(roll);
-        total += roll;
+function rollSavingThrow(attributeName) {
+    if (!currentCharacter) {
+        return;
     }
 
-    return {
-        rolls,
-        total
+    const attributeValue =
+        Number(currentCharacter[attributeName] || 0);
+
+    const proficient =
+        currentCharacter[
+            `${attributeName}_proficient`
+        ] === true;
+
+    const proficiencyBonus =
+        Number(
+            currentCharacter.proficiency_bonus || 0
+        );
+
+    const modifier =
+        calculateModifier(attributeValue);
+
+    const bonus =
+        proficient
+            ? modifier + proficiencyBonus
+            : modifier;
+
+    const d20 =
+        Math.floor(Math.random() * 20) + 1;
+
+    const total =
+        d20 + bonus;
+
+    const attributeNames = {
+        strength: "Força",
+        dexterity: "Destreza",
+        constitution: "Constituição",
+        intelligence: "Inteligência",
+        wisdom: "Sabedoria",
+        charisma: "Carisma"
     };
+
+    let message =
+        `${attributeNames[attributeName] || attributeName}\n\n`;
+
+    if (d20 === 20) {
+        message += "CRÍTICO!\n\n";
+    } else if (d20 === 1) {
+        message += "FALHA CRÍTICA!\n\n";
+    }
+
+    message +=
+        `D20: ${d20}\n` +
+        `Bônus da salvaguarda: ${formatBonus(bonus)}\n`;
+
+    if (proficient) {
+        message +=
+            `Proficiência: ${formatBonus(proficiencyBonus)}\n`;
+    }
+
+    message +=
+        `\nTOTAL: ${total}`;
+
+    alert(message);
 }
 
+
 // ============================================================
-// ARMAS
+// BOTÕES DE SALVAGUARDA
 // ============================================================
 
-function getWeaponAttributeModifier(attributeRule) {
-    if (!currentCharacter) {
+document
+    .querySelectorAll(".saving-throw-button")
+    .forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            const attributeName =
+                button.dataset.attribute;
+
+            if (!attributeName) {
+                return;
+            }
+
+            rollSavingThrow(attributeName);
+        });
+
+    });
+
+// ============================================================
+// ATRIBUTO DA ARMA
+// ============================================================
+
+function getWeaponAttributeModifier(
+    attributeRule,
+    character
+) {
+
+    if (!attributeRule) {
         return 0;
     }
 
-    const rule = String(attributeRule || "").toUpperCase();
+    const rule =
+        String(attributeRule).toUpperCase();
 
-    switch (rule) {
-        case "STRENGTH":
-        case "FORÇA":
-        case "FORCA":
-            return calculateModifier(currentCharacter.strength);
+    if (
+        rule === "STRENGTH" ||
+        rule === "FORÇA"
+    ) {
 
-        case "DEXTERITY":
-        case "DESTREZA":
-            return calculateModifier(currentCharacter.dexterity);
+        return calculateModifier(
+            character.strength
+        );
 
-        case "FINESSE":
-        case "STRENGTH_OR_DEXTERITY":
-        case "FORÇA OU DESTREZA":
-        case "FORCA OU DESTREZA":
-            return Math.max(
-                calculateModifier(currentCharacter.strength),
-                calculateModifier(currentCharacter.dexterity)
+    }
+
+    if (
+        rule === "DEXTERITY" ||
+        rule === "DESTREZA"
+    ) {
+
+        return calculateModifier(
+            character.dexterity
+        );
+
+    }
+
+    if (rule === "FINESSE") {
+
+        const strengthModifier =
+            calculateModifier(
+                character.strength
             );
 
-        case "NONE":
-        default:
-            return 0;
+        const dexterityModifier =
+            calculateModifier(
+                character.dexterity
+            );
+
+        return Math.max(
+            strengthModifier,
+            dexterityModifier
+        );
+
     }
+
+    return 0;
+
 }
 
-function formatAttackType(type) {
-    switch (String(type || "").toUpperCase()) {
-        case "MELEE":
-            return "Corpo a corpo";
-
-        case "RANGED":
-            return "À distância";
-
-        case "THROWN":
-            return "Arremesso";
-
-        default:
-            return type || "Não definido";
-    }
-}
-
-function formatAttributeRule(rule) {
-    switch (String(rule || "").toUpperCase()) {
-        case "STRENGTH":
-            return "Força";
-
-        case "DEXTERITY":
-            return "Destreza";
-
-        case "FINESSE":
-            return "Força ou Destreza";
-
-        case "NONE":
-            return "Nenhum";
-
-        default:
-            return rule || "Não definido";
-    }
-}
-
-function formatWeaponDamage(attack) {
-    const diceCount = Number(attack.damage_dice_count || 0);
-    const diceSides = Number(attack.damage_dice_sides || 0);
-    const damageBonus = Number(attack.damage_bonus || 0);
-
-    let result = `${diceCount}d${diceSides}`;
-
-    if (attack.uses_attribute_for_damage) {
-        result += " + modificador do atributo";
-    }
-
-    if (damageBonus !== 0) {
-        result += ` ${damageBonus > 0 ? "+" : "-"} ${Math.abs(damageBonus)}`;
-    }
-
-    return result;
-}
 
 // ============================================================
 // ROLAGEM DE ATAQUE
 // ============================================================
 
-function rollWeaponAttack(weapon, attack) {
+function rollWeaponAttack(
+    weapon,
+    attack
+) {
+
     if (!currentCharacter) {
         return;
     }
 
-    const d20 = Math.floor(Math.random() * 20) + 1;
+    const d20 =
+        rollDice(20);
 
-    const attributeModifier = getWeaponAttributeModifier(
-        attack.attribute_rule
-    );
+    const attributeModifier =
+        getWeaponAttributeModifier(
+            attack.attribute_rule,
+            currentCharacter
+        );
 
-    const proficiencyBonus = attack.is_proficient
-        ? Number(currentCharacter.proficiency_bonus || 0)
-        : 0;
+    const proficiency =
+        attack.is_proficient
+            ? Number(
+                currentCharacter.proficiency_bonus || 0
+            )
+            : 0;
 
     const total =
         d20 +
         attributeModifier +
-        proficiencyBonus;
+        proficiency;
 
-    let message = "";
-
-    if (d20 === 20) {
-        message = `CRÍTICO!\n\n`;
-    } else if (d20 === 1) {
-        message = `FALHA CRÍTICA!\n\n`;
-    }
-
-    message +=
-        `${weapon.weapon_name || weapon.name} — ${attack.name}\n\n` +
+    alert(
+        `${attack.attack_name}\n\n` +
         `D20: ${d20}\n` +
-        `Modificador do atributo: ${formatBonus(attributeModifier)}\n` +
-        `Proficiência: ${formatBonus(proficiencyBonus)}\n\n` +
-        `Total: ${total}`;
+        `Modificador: ${formatBonus(
+            attributeModifier
+        )}\n` +
+        `Proficiência: ${formatBonus(
+            proficiency
+        )}\n\n` +
+        `Total: ${formatBonus(total)}`
+    );
 
-    alert(message);
 }
+
 
 // ============================================================
 // ROLAGEM DE DANO
 // ============================================================
 
-function rollWeaponDamage(weapon, attack) {
+function rollWeaponDamage(
+    weapon,
+    attack
+) {
+
     if (!currentCharacter) {
         return;
     }
 
-    const diceCount = Number(attack.damage_dice_count || 0);
-    const diceSides = Number(attack.damage_dice_sides || 0);
-    const damageBonus = Number(attack.damage_bonus || 0);
+    const diceCount =
+        Number(
+            attack.damage_dice_count || 1
+        );
 
-    if (diceCount <= 0 || diceSides <= 0) {
-        alert("Os dados de dano desta arma não são válidos.");
-        return;
+    const diceSides =
+        Number(
+            attack.damage_dice_sides || 1
+        );
+
+    let diceTotal = 0;
+
+    for (
+        let i = 0;
+        i < diceCount;
+        i++
+    ) {
+
+        diceTotal +=
+            rollDice(diceSides);
+
     }
 
-    const result = rollDice(diceCount, diceSides);
+    const damageBonus =
+        Number(
+            attack.damage_bonus || 0
+        );
 
     let attributeModifier = 0;
 
-    if (attack.uses_attribute_for_damage) {
-        attributeModifier = getWeaponAttributeModifier(
-            attack.attribute_rule
-        );
+    if (
+        attack.uses_attribute_for_damage
+    ) {
+
+        attributeModifier =
+            getWeaponAttributeModifier(
+                attack.attribute_rule,
+                currentCharacter
+            );
+
     }
 
     const total =
-        result.total +
+        diceTotal +
         damageBonus +
         attributeModifier;
 
-    let message =
-        `${weapon.weapon_name || weapon.name} — ${attack.name}\n\n` +
+    const damageType =
+        attack.damage_type
+            ? ` ${attack.damage_type}`
+            : "";
+
+    alert(
+        `${attack.attack_name}\n\n` +
         `Dados: ${diceCount}d${diceSides}\n` +
-        `Rolagens: ${result.rolls.join(", ")}\n` +
-        `Total dos dados: ${result.total}\n`;
+        `Resultado dos dados: ${diceTotal}\n` +
+        `Bônus: ${formatBonus(
+            damageBonus
+        )}\n` +
+        `Atributo: ${formatBonus(
+            attributeModifier
+        )}\n\n` +
+        `Dano${damageType}: ${total}`
+    );
 
-    if (attack.uses_attribute_for_damage) {
-        message +=
-            `Modificador do atributo: ${formatBonus(attributeModifier)}\n`;
-    }
-
-    if (damageBonus !== 0) {
-        message +=
-            `Bônus de dano: ${formatBonus(damageBonus)}\n`;
-    }
-
-    message += `\nDano total: ${total}`;
-
-    if (attack.damage_type) {
-        message += `\nTipo: ${attack.damage_type}`;
-    }
-
-    alert(message);
 }
+
 
 // ============================================================
 // CARREGAR PERSONAGEM
 // ============================================================
 
 async function loadCharacter() {
+
     try {
-        const response = await fetch(
-            `http://localhost:3000/api/characters/${characterId}`,
-            {
-                headers: {
-                    Authorization: `Bearer ${token}`
+
+        const response =
+            await fetch(
+                `http://localhost:3000/api/characters/${characterId}`,
+                {
+                    headers: {
+                        Authorization:
+                            `Bearer ${token}`
+                    }
                 }
-            }
-        );
+            );
+
+        const data =
+            await response.json();
 
         if (!response.ok) {
-            throw new Error("Não foi possível carregar o personagem.");
+
+            throw new Error(
+                data.erro ||
+                data.mensagem ||
+                data.message ||
+                "Erro ao carregar personagem."
+            );
+
         }
 
-        const data = await response.json();
+        currentCharacter =
+            data.character || data;
 
-        currentCharacter = data.character || data;
 
-        characterNameElement.textContent =
-            currentCharacter.name || "Sem nome";
+        // --------------------------------------------------------
+        // INFORMAÇÕES BÁSICAS
+        // --------------------------------------------------------
+
+        if (characterNameElement) {
+
+            characterNameElement.textContent =
+                currentCharacter.name || "—";
+
+        }
 
         if (characterClassElement) {
+
             characterClassElement.textContent =
-                currentCharacter.class || "Não definida";
+                currentCharacter.character_class || "—";
+
         }
 
         if (characterLevelElement) {
+
             characterLevelElement.textContent =
                 currentCharacter.level ?? 1;
+
         }
 
-        if (strengthElement) {
-            strengthElement.textContent =
-                currentCharacter.strength ?? 10;
+        if (characterBackgroundElement) {
+
+            characterBackgroundElement.textContent =
+                currentCharacter.background || "—";
+
         }
 
-        if (dexterityElement) {
-            dexterityElement.textContent =
-                currentCharacter.dexterity ?? 10;
+        if (characterExperienceElement) {
+
+            characterExperienceElement.textContent =
+                currentCharacter.experience ?? 0;
+
         }
 
-        if (constitutionElement) {
-            constitutionElement.textContent =
-                currentCharacter.constitution ?? 10;
-        }
 
-        if (intelligenceElement) {
-            intelligenceElement.textContent =
-                currentCharacter.intelligence ?? 10;
-        }
+        // --------------------------------------------------------
+        // ATRIBUTOS
+        // --------------------------------------------------------
 
-        if (wisdomElement) {
-            wisdomElement.textContent =
-                currentCharacter.wisdom ?? 10;
-        }
+        const attributes = {
 
-        if (charismaElement) {
-            charismaElement.textContent =
-                currentCharacter.charisma ?? 10;
-        }
+            strength: {
+                value: strengthValueElement,
+                modifier: strengthModifierElement
+            },
 
-        if (hpElement) {
-            hpElement.textContent =
-                currentCharacter.hp ?? 0;
+            dexterity: {
+                value: dexterityValueElement,
+                modifier: dexterityModifierElement
+            },
+
+            constitution: {
+                value: constitutionValueElement,
+                modifier: constitutionModifierElement
+            },
+
+            intelligence: {
+                value: intelligenceValueElement,
+                modifier: intelligenceModifierElement
+            },
+
+            wisdom: {
+                value: wisdomValueElement,
+                modifier: wisdomModifierElement
+            },
+
+            charisma: {
+                value: charismaValueElement,
+                modifier: charismaModifierElement
+            }
+
+        };
+
+
+        Object.entries(attributes)
+            .forEach(
+                ([attribute, elements]) => {
+
+                    const value =
+                        Number(
+                            currentCharacter[attribute] ?? 10
+                        );
+
+                    const modifier =
+                        calculateModifier(value);
+
+                    if (elements.value) {
+
+                        elements.value.textContent =
+                            value;
+
+                    }
+
+                    if (elements.modifier) {
+
+                        elements.modifier.textContent =
+                            formatBonus(modifier);
+
+                    }
+
+                }
+            );
+
+
+        // --------------------------------------------------------
+        // RECURSOS
+        // --------------------------------------------------------
+
+        if (currentHpElement) {
+
+            currentHpElement.textContent =
+                currentCharacter.current_hp ?? 0;
+
         }
 
         if (maxHpElement) {
+
             maxHpElement.textContent =
                 currentCharacter.max_hp ?? 0;
+
+        }
+
+        if (currentManaElement) {
+
+            currentManaElement.textContent =
+                currentCharacter.current_mana ?? 0;
+
+        }
+
+        if (maxManaElement) {
+
+            maxManaElement.textContent =
+                currentCharacter.max_mana ?? 0;
+
         }
 
         if (armorClassElement) {
+
             armorClassElement.textContent =
                 currentCharacter.armor_class ?? 0;
+
         }
 
-        if (speedElement) {
-            speedElement.textContent =
-                currentCharacter.speed ?? 0;
+        if (proficiencyBonusElement) {
+
+            proficiencyBonusElement.textContent =
+                formatBonus(
+                    currentCharacter.proficiency_bonus
+                );
+
         }
+
+        if (initiativeBonusElement) {
+
+            initiativeBonusElement.textContent =
+                formatBonus(
+                    currentCharacter.initiative_bonus
+                );
+
+        }
+
+        if (passivePerceptionElement) {
+
+            passivePerceptionElement.textContent =
+                currentCharacter.passive_perception ?? 0;
+
+        }
+
+
+        // --------------------------------------------------------
+        // SALVAGUARDAS
+        // --------------------------------------------------------
 
         updateSavingThrows();
 
     } catch (error) {
-        console.error("Erro ao carregar personagem:", error);
 
-        alert(
-            error.message ||
-            "Erro ao carregar os dados do personagem."
+        console.error(
+            "Erro ao carregar personagem:",
+            error
         );
+
+        alert(error.message);
+
     }
+
 }
 
+
 // ============================================================
-// TESTES DE RESISTÊNCIA
+// ATUALIZAR SALVAGUARDAS
 // ============================================================
 
 function updateSavingThrows() {
+
     if (!currentCharacter) {
         return;
     }
 
     const proficiencyBonus =
-        Number(currentCharacter.proficiency_bonus || 0);
-
-    const savingThrows = [
-        {
-            element: strengthSaveElement,
-            attribute: currentCharacter.strength,
-            proficient: currentCharacter.strength_save_proficient
-        },
-        {
-            element: dexteritySaveElement,
-            attribute: currentCharacter.dexterity,
-            proficient: currentCharacter.dexterity_save_proficient
-        },
-        {
-            element: constitutionSaveElement,
-            attribute: currentCharacter.constitution,
-            proficient: currentCharacter.constitution_save_proficient
-        },
-        {
-            element: intelligenceSaveElement,
-            attribute: currentCharacter.intelligence,
-            proficient: currentCharacter.intelligence_save_proficient
-        },
-        {
-            element: wisdomSaveElement,
-            attribute: currentCharacter.wisdom,
-            proficient: currentCharacter.wisdom_save_proficient
-        },
-        {
-            element: charismaSaveElement,
-            attribute: currentCharacter.charisma,
-            proficient: currentCharacter.charisma_save_proficient
-        }
-    ];
-
-    savingThrows.forEach(save => {
-        if (!save.element) {
-            return;
-        }
-
-        const value = calculateSavingThrow(
-            save.attribute,
-            save.proficient,
-            proficiencyBonus
+        Number(
+            currentCharacter.proficiency_bonus || 0
         );
 
-        save.element.textContent = formatBonus(value);
-    });
+
+    const savingThrows = {
+
+        strength: {
+            element: strengthSaveElement,
+            proficient:
+                currentCharacter.strength_proficient
+        },
+
+        dexterity: {
+            element: dexteritySaveElement,
+            proficient:
+                currentCharacter.dexterity_proficient
+        },
+
+        constitution: {
+            element: constitutionSaveElement,
+            proficient:
+                currentCharacter.constitution_proficient
+        },
+
+        intelligence: {
+            element: intelligenceSaveElement,
+            proficient:
+                currentCharacter.intelligence_proficient
+        },
+
+        wisdom: {
+            element: wisdomSaveElement,
+            proficient:
+                currentCharacter.wisdom_proficient
+        },
+
+        charisma: {
+            element: charismaSaveElement,
+            proficient:
+                currentCharacter.charisma_proficient
+        }
+
+    };
+
+
+    Object.entries(savingThrows)
+        .forEach(
+            ([attribute, data]) => {
+
+                if (!data.element) {
+                    return;
+                }
+
+                const modifier =
+                    calculateSavingThrow(
+                        currentCharacter[attribute],
+                        data.proficient,
+                        proficiencyBonus
+                    );
+
+                data.element.textContent =
+                    formatBonus(modifier);
+
+            }
+        );
+
 }
+
 
 // ============================================================
 // EDITAR PERSONAGEM
 // ============================================================
 
 function openEditCharacter() {
-    if (!currentCharacter || !editCharacterSection) {
+
+    if (
+        !editCharacterSection ||
+        !currentCharacter
+    ) {
+
         return;
+
     }
 
-    const fields = {
-        "edit-name": currentCharacter.name,
-        "edit-class": currentCharacter.class,
-        "edit-level": currentCharacter.level,
-        "edit-strength": currentCharacter.strength,
-        "edit-dexterity": currentCharacter.dexterity,
-        "edit-constitution": currentCharacter.constitution,
-        "edit-intelligence": currentCharacter.intelligence,
-        "edit-wisdom": currentCharacter.wisdom,
-        "edit-charisma": currentCharacter.charisma,
-        "edit-hp": currentCharacter.hp,
-        "edit-max-hp": currentCharacter.max_hp,
-        "edit-armor-class": currentCharacter.armor_class,
-        "edit-speed": currentCharacter.speed,
-        "edit-proficiency-bonus": currentCharacter.proficiency_bonus
-    };
 
-    Object.entries(fields).forEach(([id, value]) => {
-        const element = document.getElementById(id);
+    const setValue =
+        (id, value) => {
 
-        if (element) {
-            element.value = value ?? "";
-        }
-    });
+            const element =
+                document.getElementById(id);
 
-    const proficiencyFields = {
-        "edit-strength-save-proficient":
-            currentCharacter.strength_save_proficient,
+            if (element) {
 
-        "edit-dexterity-save-proficient":
-            currentCharacter.dexterity_save_proficient,
+                element.value =
+                    value ?? "";
 
-        "edit-constitution-save-proficient":
-            currentCharacter.constitution_save_proficient,
+            }
 
-        "edit-intelligence-save-proficient":
-            currentCharacter.intelligence_save_proficient,
+        };
 
-        "edit-wisdom-save-proficient":
-            currentCharacter.wisdom_save_proficient,
 
-        "edit-charisma-save-proficient":
-            currentCharacter.charisma_save_proficient
-    };
+    const setChecked =
+        (id, value) => {
 
-    Object.entries(proficiencyFields).forEach(([id, value]) => {
-        const element = document.getElementById(id);
+            const element =
+                document.getElementById(id);
 
-        if (element) {
-            element.checked = Boolean(value);
-        }
-    });
+            if (element) {
 
-    editCharacterSection.style.display = "block";
+                element.checked =
+                    Boolean(value);
+
+            }
+
+        };
+
+
+    // --------------------------------------------------------
+    // INFORMAÇÕES BÁSICAS
+    // --------------------------------------------------------
+
+    setValue(
+        "edit-character-class",
+        currentCharacter.character_class
+    );
+
+    setValue(
+        "edit-character-level",
+        currentCharacter.level
+    );
+
+    setValue(
+        "edit-character-background",
+        currentCharacter.background
+    );
+
+    setValue(
+        "edit-character-experience",
+        currentCharacter.experience
+    );
+
+
+    // --------------------------------------------------------
+    // ATRIBUTOS
+    // --------------------------------------------------------
+
+    setValue(
+        "edit-strength",
+        currentCharacter.strength
+    );
+
+    setValue(
+        "edit-dexterity",
+        currentCharacter.dexterity
+    );
+
+    setValue(
+        "edit-constitution",
+        currentCharacter.constitution
+    );
+
+    setValue(
+        "edit-intelligence",
+        currentCharacter.intelligence
+    );
+
+    setValue(
+        "edit-wisdom",
+        currentCharacter.wisdom
+    );
+
+    setValue(
+        "edit-charisma",
+        currentCharacter.charisma
+    );
+
+
+    // --------------------------------------------------------
+    // PROFICIÊNCIAS
+    // --------------------------------------------------------
+
+    setChecked(
+        "edit-strength-proficient",
+        currentCharacter.strength_proficient
+    );
+
+    setChecked(
+        "edit-dexterity-proficient",
+        currentCharacter.dexterity_proficient
+    );
+
+    setChecked(
+        "edit-constitution-proficient",
+        currentCharacter.constitution_proficient
+    );
+
+    setChecked(
+        "edit-intelligence-proficient",
+        currentCharacter.intelligence_proficient
+    );
+
+    setChecked(
+        "edit-wisdom-proficient",
+        currentCharacter.wisdom_proficient
+    );
+
+    setChecked(
+        "edit-charisma-proficient",
+        currentCharacter.charisma_proficient
+    );
+
+
+    // --------------------------------------------------------
+    // RECURSOS
+    // --------------------------------------------------------
+
+    setValue(
+        "edit-current-hp",
+        currentCharacter.current_hp
+    );
+
+    setValue(
+        "edit-max-hp",
+        currentCharacter.max_hp
+    );
+
+    setValue(
+        "edit-current-mana",
+        currentCharacter.current_mana
+    );
+
+    setValue(
+        "edit-max-mana",
+        currentCharacter.max_mana
+    );
+
+    setValue(
+        "edit-armor-class",
+        currentCharacter.armor_class
+    );
+
+    setValue(
+        "edit-proficiency-bonus",
+        currentCharacter.proficiency_bonus
+    );
+
+    setValue(
+        "edit-initiative-bonus",
+        currentCharacter.initiative_bonus
+    );
+
+    setValue(
+        "edit-passive-perception",
+        currentCharacter.passive_perception
+    );
+
+
+    editCharacterSection.style.display =
+        "block";
 
     editCharacterSection.scrollIntoView({
         behavior: "smooth",
         block: "start"
     });
+
 }
 
+
 // ============================================================
-// FORMULÁRIO DE EDIÇÃO DO PERSONAGEM
+// CANCELAR EDIÇÃO DO PERSONAGEM
+// ============================================================
+
+function closeEditCharacter() {
+
+    if (editCharacterSection) {
+
+        editCharacterSection.style.display =
+            "none";
+
+    }
+
+}
+
+
+if (editCharacterButton) {
+
+    editCharacterButton.addEventListener(
+        "click",
+        openEditCharacter
+    );
+
+}
+
+
+if (cancelEditCharacterButton) {
+
+    cancelEditCharacterButton.addEventListener(
+        "click",
+        closeEditCharacter
+    );
+
+}
+
+
+// ============================================================
+// SALVAR EDIÇÃO DO PERSONAGEM
 // ============================================================
 
 if (editCharacterForm) {
-    editCharacterForm.addEventListener("submit", async event => {
-        event.preventDefault();
 
-        const getValue = id => {
-            const element = document.getElementById(id);
-            return element ? element.value : "";
-        };
+    editCharacterForm.addEventListener(
+        "submit",
+        async event => {
 
-        const getChecked = id => {
-            const element = document.getElementById(id);
-            return element ? element.checked : false;
-        };
+            event.preventDefault();
 
-        const body = {
-            name: getValue("edit-name"),
-            class: getValue("edit-class"),
-            level: Number(getValue("edit-level")),
-            strength: Number(getValue("edit-strength")),
-            dexterity: Number(getValue("edit-dexterity")),
-            constitution: Number(getValue("edit-constitution")),
-            intelligence: Number(getValue("edit-intelligence")),
-            wisdom: Number(getValue("edit-wisdom")),
-            charisma: Number(getValue("edit-charisma")),
-            hp: Number(getValue("edit-hp")),
-            max_hp: Number(getValue("edit-max-hp")),
-            armor_class: Number(getValue("edit-armor-class")),
-            speed: Number(getValue("edit-speed")),
-            proficiency_bonus: Number(
-                getValue("edit-proficiency-bonus")
-            ),
 
-            strength_save_proficient: getChecked(
-                "edit-strength-save-proficient"
-            ),
+            const getValue =
+                id => {
 
-            dexterity_save_proficient: getChecked(
-                "edit-dexterity-save-proficient"
-            ),
+                    const element =
+                        document.getElementById(id);
 
-            constitution_save_proficient: getChecked(
-                "edit-constitution-save-proficient"
-            ),
+                    return element
+                        ? element.value
+                        : "";
 
-            intelligence_save_proficient: getChecked(
-                "edit-intelligence-save-proficient"
-            ),
+                };
 
-            wisdom_save_proficient: getChecked(
-                "edit-wisdom-save-proficient"
-            ),
 
-            charisma_save_proficient: getChecked(
-                "edit-charisma-save-proficient"
-            )
-        };
+            const getChecked =
+                id => {
 
-        try {
-            const response = await fetch(
-                `http://localhost:3000/api/characters/${characterId}`,
-                {
-                    method: "PUT",
+                    const element =
+                        document.getElementById(id);
 
-                    headers: {
-                        "Content-Type": "application/json",
-                        Authorization: `Bearer ${token}`
-                    },
+                    return element
+                        ? element.checked
+                        : false;
 
-                    body: JSON.stringify(body)
+                };
+
+
+            // ----------------------------------------------------
+            // CORPO EXATAMENTE COMPATÍVEL COM O PUT DO BACKEND
+            // ----------------------------------------------------
+
+            const body = {
+
+                character_class:
+                    getValue(
+                        "edit-character-class"
+                    ),
+
+                level:
+                    Number(
+                        getValue(
+                            "edit-character-level"
+                        )
+                    ),
+
+                background:
+                    getValue(
+                        "edit-character-background"
+                    ),
+
+                experience:
+                    Number(
+                        getValue(
+                            "edit-character-experience"
+                        )
+                    ),
+
+
+                strength:
+                    Number(
+                        getValue(
+                            "edit-strength"
+                        )
+                    ),
+
+                dexterity:
+                    Number(
+                        getValue(
+                            "edit-dexterity"
+                        )
+                    ),
+
+                constitution:
+                    Number(
+                        getValue(
+                            "edit-constitution"
+                        )
+                    ),
+
+                intelligence:
+                    Number(
+                        getValue(
+                            "edit-intelligence"
+                        )
+                    ),
+
+                wisdom:
+                    Number(
+                        getValue(
+                            "edit-wisdom"
+                        )
+                    ),
+
+                charisma:
+                    Number(
+                        getValue(
+                            "edit-charisma"
+                        )
+                    ),
+
+
+                strength_proficient:
+                    getChecked(
+                        "edit-strength-proficient"
+                    ),
+
+                dexterity_proficient:
+                    getChecked(
+                        "edit-dexterity-proficient"
+                    ),
+
+                constitution_proficient:
+                    getChecked(
+                        "edit-constitution-proficient"
+                    ),
+
+                intelligence_proficient:
+                    getChecked(
+                        "edit-intelligence-proficient"
+                    ),
+
+                wisdom_proficient:
+                    getChecked(
+                        "edit-wisdom-proficient"
+                    ),
+
+                charisma_proficient:
+                    getChecked(
+                        "edit-charisma-proficient"
+                    ),
+
+
+                current_hp:
+                    Number(
+                        getValue(
+                            "edit-current-hp"
+                        )
+                    ),
+
+                max_hp:
+                    Number(
+                        getValue(
+                            "edit-max-hp"
+                        )
+                    ),
+
+                current_mana:
+                    Number(
+                        getValue(
+                            "edit-current-mana"
+                        )
+                    ),
+
+                max_mana:
+                    Number(
+                        getValue(
+                            "edit-max-mana"
+                        )
+                    ),
+
+                armor_class:
+                    Number(
+                        getValue(
+                            "edit-armor-class"
+                        )
+                    ),
+
+                proficiency_bonus:
+                    Number(
+                        getValue(
+                            "edit-proficiency-bonus"
+                        )
+                    ),
+
+                initiative_bonus:
+                    Number(
+                        getValue(
+                            "edit-initiative-bonus"
+                        )
+                    ),
+
+                passive_perception:
+                    Number(
+                        getValue(
+                            "edit-passive-perception"
+                        )
+                    )
+
+            };
+
+
+            try {
+
+                const response =
+                    await fetch(
+                        `http://localhost:3000/api/characters/${characterId}`,
+                        {
+                            method: "PUT",
+
+                            headers: {
+
+                                "Content-Type":
+                                    "application/json",
+
+                                Authorization:
+                                    `Bearer ${token}`
+
+                            },
+
+                            body:
+                                JSON.stringify(body)
+
+                        }
+                    );
+
+
+                const data =
+                    await response.json();
+
+
+                if (!response.ok) {
+
+                    throw new Error(
+                        data.erro ||
+                        data.mensagem ||
+                        data.message ||
+                        "Erro ao atualizar personagem."
+                    );
+
                 }
-            );
 
-            const data = await response.json();
 
-            if (!response.ok) {
-                throw new Error(
-                    data.mensagem ||
-                    data.message ||
-                    "Erro ao atualizar personagem."
+                alert(
+                    "Personagem atualizado com sucesso!"
                 );
+
+
+                closeEditCharacter();
+
+
+                await loadCharacter();
+
+            } catch (error) {
+
+                console.error(
+                    "Erro ao atualizar personagem:",
+                    error
+                );
+
+                alert(error.message);
+
             }
 
-            alert("Personagem atualizado com sucesso!");
-
-            editCharacterSection.style.display = "none";
-
-            await loadCharacter();
-
-        } catch (error) {
-            console.error(
-                "Erro ao atualizar personagem:",
-                error
-            );
-
-            alert(error.message);
         }
-    });
+    );
+
 }
+
 
 // ============================================================
 // ADICIONAR ARMA
 // ============================================================
 
 function openAddWeapon() {
+
     if (!addWeaponSection) {
         return;
     }
 
     closeWeaponForms();
 
-    addWeaponSection.style.display = "block";
+    addWeaponSection.style.display =
+        "block";
 
     addWeaponSection.scrollIntoView({
         behavior: "smooth",
         block: "start"
     });
+
 }
 
+
 function closeAddWeapon() {
+
     if (addWeaponSection) {
-        addWeaponSection.style.display = "none";
+
+        addWeaponSection.style.display =
+            "none";
+
     }
 
     if (addWeaponForm) {
+
         addWeaponForm.reset();
+
     }
+
 }
 
+
 if (addWeaponButton) {
+
     addWeaponButton.addEventListener(
         "click",
         openAddWeapon
     );
+
 }
 
+
 if (cancelAddWeaponButton) {
+
     cancelAddWeaponButton.addEventListener(
         "click",
         closeAddWeapon
     );
+
 }
 
+
 if (addWeaponForm) {
+
     addWeaponForm.addEventListener(
         "submit",
         async event => {
+
             event.preventDefault();
 
-            const getValue = id => {
-                const element = document.getElementById(id);
-                return element ? element.value : "";
-            };
 
-            const getChecked = id => {
-                const element = document.getElementById(id);
-                return element ? element.checked : false;
-            };
+            const getValue =
+                id => {
+
+                    const element =
+                        document.getElementById(id);
+
+                    return element
+                        ? element.value
+                        : "";
+
+                };
+
+
+            const getChecked =
+                id => {
+
+                    const element =
+                        document.getElementById(id);
+
+                    return element
+                        ? element.checked
+                        : false;
+
+                };
+
 
             const body = {
-                name: getValue("weapon-name"),
-                description: getValue("weapon-description"),
+
+                name:
+                    getValue(
+                        "weapon-name"
+                    ),
+
+                description:
+                    getValue(
+                        "weapon-description"
+                    ),
 
                 attack_name:
-                    getValue("weapon-attack-name"),
+                    getValue(
+                        "weapon-attack-name"
+                    ),
 
                 attack_type:
-                    getValue("weapon-attack-type"),
+                    getValue(
+                        "weapon-attack-type"
+                    ),
 
                 attribute_rule:
-                    getValue("weapon-attribute-rule"),
+                    getValue(
+                        "weapon-attribute-rule"
+                    ),
 
                 damage_dice_count:
-                    Number(getValue("weapon-dice-count")),
+                    Number(
+                        getValue(
+                            "weapon-dice-count"
+                        )
+                    ),
 
                 damage_dice_sides:
-                    Number(getValue("weapon-dice-sides")),
+                    Number(
+                        getValue(
+                            "weapon-dice-sides"
+                        )
+                    ),
 
                 damage_bonus:
                     Number(
-                        getValue("weapon-damage-bonus") || 0
+                        getValue(
+                            "weapon-damage-bonus"
+                        ) || 0
                     ),
 
                 damage_type:
-                    getValue("weapon-damage-type"),
+                    getValue(
+                        "weapon-damage-type"
+                    ),
 
                 range_value:
-                    getValue("weapon-range")
-                        ? Number(getValue("weapon-range"))
+                    getValue(
+                        "weapon-range"
+                    )
+                        ? Number(
+                            getValue(
+                                "weapon-range"
+                            )
+                        )
                         : null,
 
                 is_proficient:
-                    getChecked("weapon-is-proficient"),
+                    getChecked(
+                        "weapon-is-proficient"
+                    ),
 
                 uses_attribute_for_damage:
                     getChecked(
@@ -744,307 +1516,484 @@ if (addWeaponForm) {
                     getValue(
                         "weapon-attack-description"
                     )
+
             };
 
+
             try {
-                const response = await fetch(
-                    `http://localhost:3000/api/characters/${characterId}/weapons`,
-                    {
-                        method: "POST",
 
-                        headers: {
-                            "Content-Type": "application/json",
-                            Authorization: `Bearer ${token}`
-                        },
+                const response =
+                    await fetch(
+                        `http://localhost:3000/api/characters/${characterId}/weapons`,
+                        {
+                            method: "POST",
 
-                        body: JSON.stringify(body)
-                    }
-                );
+                            headers: {
 
-                const data = await response.json();
+                                "Content-Type":
+                                    "application/json",
+
+                                Authorization:
+                                    `Bearer ${token}`
+
+                            },
+
+                            body:
+                                JSON.stringify(body)
+
+                        }
+                    );
+
+
+                const data =
+                    await response.json();
+
 
                 if (!response.ok) {
+
                     throw new Error(
+                        data.erro ||
                         data.mensagem ||
                         data.message ||
                         "Erro ao adicionar arma."
                     );
+
                 }
 
-                alert("Arma adicionada com sucesso!");
+
+                alert(
+                    "Arma adicionada com sucesso!"
+                );
+
 
                 closeAddWeapon();
 
                 await loadWeapons();
 
             } catch (error) {
+
                 console.error(
                     "Erro ao adicionar arma:",
                     error
                 );
 
                 alert(error.message);
+
             }
+
         }
     );
+
 }
+
 
 // ============================================================
 // EDITAR ARMA
 // ============================================================
 
 function openEditWeapon(weapon) {
+
     if (!editWeaponSection) {
         return;
     }
 
     closeWeaponForms();
 
-    const weaponIdElement =
-        document.getElementById("edit-weapon-id");
 
-    const nameElement =
-        document.getElementById("edit-weapon-name");
+    const setValue =
+        (id, value) => {
 
-    const descriptionElement =
-        document.getElementById("edit-weapon-description");
+            const element =
+                document.getElementById(id);
 
-    if (weaponIdElement) {
-        weaponIdElement.value = weapon.weapon_id;
-    }
+            if (element) {
 
-    if (nameElement) {
-        nameElement.value =
-            weapon.weapon_name || "";
-    }
+                element.value =
+                    value ?? "";
 
-    if (descriptionElement) {
-        descriptionElement.value =
-            weapon.weapon_description || "";
-    }
+            }
 
-    editWeaponSection.style.display = "block";
+        };
+
+
+    setValue(
+        "edit-weapon-id",
+        weapon.weapon_id
+    );
+
+    setValue(
+        "edit-weapon-name",
+        weapon.weapon_name
+    );
+
+    setValue(
+        "edit-weapon-description",
+        weapon.weapon_description
+    );
+
+
+    editWeaponSection.style.display =
+        "block";
 
     editWeaponSection.scrollIntoView({
         behavior: "smooth",
         block: "start"
     });
+
 }
 
+
 function closeEditWeapon() {
+
     if (editWeaponSection) {
-        editWeaponSection.style.display = "none";
+
+        editWeaponSection.style.display =
+            "none";
+
     }
 
     if (editWeaponForm) {
+
         editWeaponForm.reset();
+
     }
+
 }
 
+
 if (cancelEditWeaponButton) {
+
     cancelEditWeaponButton.addEventListener(
         "click",
         closeEditWeapon
     );
+
 }
 
+
 if (editWeaponForm) {
+
     editWeaponForm.addEventListener(
         "submit",
         async event => {
+
             event.preventDefault();
 
+
+            const getValue =
+                id => {
+
+                    const element =
+                        document.getElementById(id);
+
+                    return element
+                        ? element.value
+                        : "";
+
+                };
+
+
             const weaponId =
-                document.getElementById(
+                getValue(
                     "edit-weapon-id"
-                )?.value;
-
-            const name =
-                document.getElementById(
-                    "edit-weapon-name"
-                )?.value;
-
-            const description =
-                document.getElementById(
-                    "edit-weapon-description"
-                )?.value;
-
-            if (!weaponId) {
-                alert("ID da arma não encontrado.");
-                return;
-            }
-
-            try {
-                const response = await fetch(
-                    `http://localhost:3000/api/characters/${characterId}/weapons/${weaponId}`,
-                    {
-                        method: "PUT",
-
-                        headers: {
-                            "Content-Type": "application/json",
-                            Authorization: `Bearer ${token}`
-                        },
-
-                        body: JSON.stringify({
-                            name,
-                            description
-                        })
-                    }
                 );
 
-                const data = await response.json();
+
+            if (!weaponId) {
+
+                alert(
+                    "Não foi possível identificar a arma."
+                );
+
+                return;
+
+            }
+
+
+            const body = {
+
+                name:
+                    getValue(
+                        "edit-weapon-name"
+                    ),
+
+                description:
+                    getValue(
+                        "edit-weapon-description"
+                    )
+
+            };
+
+
+            try {
+
+                const response =
+                    await fetch(
+                        `http://localhost:3000/api/characters/${characterId}/weapons/${weaponId}`,
+                        {
+                            method: "PUT",
+
+                            headers: {
+
+                                "Content-Type":
+                                    "application/json",
+
+                                Authorization:
+                                    `Bearer ${token}`
+
+                            },
+
+                            body:
+                                JSON.stringify(body)
+
+                        }
+                    );
+
+
+                const data =
+                    await response.json();
+
 
                 if (!response.ok) {
+
                     throw new Error(
+                        data.erro ||
                         data.mensagem ||
                         data.message ||
                         "Erro ao editar arma."
                     );
+
                 }
 
-                alert("Arma atualizada com sucesso!");
+
+                alert(
+                    "Arma atualizada com sucesso!"
+                );
+
 
                 closeEditWeapon();
 
                 await loadWeapons();
 
             } catch (error) {
+
                 console.error(
                     "Erro ao editar arma:",
                     error
                 );
 
                 alert(error.message);
+
             }
+
         }
     );
+
 }
+
 
 // ============================================================
 // EXCLUIR ARMA
 // ============================================================
 
 async function deleteWeapon(weapon) {
-    const confirmed = confirm(
-        `Tem certeza que deseja excluir a arma "${weapon.weapon_name}"?\n\n` +
-        `Todos os ataques dessa arma também serão excluídos.`
-    );
+
+    const confirmed =
+        confirm(
+            `Deseja realmente excluir a arma "${weapon.weapon_name}"?`
+        );
+
 
     if (!confirmed) {
         return;
     }
 
+
     try {
-        const response = await fetch(
-            `http://localhost:3000/api/characters/${characterId}/weapons/${weapon.weapon_id}`,
-            {
-                method: "DELETE",
 
-                headers: {
-                    Authorization: `Bearer ${token}`
+        const response =
+            await fetch(
+                `http://localhost:3000/api/characters/${characterId}/weapons/${weapon.weapon_id}`,
+                {
+                    method: "DELETE",
+
+                    headers: {
+
+                        Authorization:
+                            `Bearer ${token}`
+
+                    }
+
                 }
-            }
-        );
+            );
 
-        const data = await response.json();
+
+        const data =
+            await response.json();
+
 
         if (!response.ok) {
+
             throw new Error(
+                data.erro ||
                 data.mensagem ||
                 data.message ||
                 "Erro ao excluir arma."
             );
+
         }
 
-        alert("Arma excluída com sucesso!");
+
+        alert(
+            "Arma excluída com sucesso!"
+        );
+
 
         await loadWeapons();
 
     } catch (error) {
+
         console.error(
             "Erro ao excluir arma:",
             error
         );
 
         alert(error.message);
+
     }
+
 }
+
 
 // ============================================================
 // ADICIONAR ATAQUE
 // ============================================================
 
 function openAddAttack(weapon) {
+
     if (!addAttackSection) {
         return;
     }
 
     closeWeaponForms();
 
+
     const weaponIdElement =
         document.getElementById(
             "add-attack-weapon-id"
         );
 
+
     if (weaponIdElement) {
-        weaponIdElement.value = weapon.weapon_id;
+
+        weaponIdElement.value =
+            weapon.weapon_id;
+
     }
 
-    addAttackSection.style.display = "block";
+
+    addAttackSection.style.display =
+        "block";
 
     addAttackSection.scrollIntoView({
         behavior: "smooth",
         block: "start"
     });
+
 }
 
+
 function closeAddAttack() {
+
     if (addAttackSection) {
-        addAttackSection.style.display = "none";
+
+        addAttackSection.style.display =
+            "none";
+
     }
 
     if (addAttackForm) {
+
         addAttackForm.reset();
+
     }
+
 }
 
+
 if (cancelAddAttackButton) {
+
     cancelAddAttackButton.addEventListener(
         "click",
         closeAddAttack
     );
+
 }
 
+
 if (addAttackForm) {
+
     addAttackForm.addEventListener(
         "submit",
         async event => {
+
             event.preventDefault();
 
-            const getValue = id => {
-                const element = document.getElementById(id);
-                return element ? element.value : "";
-            };
 
-            const getChecked = id => {
-                const element = document.getElementById(id);
-                return element ? element.checked : false;
-            };
+            const getValue =
+                id => {
+
+                    const element =
+                        document.getElementById(id);
+
+                    return element
+                        ? element.value
+                        : "";
+
+                };
+
+
+            const getChecked =
+                id => {
+
+                    const element =
+                        document.getElementById(id);
+
+                    return element
+                        ? element.checked
+                        : false;
+
+                };
+
 
             const weaponId =
-                getValue("add-attack-weapon-id");
+                getValue(
+                    "add-attack-weapon-id"
+                );
+
 
             if (!weaponId) {
-                alert("Arma não identificada.");
+
+                alert(
+                    "Não foi possível identificar a arma."
+                );
+
                 return;
+
             }
 
+
             const body = {
+
                 name:
-                    getValue("add-attack-name"),
+                    getValue(
+                        "add-attack-name"
+                    ),
 
                 attack_type:
-                    getValue("add-attack-type"),
+                    getValue(
+                        "add-attack-type"
+                    ),
 
                 attribute_rule:
                     getValue(
@@ -1102,77 +2051,124 @@ if (addAttackForm) {
                     getValue(
                         "add-attack-description"
                     )
+
             };
 
+
             try {
-                const response = await fetch(
-                    `http://localhost:3000/api/weapons/${weaponId}/attacks`,
-                    {
-                        method: "POST",
 
-                        headers: {
-                            "Content-Type": "application/json",
-                            Authorization: `Bearer ${token}`
-                        },
+                const response =
+                    await fetch(
+                        `http://localhost:3000/api/weapons/${weaponId}/attacks`,
+                        {
+                            method: "POST",
 
-                        body: JSON.stringify(body)
-                    }
-                );
+                            headers: {
 
-                const data = await response.json();
+                                "Content-Type":
+                                    "application/json",
+
+                                Authorization:
+                                    `Bearer ${token}`
+
+                            },
+
+                            body:
+                                JSON.stringify(body)
+
+                        }
+                    );
+
+
+                const data =
+                    await response.json();
+
 
                 if (!response.ok) {
+
                     throw new Error(
+                        data.erro ||
                         data.mensagem ||
                         data.message ||
                         "Erro ao adicionar ataque."
                     );
+
                 }
 
-                alert("Ataque adicionado com sucesso!");
+
+                alert(
+                    "Ataque adicionado com sucesso!"
+                );
+
 
                 closeAddAttack();
 
                 await loadWeapons();
 
             } catch (error) {
+
                 console.error(
                     "Erro ao adicionar ataque:",
                     error
                 );
 
                 alert(error.message);
+
             }
+
         }
     );
+
 }
+
 
 // ============================================================
 // EDITAR ATAQUE
 // ============================================================
 
-function openEditAttack(weapon, attack) {
+function openEditAttack(
+    weapon,
+    attack
+) {
+
     if (!editAttackSection) {
         return;
     }
 
     closeWeaponForms();
 
-    const setValue = (id, value) => {
-        const element = document.getElementById(id);
 
-        if (element) {
-            element.value = value ?? "";
-        }
-    };
+    const setValue =
+        (id, value) => {
 
-    const setChecked = (id, value) => {
-        const element = document.getElementById(id);
+            const element =
+                document.getElementById(id);
 
-        if (element) {
-            element.checked = Boolean(value);
-        }
-    };
+            if (element) {
+
+                element.value =
+                    value ?? "";
+
+            }
+
+        };
+
+
+    const setChecked =
+        (id, value) => {
+
+            const element =
+                document.getElementById(id);
+
+            if (element) {
+
+                element.checked =
+                    Boolean(value);
+
+            }
+
+        };
+
 
     setValue(
         "edit-attack-weapon-id",
@@ -1181,12 +2177,14 @@ function openEditAttack(weapon, attack) {
 
     setValue(
         "edit-attack-id",
-        attack.attack_id || attack.id
+        attack.attack_id ||
+        attack.id
     );
 
     setValue(
         "edit-attack-name",
-        attack.attack_name || attack.name
+        attack.attack_name ||
+        attack.name
     );
 
     setValue(
@@ -1241,67 +2239,117 @@ function openEditAttack(weapon, attack) {
         ""
     );
 
-    editAttackSection.style.display = "block";
+
+    editAttackSection.style.display =
+        "block";
 
     editAttackSection.scrollIntoView({
         behavior: "smooth",
         block: "start"
     });
+
 }
 
+
 function closeEditAttack() {
+
     if (editAttackSection) {
-        editAttackSection.style.display = "none";
+
+        editAttackSection.style.display =
+            "none";
+
     }
 
     if (editAttackForm) {
+
         editAttackForm.reset();
+
     }
+
 }
 
+
 if (cancelEditAttackButton) {
+
     cancelEditAttackButton.addEventListener(
         "click",
         closeEditAttack
     );
+
 }
 
+
 if (editAttackForm) {
+
     editAttackForm.addEventListener(
         "submit",
         async event => {
+
             event.preventDefault();
 
-            const getValue = id => {
-                const element = document.getElementById(id);
-                return element ? element.value : "";
-            };
 
-            const getChecked = id => {
-                const element = document.getElementById(id);
-                return element ? element.checked : false;
-            };
+            const getValue =
+                id => {
+
+                    const element =
+                        document.getElementById(id);
+
+                    return element
+                        ? element.value
+                        : "";
+
+                };
+
+
+            const getChecked =
+                id => {
+
+                    const element =
+                        document.getElementById(id);
+
+                    return element
+                        ? element.checked
+                        : false;
+
+                };
+
 
             const weaponId =
-                getValue("edit-attack-weapon-id");
+                getValue(
+                    "edit-attack-weapon-id"
+                );
 
             const attackId =
-                getValue("edit-attack-id");
+                getValue(
+                    "edit-attack-id"
+                );
 
-            if (!weaponId || !attackId) {
+
+            if (
+                !weaponId ||
+                !attackId
+            ) {
+
                 alert(
                     "Não foi possível identificar o ataque."
                 );
 
                 return;
+
             }
 
+
             const body = {
+
                 name:
-                    getValue("edit-attack-name"),
+                    getValue(
+                        "edit-attack-name"
+                    ),
 
                 attack_type:
-                    getValue("edit-attack-type"),
+                    getValue(
+                        "edit-attack-type"
+                    ),
 
                 attribute_rule:
                     getValue(
@@ -1359,214 +2407,301 @@ if (editAttackForm) {
                     getValue(
                         "edit-attack-description"
                     )
+
             };
 
+
             try {
-                const response = await fetch(
-                    `http://localhost:3000/api/weapons/${weaponId}/attacks/${attackId}`,
-                    {
-                        method: "PUT",
 
-                        headers: {
-                            "Content-Type": "application/json",
-                            Authorization: `Bearer ${token}`
-                        },
+                const response =
+                    await fetch(
+                        `http://localhost:3000/api/weapons/${weaponId}/attacks/${attackId}`,
+                        {
+                            method: "PUT",
 
-                        body: JSON.stringify(body)
-                    }
-                );
+                            headers: {
 
-                const data = await response.json();
+                                "Content-Type":
+                                    "application/json",
+
+                                Authorization:
+                                    `Bearer ${token}`
+
+                            },
+
+                            body:
+                                JSON.stringify(body)
+
+                        }
+                    );
+
+
+                const data =
+                    await response.json();
+
 
                 if (!response.ok) {
+
                     throw new Error(
+                        data.erro ||
                         data.mensagem ||
                         data.message ||
                         "Erro ao editar ataque."
                     );
+
                 }
 
-                alert("Ataque atualizado com sucesso!");
+
+                alert(
+                    "Ataque atualizado com sucesso!"
+                );
+
 
                 closeEditAttack();
 
                 await loadWeapons();
 
             } catch (error) {
+
                 console.error(
                     "Erro ao editar ataque:",
                     error
                 );
 
                 alert(error.message);
+
             }
+
         }
     );
+
 }
+
 
 // ============================================================
 // EXCLUIR ATAQUE
 // ============================================================
 
-async function deleteAttack(weapon, attack) {
+async function deleteAttack(
+    weapon,
+    attack
+) {
+
     const attackId =
-        attack.attack_id || attack.id;
+        attack.attack_id ||
+        attack.id;
 
-    const attackName =
-        attack.attack_name ||
-        attack.name ||
-        "este ataque";
 
-    const confirmed = confirm(
-        `Tem certeza que deseja excluir o ataque "${attackName}"?`
-    );
+    const confirmed =
+        confirm(
+            `Deseja realmente excluir o ataque "${attack.attack_name || attack.name}"?`
+        );
+
 
     if (!confirmed) {
         return;
     }
 
+
     try {
-        const response = await fetch(
-            `http://localhost:3000/api/weapons/${weapon.weapon_id}/attacks/${attackId}`,
-            {
-                method: "DELETE",
 
-                headers: {
-                    Authorization: `Bearer ${token}`
+        const response =
+            await fetch(
+                `http://localhost:3000/api/weapons/${weapon.weapon_id}/attacks/${attackId}`,
+                {
+                    method: "DELETE",
+
+                    headers: {
+
+                        Authorization:
+                            `Bearer ${token}`
+
+                    }
+
                 }
-            }
-        );
+            );
 
-        const data = await response.json();
+
+        const data =
+            await response.json();
+
 
         if (!response.ok) {
+
             throw new Error(
+                data.erro ||
                 data.mensagem ||
                 data.message ||
                 "Erro ao excluir ataque."
             );
+
         }
 
-        alert("Ataque excluído com sucesso!");
+
+        alert(
+            "Ataque excluído com sucesso!"
+        );
+
 
         await loadWeapons();
 
     } catch (error) {
+
         console.error(
             "Erro ao excluir ataque:",
             error
         );
 
         alert(error.message);
+
     }
+
 }
 
+
 // ============================================================
-// FORMATAÇÃO DE ATAQUE
+// CRIAR ELEMENTO DE ATAQUE
 // ============================================================
 
-function createAttackElement(weapon, attack) {
+function createAttackElement(
+    weapon,
+    attack
+) {
+
     const attackElement =
         document.createElement("div");
 
-    attackElement.className = "weapon-attack";
+    attackElement.className =
+        "weapon-attack";
 
-    const attackName =
-        attack.attack_name ||
-        attack.name ||
-        "Ataque";
 
-    const attackType =
-        formatAttackType(
-            attack.attack_type
-        );
+    const attackTypeLabels = {
 
-    const attributeRule =
-        formatAttributeRule(
-            attack.attribute_rule
-        );
+        MELEE: "Corpo a corpo",
 
-    const damage =
-        formatWeaponDamage(attack);
+        RANGED: "À distância",
 
-    const proficiency =
-        attack.is_proficient
-            ? "Sim"
-            : "Não";
+        THROWN: "Arremesso"
 
-    let rangeText = "";
+    };
 
-    if (
-        attack.range_value !== null &&
-        attack.range_value !== undefined &&
-        attack.range_value !== ""
-    ) {
-        rangeText =
-            `<div><strong>Alcance:</strong> ${attack.range_value}</div>`;
-    }
+
+    const attributeLabels = {
+
+        STRENGTH: "Força",
+
+        DEXTERITY: "Destreza",
+
+        FINESSE: "Acuidade",
+
+        NONE: "Nenhum"
+
+    };
+
 
     attackElement.innerHTML = `
+
         <div class="weapon-attack-header">
-            <h4>${escapeHtml(attackName)}</h4>
+
+            <h4>
+                ${escapeHtml(
+                    attack.attack_name ||
+                    attack.name ||
+                    "Ataque"
+                )}
+            </h4>
+
         </div>
 
+
         <div class="weapon-attack-info">
-            <div>
+
+            <p>
                 <strong>Tipo:</strong>
-                ${escapeHtml(attackType)}
-            </div>
+                ${escapeHtml(
+                    attackTypeLabels[
+                        attack.attack_type
+                    ] ||
+                    attack.attack_type ||
+                    "—"
+                )}
+            </p>
 
-            <div>
+
+            <p>
                 <strong>Atributo:</strong>
-                ${escapeHtml(attributeRule)}
-            </div>
+                ${escapeHtml(
+                    attributeLabels[
+                        attack.attribute_rule
+                    ] ||
+                    attack.attribute_rule ||
+                    "—"
+                )}
+            </p>
 
-            <div>
+
+            <p>
                 <strong>Dano:</strong>
-                ${escapeHtml(damage)}
-            </div>
+                ${attack.damage_dice_count || 1}d${attack.damage_dice_sides || 1}
+                ${formatBonus(
+                    attack.damage_bonus || 0
+                )}
+                ${
+                    attack.damage_type
+                        ? ` ${escapeHtml(
+                            attack.damage_type
+                        )}`
+                        : ""
+                }
+            </p>
 
-            <div>
+
+            <p>
+                <strong>Alcance:</strong>
+                ${
+                    attack.range_value !== null &&
+                    attack.range_value !== undefined
+                        ? `${attack.range_value}`
+                        : "—"
+                }
+            </p>
+
+
+            <p>
                 <strong>Proficiência:</strong>
-                ${proficiency}
-            </div>
+                ${
+                    attack.is_proficient
+                        ? "Sim"
+                        : "Não"
+                }
+            </p>
+
 
             ${
-                attack.damage_type
+                attack.attack_description
                     ? `
-                        <div>
-                            <strong>Tipo de dano:</strong>
+                        <p>
+                            <strong>Descrição:</strong>
                             ${escapeHtml(
-                                attack.damage_type
+                                attack.attack_description
                             )}
-                        </div>
+                        </p>
                     `
                     : ""
             }
 
-            ${rangeText}
         </div>
 
-        ${
-            attack.attack_description
-                ? `
-                    <div class="weapon-attack-description">
-                        <strong>Descrição:</strong>
-                        <p>${escapeHtml(
-                            attack.attack_description
-                        )}</p>
-                    </div>
-                `
-                : ""
-        }
 
         <div class="weapon-attack-actions">
+
             <button
                 type="button"
                 class="roll-attack-button"
             >
                 Rolar ataque
             </button>
+
 
             <button
                 type="button"
@@ -1575,6 +2710,7 @@ function createAttackElement(weapon, attack) {
                 Rolar dano
             </button>
 
+
             <button
                 type="button"
                 class="edit-attack-button"
@@ -1582,321 +2718,541 @@ function createAttackElement(weapon, attack) {
                 Editar ataque
             </button>
 
+
             <button
                 type="button"
                 class="delete-attack-button"
             >
                 Excluir ataque
             </button>
+
         </div>
+
     `;
 
-    attackElement
-        .querySelector(".roll-attack-button")
-        .addEventListener("click", () => {
-            rollWeaponAttack(weapon, attack);
-        });
 
     attackElement
-        .querySelector(".roll-damage-button")
-        .addEventListener("click", () => {
-            rollWeaponDamage(weapon, attack);
-        });
+        .querySelector(
+            ".roll-attack-button"
+        )
+        .addEventListener(
+            "click",
+            () => {
+
+                rollWeaponAttack(
+                    weapon,
+                    attack
+                );
+
+            }
+        );
+
 
     attackElement
-        .querySelector(".edit-attack-button")
-        .addEventListener("click", () => {
-            openEditAttack(weapon, attack);
-        });
+        .querySelector(
+            ".roll-damage-button"
+        )
+        .addEventListener(
+            "click",
+            () => {
+
+                rollWeaponDamage(
+                    weapon,
+                    attack
+                );
+
+            }
+        );
+
 
     attackElement
-        .querySelector(".delete-attack-button")
-        .addEventListener("click", () => {
-            deleteAttack(weapon, attack);
-        });
+        .querySelector(
+            ".edit-attack-button"
+        )
+        .addEventListener(
+            "click",
+            () => {
+
+                openEditAttack(
+                    weapon,
+                    attack
+                );
+
+            }
+        );
+
+
+    attackElement
+        .querySelector(
+            ".delete-attack-button"
+        )
+        .addEventListener(
+            "click",
+            () => {
+
+                deleteAttack(
+                    weapon,
+                    attack
+                );
+
+            }
+        );
+
 
     return attackElement;
+
 }
+
 
 // ============================================================
 // CARREGAR ARMAS
 // ============================================================
 
 async function loadWeapons() {
+
     if (!weaponsContainer) {
         return;
     }
 
-    try {
-        const response = await fetch(
-            `http://localhost:3000/api/characters/${characterId}/weapons`,
-            {
-                headers: {
-                    Authorization: `Bearer ${token}`
-                }
-            }
-        );
 
-        const data = await response.json();
+    try {
+
+        const response =
+            await fetch(
+                `http://localhost:3000/api/characters/${characterId}/weapons`,
+                {
+                    headers: {
+
+                        Authorization:
+                            `Bearer ${token}`
+
+                    }
+
+                }
+            );
+
+
+        const data =
+            await response.json();
+
 
         if (!response.ok) {
+
             throw new Error(
+                data.erro ||
                 data.mensagem ||
                 data.message ||
                 "Erro ao carregar armas."
             );
+
         }
 
-        const rows = data.weapons || [];
 
-        weaponsContainer.innerHTML = "";
+        const rows =
+            data.weapons || [];
+
+
+        weaponsContainer.innerHTML =
+            "";
+
 
         if (rows.length === 0) {
+
             weaponsContainer.innerHTML = `
+
                 <p class="empty-weapons-message">
                     Nenhuma arma cadastrada.
                 </p>
+
             `;
 
             return;
+
         }
+
 
         // --------------------------------------------------------
         // AGRUPA AS LINHAS PELO weapon_id
         // --------------------------------------------------------
 
-        const weaponsMap = new Map();
+        const weaponsMap =
+            new Map();
+
 
         rows.forEach(row => {
-            if (!weaponsMap.has(row.weapon_id)) {
+
+            if (
+                !weaponsMap.has(
+                    row.weapon_id
+                )
+            ) {
+
                 weaponsMap.set(
                     row.weapon_id,
                     {
-                        weapon_id: row.weapon_id,
-                        weapon_name: row.weapon_name,
+
+                        weapon_id:
+                            row.weapon_id,
+
+                        weapon_name:
+                            row.weapon_name,
+
                         weapon_description:
                             row.weapon_description,
+
                         attacks: []
+
                     }
                 );
+
             }
 
-            // Como o GET usa LEFT JOIN, pode existir uma arma
-            // sem ataque.
-            if (row.attack_id !== null) {
+
+            if (
+                row.attack_id !== null
+            ) {
+
                 weaponsMap
                     .get(row.weapon_id)
                     .attacks
                     .push({
-                        attack_id: row.attack_id,
-                        attack_name: row.attack_name,
-                        attack_type: row.attack_type,
+
+                        attack_id:
+                            row.attack_id,
+
+                        attack_name:
+                            row.attack_name,
+
+                        attack_type:
+                            row.attack_type,
+
                         attribute_rule:
                             row.attribute_rule,
+
                         damage_dice_count:
                             row.damage_dice_count,
+
                         damage_dice_sides:
                             row.damage_dice_sides,
+
                         damage_type:
                             row.damage_type,
+
                         is_proficient:
                             row.is_proficient,
+
                         attack_description:
                             row.attack_description,
+
                         range_value:
                             row.range_value,
+
                         damage_bonus:
                             row.damage_bonus,
+
                         uses_attribute_for_damage:
                             row.uses_attribute_for_damage
+
                     });
+
             }
+
         });
+
 
         // --------------------------------------------------------
         // CRIA AS ARMAS
         // --------------------------------------------------------
 
-        weaponsMap.forEach(weapon => {
-            const weaponElement =
-                document.createElement("div");
+        weaponsMap.forEach(
+            weapon => {
 
-            weaponElement.className =
-                "weapon-card";
+                const weaponElement =
+                    document.createElement(
+                        "div"
+                    );
 
-            weaponElement.innerHTML = `
-                <div class="weapon-header">
-                    <div>
-                        <h3>
-                            ${escapeHtml(
-                                weapon.weapon_name
-                            )}
-                        </h3>
 
-                        ${
-                            weapon.weapon_description
-                                ? `
-                                    <p>
-                                        ${escapeHtml(
-                                            weapon.weapon_description
-                                        )}
-                                    </p>
-                                `
-                                : ""
+                weaponElement.className =
+                    "weapon-card";
+
+
+                weaponElement.innerHTML = `
+
+                    <div class="weapon-header">
+
+                        <div>
+
+                            <h3>
+                                ${escapeHtml(
+                                    weapon.weapon_name
+                                )}
+                            </h3>
+
+
+                            ${
+                                weapon.weapon_description
+                                    ? `
+                                        <p>
+                                            ${escapeHtml(
+                                                weapon.weapon_description
+                                            )}
+                                        </p>
+                                    `
+                                    : ""
+                            }
+
+                        </div>
+
+
+                        <div class="weapon-actions">
+
+                            <button
+                                type="button"
+                                class="edit-weapon-button"
+                            >
+                                Editar arma
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="add-attack-button"
+                            >
+                                Adicionar ataque
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="delete-weapon-button"
+                            >
+                                Excluir arma
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="weapon-attacks-container"></div>
+
+                `;
+
+
+                const attacksContainer =
+                    weaponElement.querySelector(
+                        ".weapon-attacks-container"
+                    );
+
+
+                if (
+                    weapon.attacks.length === 0
+                ) {
+
+                    attacksContainer.innerHTML = `
+
+                        <p>
+                            Nenhum ataque cadastrado para esta arma.
+                        </p>
+
+                    `;
+
+                } else {
+
+                    weapon.attacks.forEach(
+                        attack => {
+
+                            attacksContainer.appendChild(
+                                createAttackElement(
+                                    weapon,
+                                    attack
+                                )
+                            );
+
                         }
-                    </div>
+                    );
 
-                    <div class="weapon-actions">
-                        <button
-                            type="button"
-                            class="edit-weapon-button"
-                        >
-                            Editar arma
-                        </button>
+                }
 
-                        <button
-                            type="button"
-                            class="add-attack-button"
-                        >
-                            Adicionar ataque
-                        </button>
 
-                        <button
-                            type="button"
-                            class="delete-weapon-button"
-                        >
-                            Excluir arma
-                        </button>
-                    </div>
-                </div>
+                weaponElement
+                    .querySelector(
+                        ".edit-weapon-button"
+                    )
+                    .addEventListener(
+                        "click",
+                        () => {
 
-                <div class="weapon-attacks-container"></div>
-            `;
+                            openEditWeapon(
+                                weapon
+                            );
 
-            const attacksContainer =
-                weaponElement.querySelector(
-                    ".weapon-attacks-container"
+                        }
+                    );
+
+
+                weaponElement
+                    .querySelector(
+                        ".add-attack-button"
+                    )
+                    .addEventListener(
+                        "click",
+                        () => {
+
+                            openAddAttack(
+                                weapon
+                            );
+
+                        }
+                    );
+
+
+                weaponElement
+                    .querySelector(
+                        ".delete-weapon-button"
+                    )
+                    .addEventListener(
+                        "click",
+                        () => {
+
+                            deleteWeapon(
+                                weapon
+                            );
+
+                        }
+                    );
+
+
+                weaponsContainer.appendChild(
+                    weaponElement
                 );
 
-            if (weapon.attacks.length === 0) {
-                attacksContainer.innerHTML = `
-                    <p>
-                        Nenhum ataque cadastrado para esta arma.
-                    </p>
-                `;
-            } else {
-                weapon.attacks.forEach(attack => {
-                    attacksContainer.appendChild(
-                        createAttackElement(
-                            weapon,
-                            attack
-                        )
-                    );
-                });
             }
-
-            weaponElement
-                .querySelector(
-                    ".edit-weapon-button"
-                )
-                .addEventListener("click", () => {
-                    openEditWeapon(weapon);
-                });
-
-            weaponElement
-                .querySelector(
-                    ".add-attack-button"
-                )
-                .addEventListener("click", () => {
-                    openAddAttack(weapon);
-                });
-
-            weaponElement
-                .querySelector(
-                    ".delete-weapon-button"
-                )
-                .addEventListener("click", () => {
-                    deleteWeapon(weapon);
-                });
-
-            weaponsContainer.appendChild(
-                weaponElement
-            );
-        });
+        );
 
     } catch (error) {
+
         console.error(
             "Erro ao carregar armas:",
             error
         );
 
+
         weaponsContainer.innerHTML = `
+
             <p>
                 Não foi possível carregar as armas.
             </p>
+
         `;
+
     }
+
 }
+
 
 // ============================================================
 // CONTROLE DOS FORMULÁRIOS DE ARMAS
 // ============================================================
 
 function closeWeaponForms() {
+
     if (addWeaponSection) {
-        addWeaponSection.style.display = "none";
+
+        addWeaponSection.style.display =
+            "none";
+
     }
 
     if (editWeaponSection) {
-        editWeaponSection.style.display = "none";
+
+        editWeaponSection.style.display =
+            "none";
+
     }
 
     if (addAttackSection) {
-        addAttackSection.style.display = "none";
+
+        addAttackSection.style.display =
+            "none";
+
     }
 
     if (editAttackSection) {
-        editAttackSection.style.display = "none";
+
+        editAttackSection.style.display =
+            "none";
+
     }
+
 }
+
 
 // ============================================================
 // BOTÕES GERAIS
 // ============================================================
 
 if (backButton) {
-    backButton.addEventListener("click", () => {
-        window.location.href = "characters.html";
-    });
+
+    backButton.addEventListener(
+        "click",
+        () => {
+
+            window.location.href =
+                "characters.html";
+
+        }
+    );
+
 }
 
-if (editCharacterButton) {
-    editCharacterButton.addEventListener(
-        "click",
-        openEditCharacter
-    );
-}
 
 // ============================================================
 // ESCAPE HTML
 // ============================================================
 
 function escapeHtml(value) {
-    if (value === null || value === undefined) {
+
+    if (
+        value === null ||
+        value === undefined
+    ) {
+
         return "";
+
     }
 
+
     return String(value)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#039;");
+        .replace(
+            /&/g,
+            "&amp;"
+        )
+        .replace(
+            /</g,
+            "&lt;"
+        )
+        .replace(
+            />/g,
+            "&gt;"
+        )
+        .replace(
+            /"/g,
+            "&quot;"
+        )
+        .replace(
+            /'/g,
+            "&#039;"
+        );
+
 }
+
 
 // ============================================================
 // INICIALIZAÇÃO
 // ============================================================
 
 loadCharacter();
+
 loadWeapons();
