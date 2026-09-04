@@ -492,8 +492,6 @@
                 <div class="attributes-grid">
 
 
-                    <!-- FORÇA -->
-
                     <article class="attribute-card">
 
                         <span>FORÇA</span>
@@ -514,8 +512,6 @@
 
                     </article>
 
-
-                    <!-- DESTREZA -->
 
                     <article class="attribute-card">
 
@@ -538,8 +534,6 @@
                     </article>
 
 
-                    <!-- CONSTITUIÇÃO -->
-
                     <article class="attribute-card">
 
                         <span>CONSTITUIÇÃO</span>
@@ -560,8 +554,6 @@
 
                     </article>
 
-
-                    <!-- INTELIGÊNCIA -->
 
                     <article class="attribute-card">
 
@@ -584,8 +576,6 @@
                     </article>
 
 
-                    <!-- SABEDORIA -->
-
                     <article class="attribute-card">
 
                         <span>SABEDORIA</span>
@@ -606,8 +596,6 @@
 
                     </article>
 
-
-                    <!-- CARISMA -->
 
                     <article class="attribute-card">
 
@@ -882,7 +870,6 @@
                         + ADICIONAR ARMA
                     </button>
 
-
                 </div>
 
 
@@ -925,6 +912,36 @@
                     <input
                         type="text"
                         id="weapon-name"
+                        required
+                    >
+
+                </label>
+
+
+                <label>
+
+                    Descrição da Arma
+
+                    <textarea
+                        id="weapon-description"
+                        rows="4"
+                        placeholder="Informações adicionais sobre a arma..."
+                    ></textarea>
+
+                </label>
+
+
+                <h3>ATAQUE INICIAL</h3>
+
+
+                <label>
+
+                    Nome do Ataque
+
+                    <input
+                        type="text"
+                        id="weapon-attack-name"
+                        value="Ataque"
                         required
                     >
 
@@ -987,11 +1004,25 @@
 
                     <select id="weapon-dice-count">
 
-                        <option value="1">1</option>
-                        <option value="2">2</option>
-                        <option value="3">3</option>
-                        <option value="4">4</option>
-                        <option value="5">5</option>
+                        <option value="1">
+                            1
+                        </option>
+
+                        <option value="2">
+                            2
+                        </option>
+
+                        <option value="3">
+                            3
+                        </option>
+
+                        <option value="4">
+                            4
+                        </option>
+
+                        <option value="5">
+                            5
+                        </option>
 
                     </select>
 
@@ -1004,19 +1035,47 @@
 
                     <select id="weapon-dice-sides">
 
-                        <option value="4">d4</option>
-                        <option value="6">d6</option>
+                        <option value="4">
+                            d4
+                        </option>
+
+                        <option value="6">
+                            d6
+                        </option>
+
                         <option
                             value="8"
                             selected
                         >
                             d8
                         </option>
-                        <option value="10">d10</option>
-                        <option value="12">d12</option>
-                        <option value="20">d20</option>
+
+                        <option value="10">
+                            d10
+                        </option>
+
+                        <option value="12">
+                            d12
+                        </option>
+
+                        <option value="20">
+                            d20
+                        </option>
 
                     </select>
+
+                </label>
+
+
+                <label>
+
+                    Bônus de Dano
+
+                    <input
+                        type="number"
+                        id="weapon-damage-bonus"
+                        value="0"
+                    >
 
                 </label>
 
@@ -1063,12 +1122,25 @@
 
                 <label>
 
-                    Descrição
+                    <input
+                        type="checkbox"
+                        id="weapon-uses-attribute-for-damage"
+                        checked
+                    >
+
+                    Usar modificador do atributo no dano
+
+                </label>
+
+
+                <label>
+
+                    Descrição do Ataque
 
                     <textarea
-                        id="weapon-description"
+                        id="weapon-attack-description"
                         rows="4"
-                        placeholder="Informações adicionais sobre a arma..."
+                        placeholder="Informações adicionais sobre o ataque..."
                     ></textarea>
 
                 </label>
@@ -1082,6 +1154,572 @@
                 <button
                     type="button"
                     id="cancel-add-weapon"
+                >
+                    CANCELAR
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+        <!-- EDITAR ARMA -->
+
+        <section
+            id="edit-weapon-section"
+            class="edit-character-section"
+            hidden
+        >
+
+            <h2>EDITAR ARMA</h2>
+
+
+            <form id="edit-weapon-form">
+
+
+                <input
+                    type="hidden"
+                    id="edit-weapon-id"
+                >
+
+
+                <label>
+
+                    Nome da Arma
+
+                    <input
+                        type="text"
+                        id="edit-weapon-name"
+                        required
+                    >
+
+                </label>
+
+
+                <label>
+
+                    Descrição da Arma
+
+                    <textarea
+                        id="edit-weapon-description"
+                        rows="4"
+                        placeholder="Informações adicionais sobre a arma..."
+                    ></textarea>
+
+                </label>
+
+
+                <button type="submit">
+                    SALVAR ARMA
+                </button>
+
+
+                <button
+                    type="button"
+                    id="cancel-edit-weapon"
+                >
+                    CANCELAR
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+        <!-- ADICIONAR ATAQUE -->
+
+        <section
+            id="add-attack-section"
+            class="edit-character-section"
+            hidden
+        >
+
+            <h2>ADICIONAR ATAQUE</h2>
+
+
+            <form id="add-attack-form">
+
+
+                <input
+                    type="hidden"
+                    id="add-attack-weapon-id"
+                >
+
+
+                <label>
+
+                    Nome do Ataque
+
+                    <input
+                        type="text"
+                        id="add-attack-name"
+                        required
+                    >
+
+                </label>
+
+
+                <label>
+
+                    Tipo de Ataque
+
+                    <select id="add-attack-type">
+
+                        <option value="MELEE">
+                            Corpo a corpo
+                        </option>
+
+                        <option value="RANGED">
+                            À distância
+                        </option>
+
+                        <option value="THROWN">
+                            Arremesso
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+
+                    Regra do Atributo
+
+                    <select id="add-attack-attribute-rule">
+
+                        <option value="STRENGTH">
+                            Força
+                        </option>
+
+                        <option value="DEXTERITY">
+                            Destreza
+                        </option>
+
+                        <option value="FINESSE">
+                            Acuidade (Força ou Destreza)
+                        </option>
+
+                        <option value="NONE">
+                            Nenhum atributo
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+
+                    Quantidade de Dados
+
+                    <select id="add-attack-dice-count">
+
+                        <option value="1">
+                            1
+                        </option>
+
+                        <option value="2">
+                            2
+                        </option>
+
+                        <option value="3">
+                            3
+                        </option>
+
+                        <option value="4">
+                            4
+                        </option>
+
+                        <option value="5">
+                            5
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+
+                    Dado de Dano
+
+                    <select id="add-attack-dice-sides">
+
+                        <option value="4">
+                            d4
+                        </option>
+
+                        <option value="6">
+                            d6
+                        </option>
+
+                        <option
+                            value="8"
+                            selected
+                        >
+                            d8
+                        </option>
+
+                        <option value="10">
+                            d10
+                        </option>
+
+                        <option value="12">
+                            d12
+                        </option>
+
+                        <option value="20">
+                            d20
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+
+                    Bônus de Dano
+
+                    <input
+                        type="number"
+                        id="add-attack-damage-bonus"
+                        value="0"
+                    >
+
+                </label>
+
+
+                <label>
+
+                    Tipo de Dano
+
+                    <input
+                        type="text"
+                        id="add-attack-damage-type"
+                        placeholder="Ex: Cortante"
+                    >
+
+                </label>
+
+
+                <label>
+
+                    Alcance
+
+                    <input
+                        type="number"
+                        id="add-attack-range"
+                        min="0"
+                        value="0"
+                    >
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="add-attack-is-proficient"
+                        checked
+                    >
+
+                    Possui proficiência
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="add-attack-uses-attribute-for-damage"
+                        checked
+                    >
+
+                    Usar modificador do atributo no dano
+
+                </label>
+
+
+                <label>
+
+                    Descrição
+
+                    <textarea
+                        id="add-attack-description"
+                        rows="4"
+                        placeholder="Informações adicionais sobre o ataque..."
+                    ></textarea>
+
+                </label>
+
+
+                <button type="submit">
+                    ADICIONAR ATAQUE
+                </button>
+
+
+                <button
+                    type="button"
+                    id="cancel-add-attack"
+                >
+                    CANCELAR
+                </button>
+
+
+            </form>
+
+        </section>
+
+
+        <!-- EDITAR ATAQUE -->
+
+        <section
+            id="edit-attack-section"
+            class="edit-character-section"
+            hidden
+        >
+
+            <h2>EDITAR ATAQUE</h2>
+
+
+            <form id="edit-attack-form">
+
+
+                <input
+                    type="hidden"
+                    id="edit-attack-weapon-id"
+                >
+
+
+                <input
+                    type="hidden"
+                    id="edit-attack-id"
+                >
+
+
+                <label>
+
+                    Nome do Ataque
+
+                    <input
+                        type="text"
+                        id="edit-attack-name"
+                        required
+                    >
+
+                </label>
+
+
+                <label>
+
+                    Tipo de Ataque
+
+                    <select id="edit-attack-type">
+
+                        <option value="MELEE">
+                            Corpo a corpo
+                        </option>
+
+                        <option value="RANGED">
+                            À distância
+                        </option>
+
+                        <option value="THROWN">
+                            Arremesso
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+
+                    Regra do Atributo
+
+                    <select id="edit-attack-attribute-rule">
+
+                        <option value="STRENGTH">
+                            Força
+                        </option>
+
+                        <option value="DEXTERITY">
+                            Destreza
+                        </option>
+
+                        <option value="FINESSE">
+                            Acuidade (Força ou Destreza)
+                        </option>
+
+                        <option value="NONE">
+                            Nenhum atributo
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+
+                    Quantidade de Dados
+
+                    <select id="edit-attack-dice-count">
+
+                        <option value="1">
+                            1
+                        </option>
+
+                        <option value="2">
+                            2
+                        </option>
+
+                        <option value="3">
+                            3
+                        </option>
+
+                        <option value="4">
+                            4
+                        </option>
+
+                        <option value="5">
+                            5
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+
+                    Dado de Dano
+
+                    <select id="edit-attack-dice-sides">
+
+                        <option value="4">
+                            d4
+                        </option>
+
+                        <option value="6">
+                            d6
+                        </option>
+
+                        <option
+                            value="8"
+                            selected
+                        >
+                            d8
+                        </option>
+
+                        <option value="10">
+                            d10
+                        </option>
+
+                        <option value="12">
+                            d12
+                        </option>
+
+                        <option value="20">
+                            d20
+                        </option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+
+                    Bônus de Dano
+
+                    <input
+                        type="number"
+                        id="edit-attack-damage-bonus"
+                        value="0"
+                    >
+
+                </label>
+
+
+                <label>
+
+                    Tipo de Dano
+
+                    <input
+                        type="text"
+                        id="edit-attack-damage-type"
+                        placeholder="Ex: Cortante"
+                    >
+
+                </label>
+
+
+                <label>
+
+                    Alcance
+
+                    <input
+                        type="number"
+                        id="edit-attack-range"
+                        min="0"
+                        value="0"
+                    >
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="edit-attack-is-proficient"
+                    >
+
+                    Possui proficiência
+
+                </label>
+
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="edit-attack-uses-attribute-for-damage"
+                    >
+
+                    Usar modificador do atributo no dano
+
+                </label>
+
+
+                <label>
+
+                    Descrição
+
+                    <textarea
+                        id="edit-attack-description"
+                        rows="4"
+                        placeholder="Informações adicionais sobre o ataque..."
+                    ></textarea>
+
+                </label>
+
+
+                <button type="submit">
+                    SALVAR ATAQUE
+                </button>
+
+
+                <button
+                    type="button"
+                    id="cancel-edit-attack"
                 >
                     CANCELAR
                 </button>

@@ -1478,257 +1478,127 @@ app.put("/api/characters/:id", async (req, res) => {
 
 
 /* =========================
-   CRIAR ARMA
+   ADICIONAR ARMA
 ========================= */
 
 app.post("/api/characters/:id/weapons", async (req, res) => {
 
-        let client;
+    try {
 
-        try {
-
-            const decoded =
-                getAuthenticatedUser(req);
+        const decoded =
+            getAuthenticatedUser(req);
 
 
-            const characterId =
-                parseInt(req.params.id);
+        const characterId =
+            parseInt(req.params.id);
 
 
-            if (
-                !Number.isInteger(characterId) ||
-                characterId <= 0
-            ) {
-                return res.status(400).json({
-                    erro:
-                        "ID do personagem inválido."
-                });
-            }
-
-
-            const {
-                name,
-                description,
-
-                attack_name,
-                attack_type,
-                attribute_rule,
-
-                damage_dice_count,
-                damage_dice_sides,
-
-                damage_type,
-                damage_bonus,
-
-                is_proficient,
-
-                attack_description,
-                range_value,
-
-                uses_attribute_for_damage
-
-            } = req.body;
-
-
-            if (
-                !name ||
-                !name.trim()
-            ) {
-                return res.status(400).json({
-                    erro:
-                        "O nome da arma é obrigatório."
-                });
-            }
-
-
-            const diceCount =
-                Number(damage_dice_count);
-
-            const diceSides =
-                Number(damage_dice_sides);
-
-
-            if (
-                !Number.isInteger(diceCount) ||
-                diceCount <= 0
-            ) {
-                return res.status(400).json({
-                    erro:
-                        "Quantidade de dados inválida."
-                });
-            }
-
-
-            if (
-                !Number.isInteger(diceSides) ||
-                diceSides <= 0
-            ) {
-                return res.status(400).json({
-                    erro:
-                        "Tipo de dado inválido."
-                });
-            }
-
-
-            client =
-                await pool.connect();
-
-            await client.query("BEGIN");
-
-
-            const characterResult =
-                await client.query(
-                    `SELECT id
-                     FROM characters
-                     WHERE id = $1
-                     AND user_id = $2`,
-                    [
-                        characterId,
-                        decoded.id
-                    ]
-                );
-
-
-            if (
-                characterResult.rows.length === 0
-            ) {
-
-                await client.query("ROLLBACK");
-
-                return res.status(404).json({
-                    erro:
-                        "Personagem não encontrado."
-                });
-
-            }
-
-
-            /* CORREÇÃO:
-               character_weapons
-               É A TABELA REAL DO SEU BANCO
-            */
-
-            const weaponResult =
-                await client.query(
-                    `INSERT INTO character_weapons (
-                        character_id,
-                        name,
-                        description
-                    )
-                    VALUES ($1, $2, $3)
-                    RETURNING *`,
-                    [
-                        characterId,
-                        name.trim(),
-                        description?.trim() || null
-                    ]
-                );
-
-
-            const weapon =
-                weaponResult.rows[0];
-
-
-            const attackResult =
-                await client.query(
-                    `INSERT INTO weapon_attacks (
-                        weapon_id,
-                        name,
-                        attack_type,
-                        attribute_rule,
-                        damage_dice_count,
-                        damage_dice_sides,
-                        damage_type,
-                        is_proficient,
-                        description,
-                        range_value,
-                        damage_bonus,
-                        uses_attribute_for_damage
-                    )
-                    VALUES (
-                        $1, $2, $3, $4,
-                        $5, $6, $7, $8,
-                        $9, $10, $11, $12
-                    )
-                    RETURNING *`,
-                    [
-                        weapon.id,
-
-                        attack_name?.trim() ||
-                            "Ataque",
-
-                        attack_type?.trim() ||
-                            null,
-
-                        attribute_rule?.trim() ||
-                            null,
-
-                        diceCount,
-
-                        diceSides,
-
-                        damage_type?.trim() ||
-                            null,
-
-                        Boolean(is_proficient),
-
-                        attack_description?.trim() ||
-                            null,
-
-                        Number(range_value) || 0,
-
-                        Number(damage_bonus) || 0,
-
-                        Boolean(
-                            uses_attribute_for_damage
-                        )
-                    ]
-                );
-
-
-            await client.query("COMMIT");
-
-
-            return res.status(201).json({
-
-                mensagem:
-                    "Arma adicionada com sucesso!",
-
-                weapon,
-
-                attack:
-                    attackResult.rows[0]
-
+        if (
+            !Number.isInteger(characterId) ||
+            characterId <= 0
+        ) {
+            return res.status(400).json({
+                erro:
+                    "ID do personagem inválido."
             });
-
-        } catch (error) {
-
-            if (client) {
-                await client.query("ROLLBACK");
-            }
+        }
 
 
-            console.error(
-                "Erro ao adicionar arma:",
-                error
+        const {
+            name,
+            description
+        } = req.body;
+
+
+        if (
+            !name ||
+            !name.trim()
+        ) {
+            return res.status(400).json({
+                erro:
+                    "O nome da arma é obrigatório."
+            });
+        }
+
+
+        /* =========================
+           VERIFICAR PERSONAGEM
+           E PROPRIETÁRIO
+        ========================= */
+
+        const characterResult =
+            await pool.query(
+                `SELECT id
+                 FROM characters
+                 WHERE id = $1
+                 AND user_id = $2`,
+                [
+                    characterId,
+                    decoded.id
+                ]
             );
 
 
-            return res.status(500).json({
+        if (
+            characterResult.rows.length === 0
+        ) {
+            return res.status(404).json({
                 erro:
-                    "Não foi possível adicionar a arma."
+                    "Personagem não encontrado."
             });
-
-        } finally {
-
-            if (client) {
-                client.release();
-            }
-
         }
 
+
+        /* =========================
+           CRIAR ARMA
+        ========================= */
+
+        const weaponResult =
+            await pool.query(
+                `INSERT INTO character_weapons (
+                    character_id,
+                    name,
+                    description
+                )
+                VALUES ($1, $2, $3)
+                RETURNING *`,
+                [
+                    characterId,
+
+                    name.trim(),
+
+                    description?.trim() ||
+                        null
+                ]
+            );
+
+
+        return res.status(201).json({
+
+            mensagem:
+                "Arma adicionada com sucesso!",
+
+            weapon:
+                weaponResult.rows[0]
+
+        });
+
+    } catch (error) {
+
+        console.error(
+            "Erro ao adicionar arma:",
+            error
+        );
+
+
+        return res.status(500).json({
+            erro:
+                "Não foi possível adicionar a arma."
+        });
+
     }
-);
+
+});
 
 
 /* =========================
