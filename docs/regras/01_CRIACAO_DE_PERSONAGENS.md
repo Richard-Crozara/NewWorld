@@ -1,0 +1,194 @@
+# Capítulo 1 — Criação de Personagens
+
+Criar um personagem é muito mais do que escolher números em uma ficha.
+
+Cada aventureiro possui uma origem, uma raça, uma profissão, habilidades próprias e uma forma única de interagir com a Essência Arcana. Todas essas escolhas influenciam tanto o combate quanto a narrativa da campanha.
+
+Este capítulo apresenta a ordem recomendada para a criação de um personagem.
+
+As regras completas de cada etapa encontram-se nos capítulos seguintes.
+
+---
+
+## 1. Imagine seu Personagem
+
+Antes de escolher qualquer atributo, pense em quem é seu personagem.
+
+Algumas perguntas podem ajudar:
+
+- Quem ele é?
+- O que deseja alcançar?
+- Como costuma resolver problemas?
+- Quais são seus medos?
+- O que o motiva a continuar?
+
+Essas respostas não precisam estar completamente definidas no início. Muitas delas surgirão naturalmente durante a campanha.
+
+---
+
+## 2. Escolha uma Raça
+
+Sua raça define características físicas, culturais e habilidades naturais.
+
+Cada raça concede benefícios exclusivos que influenciam tanto a interpretação quanto o combate.
+
+As raças disponíveis encontram-se no Capítulo 2.
+
+---
+
+## 3. Escolha uma Classe
+
+A classe representa o treinamento, profissão ou estilo de combate do personagem.
+
+Ela determina:
+
+- Habilidades iniciais;
+- Progressão de nível;
+- Especializações;
+- Recursos exclusivos.
+
+Todas as classes encontram-se no Capítulo 3.
+
+---
+
+## 4. Distribua seus Atributos
+
+Todo personagem possui seis atributos principais.
+
+### Força (FOR)
+
+Representa poder físico, capacidade de levantamento, ataques corpo a corpo e resistência muscular.
+
+### Destreza (DES)
+
+Representa agilidade, velocidade, reflexos, precisão e furtividade.
+
+### Constituição (CON)
+
+Representa resistência física, vigor e capacidade de suportar ferimentos.
+
+### Inteligência (INT)
+
+Representa conhecimento, raciocínio lógico, estudo e controle técnico da magia.
+
+### Sabedoria (SAB)
+
+Representa percepção, instinto, força de vontade e compreensão do mundo.
+
+### Carisma (CAR)
+
+Representa presença, liderança, persuasão e força da personalidade.
+
+### Métodos de distribuição
+
+A forma de distribuição dos atributos será definida pelo Mestre antes do início da campanha.
+
+Alguns métodos comuns incluem:
+
+- Compra por pontos;
+- Valores fixos;
+- Rolagem de dados.
+
+---
+
+## 5. Escolha seu Antecedente
+
+Seu antecedente representa a vida do personagem antes de se tornar um aventureiro.
+
+Ele concede:
+
+- Proficiências;
+- Equipamentos;
+- Idiomas;
+- Características narrativas.
+
+As regras completas encontram-se no capítulo de Antecedentes e Idiomas.
+
+---
+
+## 6. Escolha seus Equipamentos
+
+Cada classe recebe um equipamento inicial, podendo substituí-lo pela quantidade correspondente de riqueza inicial, caso permitido pelo Mestre.
+
+Também é possível adquirir equipamentos adicionais durante a campanha.
+
+As regras completas encontram-se no capítulo de Equipamentos.
+
+---
+
+## 7. Complete sua Ficha
+
+Após realizar todas as escolhas, registre:
+
+- Pontos de Vida;
+- Mana (quando aplicável);
+- Classe de Armadura;
+- Deslocamento;
+- Proficiências;
+- Idiomas;
+- Habilidades;
+- Equipamentos;
+- Magias (caso possua).
+
+---
+
+## 8. Dê Vida ao Personagem
+
+Agora chegou a parte mais importante.
+
+Escolha:
+
+- Nome;
+- Aparência;
+- Personalidade;
+- Objetivos;
+- Defeitos;
+- Ideais;
+- Vínculos.
+
+Nenhum atributo é mais importante do que a personalidade do personagem.
+
+Os maiores heróis não são lembrados pelos números da ficha, mas pelas escolhas que fizeram durante suas jornadas.
+
+---
+
+## Resumo da Criação
+
+1. Imagine seu personagem.
+2. Escolha uma raça.
+3. Escolha uma classe.
+4. Distribua seus atributos.
+5. Escolha um antecedente.
+6. Escolha seus equipamentos.
+7. Complete a ficha.
+8. Defina a personalidade e comece sua aventura.
+
+---
+
+## Além do 1º Nível
+
+Conforme participam de aventuras, enfrentam desafios e alcançam seus objetivos, os personagens evoluem.
+
+A evolução representa não apenas o aumento de poder, mas também o amadurecimento de suas habilidades, experiências e do vínculo com a Essência Arcana.
+
+Ao subir de nível, um personagem pode receber novos benefícios, como:
+
+- Aumento dos Pontos de Vida.
+- Novas habilidades de classe.
+- Acesso a novos Círculos de Magia (quando aplicável).
+- Aprimoramento ou criação de novas magias.
+- Evolução de habilidades já existentes.
+- Novas especializações ou características da classe.
+- Fortalecimento de Artefatos, Contratos Espirituais e outras habilidades narrativas, quando permitido pelo Mestre.
+
+A progressão de cada classe está detalhada em seu respectivo capítulo.
+
+O momento em que um personagem sobe de nível é definido pelo Mestre, podendo ocorrer por experiência, marcos da campanha ou outros métodos escolhidos para a mesa.
+
+### Evolução Narrativa
+
+Nem toda evolução está ligada ao nível.
+
+Durante a campanha, personagens podem desenvolver novas técnicas, fortalecer vínculos, conquistar aliados, dominar Artefatos, aprimorar Contratos Espirituais, despertar poderes ocultos ou sofrer mudanças permanentes causadas pelos acontecimentos da história.
+
+Essas evoluções fazem parte da narrativa e podem ocorrer independentemente do nível do personagem, sempre a critério do Mestre.
