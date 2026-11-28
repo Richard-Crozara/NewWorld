@@ -1,0 +1,313 @@
+# Apêndice B — Referência Rápida de Condições
+
+Este apêndice resume todas as condições e efeitos universais do sistema para consulta rápida durante as sessões.
+
+---
+
+## Índice
+
+- [1. Acelerado](#1-acelerado)
+- [2. Amedrontado](#2-amedrontado)
+- [3. Área Persistente](#3-área-persistente)
+- [4. Atordoado](#4-atordoado)
+- [5. Caído](#5-caído)
+- [6. Cego](#6-cego)
+- [7. Cobertura](#7-cobertura)
+- [8. Concentração](#8-concentração)
+- [9. Congelado](#9-congelado)
+- [10. Derrubado](#10-derrubado)
+- [11. Deslocamento Forçado](#11-deslocamento-forçado)
+- [12. Eletrificado](#12-eletrificado)
+- [13. Envenenado](#13-envenenado)
+- [14. Exaustão](#14-exaustão)
+- [15. Inconsciente](#15-inconsciente)
+- [16. Invisível](#16-invisível)
+- [17. Marcado](#17-marcado)
+- [18. Morrendo](#18-morrendo)
+- [19. Paralisado](#19-paralisado)
+- [20. Petrificado](#20-petrificado)
+- [21. Puxar](#21-puxar)
+- [22. Quebra de Guarda](#22-quebra-de-guarda)
+- [23. Queimando](#23-queimando)
+- [24. Restringido](#24-restringido)
+- [25. Sangrando](#25-sangrando)
+- [26. Silenciado](#26-silenciado)
+- [27. Surdo](#27-surdo)
+- [28. Regras Gerais](#28-regras-gerais)
+
+---
+
+## 1. Acelerado
+
+- Recebe +3 m de deslocamento.
+- Possui Vantagem em testes de Iniciativa.
+- Levantar-se da condição Caído não consome deslocamento.
+
+---
+
+## 2. Amedrontado
+
+- Não pode se aproximar voluntariamente da fonte do medo.
+- Possui Desvantagem em ataques contra ela.
+- Sofre Desvantagem em testes de Sabedoria.
+
+---
+
+## 3. Área Persistente
+
+- Permanece ativa por vários turnos.
+- Exige Concentração, salvo descrição contrária.
+- Não acumula consigo mesma no mesmo espaço.
+
+---
+
+## 4. Atordoado
+
+- Não pode realizar Reações.
+- Ataques contra a criatura possuem Vantagem.
+- Possui Desvantagem em testes de Força e Destreza.
+
+---
+
+## 5. Caído
+
+- Ataques corpo a corpo contra a criatura possuem Vantagem.
+- Ataques à distância possuem Desvantagem.
+- Levantar-se consome metade do deslocamento.
+
+---
+
+## 6. Cego
+
+- Falha em testes baseados em visão.
+- Seus ataques possuem Desvantagem.
+- Ataques contra ele possuem Vantagem.
+- Não pode utilizar habilidades que exijam enxergar o alvo.
+
+---
+
+## 7. Cobertura
+
+### 7.1. Meia Cobertura
+
+- +2 na Classe de Armadura.
+
+### 7.2. Cobertura Total
+
+- O alvo não pode ser atingido diretamente.
+
+---
+
+## 8. Concentração
+
+- Apenas uma habilidade com Concentração pode permanecer ativa.
+- Ao conjurar outra, a anterior termina.
+- Também é encerrada ao ficar Inconsciente ou quando indicado pela habilidade.
+
+---
+
+## 9. Congelado
+
+- Fica Restringido.
+- Sofre Vulnerabilidade a dano de Impacto.
+- Pode tentar se libertar através de um teste de Força.
+
+---
+
+## 10. Derrubado
+
+- A criatura fica Caída.
+
+---
+
+## 11. Deslocamento Forçado
+
+- Não gasta deslocamento.
+- Não provoca Ataques de Oportunidade.
+- Não ativa efeitos ligados a movimento voluntário.
+
+---
+
+## 12. Eletrificado
+
+- Não pode realizar Reações.
+- O primeiro ataque recebido até o próximo turno causa +1d4 de dano elétrico.
+- Armaduras metálicas podem dificultar resistir ao efeito.
+
+---
+
+## 13. Envenenado
+
+- Possui Desvantagem em ataques.
+- Possui Desvantagem em testes físicos.
+- Alguns venenos causam dano contínuo.
+
+---
+
+## 14. Exaustão
+
+### Nível 1
+
+- Desvantagem em testes físicos.
+
+### Nível 2
+
+- Deslocamento reduzido pela metade.
+
+### Nível 3
+
+- Desvantagem em ataques e testes de resistência.
+
+### Nível 4
+
+- Deslocamento igual a 0.
+
+### Nível 5
+
+- A criatura fica Inconsciente.
+
+### 14.1. Tabela de Referência
+
+| Nível | Efeito |
+|---|---|
+| 1 | Desvantagem em testes físicos |
+| 2 | Deslocamento reduzido pela metade |
+| 3 | Desvantagem em ataques e testes de resistência |
+| 4 | Deslocamento igual a 0 |
+| 5 | A criatura fica Inconsciente |
+
+---
+
+## 15. Inconsciente
+
+- Não pode agir.
+- Não percebe o ambiente.
+- Ataques corpo a corpo possuem Vantagem.
+- Ataques corpo a corpo bem-sucedidos causam Acerto Crítico automático.
+
+---
+
+## 16. Invisível
+
+- Seus ataques possuem Vantagem.
+- Ataques contra ela possuem Desvantagem.
+- Algumas magias ou habilidades podem revelar sua posição.
+
+---
+
+## 17. Marcado
+
+- O marcador conhece a localização aproximada do alvo.
+- O primeiro ataque contra o alvo recebe o bônus indicado pela habilidade.
+- Efeitos iguais não se acumulam.
+
+---
+
+## 18. Morrendo
+
+- O personagem permanece caído por até 3 turnos.
+- Pode ser estabilizado por cura, Medicina ou testes de morte.
+- Acumular 3 fracassos resulta na morte.
+
+---
+
+## 19. Paralisado
+
+- Deslocamento igual a 0.
+- Não pode realizar ações, ações bônus ou reações.
+- Ataques corpo a corpo possuem Vantagem.
+- Ataques corpo a corpo bem-sucedidos causam Acerto Crítico automático.
+
+---
+
+## 20. Petrificado
+
+- Fica Incapacitado.
+- Recebe resistência a dano físico.
+- Torna-se imune a venenos e doenças.
+- Falha automaticamente em testes de Destreza.
+
+---
+
+## 21. Puxar
+
+- Move o alvo em direção ao usuário.
+- Não provoca Ataques de Oportunidade.
+- Deve terminar em um espaço válido.
+
+---
+
+## 22. Quebra de Guarda
+
+- Ignora resistências concedidas por defesa.
+- Ignora bônus temporários de proteção.
+- Não ignora imunidades.
+
+---
+
+## 23. Queimando
+
+- Sofre 1d6 de dano de fogo no início do turno.
+- Pode gastar uma Ação para apagar as chamas.
+- Água ou efeitos semelhantes encerram imediatamente a condição.
+
+---
+
+## 24. Restringido
+
+- Deslocamento igual a 0.
+- Ataques contra ele possuem Vantagem.
+- Seus ataques possuem Desvantagem.
+- Possui Desvantagem em testes de Destreza.
+
+---
+
+## 25. Sangrando
+
+- Sofre 1d4 de dano no início de cada turno.
+- Medicina ou qualquer efeito de cura encerram a condição.
+
+---
+
+## 26. Silenciado
+
+- Não pode falar.
+- Não pode conjurar magias com componente verbal.
+
+---
+
+## 27. Surdo
+
+- Falha em testes baseados em audição.
+- Não percebe criaturas apenas pelo som.
+- É imune a efeitos exclusivamente sonoros.
+
+---
+
+## 28. Regras Gerais
+
+- Condições iguais não se acumulam, salvo indicação contrária.
+- Caso uma criatura receba a mesma condição novamente, aplica-se apenas a duração mais longa ou o efeito mais intenso.
+- Sempre que houver conflito entre uma condição e a descrição de uma habilidade, a habilidade tem prioridade.
+
+---
+
+## Observações de Documentação
+
+- Este apêndice possui finalidade de consulta rápida.
+- O conteúdo foi preservado conforme o texto original.
+- O apêndice contém 27 entradas de condições e efeitos, além das regras gerais.
+- A tabela de Exaustão foi elaborada exclusivamente com os valores apresentados no texto original.
+- Eventuais omissões ou diferenças em relação ao Capítulo 6 serão analisadas durante a revisão geral.
+- Nenhuma condição adicional foi criada nesta etapa.
+
+---
+
+## Navegação
+
+- [Índice Geral](../../INDICE.md)
+- [Capítulo 3 — Classes](../03_CLASSES.md)
+- [Capítulo 5 — Magia](../05_MAGIA.md)
+- [Capítulo 6 — Efeitos e Condições Universais](../06_EFEITOS_E_CONDICOES_UNIVERSAIS.md)
+- [Capítulo 7 — Combate](../07_COMBATE.md)
+- [Apêndice A — Referência Rápida de Regras](A_REFERENCIA_RAPIDA_DE_REGRAS.md)
