@@ -1,0 +1,370 @@
+# Apêndice A — Referência Rápida de Regras
+
+Este apêndice reúne as principais mecânicas do sistema para consulta rápida durante as sessões.
+
+---
+
+## Índice
+
+- [1. Ordem do Combate](#1-ordem-do-combate)
+- [2. Iniciativa](#2-iniciativa)
+- [3. O Turno](#3-o-turno)
+- [4. Movimento](#4-movimento)
+- [5. Ação](#5-ação)
+- [6. Ação Bônus](#6-ação-bônus)
+- [7. Reação](#7-reação)
+- [8. Interação Livre](#8-interação-livre)
+- [9. Ataque Físico](#9-ataque-físico)
+- [10. Ataque Mágico](#10-ataque-mágico)
+- [11. Classe de Armadura](#11-classe-de-armadura)
+- [12. Esquiva](#12-esquiva)
+- [13. Bloqueio](#13-bloqueio)
+- [14. Ataque de Oportunidade](#14-ataque-de-oportunidade)
+- [15. Ação: Esquivar-se](#15-ação-esquivar-se)
+- [16. Vantagem e Desvantagem](#16-vantagem-e-desvantagem)
+- [17. Acerto Crítico](#17-acerto-crítico)
+- [18. Falha Crítica](#18-falha-crítica)
+- [19. Testes Resistidos](#19-testes-resistidos)
+- [20. Magias](#20-magias)
+- [21. Testes de Resistência](#21-testes-de-resistência)
+- [22. CD das Habilidades](#22-cd-das-habilidades)
+- [23. Concentração](#23-concentração)
+- [24. Descanso Curto](#24-descanso-curto)
+- [25. Descanso Longo](#25-descanso-longo)
+- [26. Resumo das Fórmulas](#26-resumo-das-fórmulas)
+
+---
+
+## 1. Ordem do Combate
+
+Todo combate segue a seguinte ordem:
+
+1. Todos rolam Iniciativa.
+2. Os turnos acontecem do maior resultado para o menor.
+3. Ao final da rodada, uma nova rodada se inicia seguindo a mesma ordem.
+
+---
+
+## 2. Iniciativa
+
+**Rolagem:**
+
+`1d20 + Destreza`
+
+O maior resultado age primeiro.
+
+Em caso de empate, vence quem possuir maior Destreza.
+
+Persistindo o empate, o Mestre decide.
+
+---
+
+## 3. O Turno
+
+Durante seu turno, um personagem pode realizar:
+
+- Movimento;
+- 1 Ação;
+- 1 Ação Bônus (caso possua alguma habilidade que utilize);
+- Interação Livre;
+- Quantas Reações possuir disponíveis (fora do próprio turno).
+
+---
+
+## 4. Movimento
+
+Cada criatura possui um deslocamento definido.
+
+O deslocamento pode ser dividido antes e depois de uma ação.
+
+Levantar-se da condição Caído consome metade do deslocamento.
+
+---
+
+## 5. Ação
+
+Algumas das ações mais comuns são:
+
+- Atacar;
+- Conjurar uma magia;
+- Usar uma habilidade;
+- Usar um item;
+- Ajudar um aliado;
+- Esquivar-se;
+- Correr;
+- Preparar uma ação.
+
+---
+
+## 6. Ação Bônus
+
+Algumas habilidades, magias ou características permitem realizar uma ação bônus.
+
+Caso nenhuma habilidade conceda uma ação bônus, ela simplesmente não pode ser utilizada.
+
+---
+
+## 7. Reação
+
+Cada personagem possui 1 Reação por rodada.
+
+Ela pode ser utilizada fora do próprio turno quando um efeito permitir.
+
+### Exemplos
+
+- Ataque de Oportunidade;
+- Esquiva;
+- Bloqueio;
+- Habilidades específicas.
+
+Após utilizá-la, a Reação só é recuperada no início do próximo turno do personagem.
+
+---
+
+## 8. Interação Livre
+
+Uma vez por turno, o personagem pode realizar uma pequena interação sem gastar ação.
+
+### Exemplos
+
+- Sacar uma arma;
+- Guardar uma arma;
+- Abrir uma porta;
+- Pegar um objeto próximo;
+- Acionar uma alavanca;
+- Falar brevemente.
+
+---
+
+## 9. Ataque Físico
+
+**Rolagem:**
+
+`1d20 + Força + Bônus de Proficiência`
+
+Armas com Acuidade podem utilizar Destreza no lugar de Força.
+
+Se o resultado igualar ou superar a Classe de Armadura do alvo, o ataque acerta.
+
+---
+
+## 10. Ataque Mágico
+
+**Rolagem:**
+
+`1d20 + Inteligência + Bônus de Proficiência`
+
+Se igualar ou superar a Defesa Mágica ou a Classe de Armadura (conforme a magia), o efeito é bem-sucedido.
+
+---
+
+## 11. Classe de Armadura
+
+A Classe de Armadura (CA) representa a dificuldade para acertar um personagem.
+
+Ataques só acertam quando igualam ou superam esse valor.
+
+---
+
+## 12. Esquiva
+
+A Esquiva utiliza a Reação do personagem.
+
+Após um ataque ser declarado contra você, antes do dano ser rolado, é possível tentar esquivar.
+
+**Rolagem:**
+
+`1d20 + Destreza + Bônus de Proficiência`
+
+Se o resultado superar a rolagem de ataque do inimigo, o ataque erra completamente.
+
+Uma Esquiva bem-sucedida evita todo o dano.
+
+---
+
+## 13. Bloqueio
+
+Também utiliza a Reação.
+
+Após sofrer um ataque corpo a corpo, o personagem pode bloquear parte do impacto.
+
+O dano recebido é reduzido em:
+
+`Constituição + bônus concedidos por escudos ou habilidades`
+
+Algumas habilidades podem melhorar essa redução.
+
+---
+
+## 14. Ataque de Oportunidade
+
+Quando uma criatura sai voluntariamente do alcance corpo a corpo de um inimigo, este pode utilizar sua Reação para realizar um ataque.
+
+Movimentos forçados nunca provocam Ataques de Oportunidade.
+
+---
+
+## 15. Ação: Esquivar-se
+
+Ao utilizar sua Ação para Esquivar-se, o personagem concentra toda sua atenção na defesa.
+
+Até o início do próximo turno:
+
+- Ataques contra ele possuem Desvantagem;
+- Possui Vantagem em testes de Destreza para evitar efeitos.
+
+---
+
+## 16. Vantagem e Desvantagem
+
+### 16.1. Vantagem
+
+Sempre que possuir Vantagem:
+
+Role 2d20 e utilize o maior resultado.
+
+### 16.2. Desvantagem
+
+Sempre que possuir Desvantagem:
+
+Role 2d20 e utilize o menor resultado.
+
+### 16.3. Acúmulo
+
+Vantagem e Desvantagem não se acumulam.
+
+Caso ambas existam ao mesmo tempo, elas se anulam.
+
+---
+
+## 17. Acerto Crítico
+
+Ao obter um 20 natural no d20:
+
+- O ataque acerta automaticamente;
+- Todos os dados de dano são rolados duas vezes.
+
+Bônus fixos não são duplicados.
+
+---
+
+## 18. Falha Crítica
+
+Ao obter um 1 natural no d20:
+
+O ataque falha automaticamente.
+
+O Mestre pode narrar pequenas consequências apropriadas à situação, sem causar punições excessivas ao jogador.
+
+---
+
+## 19. Testes Resistidos
+
+Quando dois personagens disputam diretamente uma ação, ambos realizam uma rolagem utilizando o atributo indicado.
+
+Quem obtiver o maior resultado vence a disputa.
+
+---
+
+## 20. Magias
+
+Magias podem exigir:
+
+- Teste de ataque;
+- Teste de resistência;
+- Ativação automática.
+
+Cada magia informa exatamente qual mecânica utiliza.
+
+---
+
+## 21. Testes de Resistência
+
+Sempre que uma habilidade exigir resistência, o alvo realiza:
+
+`1d20 + atributo indicado`
+
+Se igualar ou superar a CD da habilidade, resiste ao efeito.
+
+---
+
+## 22. CD das Habilidades
+
+Salvo indicação contrária:
+
+`CD = 8 + Modificador do Atributo Principal + Bônus de Proficiência`
+
+O atributo principal depende da habilidade utilizada.
+
+---
+
+## 23. Concentração
+
+O personagem só pode manter uma habilidade com Concentração por vez.
+
+Ao iniciar outra habilidade que também exija Concentração, a anterior termina imediatamente.
+
+---
+
+## 24. Descanso Curto
+
+Permite recuperar habilidades que indiquem "por descanso curto".
+
+O Mestre determina o tempo necessário conforme a situação da campanha.
+
+---
+
+## 25. Descanso Longo
+
+Recupera completamente:
+
+- Pontos de Vida;
+- Pontos de Mana;
+- Habilidades limitadas por descanso longo;
+- Reações e recursos semelhantes.
+
+Também remove efeitos temporários, conforme descrito nas condições.
+
+---
+
+## 26. Resumo das Fórmulas
+
+Esta tabela reúne as fórmulas apresentadas neste apêndice.
+
+| Mecânica | Fórmula |
+|---|---|
+| Iniciativa | 1d20 + Destreza |
+| Ataque Físico | 1d20 + Força + Bônus de Proficiência |
+| Ataque com Acuidade | 1d20 + Força ou Destreza + Bônus de Proficiência |
+| Ataque Mágico | 1d20 + Inteligência + Bônus de Proficiência |
+| Esquiva | 1d20 + Destreza + Bônus de Proficiência |
+| Redução por Bloqueio | Constituição + bônus de escudos ou habilidades |
+| Teste de Resistência | 1d20 + atributo indicado |
+| CD das Habilidades | 8 + Modificador do Atributo Principal + Bônus de Proficiência |
+| Vantagem | Maior resultado de 2d20 |
+| Desvantagem | Menor resultado de 2d20 |
+| Acerto Crítico | Todos os dados de dano rolados duas vezes |
+
+---
+
+## Observações de Documentação
+
+- Este apêndice possui finalidade de consulta rápida.
+- As fórmulas foram mantidas conforme o texto original.
+- Eventuais diferenças em relação aos capítulos principais serão analisadas durante a revisão geral.
+- A utilização dos atributos ou de seus modificadores deverá ser confirmada durante a revisão.
+- A Defesa Mágica é mencionada, mas não possui fórmula definida neste apêndice.
+- Nenhuma regra adicional foi estabelecida nesta etapa.
+
+---
+
+## Navegação
+
+- [Índice Geral](../../INDICE.md)
+- [Capítulo 1 — Criação de Personagens](../01_CRIACAO_DE_PERSONAGENS.md)
+- [Capítulo 3 — Classes](../03_CLASSES.md)
+- [Capítulo 5 — Magia](../05_MAGIA.md)
+- [Capítulo 6 — Efeitos e Condições Universais](../06_EFEITOS_E_CONDICOES_UNIVERSAIS.md)
+- [Capítulo 7 — Combate](../07_COMBATE.md)
+- [Capítulo 8 — Equipamentos e Riqueza](../08_EQUIPAMENTOS_E_RIQUEZA.md)
+- [Apêndice B — Referência Rápida de Condições](B_REFERENCIA_RAPIDA_DE_CONDICOES.md)
