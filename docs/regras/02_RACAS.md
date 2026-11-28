@@ -1,0 +1,700 @@
+# Capítulo 2 — Raças
+
+## Índice
+
+- [Humano](#humano)
+- [Anão](#anão)
+- [Meio-Anão](#meio-anão)
+- [Elfo](#elfo)
+- [Meio-Elfo](#meio-elfo)
+- [Bestial](#bestial)
+- [Sub-raças Bestiais](#sub-raças-bestiais)
+- [Meio-Bestial](#meio-bestial)
+- [Ciborgue](#ciborgue)
+- [Modelos Ciborgues](#modelos-ciborgues)
+
+---
+
+## Humano
+
+### Descrição
+
+Humanos são a raça mais recente e efêmera, buscando destaque em suas curtas vidas. Seus impérios são forjados por conquistas e comércio, motivados por um desejo de provar seu valor às raças mais antigas.
+
+Fisicamente diversos, não há um humano típico, variando em altura, peso, cor de pele e cabelo. Sua adaptabilidade e ambição os tornam inovadores e pioneiros em diversos campos.
+
+Individualmente, vivem o presente, mas como sociedade constroem cidades e reinos duradouros, ansiosos para deixar um legado. Instituições humanas, como templos e governos, preservam tradições ao longo da história. São inclusivos, acolhendo outras raças em suas terras.
+
+Humanos aventureiros são ousados, buscando ganhar glória e defender causas, destacando-se como membros ambiciosos de uma raça ambiciosa.
+
+### Traços Raciais
+
+| Característica | Valor |
+|---|---|
+| Tamanho | Médio |
+| Altura | Aproximadamente 1,50 m a 1,80 m ou mais |
+| Maturidade | Final da adolescência |
+| Expectativa de vida | Menos de um século |
+| Deslocamento | 9 metros |
+
+### Aumento no Valor de Habilidade
+
+Todos os valores de habilidade aumentam em 1.
+
+| Atributo | Bônus |
+|---|---:|
+| Força | +1 |
+| Destreza | +1 |
+| Constituição | +1 |
+| Inteligência | +1 |
+| Sabedoria | +1 |
+| Carisma | +1 |
+
+### Idiomas
+
+- Comum.
+- Um idioma adicional à escolha.
+
+Humanos costumam aprender línguas dos povos com quem convivem, incorporando expressões anãs, élficas e de outras culturas.
+
+---
+
+## Anão
+
+### Descrição
+
+Anões, conhecidos por sua audácia e resistência, destacam-se como guerreiros, mineradores e artífices. Apesar de sua estatura inferior a 1,50 metro, são robustos e corajosos.
+
+Com variações de pele do marrom escuro ao bronzeado, e cabelos simples em tons de negro, cinza ou castanho, anões valorizam suas longas barbas.
+
+Com vidas que podem ultrapassar 400 anos, os anões têm uma memória duradoura e mantêm tradições antigas, sendo devotos aos deuses anões.
+
+Determinados, leais e justos, buscam vingança por injustiças e valorizam trabalho e habilidade em combate. Ligados aos clãs, os anões vivem em reinos subterrâneos, minerando gemas e metais preciosos. Comerciam para suprir necessidades externas, embora evitem o uso de barcos.
+
+Clãs anões são como famílias ampliadas, com forte apego ao status social e orgulho das raízes.
+
+Anões em terras estrangeiras trabalham como artesãos, mercenários ou guarda-costas, sendo valorizados por coragem e lealdade.
+
+Anões aventureiros buscam tesouros, inspiração divina, restauração de honra perdida ou reconquista após exílio, motivados também por laços com clãs e ancestrais.
+
+### Traços Raciais
+
+| Característica | Valor |
+|---|---|
+| Tamanho | Médio |
+| Altura | 1,20 m a 1,50 m |
+| Peso aproximado | 75 kg |
+| Maturidade | Semelhante à humana |
+| Juventude | Até os 50 anos |
+| Expectativa de vida média | 350 anos |
+| Deslocamento | 7,5 metros |
+
+### Aumento no Valor de Habilidade
+
+- Constituição +2.
+
+### Deslocamento
+
+Seu deslocamento não é reduzido por armadura pesada.
+
+### Visão no Escuro
+
+Enxerga até 18 metros na penumbra como luz plena e no escuro como penumbra, apenas em tons de cinza.
+
+### Resiliência Anã
+
+- Vantagem em testes contra venenos.
+- Resistência a dano de veneno.
+
+### Treinamento Anão em Combate
+
+Possui proficiência com:
+
+- Machados de batalha.
+- Machadinhas.
+- Martelos leves.
+- Martelos de guerra.
+
+### Proficiência com Ferramentas
+
+Escolha uma das seguintes opções:
+
+- Ferreiro.
+- Cervejeiro.
+- Pedreiro.
+
+### Especialização em Rochas
+
+Em testes de Inteligência (História) sobre trabalhos em pedra, adiciona o dobro do bônus de proficiência.
+
+### Idiomas
+
+- Comum.
+- Anão.
+
+---
+
+## Meio-Anão
+
+### Descrição
+
+Meio-anões são indivíduos únicos, descendentes de humanos e anões, combinando robustez e determinação anã com a adaptabilidade e ambição humana.
+
+Com estatura intermediária, variando de 1,40 m a 1,60 m, exibem traços físicos de ambas as raças, como cabelos espessos e barbas (para muitos homens). Sua pele é mais clara que a dos anões, mas menos pálida que a dos humanos.
+
+Resultados de uniões incomuns, os meio-anões são celebrados em algumas comunidades como uma fusão de forças únicas. Sua história envolve desafios de identidade e aceitação em ambas as sociedades, buscando pertencimento e propósito.
+
+Agindo como intermediários culturais, sentem-se confortáveis em ambientes anões e humanos.
+
+Possuindo habilidades como resistência a venenos, adaptabilidade cultural e visão no escuro, os meio-anões desempenham papéis diversos em aventuras, sendo guerreiros, bardos, comerciantes ou líderes de comunidades mistas.
+
+Sua natureza diplomática os torna mediadores eficazes.
+
+### Traços Raciais
+
+| Característica | Valor |
+|---|---|
+| Tamanho | Médio |
+| Altura | 1,40 m a 1,60 m |
+| Maturidade | Aproximadamente 20 anos |
+| Expectativa de vida | Até 150 anos |
+| Deslocamento | 9 metros |
+
+### Aumento no Valor de Habilidade
+
+- Constituição +1.
+- Carisma +1.
+
+### Visão no Escuro
+
+Até 18 metros, apenas em tons de cinza na escuridão total.
+
+### Determinação Mista
+
+Vantagem em testes de resistência contra venenos.
+
+### Adaptabilidade Cultural
+
+Proficiência em duas perícias à escolha.
+
+### Idiomas
+
+- Comum.
+- Anão.
+- Um idioma adicional.
+
+---
+
+## Elfo
+
+### Descrição
+
+Elfos, um povo mágico de graça sobrenatural, vivem em locais etéreos como antigas florestas e torres prateadas.
+
+Amantes da natureza, magia, arte e conhecimento, possuem uma beleza quase sobrenatural e estatura ligeiramente menor que a dos humanos.
+
+Com vidas que ultrapassam 700 anos, têm uma perspectiva atemporal sobre os eventos, sendo curiosos, focados e determinados em seus objetivos.
+
+A maioria dos elfos reside em aldeias florestais escondidas, onde caçam, coletam e cultivam alimentos, sendo artesãos talentosos.
+
+Limitam seu contato com estrangeiros, mas alguns viajam como menestréis, artistas ou sábios. Elfos podem ser contratados como tutores por humanos nobres.
+
+Elfos se aventuram devido à fascinação por viajar e à insatisfação com o ritmo acelerado da sociedade humana.
+
+Aventureiros élficos buscam explorar o mundo, exercitar habilidades marciais e ampliar poderes mágicos, motivados por rebeldia ou causas morais.
+
+### Traços Raciais
+
+| Característica | Valor |
+|---|---|
+| Tamanho | Médio |
+| Altura | 1,50 m a 1,80 m |
+| Constituição física | Delgada |
+| Maturidade física | Semelhante à humana |
+| Idade adulta | Aproximadamente 100 anos |
+| Expectativa de vida | Até 750 anos |
+| Deslocamento | 9 metros |
+
+### Aumento no Valor de Habilidade
+
+- Destreza +2.
+
+### Visão no Escuro
+
+Enxerga até 18 metros na penumbra como luz plena e no escuro como penumbra, apenas em tons de cinza.
+
+### Sentidos Aguçados
+
+Proficiência em Percepção.
+
+### Ancestral Feérico
+
+- Vantagem contra ser enfeitiçado.
+- Imunidade a magias de sono.
+
+### Transe
+
+Medita por 4 horas, obtendo os mesmos benefícios de 8 horas de sono humano.
+
+### Idiomas
+
+- Comum.
+- Élfico.
+
+---
+
+## Meio-Elfo
+
+### Descrição
+
+Meio-elfos, vagando entre dois mundos sem pertencer completamente a nenhum, combinam qualidades de elfos e humanos: curiosidade, inventividade e ambição humanas com sentidos refinados e gostos artísticos élficos.
+
+Alguns vivem entre humanos, marcados por diferenças emocionais, enquanto outros habitam reinos élficos, impacientes com a eternidade de seu povo ancestral.
+
+Muitos escolhem uma vida solitária ou se lançam a jornadas de aventura.
+
+Com altura entre 1,50 m e 1,80 m, meio-elfos possuem aparência intermediária entre elfos e humanos.
+
+Não possuem terra própria, mas são bem-vindos em cidades humanas e frequentemente formam comunidades entre si.
+
+Podem atuar como caçadores, diplomatas, artistas ou viajantes, guiados pela sede de explorar o mundo.
+
+### Traços Raciais
+
+| Característica | Valor |
+|---|---|
+| Tamanho | Médio |
+| Altura | 1,50 m a 1,80 m |
+| Maturidade | Aproximadamente 20 anos |
+| Expectativa de vida | Raramente ultrapassa 180 anos |
+| Deslocamento | 6 metros |
+
+### Aumento no Valor de Habilidade
+
+- Carisma +2.
+- Outros dois atributos à escolha +1 cada.
+
+### Visão no Escuro
+
+Até 18 metros, apenas em tons de cinza na escuridão total.
+
+### Ancestral Feérico
+
+- Vantagem contra encantamentos.
+- Imunidade a magias de sono.
+
+### Versatilidade em Perícia
+
+Proficiência em duas perícias à escolha.
+
+### Idiomas
+
+- Comum.
+- Élfico.
+- Um idioma adicional.
+
+---
+
+## Bestial
+
+### Descrição
+
+Os bestiais exibem uma ampla variedade de tamanhos, podendo ser pequenos como anões ou maiores que humanos ou elfos.
+
+Suas características são inspiradas em diversos tipos de animais, e a cor da pele ou pelo varia de acordo com a espécie.
+
+Originados de mutações provocadas por guerras nucleares e armas biológicas, os bestiais se adaptaram e evoluíram ao longo de milênios, desenvolvendo características humanoides e formando sociedades.
+
+As cidades bestiais são encontradas em seus habitats naturais, centrando sua cultura na adoração da Mãe Natureza e deidades animais ancestrais.
+
+Líderes são escolhidos por bondade, inteligência e força, e a forma de governo varia entre testes físicos e mentais ou torneios de combate, conforme a tradição local.
+
+As habilidades dos bestiais dependem de sua linhagem ancestral, com vantagens como voo, visão noturna ou aptidões aquáticas.
+
+Inicialmente agressivos, aprenderam a coexistir com outras raças, formando alianças e evitando conflitos, exceto com inimigos naturais.
+
+### Traços Raciais
+
+| Característica | Valor |
+|---|---|
+| Tamanho | Pequeno ou Médio |
+| Altura | 1,20 m a 2,10 m |
+| Maturidade | Aproximadamente 15 anos |
+| Expectativa de vida | Cerca de 80 anos |
+| Deslocamento | 9 metros |
+
+### Aumento no Valor de Habilidade
+
+- Constituição +2.
+- Outro atributo à escolha +2.
+
+### Visão no Escuro
+
+Até 18 metros.
+
+### Habilidades Animais
+
+Conforme a linhagem, pode possuir habilidades como:
+
+- Voo.
+- Adaptação aquática.
+- Garras e presas.
+- Vigilância noturna.
+
+### Natureza Selvagem
+
+Proficiência dupla em Natureza.
+
+### Origem Selvagem
+
+Vantagem contra doenças e venenos.
+
+### Idiomas
+
+- Comum.
+- Um idioma ligado à linhagem animal.
+
+### Escolha de Sub-raça
+
+Escolha uma das seguintes linhagens:
+
+- Canino.
+- Felino.
+- Aviano.
+- Marinho.
+- Réptil.
+- Ursino.
+- Insetoide.
+- Equino.
+- Roedor.
+- Primata.
+- Serpente.
+
+O personagem recebe todas as habilidades da linhagem escolhida, conforme a seção de Sub-raças Bestiais.
+
+---
+
+## Sub-raças Bestiais
+
+As linhagens animais apresentadas nesta seção estão disponíveis tanto para Bestiais quanto para Meio-Bestiais.
+
+Ambas as raças recebem todas as habilidades da linhagem escolhida, além de seus respectivos traços raciais.
+
+### Bestial Canino
+
+**Sentidos Aguçados:** visão no escuro até 18 metros.
+
+**Presas Afiadas:** ataque natural de 1d6 de dano perfurante.
+
+**Rastreamento:** proficiência em Sobrevivência.
+
+**Instinto de Matilha:** +1 em ataques quando a 5 metros de um aliado com a mesma habilidade.
+
+---
+
+### Bestial Felino
+
+**Agilidade Felina:**
+
+- +3 metros de deslocamento.
+- +1 em Destreza.
+
+**Gatuno:** vantagem em Furtividade.
+
+**Garras Afiadas:** 1d4 de dano perfurante.
+
+**Saltar com Destreza:** você consegue evitar quedas de lugares altos.
+
+---
+
+### Bestial Aviano
+
+**Voo Leve:** pode planar 5 metros para cada 3 metros de queda.
+
+**Visão Aguçada:** vantagem em testes de Percepção visual.
+
+---
+
+### Bestial Marinho
+
+**Respiração Aquática:** você pode respirar debaixo d'água indefinidamente.
+
+**Natação Aprimorada:** sua velocidade de natação é igual à sua velocidade terrestre.
+
+**Ecolocalização:** em ambientes aquáticos, você pode usar a ecolocalização para detectar criaturas nas proximidades, mesmo se estiverem escondidas.
+
+---
+
+### Bestial Réptil
+
+**Camuflagem Natural:** vantagem em Furtividade.
+
+**Resistência Escamosa:** resistência a dano cortante.
+
+---
+
+### Bestial Ursino
+
+**Força Poderosa:** +1 em Força.
+
+**Garras Poderosas:** 1d6 de dano perfurante.
+
+---
+
+### Bestial Insetoide
+
+**Antenas Sensoriais:** vantagem em testes de Percepção.
+
+**Carapaça Protetora:** resistência a dano perfurante.
+
+---
+
+### Bestial Equino
+
+**Velocidade Galopante:** deslocamento de 12 metros.
+
+**Poder Atropelador:** após se deslocar pelo menos 6 metros em linha reta em direção a uma criatura, você pode utilizar uma ação bônus para tentar derrubá-la com um encontrão.
+
+A criatura deve estar a até 1,5 metro de você e não pode possuir mais de uma categoria de tamanho acima da sua.
+
+O alvo deve realizar um teste de resistência de Força contra a seguinte Classe de Dificuldade:
+
+CD = 8 + BP + modificador de Força
+
+Onde:
+
+- CD: Classe de Dificuldade.
+- BP: Bônus de Proficiência do personagem.
+- Modificador de Força: modificador do atributo Força do personagem, e não seu valor integral.
+
+Em caso de falha, o alvo fica caído. Em caso de sucesso, nenhum efeito é aplicado.
+
+Essa habilidade não causa dano e pode ser utilizada uma vez por turno, sem limite de usos por descanso.
+
+---
+
+### Bestial Roedor
+
+**Mordida Afiada:** 1d4 de dano perfurante.
+
+**Habilidade Escavadora:** proficiência em Atletismo para escavação.
+
+---
+
+### Bestial Primata
+
+**Macacada:** vantagem em Acrobacia.
+
+**Mãos Habilidosas:** proficiência em uma ferramenta à escolha.
+
+---
+
+### Bestial Serpente
+
+**Deslizamento Sutil:** vantagem em Furtividade.
+
+**Mordida Venenosa:**
+
+- 1d4 de dano perfurante.
+- 1d4 de dano de veneno.
+
+---
+
+## Meio-Bestial
+
+### Descrição
+
+Os Meio-Bestiais são seres únicos, resultado de uma fusão equilibrada entre humanidade e criaturas bestiais.
+
+Nascidos em comunidades onde humanos e bestiais coexistem, eles carregam uma herança rica, refletindo as tradições de ambos os lados.
+
+A aparência física dos Meio-Bestiais varia amplamente, desde a altura de humanos até a de bestas, com características faciais que incluem orelhas pontudas, presas, garras, entre outros atributos bestiais, misturados com feições humanas.
+
+Resultantes de uniões extraordinárias entre humanos e bestiais, sua história é marcada por desafios de identidade, aceitação e busca por propósito significativo.
+
+Na sociedade, os Meio-Bestiais atuam como intermediários culturais, encontrando seu lugar tanto em assentamentos humanos quanto em comunidades bestiais.
+
+Sua religião abrange uma variedade de deidades, combinando divindades veneradas por humanos e bestiais.
+
+Bem recebidos em ambas as comunidades, os Meio-Bestiais são valorizados por sua capacidade de adaptação e compreensão de diferentes perspectivas.
+
+Quanto ao papel na aventura, os Meio-Bestiais são versáteis, atraídos por uma variedade de funções, desde exploradores e batedores até druidas ou líderes capazes de unir grupos diversos.
+
+Sua natureza única os torna eficientes em negociações e relações diplomáticas.
+
+### Traços Raciais
+
+| Característica | Valor |
+|---|---|
+| Tamanho | Varia conforme a linhagem animal, geralmente comparável ao humano |
+| Altura | 1,50 m a 1,90 m |
+| Maturidade | Aproximadamente 18 anos |
+| Expectativa de vida | Cerca de 100 anos |
+| Deslocamento | 9 metros |
+
+### Aumento no Valor de Habilidade
+
+Os meio-bestiais possuem uma mistura única de traços humanos e animais, resultando em uma combinação variada de atributos.
+
+Escolha três atributos para aumentar em +1 cada.
+
+### Sentidos Aguçados
+
+Os meio-bestiais herdaram os sentidos aguçados de seus ancestrais animais.
+
+Possuem vantagem em testes de Percepção que envolvam olfato e audição.
+
+### Determinação Híbrida
+
+A resistência natural dos bestiais é incorporada, proporcionando vantagem em testes de resistência contra venenos.
+
+### Habilidades Animais
+
+Escolha uma linhagem animal ancestral.
+
+O Meio-Bestial recebe todas as habilidades da linhagem escolhida, incluindo seus bônus de atributos, modificadores de deslocamento, proficiências, vantagens, resistências, ataques naturais e demais características, quando presentes na respectiva linhagem.
+
+Esses benefícios são recebidos além dos traços raciais próprios dos Meio-Bestiais.
+
+A escolha de uma linhagem não concede automaticamente os traços raciais básicos da raça Bestial.
+
+### Idiomas
+
+Pode falar, ler e escrever:
+
+- Bestial.
+- Comum.
+- Um idioma adicional associado ao animal ancestral.
+
+### Escolha de Sub-raça
+
+Escolha uma das seguintes linhagens:
+
+- Canino.
+- Felino.
+- Aviano.
+- Marinho.
+- Réptil.
+- Ursino.
+- Insetoide.
+- Equino.
+- Roedor.
+- Primata.
+- Serpente.
+
+As habilidades de cada linhagem estão descritas na seção [Sub-raças Bestiais](#sub-raças-bestiais).
+
+---
+
+## Ciborgue
+
+### Descrição
+
+Os ciborgues são uma raça única, surgida da simbiose entre carne e metal em uma era de avanços tecnológicos acelerados.
+
+Inicialmente voluntários que buscavam aprimorar suas capacidades, muitos acabaram transcendendo limites biológicos, tornando-se algo entre humano e máquina.
+
+Sua sociedade valoriza a cooperação técnica e a evolução constante. A posição social costuma ser definida pelo grau de integração cibernética e pelo domínio da tecnologia.
+
+Para alguns, a modificação do corpo é um caminho espiritual; para outros, um fardo que levanta dúvidas sobre identidade e humanidade.
+
+Entre outras raças, os ciborgues são vistos com curiosidade ou desconfiança.
+
+Muitos se aventuram em busca de peças raras, conhecimento perdido ou simplesmente para provar que ainda possuem vontade própria além dos circuitos.
+
+### Traços Raciais
+
+| Característica | Valor |
+|---|---|
+| Tamanho | Médio |
+| Altura | 1,50 m a 2,10 m |
+| Envelhecimento | Extremamente lento |
+| Deslocamento | 9 metros |
+
+### Aumento no Valor de Habilidade
+
+Escolha um dos seguintes atributos para aumentar em +2:
+
+- Força.
+- Destreza.
+- Constituição.
+
+### Assimilação Mecânica
+
+Você envelhece de forma extremamente lenta e não sofre penalidades por idade avançada.
+
+### Constituição Ciborgue
+
+Resistência a dano elétrico.
+
+### Interface Tecnológica
+
+**Tipo:** habilidade racial passiva.
+
+O personagem possui proficiência em testes relacionados a tecnologia e sistemas computacionais.
+
+Essa habilidade concede proficiência nos testes em que sua aplicação for pertinente, não constituindo uma perícia independente.
+
+### Manutenção Autônoma
+
+Em vez de dormir, você entra em modo de economia por 4 horas, permanecendo consciente.
+
+Após esse período, recebe os mesmos benefícios de um descanso longo comum.
+
+### Idiomas
+
+- Comum.
+- Um idioma adicional à escolha.
+
+Ciborgues podem se comunicar por interface com outros que possuam implantes compatíveis a até 9 metros.
+
+### Escolha de Modelo
+
+Escolha apenas um dos seguintes modelos:
+
+- Modelo de Combate.
+- Modelo de Exploração.
+- Modelo de Suporte.
+
+A escolha é permanente.
+
+---
+
+## Modelos Ciborgues
+
+### Modelo de Combate
+
+**Aprimoramento de Combate:** +1 em Força.
+
+**Armadura Integrada:** +1 na Classe de Armadura.
+
+Esse bônus conta como armadura natural e não acumula com armaduras pesadas.
+
+**Arma Incorporada:** arma natural que causa 1d6 de dano.
+
+Escolha o tipo de dano:
+
+- Perfurante.
+- Contundente.
+
+---
+
+### Modelo de Exploração
+
+**Mobilidade Aprimorada:** +1 em Destreza.
+
+**Visão Noturna:** enxerga até 18 metros na escuridão como penumbra.
+
+**Sentidos de Batedor:** proficiência em Percepção.
+
+**Propulsores de Salto:** vantagem em testes de Atletismo relacionados a saltos.
+
+---
+
+### Modelo de Suporte
+
+**Sistemas Analíticos:** +1 em Inteligência.
+
+**Módulos de Cura:** uma vez por descanso longo, pode restaurar 1d6 pontos de vida em si ou em um aliado adjacente.
+
+**Interface Técnica:** proficiência em uma ferramenta técnica à escolha.
