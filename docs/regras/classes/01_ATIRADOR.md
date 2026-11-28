@@ -1,0 +1,714 @@
+# Atirador
+
+Atiradores são especialistas em combate à distância, mestres no uso de armas de fogo e no controle preciso do campo de batalha.
+
+Enquanto alguns aprendem em academias militares ou com armeiros experientes, outros sobrevivem nas ruas, em guerras ou caçadas perigosas, aperfeiçoando seus disparos através da prática constante.
+
+Mais do que simples usuários de armas, Atiradores entendem distância, pressão, posicionamento e ritmo de combate. Um único disparo bem executado pode encerrar uma batalha antes mesmo que o inimigo consiga reagir.
+
+Alguns utilizam a Essência Arcana para aprimorar munições e impactos balísticos, canalizando energia elemental ou efeitos táticos através de seus tiros. Porém, diferente de conjuradores tradicionais, sua magia nunca assume a forma de feitiços complexos, ela existe apenas como extensão da arma e do disparo.
+
+Seja eliminando ameaças com precisão cirúrgica, controlando áreas inteiras com fogo de supressão ou dominando confrontos em curta distância, o Atirador representa eficiência, controle e letalidade.
+
+---
+
+## Índice
+
+- [Progressão de Classe](#1-progressão-de-classe)
+- [Características de Classe](#2-características-de-classe)
+- [Habilidades de Classe](#3-habilidades-de-classe)
+- [Arquétipos de Atirador](#4-arquétipos-de-atirador)
+  - [Atirador de Elite](#41-atirador-de-elite)
+  - [Atirador de Supressão](#42-atirador-de-supressão)
+  - [Atirador de Combate Próximo](#43-atirador-de-combate-próximo)
+
+---
+
+## 1. Progressão de Classe
+
+| Nível | Número de Ataques | Dano Extra |
+|---|---:|---|
+| 1 | 1 | +1d4 |
+| 2 | 1 | +1d4 |
+| 3 | 1 | +1d4 |
+| 4 | 1 | +1d4 |
+| 5 | 2 | +1d6 |
+| 6 | 2 | +1d6 |
+| 7 | 2 | +1d6 |
+| 8 | 2 | +1d6 |
+| 9 | 2 | +1d8 |
+| 10 | 2 | +1d8 |
+| 11 | 3 | +1d8 |
+| 12 | 3 | +1d8 |
+| 13 | 3 | +2d6 |
+| 14 | 3 | +2d6 |
+| 15 | 3 | +2d6 |
+| 16 | 3 | +2d6 |
+| 17 | 4 | +2d8 |
+| 18 | 4 | +2d8 |
+| 19 | 4 | +2d8 |
+| 20 | 4 | +3d6 |
+
+---
+
+## 2. Características de Classe
+
+Como um Atirador, você adquire as seguintes características de classe.
+
+### 2.1. Pontos de Vida
+
+- **Dado de Vida:** 1d8 por nível de Atirador.
+- **Pontos de Vida no 1º nível:** 8 + seu modificador de Constituição.
+- **Pontos de Vida nos níveis seguintes:** 1d8 (ou 5) + seu modificador de Constituição por nível de Ladino após o 1º.
+
+### 2.2. Pontos de Mana
+
+- **Dado de Mana:** 1d10 por nível de Atirador.
+- **Pontos de Mana no 1º nível:** 10 + seu modificador de Inteligência.
+- **Pontos de Mana nos níveis seguintes:** 1d10 (ou 6) + seu modificador de Inteligência por nível de Atirador após o 1º.
+
+### 2.3. Proficiências
+
+| Categoria | Proficiências |
+|---|---|
+| Armaduras | Armaduras leves |
+| Armas | Armas de fogo, armas simples corpo a corpo, bestas leves e bestas de mão |
+| Ferramentas | Nenhuma |
+| Testes de Resistência | Destreza e Constituição |
+
+**Perícias:** escolha duas dentre:
+
+- Acrobacia.
+- Atletismo.
+- Furtividade.
+- Intuição.
+- Percepção.
+
+### 2.4. Equipamento Inicial
+
+Você começa com o seguinte equipamento, além do equipamento concedido pelo seu antecedente:
+
+- (a) Uma pistola ou (b) uma arma corpo a corpo simples.
+- (a) Uma SMG e um Rifle de Assalto.
+  - Munição suficiente para 20 disparos.
+- (a) Armadura acolchoada ou (b) armadura de couro.
+
+**Riqueza Inicial:** 5d4 × 10 po.
+
+---
+
+## 3. Habilidades de Classe
+
+### 3.1. Canalização Balística
+
+O Atirador pode utilizar magia, mas apenas através de disparos, munições e impactos balísticos.
+
+A Essência Arcana é comprimida dentro da arma e liberada no momento do disparo.
+
+Toda magia utilizada por um Atirador deve manifestar-se através de:
+
+- Munição.
+- Impacto do disparo.
+- Efeitos balísticos.
+- Explosões.
+- Impulsos cinéticos.
+- Efeitos elementais ligados ao tiro.
+
+O Atirador não conjura magia de maneira tradicional.
+
+#### Exemplos coerentes
+
+- Munição elemental.
+- Disparo explosivo.
+- Tiro perfurante.
+- Projéteis de contenção.
+- Tiros de impulso.
+- Disparos rastreadores.
+
+#### Exemplos incoerentes
+
+- Áreas mágicas persistentes.
+- Invocações.
+- Magias ritualísticas.
+- Manipulação pesada de campo.
+- Efeitos mágicos sem relação com disparos.
+
+### 3.2. Precisão Mortal
+
+**Nível:** 1º.
+
+Você é especialista em explorar aberturas antes que o inimigo consiga reagir.
+
+Uma vez por combate contra cada criatura, quando você realizar um ataque contra um alvo que ainda não tenha agido na iniciativa, você recebe:
+
+- +2 na jogada de ataque.
+- Dano extra igual à coluna Dano Extra da classe.
+
+Se o ataque for um acerto crítico, você adiciona um dado adicional da arma ao dano.
+
+### 3.3. Marca Tática
+
+**Nível:** 2º.
+
+Você aprende a analisar padrões de movimentação e pressionar um alvo específico.
+
+Como ação bônus, você pode gastar 1 PM para marcar uma criatura que possa ver.
+
+Enquanto a criatura estiver marcada:
+
+- Seus ataques causam dano extra igual à metade da coluna Dano Extra da classe.
+- Você ignora cobertura leve.
+- Você sabe a posição do alvo enquanto ele estiver dentro do alcance da arma.
+
+A marca dura até:
+
+- O fim do combate.
+- Você ficar inconsciente.
+- Você marcar outro alvo.
+
+Você só pode possuir uma Marca Tática ativa por vez.
+
+### 3.4. Recarga Rápida
+
+**Nível:** 2º.
+
+Você pode recarregar armas de fogo como ação bônus.
+
+Além disso, trocar entre armas de fogo leves não exige interação adicional com objeto.
+
+### 3.5. Mira Letal
+
+**Nível:** 3º.
+
+Você aprende a encontrar ângulos impossíveis para seus disparos.
+
+Ataques realizados contra criaturas sob cobertura parcial ignoram o bônus de CA concedido pela cobertura.
+
+Você não ignora cobertura total.
+
+### 3.6. Arquétipo de Atirador
+
+**Nível:** 3º.
+
+Você escolhe um arquétipo que representa sua especialização em combate:
+
+- Atirador de Elite.
+- Atirador de Supressão.
+- Atirador de Combate Próximo.
+
+Seu arquétipo concede habilidades no 3º nível e novamente no 7º, 10º, 15º e 18º níveis.
+
+### 3.7. Incremento no Valor de Habilidade
+
+**Níveis:** 4º, 8º, 12º, 16º e 19º.
+
+Ao atingir um dos níveis indicados, você pode:
+
+- Aumentar um valor de habilidade à sua escolha em 2; ou
+- Aumentar dois valores de habilidade à sua escolha em 1.
+
+Como padrão, você não pode elevar um atributo acima de 20 através desta característica.
+
+### 3.8. Ataque Extra
+
+**Nível:** 5º.
+
+Você pode atacar duas vezes, ao invés de uma, quando usar a ação de Ataque no seu turno.
+
+O número de ataques aumenta para:
+
+- 3 ataques no 11º nível.
+- 4 ataques no 17º nível.
+
+### 3.9. Disparos Especiais
+
+**Nível:** 9º.
+
+Você aprende a modificar munições através da Essência Arcana.
+
+Ao acertar um ataque, você pode gastar PM para aplicar um dos efeitos abaixo.
+
+#### Disparo Perfurante
+
+**Custo:** 1 PM.
+
+O ataque ignora cobertura leve e média.
+
+#### Disparo Explosivo
+
+**Custo:** 2 PM.
+
+O ataque causa dano em área.
+
+Criaturas em até 3 metros do alvo devem realizar um teste de resistência de Destreza.
+
+**CD = 8 + bônus de proficiência + modificador de Destreza.**
+
+Em caso de falha:
+
+- Sofrem metade do dano do disparo.
+
+#### Ricochete
+
+**Custo:** 3 PM.
+
+Após atingir um alvo, você pode realizar um segundo ataque contra outra criatura a até 6 metros do alvo original.
+
+O segundo ataque causa metade do dano total.
+
+#### Disparo Debilitante
+
+**Custo:** 4 PM.
+
+O alvo deve realizar um teste de resistência de Constituição.
+
+Em caso de falha, escolha um efeito por 1 turno:
+
+- Fica Cego; ou
+- Sofre desvantagem no próximo ataque.
+
+### 3.10. Tiro de Área
+
+**Nível:** 10º.
+
+Você aprende a disparar contra regiões inteiras do campo de batalha.
+
+Como ação, escolha um ponto dentro do alcance da arma.
+
+Todas as criaturas em um raio de 3 metros devem realizar um teste de resistência de Destreza.
+
+**CD = 8 + bônus de proficiência + modificador de Destreza.**
+
+O dano causado é igual a:
+
+- 2 dados da arma + modificador de Destreza.
+
+Criaturas que passarem no teste sofrem metade do dano.
+
+Você pode excluir da área um número de criaturas igual ao seu modificador de Destreza.
+
+### 3.11. Reflexos de Sobrevivente
+
+**Nível:** 12º.
+
+Você desenvolve reflexos extremos em confrontos armados.
+
+- Você pode realizar ataques de oportunidade com armas de fogo contra criaturas a até 3 metros.
+- Recebe +1 permanente na CA enquanto estiver usando armadura leve.
+- Possui vantagem em testes para evitar ser desarmado.
+
+### 3.12. Precisão Suprema
+
+**Nível:** 15º.
+
+Uma vez por descanso curto, você pode transformar um disparo em um ataque quase impossível de evitar.
+
+Ao realizar um ataque:
+
+- Ignora cobertura média.
+- Ignora desvantagem no ataque.
+- Causa +3d6 de dano adicional se acertar.
+
+### 3.13. Mestre Atirador
+
+**Nível:** 20º.
+
+Você alcança o ápice do combate balístico.
+
+- Sempre que reduzir uma criatura a 0 pontos de vida, pode realizar imediatamente um ataque adicional contra outro alvo dentro do alcance.
+- Você ignora penalidades por distância máxima.
+- Seus ataques com armas de fogo ignoram meia cobertura permanentemente.
+
+---
+
+## 4. Arquétipos de Atirador
+
+Cada Atirador escolhe uma especialização no nível 1 que define seu estilo de combate.
+
+---
+
+## 4.1. Atirador de Elite
+
+*O Olho que Nunca Erra.*
+
+Atiradores de Elite transformam precisão em arte letal.
+
+Eles estudam distância, respiração, ritmo cardíaco e posicionamento até que cada disparo se torne quase inevitável.
+
+Enquanto outros combatentes dependem de volume de fogo, o Atirador de Elite aposta em poucos tiros perfeitamente executados. Um único disparo pode atravessar defesas, romper formações ou eliminar um alvo antes mesmo que o combate realmente comece.
+
+Sua filosofia é simples:
+
+> Precisão supera velocidade.
+
+### Progressão do Arquétipo
+
+| Nível | Habilidade |
+|---|---|
+| 3 | Tiro Preciso |
+| 3 | Mira Letal |
+| 7 | Disparo Crítico Aprimorado |
+| 10 | Respiração do Caçador |
+| 15 | Precisão Extrema |
+| 18 | Olhar de Águia |
+
+### Tiro Preciso
+
+**Nível:** 3º.
+
+Você aprende a estabilizar completamente seus disparos antes de atirar.
+
+Se permanecer imóvel durante seu turno, você pode entrar em posição de mira.
+
+Até o início do seu próximo turno, o primeiro ataque à distância que realizar recebe:
+
+- Vantagem na jogada de ataque.
+- Aumento no alcance normal da arma igual ao seu bônus de proficiência × 3 metros.
+
+Se o ataque resultar em acerto crítico:
+
+- O dano extra concedido pela classe é dobrado.
+
+Você perde este benefício se:
+
+- Ficar incapacitado.
+- For empurrado.
+- Mover-se voluntariamente antes do disparo.
+
+### Mira Letal
+
+**Nível:** 3º.
+
+Você aprende a focar completamente em um único alvo.
+
+Como ação bônus, você pode gastar 1 PM para escolher uma criatura visível.
+
+Até o fim do turno:
+
+- Seus ataques contra o alvo causam +1d6 de dano adicional.
+
+Esse dano aumenta conforme a tabela:
+
+| Nível | Dano Adicional |
+|---|---|
+| 3–9 | +1d6 |
+| 10–17 | +2d6 |
+| 18–20 | +3d6 |
+
+Você pode usar esta habilidade apenas uma vez por turno.
+
+### Disparo Crítico Aprimorado
+
+**Nível:** 7º.
+
+Seus disparos críticos tornam-se devastadores.
+
+Quando você realiza um acerto crítico com uma arma de fogo:
+
+- Causa +2d6 de dano adicional.
+
+Além disso, o alvo deve realizar um teste de resistência de Constituição.
+
+**CD = 8 + bônus de proficiência + modificador de Destreza.**
+
+Em caso de falha:
+
+- Fica Atordoado até o início do próximo turno.
+
+Uma criatura que seja bem-sucedida neste teste torna-se imune a este efeito até o fim do combate.
+
+### Respiração do Caçador
+
+**Nível:** 10º.
+
+Você aprende a controlar completamente sua postura e respiração durante combate.
+
+Se iniciar seu turno sem ter se movido desde o turno anterior, você recebe até o fim do turno:
+
+- +2 nas jogadas de ataque à distância.
+- Vantagem em testes de Percepção relacionados à visão.
+- Ignora desvantagem causada por longa distância.
+
+Você perde estes benefícios imediatamente se:
+
+- For movido à força.
+- Cair Prone.
+- Ficar incapacitado.
+
+### Precisão Extrema
+
+**Nível:** 15º.
+
+Quando permanece imóvel, seus disparos tornam-se absurdamente precisos.
+
+Se não se mover durante seu turno:
+
+- Seus ataques à distância ampliam sua margem de crítico para 19–20.
+- Ataques contra criaturas sob cobertura média tratam essa cobertura como leve.
+
+Além disso, uma vez por turno, ao errar um ataque à distância, você pode gastar 2 PM para refazer a jogada de ataque.
+
+Você deve usar o novo resultado.
+
+### Olhar de Águia
+
+**Nível:** 18º.
+
+Seu domínio balístico alcança níveis sobrenaturais.
+
+Uma vez por combate, ao realizar um ataque à distância, você pode declarar um Disparo Perfeito.
+
+Esse ataque:
+
+- Transforma automaticamente a jogada em um acerto.
+- Ignora cobertura leve e média.
+- Causa +3d6 de dano adicional.
+
+Além disso:
+
+- O alcance normal e máximo das suas armas de fogo dobra.
+- Você ignora penalidades por distância longa permanentemente.
+
+---
+
+## 4.2. Atirador de Supressão
+
+O Atirador de Supressão domina o campo de batalha através de pressão constante, chuva de disparos e controle territorial.
+
+Seu objetivo não é apenas eliminar inimigos, mas impedir movimentações, quebrar formações e forçar erros. Onde ele atua, avançar se torna perigoso e permanecer parado pode ser fatal.
+
+Diferente do Atirador de Elite, que busca precisão absoluta, o Atirador de Supressão transforma o combate em desgaste psicológico e posicionamento estratégico.
+
+### Progressão do Arquétipo
+
+| Nível | Habilidade |
+|---|---|
+| 1 | Fogo de Pressão |
+| 3 | Tiro Amedrontador |
+| 7 | Zona de Supressão |
+| 10 | Controle Absoluto |
+| 15 | Campo de Terror |
+| 18 | Linha de Fogo Absoluta |
+
+### Fogo de Pressão
+
+**Nível:** 1º.
+
+Seus disparos dificultam a movimentação e a ofensiva dos inimigos.
+
+Sempre que acertar um ataque com arma de fogo em uma criatura, você pode aplicar um dos efeitos abaixo até o início do próximo turno dela:
+
+- Sofrer –1 nas jogadas de ataque; ou
+- Ter o deslocamento reduzido em 3 metros.
+
+Você pode aplicar este efeito um número de vezes por turno igual ao seu bônus de proficiência.
+
+### Tiro Amedrontador
+
+**Nível:** 3º.
+
+Você aprende a utilizar disparos intimidadores para desestabilizar inimigos.
+
+Quando acertar um ataque com arma de fogo, você pode gastar 1 PM para forçar o alvo a realizar um teste de resistência de Sabedoria.
+
+**CD = 8 + bônus de proficiência + modificador de Destreza.**
+
+Em caso de falha:
+
+- O alvo fica Amedrontado até o início do seu próximo turno.
+
+Uma criatura que obtiver sucesso fica imune a este efeito até o fim do combate.
+
+### Zona de Supressão
+
+**Nível:** 7º.
+
+Você pode disparar continuamente para limitar movimentações inimigas.
+
+Como ação, escolha um ponto dentro do alcance da arma e crie uma área de supressão de 4,5 metros de raio até o início do seu próximo turno.
+
+Criaturas inimigas que entrarem na área pela primeira vez no turno ou iniciarem o turno nela devem realizar um teste de resistência de Destreza.
+
+**CD = 8 + bônus de proficiência + modificador de Destreza.**
+
+Em caso de falha:
+
+- Sofrem dano igual a 2d6 + seu modificador de Destreza.
+- Têm o deslocamento reduzido à metade até o fim do turno.
+- Sofrem desvantagem no próximo ataque realizado antes do fim do turno.
+
+Em caso de sucesso:
+
+- Sofrem metade do dano e ignoram os demais efeitos.
+
+Você pode usar esta habilidade gastando 2 PM.
+
+### Controle Absoluto
+
+**Nível:** 10º.
+
+Sua presença no combate torna movimentações inimigas extremamente arriscadas.
+
+Criaturas que falharem contra:
+
+- Tiro Amedrontador; ou
+- Zona de Supressão;
+
+Também sofrem um dos efeitos abaixo à sua escolha:
+
+- Ficam Caídas; ou
+- Perdem a reação até o início do próximo turno.
+
+Uma mesma criatura só pode sofrer este benefício uma vez por turno.
+
+### Campo de Terror
+
+**Nível:** 15º.
+
+Você transforma o combate em uma verdadeira zona de execução.
+
+Como ação, você pode gastar 4 PM para criar um campo de terror em um raio de 6 metros ao seu redor por 1 minuto.
+
+Enquanto estiver ativo:
+
+- Inimigos na área possuem desvantagem em testes contra Amedrontado.
+- Criaturas amedrontadas por você têm deslocamento reduzido em 3 metros.
+- Aliados dentro da área recebem meia cobertura.
+- Inimigos que entrarem na área pela primeira vez no turno devem realizar um teste de resistência de Sabedoria.
+
+Em caso de falha:
+
+- Não podem se aproximar voluntariamente de você até o início do próximo turno.
+
+Uma criatura que obtiver sucesso fica imune a este efeito por 24 horas.
+
+### Linha de Fogo Absoluta
+
+**Nível:** 18º.
+
+Você domina completamente o ritmo do combate à distância.
+
+Uma vez por descanso curto ou longo, como ação bônus, você entra em estado de supressão máxima por 1 minuto.
+
+Enquanto estiver nesse estado:
+
+- Sempre que uma criatura inimiga dentro do alcance da sua arma realizar um ataque, você pode usar sua reação para realizar um disparo contra ela.
+- Esse disparo causa +2d6 de dano adicional.
+- Criaturas atingidas têm o deslocamento reduzido a 0 até o início do próximo turno.
+
+Você só pode realizar um disparo reativo por rodada.
+
+---
+
+## 4.3. Atirador de Combate Próximo
+
+O Atirador de Combate Próximo transforma velocidade, agressividade e reflexos em um estilo de luta devastador.
+
+Diferente de outros especialistas em armas de fogo que mantêm distância, ele avança diretamente para o caos da batalha, disparando em movimento, alternando alvos rapidamente e dominando confrontos em curta distância.
+
+Seu estilo combina mobilidade extrema, pressão constante e múltiplos disparos em sequência.
+
+### Progressão do Arquétipo
+
+| Nível | Habilidade |
+|---|---|
+| 1 | Tiro Rápido |
+| 3 | Reflexos Rápidos |
+| 7 | Ciclone de Balas |
+| 12 | Movimento Fluido |
+| 15 | Pressão Implacável |
+| 18 | Mestre em Combate Próximo |
+
+### Tiro Rápido
+
+**Nível:** 1º.
+
+Sua velocidade de saque e disparo permite ofensivas rápidas antes que o inimigo consiga reagir.
+
+Quando realizar a ação de Ataque com uma arma de fogo leve ou de uma mão, você pode realizar um disparo adicional.
+
+Todos os ataques realizados dessa forma sofrem –2 na jogada de ataque até o fim do turno.
+
+Você pode usar esta habilidade uma vez por turno.
+
+### Reflexos Rápidos
+
+**Nível:** 3º.
+
+Você reage instantaneamente a ameaças próximas.
+
+Quando uma criatura entrar em um espaço a até 3 metros de você, ou realizar um ataque corpo a corpo contra você, você pode usar sua reação para realizar um disparo contra ela.
+
+Este disparo:
+
+- Ocorre antes do ataque inimigo.
+- Não provoca ataques de oportunidade.
+- Não pode utilizar Disparos Especiais.
+
+### Ciclone de Balas
+
+**Nível:** 7º.
+
+Você dispara em todas as direções em uma sequência agressiva de tiros.
+
+Como ação, você pode gastar 2 PM para atingir todas as criaturas à sua escolha em um raio de 3 metros ao seu redor.
+
+Cada criatura deve realizar um teste de resistência de Destreza.
+
+**CD = 8 + bônus de proficiência + modificador de Destreza.**
+
+Em caso de falha:
+
+- Sofre 3d6 + seu modificador de Destreza de dano perfurante.
+
+Em caso de sucesso:
+
+- Sofre metade do dano.
+
+Após usar esta habilidade, você não pode utilizá-la novamente até o início do seu próximo turno.
+
+### Movimento Fluido
+
+**Nível:** 12º.
+
+Seu combate se torna uma dança contínua entre disparos e deslocamentos.
+
+Sempre que realizar um ataque com arma de fogo no seu turno, você pode mover até 1,5 metro imediatamente após o ataque sem provocar ataques de oportunidade.
+
+Além disso:
+
+- Levantar-se do chão consome apenas 1,5 metro de deslocamento.
+- Sacar ou guardar armas de fogo não consome interação de objeto.
+
+### Pressão Implacável
+
+**Nível:** 15º.
+
+Você mantém ofensiva constante mesmo em espaços apertados.
+
+Enquanto estiver a até 3 metros de uma criatura:
+
+- Seus ataques com arma de fogo causam +2 de dano.
+- Criaturas hostis sofrem desvantagem para realizar testes de agarrar ou desarmar contra você.
+- Você ignora desvantagem por realizar ataques à distância adjacente a inimigos.
+
+### Mestre em Combate Próximo
+
+**Nível:** 18º.
+
+Você alcança o ápice do combate armado em curta distância.
+
+Uma vez por turno, quando usar a ação de Ataque contra criaturas a até 3 metros de você, você pode realizar um ataque adicional.
+
+Além disso:
+
+- Seus deslocamentos durante Movimento Fluido aumentam para 3 metros.
+- Sempre que reduzir uma criatura a 0 pontos de vida, você pode se mover até metade do seu deslocamento sem provocar ataques de oportunidade.
+
+---
+
+## Navegação
+
+- [Índice de Classes](../03_CLASSES.md)
+- [Próxima classe — Bárbaro](02_BARBARO.md)
+- [Índice geral do livro](../../INDICE.md)
