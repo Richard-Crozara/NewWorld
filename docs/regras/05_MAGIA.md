@@ -1,0 +1,958 @@
+# Capítulo 5 — Magia
+
+A magia neste mundo não é privilégio de poucos, ela é a própria respiração da realidade.
+
+Conhecida como Essência Arcana, essa força invisível percorre todas as coisas: corre nos rios, arde nas chamas, ecoa nos céus e repousa silenciosa na pedra.
+
+Não se trata apenas de energia, mas de uma presença viva, sensível à vontade, à emoção e à identidade daqueles que ousam tocá-la.
+
+Diferente de tradições rígidas ou fórmulas imutáveis, a magia aqui não é aprendida como uma equação, ela é compreendida, sentida… e, por fim, moldada.
+
+Cada conjurador carrega dentro de si uma forma única de manifestar esse poder.
+
+E, como toda força viva, ela exige respeito.
+
+---
+
+## Índice
+
+- [1. Mana — A Medida do Espírito](#1-mana--a-medida-do-espírito)
+- [2. Elementos e Identidade](#2-elementos-e-identidade)
+- [3. Círculos de Magia](#3-círculos-de-magia)
+- [4. Limites da Conjuração](#4-limites-da-conjuração)
+- [5. Concentração e Efeitos Persistentes](#5-concentração-e-efeitos-persistentes)
+- [6. Criação de Magias](#6-criação-de-magias)
+- [7. Teto de Poder por Círculo](#7-teto-de-poder-por-círculo)
+- [8. Efeitos e Peso Narrativo](#8-efeitos-e-peso-narrativo)
+- [9. Limitações](#9-limitações)
+- [10. Magias de Alto Impacto](#10-magias-de-alto-impacto)
+- [11. Relação entre Magia e Combate](#11-relação-entre-magia-e-combate)
+- [12. Testes, Resistência e Concentração](#12-testes-resistência-e-concentração)
+- [13. Duração e Escala de Efeitos](#13-duração-e-escala-de-efeitos)
+- [14. Alcance e Área](#14-alcance-e-área)
+- [15. Tipos de Conjuração](#15-tipos-de-conjuração)
+- [16. Economia de Ações](#16-economia-de-ações)
+- [17. Sistema de Criação e Evolução de Magias](#17-sistema-de-criação-e-evolução-de-magias)
+- [18. A Essência Arcana nas Classes Físicas](#18-a-essência-arcana-nas-classes-físicas)
+- [19. Estrutura Universal das Magias](#19-estrutura-universal-das-magias)
+- [20. Teto de Poder por Círculo — Referência de Criação](#20-teto-de-poder-por-círculo--referência-de-criação)
+- [21. Regra de Equilíbrio](#21-regra-de-equilíbrio)
+- [22. Avaliação de Novas Magias](#22-avaliação-de-novas-magias)
+- [23. Intenção Final](#23-intenção-final)
+
+---
+
+## 1. Mana — A Medida do Espírito
+
+A mana não é apenas um recurso. Ela é o reflexo direto da mente, do corpo e da alma de um conjurador.
+
+Chamados de Pontos de Mana (PM), esses valores representam o quanto um indivíduo consegue sustentar sua conexão com a Essência Arcana antes que ela o consuma ou se dissipe.
+
+### 1.1. Progressão de Mana
+
+- **No 1º nível:** 1d10 + modificador de Inteligência.
+- **A cada nível:** rola novamente 1d10 (ou 6) + Inteligência.
+- **Recuperação:** descanso longo ou eventos narrativos.
+
+Quando a mana se esgota, o silêncio toma o lugar do poder.
+
+E nesse momento, apenas aqueles que dominam outras formas de combate permanecem de pé.
+
+---
+
+## 2. Elementos e Identidade
+
+A magia não surge do vazio.
+
+Ela assume forma através da identidade de quem a invoca.
+
+Cada personagem está ligado a um elemento ou temática mágica, como fogo, gelo, relâmpago, sombras, vida ou metal.
+
+Esse vínculo não é uma escolha superficial, é uma extensão da própria natureza do personagem.
+
+Um conjurador não controla todos os elementos.
+
+Ele domina aquele que o reconhece.
+
+E quanto mais fiel for a essa essência, mais poderosa será sua expressão.
+
+---
+
+## 3. Círculos de Magia
+
+Nem todo poder pode ser alcançado de uma vez.
+
+A magia se organiza em Círculos Arcanos, que representam o grau de domínio necessário para manipular a Essência Arcana sem ser consumido por ela.
+
+| Círculo | Descrição |
+|---|---|
+| 1º | Faíscas iniciais, simples e diretas |
+| 2º | Técnicas refinadas, com controle e alcance |
+| 3º | Poderes capazes de mudar o rumo de uma batalha |
+| 4º | Forças raras, quase lendárias |
+
+### 3.1. Progressão
+
+#### Classes Comuns
+
+| Nível do personagem | Círculo |
+|---|---|
+| 1–4 | 1º Círculo |
+| 5–8 | 2º Círculo |
+| 9–14 | 3º Círculo |
+| 15–20 | 4º Círculo |
+
+#### Magos
+
+Alcançam esses níveis mais rapidamente, pois dedicam suas vidas ao estudo da Essência Arcana.
+
+Nem todos estão destinados aos círculos mais altos.
+
+E aqueles que chegam… raramente permanecem os mesmos.
+
+---
+
+## 4. Limites da Conjuração
+
+Toda magia deve possuir um efeito principal claramente definido.
+
+Mesmo magias complexas devem respeitar os limites naturais da Essência Arcana.
+
+Uma magia não pode:
+
+- Causar alto dano e forte controle simultaneamente.
+- Substituir múltiplas funções de combate ao mesmo tempo.
+- Conceder mobilidade, defesa e dano elevado sem custo apropriado.
+- Remover completamente a capacidade de reação de um alvo sem resistência ou limitação.
+
+### 4.1. Propósito Principal
+
+Ao criar uma magia, defina primeiro seu propósito principal:
+
+- Dano.
+- Controle.
+- Mobilidade.
+- Defesa.
+- Suporte.
+- Invocação.
+- Manipulação de Terreno.
+
+A magia pode possuir efeitos secundários leves, mas seu impacto principal deve permanecer claro.
+
+Exemplos:
+
+- Uma magia de dano pode empurrar levemente um alvo.
+- Uma magia de controle pode causar dano reduzido.
+- Uma magia defensiva pode fornecer pequeno deslocamento.
+
+Porém, efeitos múltiplos de grande impacto exigem:
+
+- Maior custo de PM.
+- Preparação.
+- Concentração.
+- Duração limitada.
+- Ou acesso a Círculos superiores.
+
+### 4.2. Restrições Adicionais
+
+- Magias não podem conceder ações adicionais completas.
+- Efeitos de atordoamento, paralisia ou perda total de turno devem possuir resistência apropriada e duração limitada.
+- Efeitos persistentes devem exigir concentração ou possuir duração claramente definida.
+- Técnicas de movimentação extrema, teletransporte ou manipulação direta da realidade são restritas a efeitos específicos e Círculos elevados.
+
+A liberdade criativa da magia existe para permitir identidade e expressão, não para eliminar escolhas estratégicas ou as limitações naturais de combate.
+
+---
+
+## 5. Concentração e Efeitos Persistentes
+
+Algumas magias permanecem ativas por vários turnos, alterando o campo de batalha, fortalecendo aliados ou restringindo inimigos.
+
+Essas magias exigem foco constante do conjurador.
+
+Uma criatura pode manter apenas 1 efeito de Concentração por vez.
+
+Se conjurar outra magia que exija Concentração, o efeito anterior termina imediatamente.
+
+### 5.1. Efeitos que Exigem Concentração
+
+Efeitos que normalmente exigem Concentração incluem:
+
+- Áreas persistentes.
+- Invocações prolongadas.
+- Controle contínuo.
+- Barreiras.
+- Buffs duradouros.
+- Manipulação constante de elementos ou terreno.
+
+### 5.2. Teste de Concentração
+
+Sempre que sofrer dano enquanto mantém Concentração, o conjurador deve realizar um teste de resistência de Constituição.
+
+**CD da Concentração:**
+
+- 10; ou
+- Metade do dano sofrido.
+
+Utiliza-se o maior dos dois valores.
+
+Em caso de falha, a magia termina imediatamente.
+
+### 5.3. Encerramento da Concentração
+
+A Concentração também termina se:
+
+- O conjurador ficar Inconsciente.
+- Ficar Incapacitado.
+- Morrer.
+- Encerrar o efeito voluntariamente.
+
+### 5.4. Limites de Efeitos Persistentes
+
+Salvo descrição contrária:
+
+- Efeitos persistentes duram até 1 minuto.
+- Áreas persistentes não podem se sobrepor múltiplas vezes no mesmo espaço.
+- Múltiplos efeitos idênticos não acumulam.
+
+Magias persistentes devem gerar vantagem estratégica gradual, e não substituir completamente ações contínuas de combate.
+
+---
+
+## 6. Criação de Magias
+
+A magia neste mundo não é uma lista, é uma linguagem.
+
+Conjuradores são incentivados a criar suas próprias técnicas, moldando a Essência Arcana de acordo com sua identidade.
+
+No entanto, poder sem direção leva ao caos.
+
+Toda magia criada deve:
+
+- Respeitar o elemento do usuário.
+- Encaixar-se em um Círculo adequado.
+- Ser analisada e aprovada pelo Mestre.
+
+Criar magia não é acumular poder, é refiná-lo.
+
+---
+
+## 7. Teto de Poder por Círculo
+
+Mesmo a liberdade possui limites.
+
+| Círculo | Dano Médio |
+|---|---|
+| 1º | 1d8 + modificador |
+| 2º | 3d8 |
+| 3º | 6d8 |
+| 4º | 10d8 |
+
+Quando uma magia ultrapassa esses limites, ela exige um preço.
+
+Pois a Essência Arcana nunca concede poder sem cobrar algo em troca.
+
+---
+
+## 8. Efeitos e Peso Narrativo
+
+Nem toda magia é feita para destruir.
+
+Algumas existem para controlar, enfraquecer ou alterar o fluxo da batalha.
+
+Esses efeitos são classificados por intensidade:
+
+| Intensidade | Descrição |
+|---|---|
+| Leves | Sutis, rápidos, táticos |
+| Médios | Influenciam o combate diretamente |
+| Pesados | Alteram drasticamente o cenário |
+
+Quanto maior o impacto… maior deve ser o cuidado ao utilizá-lo.
+
+---
+
+## 9. Limitações
+
+Toda grande magia carrega um custo.
+
+Seja físico, mental ou narrativo, o preço do poder é inevitável.
+
+Exemplos:
+
+- Tempo de recarga.
+- Uso limitado.
+- Desgaste ou exaustão.
+- Necessidade de teste.
+- Perda temporária de controle.
+
+A verdadeira maestria não está em lançar a magia mais forte… mas em saber quando pagá-la.
+
+---
+
+## 10. Magias de Alto Impacto
+
+Algumas técnicas ultrapassam o combate comum.
+
+Transformações, invocações massivas, manipulações absolutas, essas são expressões extremas da Essência Arcana.
+
+Magias de 4º Círculo devem sempre possuir limitações.
+
+Elas não existem para uso constante.
+
+Elas existem para momentos decisivos.
+
+---
+
+## 11. Relação entre Magia e Combate
+
+A magia representa o auge. A lâmina representa a constância.
+
+Um guerreiro luta turno após turno. Um conjurador decide quando mudar o destino da batalha.
+
+Ambos são perigosos. Mas por razões diferentes.
+
+---
+
+## 12. Testes, Resistência e Concentração
+
+Nem toda magia é inevitável.
+
+A própria Essência Arcana resiste quando é forçada além do limite.
+
+### 12.1. Classe de Dificuldade (CD)
+
+Quando uma magia exige resistência, utiliza-se:
+
+**CD = 10 + Bônus de Proficiência + Inteligência**
+
+Essa é a medida da força de vontade do conjurador contra a resistência do alvo.
+
+### 12.2. Testes de Resistência
+
+O alvo realiza um teste apropriado (Constituição, Destreza, etc.).
+
+Em caso de sucesso, o efeito pode ser reduzido ou anulado.
+
+### 12.3. Concentração
+
+Magias contínuas exigem foco absoluto.
+
+Ao sofrer dano, o conjurador deve realizar um teste:
+
+**CD = 10 ou metade do dano recebido**
+
+Em caso de falha, a magia é encerrada.
+
+A mente que perde o controle… perde também a magia.
+
+---
+
+## 13. Duração e Escala de Efeitos
+
+A Essência Arcana não permanece estável por longos períodos sem custo.
+
+Para manter o equilíbrio, utiliza-se a seguinte referência:
+
+| Intensidade | Duração |
+|---|---|
+| Efeitos leves | Até 2 turnos |
+| Efeitos médios | Até 3–4 turnos |
+| Efeitos pesados | 1–2 turnos |
+
+Durações maiores exigem limitações adicionais.
+
+---
+
+## 14. Alcance e Área
+
+O poder de uma magia também se mede pelo espaço que ela domina.
+
+Referência base:
+
+| Escala | Área |
+|---|---|
+| Pequena | Até 3 metros |
+| Média | Até 6 metros |
+| Grande | Até 9–12 metros |
+| Massiva | Apenas com limitações narrativas ou mecânicas |
+
+Quanto maior a área… maior deve ser o custo ou a limitação.
+
+---
+
+## 15. Tipos de Conjuração
+
+Embora a maioria das magias exija uma ação completa, algumas podem se manifestar de formas diferentes.
+
+| Tipo de conjuração | Regra |
+|---|---|
+| Ação completa | Padrão |
+| Ação bônus | Deve possuir efeito reduzido ou limitação clara |
+| Reação | Deve possuir efeito reduzido ou limitação clara |
+
+Magias rápidas sacrificam poder em troca de oportunidade.
+
+---
+
+## 16. Economia de Ações
+
+Salvo indicação contrária, uma criatura pode conjurar apenas uma magia utilizando sua ação durante o turno.
+
+Magias lançadas como ação bônus ou reação devem possuir impacto reduzido, custo adequado ou limitações específicas.
+
+Nenhuma magia pode conceder ações completas adicionais, exceto quando uma característica de classe ou habilidade específica permitir expressamente.
+
+---
+
+## 17. Sistema de Criação e Evolução de Magias
+
+A magia cresce junto com o conjurador, mas o crescimento sem controle leva à ruína.
+
+### 17.1. Quando Criar uma Magia?
+
+- Ao atingir novos níveis.
+- Ao alcançar novo Círculo.
+- Após eventos marcantes.
+
+### 17.2. Limite de Magias Preparadas
+
+**6 + modificador de Inteligência**
+
+### 17.3. Regra de Substituição
+
+- Abandonar uma magia; ou
+- Aprimorar uma existente.
+
+### 17.4. Evolução de Magias
+
+Escolha apenas UMA:
+
+- +1 dado OU +1 passo de dado.
+- Melhorar efeito.
+- Aumentar área.
+- Reduzir custo situacional.
+
+### 17.5. Efeitos de Grande Poder
+
+Apenas um ativo por vez:
+
+- Transformações.
+- Invocações.
+- Áreas persistentes.
+- Buffs massivos.
+
+### 17.6. Regra de Equilíbrio
+
+- Mais dano → menos controle.
+- Mais controle → menos dano.
+- Mais duração → mais custo.
+
+### 17.7. Intenção Final
+
+A magia não existe para tornar um personagem invencível.
+
+Ela existe para torná-lo inesquecível.
+
+Uma boa magia não é a mais forte.
+
+É aquela que, ao ser usada… faz todos na mesa lembrarem quem a conjurou.
+
+---
+
+## 18. A Essência Arcana nas Classes Físicas
+
+A Essência Arcana não pertence apenas aos grandes conjuradores.
+
+Mesmo aqueles que trilham caminhos marcados pelo aço, pela velocidade ou pela força bruta podem aprender a tocar fragmentos desse poder.
+
+Para guerreiros, ladinos, arqueiros e outras classes físicas, a magia raramente assume a forma de feitiços complexos ou rituais elaborados.
+
+Em vez disso, ela é incorporada ao próprio combate, fluindo através de golpes, movimentos e instintos.
+
+Enquanto magos moldam a realidade diretamente, combatentes físicos utilizam a Essência Arcana como uma extensão de seus corpos e armas.
+
+A magia, para eles, não substitui o combate. Ela o aprimora.
+
+### 18.1. Expressão Arcana
+
+Classes físicas não costumam conjurar grandes fenômenos arcanos com frequência.
+
+Sua conexão com a Essência Arcana é mais instintiva, explosiva e momentânea.
+
+Essa manifestação é chamada de **Expressão Arcana**: técnicas onde magia e combate se tornam uma única coisa.
+
+Diferente dos conjuradores puros, combatentes físicos normalmente:
+
+- Possuem menos mana.
+- Acessam círculos mais lentamente.
+- Dependem mais de posicionamento e combate direto.
+- Utilizam magia como suporte ou explosão de poder.
+
+Por isso, suas técnicas costumam ser rápidas, agressivas e ligadas ao próprio estilo de luta.
+
+### 18.2. Formas Comuns de Expressão Arcana
+
+As técnicas abaixo não são habilidades obrigatórias, mas exemplos de como combatentes físicos normalmente canalizam sua Essência Arcana.
+
+#### 18.2.1. Imbuimento
+
+O usuário envolve armas ou ataques físicos com seu elemento.
+
+Uma espada pode congelar o ar ao redor. Um punho pode carregar trovões. Uma flecha pode atravessar sombras.
+
+Imbuimentos costumam:
+
+- Adicionar dano elemental.
+- Aplicar efeitos leves.
+- Durar poucos turnos.
+
+Exemplos de efeitos:
+
+- Congelamento leve.
+- Queimadura.
+- Redução de deslocamento.
+- Pequenos enfraquecimentos.
+
+O imbuimento é a forma mais comum de magia entre guerreiros e combatentes marciais.
+
+#### 18.2.2. Reforço Corporal
+
+A Essência Arcana é direcionada para o próprio corpo.
+
+Músculos endurecem como pedra. Reflexos aceleram além do humano. A pele resiste como aço.
+
+Técnicas de reforço geralmente fornecem:
+
+- Bônus temporários.
+- Resistência.
+- Aumento de velocidade.
+- Melhora defensiva.
+
+Esse tipo de magia é muito comum entre lutadores de linha de frente.
+
+#### 18.2.3. Técnicas de Movimento
+
+Alguns usuários aprendem a utilizar mana para alterar seus deslocamentos e movimentos durante o combate.
+
+Passos elétricos. Saltos impulsionados pelo vento. Deslocamentos quase invisíveis.
+
+Essas técnicas costumam focar em:
+
+- Mobilidade.
+- Perseguição.
+- Evasão.
+- Reposicionamento.
+
+Ladinos e duelistas frequentemente desenvolvem esse tipo de habilidade.
+
+#### 18.2.4. Golpes de Impacto
+
+A Essência Arcana é concentrada em um único ataque devastador.
+
+O objetivo não é manter poder constante, mas liberar um instante de força absoluta.
+
+Golpes de impacto geralmente:
+
+- Causam dano elevado.
+- Possuem área pequena ou média.
+- Aplicam efeitos breves.
+- Exigem custo ou limitação maior.
+
+São técnicas decisivas, utilizadas para romper defesas ou encerrar confrontos rapidamente.
+
+### 18.3. Identidade Acima de Eficiência
+
+A Essência Arcana responde à identidade de quem a utiliza.
+
+Dois personagens podem controlar o mesmo elemento, mas jamais da mesma maneira.
+
+Um guerreiro de gelo pode criar muralhas e golpes pesados. Um assassino de gelo pode focar em velocidade e precisão. Um druida de gelo pode manipular clima e terreno.
+
+A magia não deve existir apenas para causar dano. Ela deve representar quem o personagem é.
+
+### 18.4. Limites das Classes Físicas
+
+Combatentes físicos podem utilizar magia, mas raramente alcançam o mesmo domínio de um conjurador especializado.
+
+Por isso:
+
+- Suas técnicas costumam ser mais curtas e objetivas.
+- Efeitos extremos exigem limitações maiores.
+- Transformações e poderes absolutos devem ser tratados como habilidades raras ou narrativas.
+
+A força de uma classe física não está apenas na magia. Está na combinação entre habilidade marcial, estratégia e expressão arcana.
+
+### 18.5. Magia e Estilo de Combate
+
+Toda técnica deve refletir o modo como o personagem luta.
+
+Perguntas importantes ao criar habilidades:
+
+- Esse poder combina com o estilo do personagem?
+- Ele reforça sua identidade?
+- A técnica parece uma evolução natural?
+- Ela resolve tudo sozinha ou complementa o combate?
+
+As melhores técnicas não são necessariamente as mais fortes. São aquelas que fazem um personagem ser reconhecido apenas pela maneira como luta.
+
+### 18.6. Intenção Final
+
+A Essência Arcana assume formas diferentes em cada indivíduo.
+
+Para alguns, ela se manifesta como conhecimento. Para outros, como fé. E para aqueles que vivem pelo combate… ela se torna movimento, instinto e impacto.
+
+A magia de um combatente físico não deve fazê-lo parecer um mago com espada.
+
+Ela deve fazê-lo parecer impossível de ser confundido com qualquer outra pessoa no campo de batalha.
+
+---
+
+## 19. Estrutura Universal das Magias
+
+Toda magia criada neste sistema deve seguir uma estrutura base.
+
+A Essência Arcana é livre em forma e identidade, mas precisa respeitar limites claros para manter o equilíbrio entre criatividade, estratégia e impacto narrativo.
+
+Essa estrutura existe para:
+
+- Facilitar a criação de técnicas.
+- Manter consistência entre personagens.
+- Auxiliar o Mestre no balanceamento.
+- Preservar a identidade única de cada conjurador.
+
+Uma magia não é definida apenas pelo dano que causa, mas pela intenção por trás de sua criação.
+
+### Componentes de uma Magia
+
+Toda magia deve possuir os seguintes elementos:
+
+| Elemento | Função |
+|---|---|
+| Nome | Identidade da técnica |
+| Elemento | Origem da Essência Arcana |
+| Círculo | Nível de domínio necessário |
+| Tipo | Função principal da magia |
+| Alcance | Distância máxima |
+| Área | Quantos alvos afeta |
+| Duração | Quanto tempo permanece |
+| Custo de PM | Energia necessária |
+| Resistência | Como o alvo reage |
+| Concentração | Se exige foco contínuo |
+| Efeito Secundário | Impacto adicional leve |
+| Limitação | Preço ou condição especial |
+
+### 19.1. Nome da Magia
+
+Toda magia deve possuir um nome próprio.
+
+O nome representa:
+
+- Identidade.
+- Estilo.
+- Personalidade.
+- Forma de manifestação da Essência Arcana.
+
+Exemplos:
+
+- Lança Glacial.
+- Passo Trovejante.
+- Véu das Cinzas.
+- Rugido Vulcânico.
+
+### 19.2. Elemento ou Temática
+
+Toda magia deve refletir a identidade do usuário.
+
+Exemplos:
+
+- Fogo.
+- Gelo.
+- Relâmpago.
+- Vento.
+- Etc.
+
+O elemento influencia:
+
+- Aparência.
+- Efeitos secundários.
+- Comportamento da técnica.
+
+Dois personagens podem usar o mesmo elemento de formas completamente diferentes.
+
+### 19.3. Círculo Arcano
+
+O círculo define o nível de poder da magia.
+
+| Círculo | Escala |
+|---|---|
+| 1º | Técnicas simples |
+| 2º | Técnicas refinadas |
+| 3º | Técnicas de grande impacto |
+| 4º | Poderes raros e extremos |
+
+Magias devem respeitar:
+
+- Dano.
+- Duração.
+- Área.
+- Complexidade.
+- Impacto narrativo.
+
+Esses aspectos devem ser adequados ao círculo correspondente.
+
+### 19.4. Tipo de Magia
+
+Toda magia deve possuir UMA função principal.
+
+Tipos principais:
+
+- Dano.
+- Controle.
+- Defesa.
+- Mobilidade.
+- Suporte.
+- Invocação.
+- Manipulação de Terreno.
+
+A magia pode possuir efeitos secundários leves, mas não deve executar múltiplas funções principais simultaneamente sem custo apropriado.
+
+### 19.5. Alcance
+
+Define até onde a magia pode ser utilizada.
+
+Referência padrão:
+
+| Alcance | Distância |
+|---|---|
+| Pessoal | O próprio usuário |
+| Curto | Até 3 metros |
+| Médio | Até 9 metros |
+| Longo | Até 18 metros |
+| Extremo | Acima disso, apenas com limitações |
+
+Quanto maior o alcance:
+
+- Maior deve ser o custo.
+- Menor tende a ser o impacto secundário.
+
+### 19.6. Área de Efeito
+
+Define quantos alvos a magia afeta.
+
+Referência:
+
+| Área | Escala |
+|---|---|
+| Alvo único | Foco total |
+| Pequena | Até 3 metros |
+| Média | Até 6 metros |
+| Grande | Até 9–12 metros |
+
+Quando uma magia atingir múltiplos alvos ou em uma área de efeito, recomenda-se reduzir seu dano em aproximadamente um passo em relação ao teto do círculo ou aumentar proporcionalmente seu custo de PM.
+
+Cabe ao Mestre definir o ajuste mais adequado conforme o impacto da técnica.
+
+### 19.7. Duração
+
+A Essência Arcana não permanece estável indefinidamente.
+
+Referência:
+
+| Intensidade | Duração |
+|---|---|
+| Leve | Até 2 turnos |
+| Média | 3–4 turnos |
+| Pesada | 1–2 turnos |
+
+Magias instantâneas:
+
+- Causam efeito imediato.
+- Normalmente não exigem concentração.
+
+Efeitos prolongados:
+
+- Exigem limitação adicional.
+- Geralmente requerem concentração.
+
+### 19.8. Custo de PM
+
+Toda magia exige um gasto de Pontos de Mana.
+
+Como referência geral:
+
+| Círculo | PM Médio |
+|---|---|
+| 1º | 1–3 PM |
+| 2º | 4–6 PM |
+| 3º | 7–10 PM |
+| 4º | 11 PM ou mais |
+
+Magias com maior área, duração prolongada, efeitos de controle ou múltiplas funções podem exigir custos superiores aos valores de referência.
+
+#### 19.8.1. Sustentação de Magias
+
+Algumas magias de grande duração ou impacto contínuo exigem um esforço constante para manter sua conexão com a Essência Arcana.
+
+Quando uma magia possuir a característica Sustentação, seu custo inicial é pago normalmente ao ser conjurada.
+
+Além disso, o conjurador deve gastar o custo de sustentação indicado no início de cada um de seus turnos para manter o efeito ativo.
+
+Caso não possa ou não deseje pagar esse custo, a magia é encerrada imediatamente.
+
+A Sustentação representa o esforço contínuo para alimentar a magia e não substitui a Concentração.
+
+Uma magia pode exigir:
+
+- Apenas Sustentação.
+- Apenas Concentração.
+- Ambas, conforme sua descrição.
+
+Magias com grande área de efeito, transformações poderosas, invocações prolongadas ou efeitos persistentes de alto impacto costumam utilizar essa mecânica para representar o desgaste contínuo causado pela manipulação da Essência Arcana.
+
+### 19.9. Testes de Resistência
+
+Quando uma magia puder ser evitada ou reduzida, o alvo realiza um teste de resistência.
+
+**CD da magia = 10 + Proficiência + atributo mágico da classe**
+
+Cada classe conjuradora define seu atributo mágico em sua descrição de classe.
+
+Caso uma classe possua formas alternativas de Expressão Arcana, sua característica específica prevalece sobre esta regra geral.
+
+### 19.10. Concentração
+
+Magias persistentes exigem foco contínuo.
+
+Regras:
+
+- Apenas 1 magia de concentração por vez.
+- Sofrer dano exige teste de Constituição.
+- Falha encerra o efeito.
+
+**CD:**
+
+- 10; ou
+- Metade do dano sofrido.
+
+Concentração termina se:
+
+- Ficar inconsciente.
+- Ficar incapacitado.
+- Morrer.
+- Conjurar outra magia de concentração.
+
+#### 19.10.1. Acúmulo de Efeitos
+
+Salvo indicação contrária, efeitos idênticos provenientes da mesma magia ou de magias equivalentes não se acumulam.
+
+Caso dois efeitos iguais sejam aplicados, prevalece apenas o mais recente ou o de maior intensidade, conforme decisão do Mestre.
+
+### 19.11. Efeitos Secundários
+
+Uma magia pode possuir pequenos efeitos adicionais.
+
+Exemplos:
+
+- Empurrar 1,5 metro.
+- Reduzir deslocamento.
+- Queimadura leve.
+- Vantagem situacional.
+- Obscurecimento parcial.
+
+Efeitos secundários:
+
+- Nunca devem substituir o efeito principal.
+- Não devem possuir impacto equivalente a outra magia completa.
+
+### 19.12. Limitações
+
+Magias poderosas exigem preço proporcional.
+
+Exemplos:
+
+- Recarga.
+- Concentração.
+- Redução de mobilidade.
+- Preparação.
+- Desgaste.
+- Custo contínuo.
+- Uso limitado.
+- Risco narrativo.
+
+Quanto maior o impacto, maior deve ser a limitação.
+
+---
+
+## 20. Teto de Poder por Círculo — Referência de Criação
+
+Os valores abaixo representam o dano médio esperado para magias cujo efeito principal seja causar dano contra um único alvo e sem efeitos relevantes de controle ou área.
+
+| Círculo | Dano Médio |
+|---|---|
+| 1º | 1d8 + modificador |
+| 2º | 3d8 |
+| 3º | 6d8 |
+| 4º | 10d8 |
+
+Magias que:
+
+- Atingem área.
+- Possuem controle forte.
+- Possuem duração elevada.
+- Possuem múltiplos efeitos.
+
+Devem reduzir dano ou aumentar custo/limitações.
+
+---
+
+## 21. Regra de Equilíbrio
+
+Toda magia deve seguir esta lógica:
+
+| Aumento de poder | Contrapartida |
+|---|---|
+| Mais dano | Menos controle |
+| Mais controle | Menos dano |
+| Mais área | Menos impacto individual |
+| Mais duração | Maior custo |
+| Mais mobilidade | Menor poder ofensivo |
+| Múltiplos efeitos | Limitações maiores |
+
+Nenhuma magia deve resolver todas as funções ao mesmo tempo.
+
+---
+
+## 22. Avaliação de Novas Magias
+
+Ao analisar uma nova magia, o Mestre deve considerar:
+
+- Identidade temática.
+- Círculo adequado.
+- Custo de PM.
+- Economia de ações.
+- Dano esperado.
+- Potencial de controle.
+- Duração.
+- Limitações.
+
+Caso uma magia ultrapasse significativamente os parâmetros do sistema, seu custo ou suas limitações devem ser ajustados antes de ser aprovada.
+
+---
+
+## 23. Intenção Final
+
+A magia existe para expressar identidade.
+
+Uma técnica não deve ser lembrada apenas pelo dano que causa, mas pela forma como altera o combate, revela o personagem e transforma a cena.
+
+A Essência Arcana recompensa criatividade. Mas respeita limites.
+
+---
+
+## Navegação
+
+- [Índice Geral](../INDICE.md)
+- [Capítulo 3 — Classes](03_CLASSES.md)
+- [Capítulo 4 — Antecedentes e Idiomas](04_ANTECEDENTES_E_IDIOMAS.md)
+-
