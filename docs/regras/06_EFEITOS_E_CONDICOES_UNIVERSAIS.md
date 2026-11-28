@@ -1,0 +1,436 @@
+# Capítulo 6 — Efeitos e Condições Universais
+
+Os efeitos abaixo representam interações mecânicas padronizadas utilizadas por habilidades, magias, arquétipos e condições especiais.
+
+Sempre que um efeito utilizar um destes termos, ele segue exatamente as regras descritas aqui.
+
+---
+
+## Índice
+
+- [1. Morrendo](#1-morrendo)
+- [2. Empurrar](#2-empurrar)
+- [3. Puxar](#3-puxar)
+- [4. Derrubar](#4-derrubar)
+- [5. Restringir](#5-restringir)
+- [6. Deslocamento Forçado](#6-deslocamento-forçado)
+- [7. Marcado](#7-marcado)
+- [8. Cobertura](#8-cobertura)
+- [9. Quebra de Guarda](#9-quebra-de-guarda)
+- [10. Área Persistente](#10-área-persistente)
+- [11. Cego](#11-cego)
+- [12. Surdo](#12-surdo)
+- [13. Amedrontado](#13-amedrontado)
+- [14. Envenenado](#14-envenenado)
+- [15. Paralisado](#15-paralisado)
+- [16. Atordoado](#16-atordoado)
+- [17. Inconsciente](#17-inconsciente)
+- [18. Invisível](#18-invisível)
+- [19. Silenciado](#19-silenciado)
+- [20. Lento](#20-lento)
+- [21. Acelerado](#21-acelerado)
+- [22. Concentração](#22-concentração)
+- [23. Exaustão](#23-exaustão)
+- [24. Congelado](#24-congelado)
+- [25. Eletrificado](#25-eletrificado)
+- [26. Queimando](#26-queimando)
+- [27. Sangramento](#27-sangramento)
+- [28. Petrificado](#28-petrificado)
+- [29. Acúmulo de Condições](#29-acúmulo-de-condições)
+
+---
+
+## 1. Morrendo
+
+Quando o Vigor de um personagem atinge 0, sua resistência à beira da inconsciência se manifesta.
+
+Nos próximos 3 turnos, o personagem está caído e vulnerável, à mercê de qualquer ataque inimigo que possa finalizá-lo.
+
+### 1.1. Recuperação
+
+Para recuperar um aliado no estado Morrendo, um companheiro pode:
+
+- Aplicar técnicas de cura.
+- Utilizar poções restauradoras.
+- Lançar magias curativas.
+
+Se nenhuma dessas opções estiver disponível, uma tentativa de reanimação pode ser feita.
+
+### 1.2. Reanimação
+
+Aqueles com conhecimentos médicos ou habilidades de cura devem rolar 1d20, adicionando seu modificador de Inteligência.
+
+**Teste de reanimação:**
+
+1d20 + modificador de Inteligência
+
+| Ocorrência | Classe de Dificuldade (CD) |
+|---|---|
+| Primeira vez que atinge 0 de Vigor | 15 |
+| Segunda vez que atinge 0 de Vigor | 20 |
+
+### 1.3. Testes de Sobrevivência
+
+Se todos os esforços anteriores falharem, a vítima do estado Morrendo rolará 1d20 puro a cada turno.
+
+Ela precisa acumular 3 sucessos antes de alcançar 3 fracassos.
+
+| Resultado | Consequência |
+|---|---|
+| Rolagem acima de 10 | Sucesso |
+| Rolagem abaixo de 10 | Fracasso |
+
+A vida do personagem pende perigosamente na balança entre a sobrevivência e a derrota iminente.
+
+---
+
+## 2. Empurrar
+
+O alvo é movido em linha reta para longe do usuário.
+
+- O deslocamento não provoca ataques de oportunidade.
+- O alvo para caso colida com obstáculos sólidos.
+- Criaturas de tamanho maior podem possuir vantagem ou imunidade, conforme o efeito.
+
+---
+
+## 3. Puxar
+
+O alvo é movido em direção ao usuário.
+
+- O deslocamento não provoca ataques de oportunidade.
+- O alvo deve terminar em espaço válido.
+
+---
+
+## 4. Derrubar
+
+O alvo fica Caído.
+
+Enquanto Caído:
+
+- Ataques corpo a corpo contra ele possuem vantagem.
+- Ataques à distância possuem desvantagem.
+- Levantar exige metade do deslocamento.
+
+---
+
+## 5. Restringir
+
+O deslocamento do alvo se torna 0.
+
+Enquanto Restringido:
+
+- Ataques contra ele possuem vantagem.
+- Seus ataques possuem desvantagem.
+- Ele possui desvantagem em testes de Destreza.
+
+---
+
+## 6. Deslocamento Forçado
+
+Qualquer movimento causado por efeitos externos é considerado deslocamento forçado.
+
+Deslocamento forçado:
+
+- Não gasta deslocamento da criatura.
+- Não provoca ataques de oportunidade.
+- Não ativa efeitos baseados em movimento voluntário.
+
+---
+
+## 7. Marcado
+
+Um alvo Marcado fica sob pressão direta de um efeito, criatura ou habilidade.
+
+Salvo descrição contrária:
+
+- O marcador sempre sabe a localização aproximada do alvo.
+- O primeiro ataque contra o alvo marcado a cada turno recebe bônus definido pela habilidade.
+
+Efeitos Marcados iguais não acumulam.
+
+---
+
+## 8. Cobertura
+
+Cobertura representa obstáculos entre atacante e alvo.
+
+| Tipo de Cobertura | Efeito |
+|---|---|
+| Meia cobertura | +2 CA |
+| Cobertura total | O alvo não pode ser diretamente alvejado |
+
+---
+
+## 9. Quebra de Guarda
+
+Ataques ou efeitos com Quebra de Guarda ignoram:
+
+- Resistência concedida por defesa.
+- Bônus temporários de proteção.
+- Postura defensiva comum.
+
+Não ignora imunidades.
+
+---
+
+## 10. Área Persistente
+
+Efeito que permanece ativo no campo de batalha por múltiplos turnos.
+
+- Exige Concentração, salvo descrição contrária.
+- Não acumula consigo mesma no mesmo espaço.
+- Criaturas afetadas múltiplas vezes sofrem apenas o efeito mais forte.
+
+---
+
+## 11. Cego
+
+Uma criatura Cega não consegue enxergar o ambiente ao seu redor.
+
+Enquanto estiver Cega:
+
+- Falha automaticamente em testes baseados em visão.
+- Ataques realizados por ela possuem Desvantagem.
+- Ataques contra ela possuem Vantagem.
+- Não pode utilizar habilidades que exijam enxergar o alvo.
+
+---
+
+## 12. Surdo
+
+Uma criatura Surda não consegue ouvir sons ao seu redor.
+
+Enquanto estiver Surda:
+
+- Falha em testes que dependam da audição.
+- Não pode perceber criaturas apenas pelo som.
+- Torna-se imune a efeitos baseados exclusivamente em voz ou música.
+
+---
+
+## 13. Amedrontado
+
+O medo domina parcialmente a criatura.
+
+Enquanto estiver Amedrontada:
+
+- Possui Desvantagem em ataques contra a fonte do medo.
+- Não pode se aproximar voluntariamente da criatura que provocou essa condição.
+- Sofre Desvantagem em testes de Sabedoria.
+
+---
+
+## 14. Envenenado
+
+O corpo da criatura é afetado por substâncias nocivas.
+
+Enquanto estiver Envenenada:
+
+- Possui Desvantagem em ataques.
+- Possui Desvantagem em testes físicos.
+- Alguns venenos podem causar dano contínuo, conforme a habilidade utilizada.
+
+---
+
+## 15. Paralisado
+
+O corpo deixa de responder aos comandos.
+
+Enquanto estiver Paralisado:
+
+- Deslocamento igual a 0.
+- Não pode realizar ações, ações bônus ou reações.
+- Ataques corpo a corpo contra ele possuem Vantagem.
+- Qualquer ataque realizado a até 1,5 metro pode causar Acerto Crítico automático, caso acerte.
+
+---
+
+## 16. Atordoado
+
+A criatura perde momentaneamente a capacidade de reagir.
+
+Enquanto estiver Atordoada:
+
+- Não pode utilizar Reações.
+- Ataques contra ela possuem Vantagem.
+- Testes de Força e Destreza possuem Desvantagem.
+
+---
+
+## 17. Inconsciente
+
+A criatura encontra-se completamente desacordada.
+
+Enquanto estiver Inconsciente:
+
+- Fica Caída.
+- Não pode agir.
+- Não percebe o ambiente.
+- Ataques corpo a corpo possuem Vantagem.
+- Ataques bem-sucedidos realizados a até 1,5 metro causam Acerto Crítico automático.
+
+---
+
+## 18. Invisível
+
+A criatura torna-se invisível aos sentidos comuns.
+
+Enquanto permanecer Invisível:
+
+- Ataques contra criaturas que não consigam detectá-la possuem Vantagem.
+- Ataques contra ela possuem Desvantagem.
+- Algumas magias ou habilidades podem revelar sua posição.
+
+---
+
+## 19. Silenciado
+
+A criatura não consegue utilizar a voz.
+
+Enquanto estiver Silenciada:
+
+- Não pode conjurar magias com componente verbal.
+- Não consegue realizar comunicação por fala.
+
+---
+
+## 20. Lento
+
+A movimentação da criatura torna-se comprometida.
+
+Enquanto estiver Lenta:
+
+- Seu deslocamento é reduzido pela metade.
+- Não pode realizar Ataques de Oportunidade.
+- Habilidades que concedem deslocamento adicional têm seus bônus reduzidos pela metade.
+
+---
+
+## 21. Acelerado
+
+A Essência Arcana potencializa os reflexos da criatura.
+
+Enquanto estiver Acelerada:
+
+- Recebe +3 metros de deslocamento.
+- Possui Vantagem em testes de Iniciativa.
+- Pode levantar-se da condição Caído sem gastar deslocamento.
+
+---
+
+## 22. Concentração
+
+Algumas habilidades permanecem ativas apenas enquanto o usuário mantiver foco.
+
+Uma criatura perde a Concentração quando:
+
+- Conjura outra habilidade que exija Concentração.
+- Fica Inconsciente.
+- A descrição da habilidade indicar outra condição.
+
+O Mestre também pode solicitar um teste de Constituição caso o usuário receba dano muito elevado enquanto mantém a concentração.
+
+---
+
+## 23. Exaustão
+
+O esforço físico ou mental ultrapassou os limites do personagem.
+
+Cada nível de Exaustão acumula com os anteriores.
+
+### 23.1. Níveis de Exaustão
+
+| Nível | Efeito |
+|---|---|
+| 1 | Desvantagem em testes físicos |
+| 2 | Deslocamento reduzido pela metade |
+| 3 | Desvantagem em ataques e testes de resistência |
+| 4 | Deslocamento reduzido a 0 |
+| 5 | O personagem fica Inconsciente |
+
+### 23.2. Remoção de Exaustão
+
+O Mestre pode remover níveis de Exaustão através de:
+
+- Descanso.
+- Magia.
+- Eventos específicos.
+
+---
+
+## 24. Congelado
+
+A criatura fica presa por gelo ou temperaturas extremas.
+
+Enquanto estiver Congelada:
+
+- Fica Restringida.
+- Sofre Vulnerabilidade a dano de Impacto.
+- Pode tentar se libertar realizando um teste de Força contra a CD da habilidade.
+
+Caso o gelo seja destruído, a condição termina imediatamente.
+
+---
+
+## 25. Eletrificado
+
+A criatura é percorrida por descargas elétricas.
+
+Enquanto estiver Eletrificada:
+
+- Não pode realizar Reações.
+- O primeiro ataque recebido até o início do próximo turno causa +1d4 de dano elétrico.
+- Criaturas utilizando armaduras metálicas podem sofrer Desvantagem no teste para resistir ao efeito, a critério do Mestre.
+
+---
+
+## 26. Queimando
+
+A criatura está envolvida por chamas.
+
+Enquanto permanecer Queimando:
+
+- Sofre 1d6 de dano de fogo no início do próprio turno.
+- Pode utilizar sua Ação para apagar as chamas.
+- Mergulhar em água ou efeitos semelhantes encerra imediatamente a condição.
+
+---
+
+## 27. Sangramento
+
+Ferimentos profundos continuam causando dano.
+
+Enquanto estiver Sangrando:
+
+- Sofre 1d4 de dano no início de cada turno.
+- Um teste de Medicina bem-sucedido ou qualquer efeito de cura encerra a condição.
+
+---
+
+## 28. Petrificado
+
+O corpo da criatura transforma-se em pedra ou material semelhante.
+
+Enquanto estiver Petrificado:
+
+- Fica Incapacitado.
+- Torna-se imune a venenos e doenças.
+- Recebe resistência a dano físico.
+- Falha automaticamente em testes de Destreza.
+
+---
+
+## 29. Acúmulo de Condições
+
+Condições iguais não se acumulam, salvo quando a própria habilidade informar o contrário.
+
+Caso um personagem seja afetado pela mesma condição mais de uma vez, aplica-se apenas a duração mais longa ou o efeito mais intenso.
+
+---
+
+## Navegação
+
+- [Índice Geral](../INDICE.md)
+- [Capítulo 5 — Magia](05_MAGIA.md)
