@@ -1,0 +1,400 @@
+# Capítulo 7 — Combate
+
+O combate representa momentos de tensão onde cada decisão pode determinar o rumo da batalha.
+
+Durante um combate, os participantes agem em uma ordem definida pela iniciativa, realizando ações, movimentos e reações até que um dos lados seja derrotado ou o conflito termine.
+
+---
+
+## Índice
+
+- [1. Iniciativa](#1-iniciativa)
+- [2. O Turno](#2-o-turno)
+- [3. Movimento](#3-movimento)
+- [4. Ação](#4-ação)
+- [5. Ação Bônus](#5-ação-bônus)
+- [6. Reação](#6-reação)
+- [7. Interação Livre](#7-interação-livre)
+- [8. Esquiva](#8-esquiva)
+- [9. Bloqueio](#9-bloqueio)
+- [10. Ataque de Oportunidade](#10-ataque-de-oportunidade)
+- [11. Ação: Esquivar-se](#11-ação-esquivar-se)
+- [12. Vantagem e Desvantagem](#12-vantagem-e-desvantagem)
+- [13. Acerto Crítico](#13-acerto-crítico)
+- [14. Falha Crítica](#14-falha-crítica)
+- [15. Testes Resistidos](#15-testes-resistidos)
+- [16. Magias](#16-magias)
+- [17. Rolagens e Fórmulas](#17-rolagens-e-fórmulas)
+- [18. Resumo Rápido](#18-resumo-rápido)
+
+---
+
+## 1. Iniciativa
+
+Assim que um combate começa, todos os participantes realizam um teste de iniciativa.
+
+### Rolagem
+
+**1d20 + Modificador de Destreza**
+
+Quem obtiver o maior resultado age primeiro.
+
+A ordem permanece a mesma durante todo o combate, salvo efeitos que alterem a iniciativa.
+
+---
+
+## 2. O Turno
+
+Durante seu turno, normalmente um personagem pode realizar:
+
+- Um Movimento.
+- Uma Ação.
+- Uma Ação Bônus (caso possua alguma habilidade que permita).
+- Uma Interação Livre com um objeto.
+
+Além disso, cada personagem possui uma Reação por rodada, que pode ser utilizada fora do próprio turno.
+
+---
+
+## 3. Movimento
+
+Cada personagem pode se deslocar até seu valor de deslocamento.
+
+O movimento pode ser dividido antes e depois da ação.
+
+### Exemplo
+
+- Caminhar 6 metros.
+- Atacar um inimigo.
+- Caminhar mais 3 metros.
+
+---
+
+## 4. Ação
+
+A ação representa a principal atividade realizada durante o turno.
+
+Exemplos:
+
+- Atacar.
+- Conjurar uma magia.
+- Usar um item.
+- Ajudar um aliado.
+- Esconder-se.
+- Correr.
+- Desengajar.
+
+Cada personagem normalmente possui apenas uma ação por turno.
+
+---
+
+## 5. Ação Bônus
+
+Algumas habilidades, talentos ou magias permitem realizar uma Ação Bônus.
+
+Caso o personagem não possua nenhuma habilidade que utilize Ação Bônus, ela simplesmente não poderá ser usada.
+
+Exemplos:
+
+- Atacar com uma segunda arma.
+- Ativar uma habilidade.
+- Consumir uma poção rápida.
+
+---
+
+## 6. Reação
+
+Cada personagem possui apenas uma Reação por rodada.
+
+Ela pode ser utilizada fora do seu turno sempre que alguma habilidade ou situação permitir.
+
+A Reação é recuperada no início do próximo turno do personagem.
+
+Exemplos:
+
+- Esquivar.
+- Bloquear um ataque.
+- Ataque de oportunidade.
+- Utilizar uma habilidade defensiva.
+
+---
+
+## 7. Interação Livre
+
+Uma vez por turno, o personagem pode interagir gratuitamente com um objeto simples.
+
+Exemplos:
+
+- Sacar uma arma.
+- Guardar uma arma.
+- Abrir uma porta.
+- Pegar um objeto próximo.
+- Acionar uma alavanca.
+
+Caso tente realizar várias interações complexas, o Mestre poderá exigir o uso da Ação.
+
+---
+
+## 8. Esquiva
+
+Quando um ataque acertaria o personagem, ele pode gastar sua Reação para tentar evitá-lo completamente.
+
+### Rolagem
+
+**1d20 + Modificador de Destreza + Bônus de Proficiência**
+
+Se o resultado for igual ou superior ao ataque realizado pelo inimigo, o golpe é completamente evitado.
+
+Caso contrário, o ataque acerta normalmente.
+
+Cada personagem pode realizar apenas uma Esquiva por rodada, pois ela consome sua Reação.
+
+---
+
+## 9. Bloqueio
+
+Em vez de tentar evitar completamente um golpe, o personagem pode utilizar sua Reação para absorver parte do impacto.
+
+Ao bloquear um ataque, o dano recebido é reduzido em:
+
+**Modificador de Constituição**
+
+Caso utilize um escudo, soma-se também o bônus fornecido por ele.
+
+### Fórmula
+
+**Redução de dano = Modificador de Constituição + Bônus do escudo (caso possua)**
+
+### Exemplo
+
+Um ataque causa 18 de dano.
+
+| Informação | Valor |
+|---|---:|
+| Dano original | 18 |
+| Constituição | +3 |
+| Escudo | +2 |
+| Redução total | 5 |
+| Dano recebido | 13 |
+
+Assim como a Esquiva, o Bloqueio consome a Reação da rodada.
+
+---
+
+## 10. Ataque de Oportunidade
+
+Sempre que uma criatura sair voluntariamente do alcance corpo a corpo de um inimigo sem utilizar uma habilidade que permita isso, o oponente pode utilizar sua Reação para realizar um ataque corpo a corpo.
+
+Cada personagem pode realizar apenas um Ataque de Oportunidade por rodada.
+
+---
+
+## 11. Ação: Esquivar-se
+
+Além da Esquiva como Reação, um personagem pode gastar sua Ação para assumir uma postura totalmente defensiva.
+
+Até o início de seu próximo turno:
+
+- Todos os ataques contra ele possuem Desvantagem.
+- Seus testes de Destreza são realizados com Vantagem.
+
+Essa opção representa um personagem focado exclusivamente em sobreviver durante aquele turno.
+
+---
+
+## 12. Vantagem e Desvantagem
+
+Diversas habilidades podem conceder Vantagem ou Desvantagem.
+
+### 12.1. Vantagem
+
+Role dois d20 e utilize o maior resultado.
+
+### 12.2. Desvantagem
+
+Role dois d20 e utilize o menor resultado.
+
+### 12.3. Acúmulo e Anulação
+
+Vantagens e Desvantagens não se acumulam.
+
+Caso um personagem possua ambas ao mesmo tempo, elas se anulam.
+
+---
+
+## 13. Acerto Crítico
+
+Quando um ataque obtém um resultado natural 20 no d20:
+
+- O ataque acerta automaticamente.
+- Todos os dados de dano são dobrados.
+
+Modificadores fixos não são dobrados.
+
+---
+
+## 14. Falha Crítica
+
+Quando um ataque obtém um resultado natural 1:
+
+- O ataque falha automaticamente.
+
+O Mestre poderá aplicar uma consequência narrativa caso considere apropriado.
+
+---
+
+## 15. Testes Resistidos
+
+Quando dois personagens disputam diretamente uma mesma ação, ambos realizam uma rolagem.
+
+Quem obtiver o maior resultado vence a disputa.
+
+Exemplos:
+
+- Agarrar.
+- Empurrar.
+- Derrubar.
+- Queda de braço.
+
+---
+
+## 16. Magias
+
+As magias são divididas em três categorias principais.
+
+### 16.1. Magias de Aprimoramento
+
+Afetam o próprio usuário ou um aliado disposto.
+
+Não exigem rolagem para serem ativadas.
+
+Basta possuir Mana suficiente e gastar a ação necessária.
+
+Exemplos:
+
+- Imbuir Relâmpago.
+- Armadura do Trovão.
+- Impulso Elétrico.
+
+### 16.2. Magias de Ataque
+
+Precisam acertar o alvo.
+
+O conjurador realiza normalmente uma rolagem de ataque.
+
+### 16.3. Magias de Resistência
+
+Não exigem rolagem do conjurador.
+
+O alvo realiza um teste para resistir aos efeitos da magia.
+
+A Classe de Dificuldade (CD) é calculada normalmente.
+
+### 16.4. Poderes Instáveis
+
+Algumas habilidades extremamente poderosas podem exigir testes especiais para controlar seus efeitos.
+
+Esses testes representam o risco de utilizar um poder além dos próprios limites e ficam a critério da habilidade ou do Mestre.
+
+---
+
+## 17. Rolagens e Fórmulas
+
+> Esta seção está identificada no livro original como "CAPÍTULO ?: ROLAGENS E FÓRMULAS", ainda sem numeração definitiva.
+
+Sempre que uma ação exigir um teste, utilize as fórmulas abaixo.
+
+### 17.1. Ataque Corpo a Corpo
+
+**1d20 + Força + Bônus de Proficiência**
+
+Armas com a propriedade Acuidade podem utilizar Destreza no lugar da Força.
+
+### 17.2. Ataque à Distância
+
+**1d20 + Destreza + Bônus de Proficiência**
+
+### 17.3. Ataque Mágico
+
+**1d20 + Atributo Mágico + Bônus de Proficiência**
+
+O atributo mágico depende da classe utilizada.
+
+Normalmente será:
+
+- Inteligência.
+- Sabedoria.
+- Carisma.
+
+### 17.4. Classe de Dificuldade das Magias
+
+Quando uma magia exige um teste de resistência:
+
+**CD = 8 + Atributo Mágico + Bônus de Proficiência**
+
+### 17.5. Iniciativa
+
+**1d20 + Destreza**
+
+### 17.6. Esquiva
+
+**1d20 + Destreza + Bônus de Proficiência**
+
+### 17.7. Furtividade
+
+**1d20 + Destreza**
+
+Se o resultado superar a Percepção do alvo, o personagem permanece oculto.
+
+### 17.8. Percepção
+
+**1d20 + Sabedoria**
+
+Utilizada para notar criaturas escondidas, armadilhas, detalhes do ambiente e outros elementos importantes.
+
+### 17.9. Bloqueio
+
+Redução de dano igual a:
+
+**Constituição + Bônus do escudo (caso possua)**
+
+### 17.10. Testes de Resistência
+
+Sempre que uma habilidade ou efeito exigir um teste de resistência, utilize o atributo indicado pela habilidade.
+
+Exemplos:
+
+| Atributo | Aplicação |
+|---|---|
+| Força | Resistir a empurrões ou agarrões |
+| Destreza | Evitar explosões ou armadilhas |
+| Constituição | Suportar venenos, doenças ou efeitos físicos |
+| Inteligência | Resistir a ilusões e ataques mentais complexos |
+| Sabedoria | Resistir a medo, encantamentos e manipulações mentais |
+| Carisma | Resistir a possessões, banimentos e efeitos que afetam a própria essência |
+
+---
+
+## 18. Resumo Rápido
+
+BP = Bônus de Proficiência.
+
+| Situação | Rolagem ou Fórmula |
+|---|---|
+| Ataque Corpo a Corpo | 1d20 + Força (ou Destreza com Acuidade) + BP |
+| Ataque à Distância | 1d20 + Destreza + BP |
+| Ataque Mágico | 1d20 + Atributo Mágico + BP |
+| Iniciativa | 1d20 + Destreza |
+| Esquiva | 1d20 + Destreza + BP |
+| Furtividade | 1d20 + Destreza |
+| Percepção | 1d20 + Sabedoria |
+| CD de Magias | 8 + Atributo Mágico + BP |
+| Bloqueio | Constituição + Bônus do escudo |
+
+---
+
+## Navegação
+
+- [Índice Geral](../INDICE.md)
+- [Capítulo 5 — Magia](05_MAGIA.md)
+- [Capítulo 6 — Efeitos e Condições Universais](06_EFEITOS_E_CONDICOES_UNIVERSAIS.md)
