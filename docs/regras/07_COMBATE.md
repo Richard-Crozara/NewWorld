@@ -194,6 +194,17 @@ Um ataque causa 18 de dano.
 
 Assim como a Esquiva, o Bloqueio consome a Reação da rodada.
 
+#### Dano Mínimo
+
+O Bloqueio pode reduzir o dano recebido a zero.
+
+Caso a redução seja igual ou superior ao dano do ataque,
+o personagem não sofre dano.
+
+O dano final nunca pode ser negativo, e qualquer redução
+excedente é desconsiderada.
+
+
 ---
 
 ## 10. Ataque de Oportunidade
