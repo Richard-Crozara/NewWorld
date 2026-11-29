@@ -202,6 +202,12 @@ Algumas habilidades podem melhorar essa redução.
 O Bloqueio pode reduzir o dano recebido a zero,
 mas nunca a um valor negativo.
 
+Quando houver Resistência ao tipo de dano recebido,
+o Bloqueio é aplicado antes da Resistência.
+
+O dano final é arredondado para baixo quando possuir
+um valor fracionário.
+
 
 ---
 
