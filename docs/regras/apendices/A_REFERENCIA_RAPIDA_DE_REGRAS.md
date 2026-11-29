@@ -154,7 +154,8 @@ Se o resultado igualar ou superar a Classe de Armadura do alvo, o ataque acerta.
 
 `1d20 + Inteligência + Bônus de Proficiência`
 
-Se igualar ou superar a Defesa Mágica ou a Classe de Armadura (conforme a magia), o efeito é bem-sucedido.
+Se o resultado da jogada de ataque igualar ou superar a Classe de Armadura (CA) do alvo, o ataque é bem-sucedido.
+
 
 ---
 
