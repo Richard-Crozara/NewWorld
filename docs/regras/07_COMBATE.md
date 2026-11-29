@@ -541,6 +541,18 @@ Redução de dano igual a:
 
 Sempre que uma habilidade ou efeito exigir um teste de resistência, utilize o atributo indicado pela habilidade.
 
+**1d20 + Modificador do Atributo Indicado + Bônus de Proficiência (quando proficiente)**
+
+O Bônus de Proficiência é aplicado apenas quando o personagem possui proficiência no teste de resistência do atributo correspondente.
+
+Proficiência em uma perícia não concede automaticamente proficiência em testes de resistência associados ao mesmo atributo.
+
+Se o resultado for igual ou superior à Classe de Dificuldade (CD), o teste é bem-sucedido.
+
+As consequências do sucesso ou da falha são determinadas pela descrição da habilidade ou efeito.
+
+Regras específicas podem estabelecer exceções.
+
 Exemplos:
 
 | Atributo | Aplicação |
@@ -570,6 +582,7 @@ BP = Bônus de Proficiência.
 | Percepção Passiva | 10 + Modificador Total de Percepção |
 | CD de Magias | 8 + Atributo Mágico + BP |
 | Bloqueio | Constituição + Bônus do escudo |
+| Teste de Resistência | 1d20 + Atributo Indicado + BP (quando proficiente) |
 
 Quando o personagem possuir Especialização na perícia
 utilizada, o Bônus de Proficiência correspondente é
