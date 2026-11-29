@@ -182,6 +182,9 @@ de ataque do inimigo, o ataque erra completamente.
 
 Uma Esquiva bem-sucedida evita todo o dano.
 
+Acertos críticos também podem ser esquivados,
+seguindo os mesmos critérios de uma Esquiva convencional.
+
 ---
 
 ## 13. Bloqueio
