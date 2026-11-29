@@ -204,6 +204,26 @@ o personagem não sofre dano.
 O dano final nunca pode ser negativo, e qualquer redução
 excedente é desconsiderada.
 
+#### Interação entre Bloqueio e Resistência
+
+Quando um personagem utiliza o Bloqueio e possui
+Resistência ao tipo de dano recebido, a redução
+do Bloqueio é aplicada primeiro.
+
+A Resistência é aplicada sobre o dano restante.
+
+Caso o resultado final possua um valor fracionário,
+ele deve ser arredondado para baixo.
+
+Exemplo:
+
+- Dano inicial: 20.
+- Redução do Bloqueio: 5.
+- Dano após o Bloqueio: 15.
+- Resistência ao tipo de dano: 50%.
+- Dano após a Resistência: 7,5.
+- Dano final recebido: 7.
+
 
 ---
 
