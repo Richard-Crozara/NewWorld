@@ -344,9 +344,13 @@ Cada magia informa exatamente qual mecânica utiliza.
 
 Sempre que uma habilidade exigir resistência, o alvo realiza:
 
-`1d20 + atributo indicado`
+`1d20 + atributo indicado + Bônus de Proficiência (quando proficiente)`
 
-Se igualar ou superar a CD da habilidade, resiste ao efeito.
+O Bônus de Proficiência é aplicado apenas quando o personagem possui proficiência no teste de resistência do atributo correspondente.
+
+Se o resultado igualar ou superar a CD da habilidade, o teste é bem-sucedido.
+
+O efeito pode ser reduzido ou anulado, conforme a descrição da habilidade utilizada.
 
 ---
 
@@ -402,7 +406,7 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 | Ataque Mágico | 1d20 + Atributo Mágico + Bônus de Proficiência |
 | Esquiva | 1d20 + Destreza + Bônus de Proficiência |
 | Redução por Bloqueio | Constituição + bônus de escudos ou habilidades |
-| Teste de Resistência | 1d20 + atributo indicado |
+| Teste de Resistência | 1d20 + atributo indicado + BP (quando proficiente) |
 | CD das Habilidades | 8 + Modificador do Atributo Principal + Bônus de Proficiência |
 | Vantagem | Maior resultado de 2d20 |
 | Desvantagem | Menor resultado de 2d20 |
