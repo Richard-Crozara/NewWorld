@@ -163,6 +163,7 @@ for igual ou superior ao resultado do ataque, o golpe
 é completamente evitado, incluindo todo o dano crítico.
 
 
+
 ---
 
 ## 9. Bloqueio
