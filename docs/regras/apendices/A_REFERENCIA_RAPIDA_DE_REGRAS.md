@@ -212,6 +212,17 @@ Modificadores negativos de Constituição são considerados
 normalmente, mas a redução total do Bloqueio nunca pode
 ser inferior a zero.
 
+Quando atingido por um ataque direto que possa ser
+fisicamente interceptado, o personagem pode utilizar
+sua Reação para bloquear parte do impacto.
+
+Isso inclui ataques corpo a corpo, projéteis físicos,
+disparos de armas de fogo e projéteis mágicos.
+
+Efeitos em área, ataques exclusivamente mentais e
+danos contínuos não podem ser bloqueados, salvo
+quando uma regra específica permitir.
+
 
 ---
 
