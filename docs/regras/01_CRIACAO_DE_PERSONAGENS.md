@@ -139,6 +139,20 @@ do sistema.
 A tabela apresentada possui finalidade de referência e não
 estabelece um limite máximo para os atributos.
 
+#### Limite dos Atributos
+
+O limite natural de cada atributo é de 20 pontos.
+
+A progressão convencional de um personagem não pode
+elevar seus atributos acima desse valor.
+
+Entretanto, habilidades especiais, artefatos e outros
+efeitos podem permitir que esse limite seja ultrapassado,
+conforme suas respectivas descrições.
+
+Nesses casos, o modificador do atributo continua sendo
+calculado utilizando a fórmula padrão.
+
 
 ---
 
