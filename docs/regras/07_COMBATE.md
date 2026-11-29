@@ -224,6 +224,26 @@ Exemplo:
 - Dano após a Resistência: 7,5.
 - Dano final recebido: 7.
 
+#### Redução Mínima do Bloqueio
+
+Modificadores negativos de Constituição são considerados
+normalmente no cálculo da redução de dano do Bloqueio.
+
+Entretanto, a redução total nunca pode ser inferior a zero.
+
+Caso a soma do modificador de Constituição com os bônus
+de escudos ou habilidades resulte em um valor negativo,
+a redução será considerada igual a zero.
+
+Exemplo:
+
+- Dano inicial: 10.
+- Modificador de Constituição: -3.
+- Bônus do escudo: +2.
+- Redução calculada: -1.
+- Redução efetiva: 0.
+- Dano recebido: 10.
+
 
 ---
 
