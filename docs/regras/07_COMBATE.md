@@ -71,7 +71,9 @@ Durante seu turno, normalmente um personagem pode realizar:
 - Uma Ação Bônus (caso possua alguma habilidade que permita).
 - Uma Interação Livre com um objeto.
 
-Além disso, cada personagem possui uma Reação por rodada, que pode ser utilizada dentro ou fora do próprio turno, desde que ocorra uma situação que permita sua utilização.
+Além disso, cada personagem possui uma Reação padrão, recuperada no início do próprio turno.
+
+Reações podem ser utilizadas dentro ou fora do próprio turno, desde que seus respectivos gatilhos permitam.
 
 ---
 
@@ -123,22 +125,38 @@ Exemplos:
 
 ## 6. Reação
 
-Cada personagem possui apenas uma Reação por rodada.
+Uma Reação representa uma resposta imediata a uma habilidade, efeito ou acontecimento.
+
+Cada personagem inicia o combate com uma Reação disponível por padrão.
 
 A Reação pode ser utilizada dentro ou fora do próprio turno, desde que uma habilidade, efeito ou situação permita sua utilização.
 
 Para utilizar uma Reação, o personagem deve possuir uma Reação disponível e atender às condições exigidas pelo seu gatilho.
 
-Exemplo: durante seu próprio turno, um personagem provoca um Ataque de Oportunidade ao sair do alcance de um inimigo. Caso possua uma Reação disponível, poderá utilizá-la para Esquivar ou Bloquear o ataque, respeitando as regras dessas mecânicas.
+### Recuperação de Reações
 
-A Reação é recuperada no início do próximo turno do personagem.
+A Reação padrão é recuperada no início do próprio turno do personagem.
 
-Exemplos:
+Reações padrão não utilizadas não são acumuladas.
+
+A recuperação é individual e não depende do início ou do término de uma rodada de combate.
+
+Consequentemente, um personagem pode utilizar mais de uma Reação durante uma mesma rodada, desde que tenha recuperado sua Reação entre essas utilizações.
+
+### Reações Adicionais
+
+Habilidades, características ou efeitos específicos podem conceder Reações adicionais.
+
+Essas Reações seguem as condições, duração e limitações estabelecidas pela regra que as concedeu.
+
+### Exemplos de Reações
 
 - Esquivar.
-- Bloquear um ataque.
-- Ataque de oportunidade.
-- Utilizar uma habilidade defensiva.
+- Bloquear.
+- Realizar um Ataque de Oportunidade.
+- Utilizar habilidades específicas.
+
+Exemplo: durante seu próprio turno, um personagem provoca um Ataque de Oportunidade ao sair do alcance de um inimigo. Caso possua uma Reação disponível, poderá utilizá-la para Esquivar ou Bloquear o ataque, respeitando as regras dessas mecânicas.
 
 ---
 
@@ -170,7 +188,7 @@ Se o resultado for igual ou superior ao ataque realizado pelo inimigo, o golpe �
 
 Caso contrário, o ataque acerta normalmente.
 
-Cada personagem pode realizar apenas uma Esquiva por rodada, pois ela consome sua Reação.
+Cada tentativa de Esquiva consome uma Reação disponível do personagem.
 
 #### Esquiva contra Acertos Críticos
 
@@ -215,7 +233,7 @@ Um ataque causa 18 de dano.
 | Redução total | 5 |
 | Dano recebido | 13 |
 
-Assim como a Esquiva, o Bloqueio consome a Reação da rodada.
+Assim como a Esquiva, cada Bloqueio consome uma Reação disponível do personagem.
 
 #### Dano Mínimo
 
@@ -301,7 +319,7 @@ pode ser bloqueado.
 
 Sempre que uma criatura sair voluntariamente do alcance corpo a corpo de um inimigo sem utilizar uma habilidade que permita isso, o oponente pode utilizar sua Reação para realizar um ataque corpo a corpo.
 
-Cada personagem pode realizar apenas um Ataque de Oportunidade por rodada.
+Cada Ataque de Oportunidade consome uma Reação disponível do personagem.
 
 ---
 
