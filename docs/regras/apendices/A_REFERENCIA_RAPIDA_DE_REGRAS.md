@@ -296,6 +296,21 @@ Em caso de empate, a situação permanece como estava antes da realização do t
 
 Regras específicas de habilidades ou mecânicas prevalecem sobre essa regra geral.
 
+### 19.1. Furtividade e Percepção
+
+A Furtividade é utilizada para se esconder e evitar a detecção.
+
+A Percepção pode ser Ativa ou Passiva.
+
+- Percepção Ativa: utilizada quando o personagem procura intencionalmente por algo.
+- Percepção Passiva: utilizada quando não existe uma busca intencional.
+
+A Percepção Passiva é igual a 10 + Modificador Total de Percepção.
+
+Vantagem concede +5 à Percepção Passiva, enquanto Desvantagem aplica -5, quando relevantes para a situação.
+
+Em disputas entre Furtividade e Percepção, um empate preserva o estado atual.
+
 ---
 
 ## 20. Magias
@@ -376,6 +391,9 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 | Vantagem | Maior resultado de 2d20 |
 | Desvantagem | Menor resultado de 2d20 |
 | Acerto Crítico | Todos os dados de dano rolados duas vezes |
+| Furtividade | 1d20 + Destreza + BP (quando proficiente) |
+| Percepção Ativa | 1d20 + Sabedoria + BP (quando proficiente) |
+| Percepção Passiva | 10 + Modificador Total de Percepção |
 
 ---
 
