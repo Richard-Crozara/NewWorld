@@ -244,6 +244,33 @@ Exemplo:
 - Redução efetiva: 0.
 - Dano recebido: 10.
 
+#### Ataques que Podem ser Bloqueados
+
+O Bloqueio pode ser utilizado contra ataques diretos
+que possam ser fisicamente interceptados,
+independentemente de sua origem.
+
+Isso inclui:
+
+- Ataques corpo a corpo.
+- Ataques com armas à distância.
+- Disparos de armas de fogo.
+- Projéteis mágicos.
+- Outros ataques diretos de natureza semelhante.
+
+O Bloqueio convencional não pode ser utilizado contra:
+
+- Efeitos de dano em área.
+- Ataques exclusivamente mentais.
+- Danos contínuos causados por condições.
+- Efeitos que não possam ser fisicamente interceptados.
+
+Habilidades, equipamentos e efeitos específicos podem
+estabelecer exceções a essa regra.
+
+Em situações ambíguas, o Mestre determina se o ataque
+pode ser bloqueado.
+
 
 ---
 
