@@ -453,7 +453,14 @@ Quando uma magia exige um teste de resistência:
 
 **1d20 + Destreza**
 
-Se o resultado superar a Percepção do alvo, o personagem permanece oculto.
+A Furtividade é utilizada para se esconder, evitar a detecção e permanecer despercebido.
+
+Quando houver uma disputa entre Furtividade e Percepção, aplicam-se as regras gerais dos testes resistidos.
+
+Em caso de empate, a situação permanece inalterada:
+
+- Se o personagem estiver visível, permanece visível.
+- Se o personagem estiver oculto, permanece oculto.
 
 ### 17.8. Percepção
 
