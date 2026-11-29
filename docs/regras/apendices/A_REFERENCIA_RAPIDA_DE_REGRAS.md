@@ -49,13 +49,13 @@ Todo combate segue a seguinte ordem:
 
 **Rolagem:**
 
-`1d20 + Destreza`
+`1d20 + Modificador de Destreza`
 
 O maior resultado age primeiro.
 
-Em caso de empate, vence quem possuir maior Destreza.
+Em caso de empate, age primeiro quem possuir o maior valor inteiro do atributo Destreza, e não seu modificador.
 
-Persistindo o empate, o Mestre decide.
+Persistindo o empate, o Mestre determina a ordem entre os participantes empatados.
 
 ---
 
