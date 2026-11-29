@@ -342,6 +342,8 @@ Quando dois personagens disputam diretamente uma mesma ação, ambos realizam um
 
 Quem obtiver o maior resultado vence a disputa.
 
+Em caso de empate, a situação permanece como estava antes da realização do teste, sem que nenhum dos participantes obtenha sucesso em alterar seu estado atual.
+
 Exemplos:
 
 - Agarrar.
@@ -349,7 +351,21 @@ Exemplos:
 - Derrubar.
 - Queda de braço.
 
----
+### 15.1. Exemplos de Empate
+
+| Situação | Resultado em caso de empate |
+|---|---|
+| Tentar agarrar uma criatura | A criatura não é agarrada. |
+| Tentar escapar de um agarrão | O personagem permanece agarrado. |
+| Tentar derrubar uma criatura | A criatura permanece de pé. |
+| Queda de braço | Nenhum participante vence a disputa. |
+| Disputar a posse de um objeto | A posse do objeto permanece inalterada. |
+
+### 15.2. Exceções
+
+Caso uma habilidade ou mecânica possua uma regra específica para resolver empates, essa regra prevalece sobre a regra geral dos testes resistidos.
+
+A Esquiva, por exemplo, é bem-sucedida quando seu resultado é igual ou superior ao resultado do ataque.
 
 ## 16. Magias
 
