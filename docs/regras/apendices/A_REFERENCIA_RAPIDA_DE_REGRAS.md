@@ -106,7 +106,7 @@ Caso nenhuma habilidade conceda uma ação bônus, ela simplesmente não pode se
 
 ## 7. Reação
 
-Cada personagem possui 1 Reação por rodada.
+Cada personagem inicia o combate com uma Reação disponível por padrão.
 
 A Reação pode ser utilizada dentro ou fora do próprio turno, desde que o personagem possua uma Reação disponível e atenda ao gatilho exigido pela habilidade, efeito ou situação.
 
@@ -117,7 +117,15 @@ A Reação pode ser utilizada dentro ou fora do próprio turno, desde que o pers
 - Bloqueio;
 - Habilidades específicas.
 
-Após utilizá-la, a Reação só é recuperada no início do próximo turno do personagem.
+### Recuperação
+
+A Reação padrão é recuperada no início do próprio turno do personagem, independentemente da rodada de combate.
+
+Reações padrão não utilizadas não são acumuladas.
+
+### Reações Adicionais
+
+Habilidades, características ou efeitos específicos podem conceder Reações adicionais, respeitando suas próprias condições, duração e limitações.
 
 ---
 
