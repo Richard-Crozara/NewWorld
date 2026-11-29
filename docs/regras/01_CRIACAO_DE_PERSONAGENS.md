@@ -153,6 +153,37 @@ conforme suas respectivas descrições.
 Nesses casos, o modificador do atributo continua sendo
 calculado utilizando a fórmula padrão.
 
+### Bônus de Proficiência
+
+O Bônus de Proficiência representa o treinamento e a
+experiência adquiridos pelo personagem ao longo de sua
+progressão.
+
+Sua aplicação depende do tipo de rolagem realizada.
+
+| Tipo de Rolagem | Aplicação do Bônus de Proficiência |
+|---|---|
+| Ataque com arma | Somente quando proficiente com a arma |
+| Ataque mágico | Aplicado automaticamente |
+| Teste de perícia | Somente quando proficiente na perícia |
+| Teste de resistência | Somente quando proficiente na resistência do atributo correspondente |
+| Esquiva | Aplicado automaticamente |
+| Iniciativa | Não se aplica, salvo regra específica |
+| CD de habilidade | Aplicado automaticamente quando previsto na fórmula |
+| Teste simples de atributo | Não se aplica, salvo regra específica |
+
+#### Especialização
+
+Quando uma característica ou habilidade conceder
+Especialização, o Bônus de Proficiência será duplicado
+nos testes correspondentes.
+
+#### Exceções
+
+Habilidades e características específicas podem modificar
+a aplicação do Bônus de Proficiência, conforme suas
+respectivas descrições.
+
 
 ---
 
