@@ -89,6 +89,57 @@ Alguns métodos comuns incluem:
 - Valores fixos;
 - Rolagem de dados.
 
+### Valor e Modificador dos Atributos
+
+Cada atributo possui um valor total e um modificador correspondente.
+
+O modificador é calculado utilizando a seguinte fórmula:
+
+Modificador = (Valor do Atributo - 10) / 2
+
+O resultado deve ser sempre arredondado para baixo, inclusive quando negativo.
+
+| Valor do Atributo | Modificador |
+|---:|---:|
+| 1 | -5 |
+| 2–3 | -4 |
+| 4–5 | -3 |
+| 6–7 | -2 |
+| 8–9 | -1 |
+| 10–11 | 0 |
+| 12–13 | +1 |
+| 14–15 | +2 |
+| 16–17 | +3 |
+| 18–19 | +4 |
+| 20–21 | +5 |
+| 22–23 | +6 |
+| 24–25 | +7 |
+| 26–27 | +8 |
+| 28–29 | +9 |
+| 30 | +10 |
+
+#### Convenção Geral de Fórmulas
+
+Sempre que uma fórmula mencionar diretamente um atributo
+(Força, Destreza, Constituição, Inteligência, Sabedoria ou
+Carisma), deverá ser utilizado seu modificador, e não seu
+valor total.
+
+Exemplo:
+
+Um personagem com Destreza 18 possui modificador +4.
+
+Sua rolagem de Iniciativa será:
+
+1d20 + Destreza = 1d20 + 4
+
+Essa convenção é válida para todos os capítulos e apêndices
+do sistema.
+
+A tabela apresentada possui finalidade de referência e não
+estabelece um limite máximo para os atributos.
+
+
 ---
 
 ## 5. Escolha seu Antecedente
