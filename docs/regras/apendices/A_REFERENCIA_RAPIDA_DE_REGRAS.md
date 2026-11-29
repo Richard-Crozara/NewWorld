@@ -208,6 +208,10 @@ o Bloqueio é aplicado antes da Resistência.
 O dano final é arredondado para baixo quando possuir
 um valor fracionário.
 
+Modificadores negativos de Constituição são considerados
+normalmente, mas a redução total do Bloqueio nunca pode
+ser inferior a zero.
+
 
 ---
 
