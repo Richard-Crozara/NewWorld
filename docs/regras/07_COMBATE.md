@@ -467,12 +467,61 @@ Em caso de empate, a situação permanece inalterada:
 
 ### 17.8. Percepção
 
+A Percepção é utilizada para notar criaturas escondidas, armadilhas, detalhes do ambiente e outros elementos importantes.
+
+Ela pode ser utilizada de duas formas: Ativa ou Passiva.
+
+#### 17.8.1. Percepção Ativa
+
+A Percepção Ativa é utilizada quando o personagem procura intencionalmente por algo ou alguém.
+
 **1d20 + Sabedoria + Bônus de Proficiência (quando proficiente)**
 
-Caso o personagem possua Especialização em Percepção,
-o Bônus de Proficiência é duplicado.
+Caso o personagem possua Especialização em Percepção, o Bônus de Proficiência é duplicado.
 
-Utilizada para notar criaturas escondidas, armadilhas, detalhes do ambiente e outros elementos importantes.
+#### 17.8.2. Percepção Passiva
+
+A Percepção Passiva representa a capacidade do personagem de perceber elementos do ambiente sem realizar uma busca intencional.
+
+**Percepção Passiva = 10 + Modificador Total de Percepção**
+
+| Treinamento | Fórmula |
+|---|---|
+| Sem Proficiência | 10 + Sabedoria |
+| Com Proficiência | 10 + Sabedoria + BP |
+| Com Especialização | 10 + Sabedoria + (2 × BP) |
+
+Outros modificadores aplicáveis à perícia Percepção também são considerados nesse cálculo.
+
+#### 17.8.3. Vantagem e Desvantagem
+
+Quando uma circunstância conceder Vantagem ou Desvantagem em Percepção, a Percepção Passiva recebe os seguintes modificadores:
+
+| Circunstância | Modificador |
+|---|---|
+| Normal | 0 |
+| Vantagem | +5 |
+| Desvantagem | -5 |
+| Vantagem e Desvantagem simultâneas | 0 |
+
+Esses modificadores são aplicados apenas quando a circunstância for relevante para aquilo que o personagem pode perceber.
+
+Vantagens e Desvantagens não se acumulam.
+
+#### 17.8.4. Interação com a Furtividade
+
+Quando uma criatura tenta evitar a detecção de um observador que não está procurando ativamente por ela, utiliza-se a Percepção Passiva do observador como referência.
+
+Quando o observador procura intencionalmente pela criatura, realiza-se um teste de Percepção Ativa.
+
+Em ambos os casos, aplicam-se as regras gerais dos testes resistidos.
+
+Em caso de empate, a situação permanece inalterada:
+
+- Se a criatura estiver visível, permanece visível.
+- Se a criatura estiver oculta, permanece oculta.
+
+Regras específicas de habilidades ou efeitos prevalecem sobre essas regras gerais.
 
 ### 17.9. Bloqueio
 
@@ -509,7 +558,8 @@ BP = Bônus de Proficiência.
 | Iniciativa | 1d20 + Destreza |
 | Esquiva | 1d20 + Destreza + BP |
 | Furtividade | 1d20 + Destreza + BP (quando proficiente) |
-| Percepção | 1d20 + Sabedoria + BP (quando proficiente) |
+| Percepção Ativa | 1d20 + Sabedoria + BP (quando proficiente) |
+| Percepção Passiva | 10 + Modificador Total de Percepção |
 | CD de Magias | 8 + Atributo Mágico + BP |
 | Bloqueio | Constituição + Bônus do escudo |
 
