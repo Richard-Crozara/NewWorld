@@ -71,7 +71,7 @@ Durante seu turno, normalmente um personagem pode realizar:
 - Uma Ação Bônus (caso possua alguma habilidade que permita).
 - Uma Interação Livre com um objeto.
 
-Além disso, cada personagem possui uma Reação por rodada, que pode ser utilizada fora do próprio turno.
+Além disso, cada personagem possui uma Reação por rodada, que pode ser utilizada dentro ou fora do próprio turno, desde que ocorra uma situação que permita sua utilização.
 
 ---
 
@@ -125,7 +125,11 @@ Exemplos:
 
 Cada personagem possui apenas uma Reação por rodada.
 
-Ela pode ser utilizada fora do seu turno sempre que alguma habilidade ou situação permitir.
+A Reação pode ser utilizada dentro ou fora do próprio turno, desde que uma habilidade, efeito ou situação permita sua utilização.
+
+Para utilizar uma Reação, o personagem deve possuir uma Reação disponível e atender às condições exigidas pelo seu gatilho.
+
+Exemplo: durante seu próprio turno, um personagem provoca um Ataque de Oportunidade ao sair do alcance de um inimigo. Caso possua uma Reação disponível, poderá utilizá-la para Esquivar ou Bloquear o ataque, respeitando as regras dessas mecânicas.
 
 A Reação é recuperada no início do próximo turno do personagem.
 
