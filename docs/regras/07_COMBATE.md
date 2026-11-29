@@ -415,13 +415,21 @@ Sempre que uma ação exigir um teste, utilize as fórmulas abaixo.
 
 ### 17.1. Ataque Corpo a Corpo
 
-**1d20 + Força + Bônus de Proficiência**
+**1d20 + Força + Bônus de Proficiência (quando proficiente)**
+
+O Bônus de Proficiência é aplicado apenas quando o personagem possui proficiência com a arma utilizada.
 
 Armas com a propriedade Acuidade podem utilizar Destreza no lugar da Força.
 
+Regras específicas de armas, habilidades ou características podem estabelecer exceções.
+
 ### 17.2. Ataque à Distância
 
-**1d20 + Destreza + Bônus de Proficiência**
+**1d20 + Destreza + Bônus de Proficiência (quando proficiente)**
+
+O Bônus de Proficiência é aplicado apenas quando o personagem possui proficiência com a arma utilizada.
+
+Regras específicas de armas, habilidades ou características podem estabelecer exceções.
 
 ### 17.3. Ataque Mágico
 
@@ -552,8 +560,8 @@ BP = Bônus de Proficiência.
 
 | Situação | Rolagem ou Fórmula |
 |---|---|
-| Ataque Corpo a Corpo | 1d20 + Força (ou Destreza com Acuidade) + BP |
-| Ataque à Distância | 1d20 + Destreza + BP |
+| Ataque Corpo a Corpo | 1d20 + Força (ou Destreza com Acuidade) + BP (quando proficiente) |
+| Ataque à Distância | 1d20 + Destreza + BP (quando proficiente) |
 | Ataque Mágico | 1d20 + Atributo Mágico + BP |
 | Iniciativa | 1d20 + Destreza |
 | Esquiva | 1d20 + Destreza + BP |
