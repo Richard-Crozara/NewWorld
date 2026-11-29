@@ -177,7 +177,8 @@ Após um ataque ser declarado contra você, antes do dano ser rolado, é possív
 
 `1d20 + Destreza + Bônus de Proficiência`
 
-Se o resultado superar a rolagem de ataque do inimigo, o ataque erra completamente.
+Se o resultado da Esquiva for igual ou superior à rolagem
+de ataque do inimigo, o ataque erra completamente.
 
 Uma Esquiva bem-sucedida evita todo o dano.
 
