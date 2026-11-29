@@ -138,13 +138,23 @@ Uma vez por turno, o personagem pode realizar uma pequena interação sem gastar
 
 ## 9. Ataque Físico
 
-**Rolagem:**
+### Ataque Corpo a Corpo
 
-`1d20 + Força + Bônus de Proficiência`
+`1d20 + Força + Bônus de Proficiência (quando proficiente)`
 
 Armas com Acuidade podem utilizar Destreza no lugar de Força.
 
-Se o resultado igualar ou superar a Classe de Armadura do alvo, o ataque acerta.
+### Ataque à Distância
+
+`1d20 + Destreza + Bônus de Proficiência (quando proficiente)`
+
+### Aplicação da Proficiência
+
+O Bônus de Proficiência é aplicado apenas quando o personagem possui proficiência com a arma utilizada.
+
+Regras específicas de armas, habilidades ou características podem estabelecer exceções.
+
+Se o resultado igualar ou superar a Classe de Armadura do alvo, o ataque acerta, respeitando as regras de acerto e falha crítica.
 
 ---
 
@@ -386,8 +396,9 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 | Mecânica | Fórmula |
 |---|---|
 | Iniciativa | 1d20 + Destreza |
-| Ataque Físico | 1d20 + Força + Bônus de Proficiência |
-| Ataque com Acuidade | 1d20 + Força ou Destreza + Bônus de Proficiência |
+| Ataque Corpo a Corpo | 1d20 + Força + BP (quando proficiente) |
+| Ataque com Acuidade | 1d20 + (Força ou Destreza) + BP (quando proficiente) |
+| Ataque à Distância | 1d20 + Destreza + BP (quando proficiente) |
 | Ataque Mágico | 1d20 + Atributo Mágico + Bônus de Proficiência |
 | Esquiva | 1d20 + Destreza + Bônus de Proficiência |
 | Redução por Bloqueio | Constituição + bônus de escudos ou habilidades |
