@@ -324,9 +324,14 @@ A própria Essência Arcana resiste quando é forçada além do limite.
 
 Quando uma magia exige resistência, utiliza-se:
 
-**CD = 10 + Bônus de Proficiência + Inteligência**
+`CD = 8 + Bônus de Proficiência + Modificador do Atributo Principal`
 
-Essa é a medida da força de vontade do conjurador contra a resistência do alvo.
+O atributo principal é determinado pela classe ou pela
+habilidade utilizada.
+
+Caso uma habilidade ou magia estabeleça uma fórmula
+específica, sua descrição terá prioridade sobre a regra geral.
+
 
 ### 12.2. Testes de Resistência
 
@@ -814,11 +819,12 @@ Magias com grande área de efeito, transformações poderosas, invocações prol
 
 Quando uma magia puder ser evitada ou reduzida, o alvo realiza um teste de resistência.
 
-**CD da magia = 10 + Proficiência + atributo mágico da classe**
+**CD da magia = 8 + Bônus de Proficiência + atributo mágico da classe**
 
 Cada classe conjuradora define seu atributo mágico em sua descrição de classe.
 
 Caso uma classe possua formas alternativas de Expressão Arcana, sua característica específica prevalece sobre esta regra geral.
+
 
 ### 19.10. Concentração
 
