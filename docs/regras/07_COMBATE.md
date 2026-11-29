@@ -41,6 +41,25 @@ Quem obtiver o maior resultado age primeiro.
 
 A ordem permanece a mesma durante todo o combate, salvo efeitos que alterem a iniciativa.
 
+### Critérios de Desempate
+
+Em caso de empate no resultado da Iniciativa, aplicam-se os seguintes critérios:
+
+1. O participante com o maior valor de Destreza age primeiro.
+2. Caso o empate persista, o Mestre determina a ordem entre os participantes empatados.
+
+Para fins de desempate, utiliza-se o valor inteiro do atributo Destreza, e não seu modificador.
+
+### Exemplo
+
+| Personagem | Iniciativa | Destreza | Ordem |
+|---|---|---|---|
+| A | 16 | 18 | 1º |
+| B | 16 | 16 | 3º |
+| C | 16 | 17 | 2º |
+
+Caso dois participantes possuam o mesmo resultado de Iniciativa e o mesmo valor de Destreza, o Mestre decide qual deles age primeiro.
+
 ---
 
 ## 2. O Turno
