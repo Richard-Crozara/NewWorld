@@ -292,6 +292,10 @@ Quando dois personagens disputam diretamente uma ação, ambos realizam uma rola
 
 Quem obtiver o maior resultado vence a disputa.
 
+Em caso de empate, a situação permanece como estava antes da realização do teste.
+
+Regras específicas de habilidades ou mecânicas prevalecem sobre essa regra geral.
+
 ---
 
 ## 20. Magias
