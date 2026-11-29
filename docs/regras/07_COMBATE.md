@@ -451,7 +451,10 @@ Quando uma magia exige um teste de resistência:
 
 ### 17.7. Furtividade
 
-**1d20 + Destreza**
+**1d20 + Destreza + Bônus de Proficiência (quando proficiente)**
+
+Caso o personagem possua Especialização em Furtividade,
+o Bônus de Proficiência é duplicado.
 
 A Furtividade é utilizada para se esconder, evitar a detecção e permanecer despercebido.
 
@@ -464,7 +467,10 @@ Em caso de empate, a situação permanece inalterada:
 
 ### 17.8. Percepção
 
-**1d20 + Sabedoria**
+**1d20 + Sabedoria + Bônus de Proficiência (quando proficiente)**
+
+Caso o personagem possua Especialização em Percepção,
+o Bônus de Proficiência é duplicado.
 
 Utilizada para notar criaturas escondidas, armadilhas, detalhes do ambiente e outros elementos importantes.
 
@@ -502,10 +508,14 @@ BP = Bônus de Proficiência.
 | Ataque Mágico | 1d20 + Atributo Mágico + BP |
 | Iniciativa | 1d20 + Destreza |
 | Esquiva | 1d20 + Destreza + BP |
-| Furtividade | 1d20 + Destreza |
-| Percepção | 1d20 + Sabedoria |
+| Furtividade | 1d20 + Destreza + BP (quando proficiente) |
+| Percepção | 1d20 + Sabedoria + BP (quando proficiente) |
 | CD de Magias | 8 + Atributo Mágico + BP |
 | Bloqueio | Constituição + Bônus do escudo |
+
+Quando o personagem possuir Especialização na perícia
+utilizada, o Bônus de Proficiência correspondente é
+duplicado.
 
 ---
 
