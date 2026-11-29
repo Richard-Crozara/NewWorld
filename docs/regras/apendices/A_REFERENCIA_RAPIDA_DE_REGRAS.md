@@ -191,8 +191,6 @@ seguindo os mesmos critérios de uma Esquiva convencional.
 
 Também utiliza a Reação.
 
-Após sofrer um ataque corpo a corpo, o personagem pode bloquear parte do impacto.
-
 O dano recebido é reduzido em:
 
 `Constituição + bônus concedidos por escudos ou habilidades`
@@ -383,7 +381,6 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 - As fórmulas foram mantidas conforme o texto original.
 - Eventuais diferenças em relação aos capítulos principais serão analisadas durante a revisão geral.
 - A utilização dos atributos ou de seus modificadores deverá ser confirmada durante a revisão.
-- A Defesa Mágica é mencionada, mas não possui fórmula definida neste apêndice.
 - Nenhuma regra adicional foi estabelecida nesta etapa.
 
 ---
