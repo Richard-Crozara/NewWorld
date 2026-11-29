@@ -67,7 +67,7 @@ Durante seu turno, um personagem pode realizar:
 - 1 Ação;
 - 1 Ação Bônus (caso possua alguma habilidade que utilize);
 - Interação Livre;
-- Quantas Reações possuir disponíveis (fora do próprio turno).
+- Reações disponíveis, dentro ou fora do próprio turno, quando seus respectivos gatilhos permitirem.
 
 ---
 
@@ -108,7 +108,7 @@ Caso nenhuma habilidade conceda uma ação bônus, ela simplesmente não pode se
 
 Cada personagem possui 1 Reação por rodada.
 
-Ela pode ser utilizada fora do próprio turno quando um efeito permitir.
+A Reação pode ser utilizada dentro ou fora do próprio turno, desde que o personagem possua uma Reação disponível e atenda ao gatilho exigido pela habilidade, efeito ou situação.
 
 ### Exemplos
 
