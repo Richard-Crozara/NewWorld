@@ -199,6 +199,10 @@ O dano recebido é reduzido em:
 
 Algumas habilidades podem melhorar essa redução.
 
+O Bloqueio pode reduzir o dano recebido a zero,
+mas nunca a um valor negativo.
+
+
 ---
 
 ## 14. Ataque de Oportunidade
