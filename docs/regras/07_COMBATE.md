@@ -149,6 +149,20 @@ Caso contrário, o ataque acerta normalmente.
 
 Cada personagem pode realizar apenas uma Esquiva por rodada, pois ela consome sua Reação.
 
+#### Esquiva contra Acertos Críticos
+
+Acertos críticos também podem ser evitados por meio
+da Esquiva.
+
+O resultado natural 20 em uma jogada de ataque garante
+o acerto contra a Classe de Armadura (CA), mas não
+impede que o defensor utilize sua Reação para Esquivar.
+
+A Esquiva segue sua regra convencional: se o resultado
+for igual ou superior ao resultado do ataque, o golpe
+é completamente evitado, incluindo todo o dano crítico.
+
+
 ---
 
 ## 9. Bloqueio
