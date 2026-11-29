@@ -152,10 +152,15 @@ Se o resultado igualar ou superar a Classe de Armadura do alvo, o ataque acerta.
 
 **Rolagem:**
 
-`1d20 + Inteligência + Bônus de Proficiência`
+`1d20 + Atributo Mágico + Bônus de Proficiência`
+
+O atributo mágico utilizado é definido pela classe do personagem.
+
+O Bônus de Proficiência é aplicado automaticamente aos ataques mágicos.
 
 Se o resultado da jogada de ataque igualar ou superar a Classe de Armadura (CA) do alvo, o ataque é bem-sucedido.
 
+Caso uma habilidade possua uma regra específica para determinar o atributo utilizado, essa regra prevalece sobre a regra geral.
 
 ---
 
@@ -383,7 +388,7 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 | Iniciativa | 1d20 + Destreza |
 | Ataque Físico | 1d20 + Força + Bônus de Proficiência |
 | Ataque com Acuidade | 1d20 + Força ou Destreza + Bônus de Proficiência |
-| Ataque Mágico | 1d20 + Inteligência + Bônus de Proficiência |
+| Ataque Mágico | 1d20 + Atributo Mágico + Bônus de Proficiência |
 | Esquiva | 1d20 + Destreza + Bônus de Proficiência |
 | Redução por Bloqueio | Constituição + bônus de escudos ou habilidades |
 | Teste de Resistência | 1d20 + atributo indicado |
