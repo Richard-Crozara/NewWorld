@@ -158,6 +158,61 @@ Essas Reações seguem as condições, duração e limitações estabelecidas pe
 
 Exemplo: durante seu próprio turno, um personagem provoca um Ataque de Oportunidade ao sair do alcance de um inimigo. Caso possua uma Reação disponível, poderá utilizá-la para Esquivar ou Bloquear o ataque, respeitando as regras dessas mecânicas.
 
+### Momento de Ativação das Habilidades Reativas
+
+O momento de ativação de uma habilidade reativa é determinado pelo gatilho descrito em suas regras.
+
+Habilidades diferentes podem possuir momentos distintos de ativação, mesmo quando apresentam efeitos semelhantes.
+
+#### Etapas de Resolução de um Ataque
+
+A resolução de um ataque segue as seguintes etapas:
+
+1. Declaração do ataque.
+2. Rolagem de ataque e confirmação do acerto ou erro.
+3. Ativação das defesas anteriores à rolagem de dano.
+4. Rolagem e determinação do dano original.
+5. Ativação das defesas posteriores à rolagem de dano.
+6. Cálculo do dano final, incluindo reduções e Resistências.
+7. Aplicação do dano.
+8. Resolução das consequências posteriores ao dano.
+
+Caso o ataque erre ou seja completamente evitado por uma Esquiva, não ocorre a resolução do dano daquele ataque.
+
+Habilidades reativas relacionadas a ataques errados ou evitados seguem seus respectivos gatilhos.
+
+#### Padronização dos Gatilhos
+
+| Gatilho | Momento de Ativação |
+|---|---|
+| Quando uma criatura realizar um ataque | Após a declaração do ataque, antes da confirmação do acerto |
+| Quando você for atingido | Após a confirmação do acerto, antes da rolagem de dano |
+| Quando o dano for determinado | Após a rolagem de dano, antes de sua aplicação |
+| Após sofrer dano | Após a aplicação efetiva do dano |
+| Proteção passiva contra determinado dano | Automaticamente durante o cálculo do dano |
+
+#### Habilidades Defensivas
+
+A Esquiva e o Bloqueio convencionais devem ser declarados após a confirmação do acerto e antes da rolagem de dano.
+
+Habilidades defensivas ativadas pelo acerto seguem essa mesma janela de ativação, salvo quando suas descrições estabelecerem uma regra diferente.
+
+Habilidades que expressamente permitem reagir ao dano determinado podem ser utilizadas após conhecer o valor do dano, mas antes de sua aplicação.
+
+Proteções passivas são aplicadas automaticamente, desde que suas condições sejam atendidas.
+
+Habilidades ativadas após efetivamente sofrer dano não podem reduzir retroativamente esse mesmo dano, salvo exceção explícita.
+
+Todas as reduções seguem a ordem de aplicação estabelecida na seção de Bloqueio.
+
+#### Regras Específicas
+
+Uma habilidade pode estabelecer um momento de ativação diferente dos gatilhos gerais.
+
+Nesses casos, a regra específica prevalece sobre a regra geral.
+
+O personagem deve respeitar todos os requisitos, custos, limites e condições da habilidade utilizada.
+
 ---
 
 ## 7. Interação Livre
