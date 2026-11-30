@@ -154,12 +154,171 @@ Efeitos Marcados iguais não acumulam.
 
 ## 8. Cobertura
 
-Cobertura representa obstáculos entre atacante e alvo.
+Cobertura representa obstáculos físicos entre
+a origem de um ataque ou efeito e seu alvo.
+
+O nível de Cobertura depende da posição relativa
+entre o atacante, o alvo e os obstáculos
+presentes no ambiente.
+
+Uma criatura pode possuir Cobertura contra
+determinados ataques e não possuir Cobertura
+contra outros.
+
+### 8.1. Níveis de Cobertura
+
+Existem três níveis de Cobertura:
 
 | Tipo de Cobertura | Efeito |
 |---|---|
-| Meia cobertura | +2 CA |
-| Cobertura total | O alvo não pode ser diretamente alvejado |
+| Leve | +2 na Classe de Armadura |
+| Média | +5 na Classe de Armadura |
+| Total | Impede que o alvo seja diretamente alvejado através do obstáculo |
+
+#### Cobertura Leve
+
+Ocorre quando um obstáculo protege
+aproximadamente metade do corpo da criatura.
+
+Exemplos:
+
+- Muros baixos.
+- Mesas.
+- Barricadas baixas.
+
+#### Cobertura Média
+
+Ocorre quando um obstáculo protege
+a maior parte do corpo da criatura,
+deixando apenas uma pequena parte exposta.
+
+Exemplos:
+
+- Barricadas altas.
+- Janelas estreitas.
+- Frestas em obstáculos.
+
+#### Cobertura Total
+
+Ocorre quando um obstáculo protege completamente
+a criatura contra a trajetória direta do ataque
+ou efeito.
+
+Exemplos:
+
+- Paredes inteiras.
+- Portas fechadas.
+- Obstáculos completamente sólidos.
+
+O Mestre determina o nível de Cobertura
+conforme as circunstâncias.
+
+### 8.2. Nomenclatura
+
+Meia Cobertura corresponde à Cobertura Leve.
+
+Cobertura Parcial é uma expressão genérica
+que pode representar Cobertura Leve ou Média.
+
+Quando uma habilidade conceder Cobertura Parcial
+com um bônus explicitamente definido, deve-se
+respeitar o valor indicado pela habilidade.
+
+### 8.3. Interação com Ataques
+
+Os bônus de Cobertura são aplicáveis às jogadas
+de ataque cuja trajetória seja efetivamente
+obstruída pelo obstáculo.
+
+Isso inclui:
+
+- Ataques corpo a corpo.
+- Ataques à distância.
+- Ataques com armas de fogo.
+- Ataques mágicos.
+
+Cobertura Total impede que uma criatura seja
+diretamente alvejada através do obstáculo,
+salvo quando uma regra específica permitir.
+
+Um acerto crítico não permite ignorar
+automaticamente a Cobertura Total.
+
+### 8.4. Testes de Resistência
+
+Cobertura também pode conceder bônus aos Testes
+de Resistência de Destreza quando o obstáculo
+oferecer proteção efetiva contra o efeito.
+
+| Tipo de Cobertura | Bônus no Teste de Resistência de Destreza |
+|---|---|
+| Leve | +2 |
+| Média | +5 |
+
+Esses bônus não são aplicados automaticamente
+aos Testes de Resistência dos demais atributos.
+
+A aplicação depende da natureza do efeito
+e da proteção oferecida pelo obstáculo.
+
+### 8.5. Magias e Efeitos em Área
+
+Cobertura Total impede que uma criatura seja
+diretamente alvejada através do obstáculo,
+mas não garante proteção contra todos
+os efeitos em área.
+
+Um efeito poderá alcançar uma criatura
+protegida caso sua natureza ou descrição
+permita contornar ou atravessar obstáculos.
+
+Por exemplo:
+
+- Uma parede sólida pode impedir que uma
+  explosão alcance uma criatura atrás dela.
+- Uma névoa capaz de contornar obstáculos
+  poderá alcançar essa mesma criatura.
+
+Caso o efeito alcance a criatura, os bônus
+de Cobertura nos Testes de Resistência
+de Destreza somente serão aplicados quando
+o obstáculo ainda oferecer proteção efetiva.
+
+Quando a descrição do efeito não estabelecer
+sua interação com obstáculos, cabe ao Mestre
+determinar sua propagação.
+
+### 8.6. Acúmulo de Cobertura
+
+Bônus provenientes de diferentes fontes
+de Cobertura não são somados.
+
+Considera-se o nível de proteção efetivamente
+oferecido pelo conjunto dos obstáculos.
+
+Cobertura pode ser combinada com armaduras,
+escudos e outros bônus de Classe de Armadura,
+desde que suas respectivas regras permitam.
+
+### 8.7. Interação com Outras Defesas
+
+Cobertura é independente das mecânicas
+de Esquiva, Bloqueio, Resistência,
+Vantagem e Desvantagem.
+
+Essas mecânicas continuam seguindo suas
+respectivas regras.
+
+Quebra de Guarda não ignora Cobertura.
+
+### 8.8. Regras Específicas
+
+Habilidades, magias, equipamentos, artefatos
+e outros efeitos podem permitir ignorar
+ou reduzir determinados níveis de Cobertura.
+
+Nesses casos, a regra específica prevalece
+sobre a regra geral.
 
 ---
 
