@@ -204,8 +204,7 @@ Ataques que erram naturalmente não exigem uma tentativa de Esquiva.
 
 `1d20 + Destreza + Bônus de Proficiência`
 
-Se o resultado da Esquiva for igual ou superior à rolagem
-de ataque do inimigo, o ataque erra completamente.
+Se o resultado da Esquiva for igual ou superior à rolagem de ataque do inimigo, o ataque é completamente evitado.
 
 Uma Esquiva bem-sucedida evita todo o dano.
 
@@ -215,6 +214,18 @@ seguindo os mesmos critérios de uma Esquiva convencional.
 Cada personagem pode realizar apenas uma tentativa de Esquiva contra um mesmo ataque.
 
 Caso a Esquiva seja malsucedida, o defensor poderá utilizar outra Reação disponível para Bloquear o ataque, antes da rolagem de dano e desde que o ataque possa ser bloqueado.
+
+Regras específicas podem estabelecer exceções.
+
+### Interação com Habilidades Reativas
+
+Uma Esquiva bem-sucedida evita o ataque, mas não transforma a jogada de ataque original em uma falha.
+
+Para fins de ativação de habilidades reativas do defensor, um ataque evitado por Esquiva é considerado equivalente a um ataque que errou.
+
+Habilidades do atacante destinadas a repetir ou corrigir jogadas de ataque malsucedidas não são ativadas exclusivamente pelo sucesso da Esquiva do defensor.
+
+Todos os demais requisitos, custos e limitações das habilidades continuam aplicáveis.
 
 Regras específicas podem estabelecer exceções.
 
