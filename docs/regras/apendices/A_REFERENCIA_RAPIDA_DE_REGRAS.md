@@ -299,6 +299,30 @@ O Bloqueio pode reduzir o dano crítico a zero.
 
 Regras específicas podem estabelecer exceções.
 
+### Acúmulo de Reduções de Dano
+
+Reduções de dano provenientes de fontes distintas podem ser combinadas, desde que seus requisitos, custos, gatilhos e limitações sejam respeitados.
+
+A mesma fonte não pode ser aplicada repetidamente ao mesmo dano, salvo exceção explícita.
+
+A ordem de aplicação é:
+
+1. Cálculo do dano original.
+2. Reduções numéricas.
+3. Reduções proporcionais.
+4. Resistência.
+5. Arredondamento para baixo e aplicação do dano final.
+
+Reduções proporcionais são aplicadas sucessivamente, e não somadas.
+
+Múltiplas Resistências ao mesmo tipo de dano não se acumulam.
+
+Resistências podem ser combinadas com outras formas de redução de dano.
+
+O dano final nunca pode ser inferior a zero.
+
+Regras específicas podem estabelecer exceções.
+
 ---
 
 ## 14. Ataque de Oportunidade
