@@ -723,11 +723,52 @@ Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ## 14. Falha Crítica
 
-Quando um ataque obtém um resultado natural 1:
+Quando um ataque obtém um resultado natural 1 no d20:
 
-- O ataque falha automaticamente.
+- O ataque falha automaticamente, independentemente
+  dos modificadores, bônus e da Classe de Armadura
+  (CA) do alvo.
 
-O Mestre poderá aplicar uma consequência narrativa caso considere apropriado.
+### Consequências Narrativas
+
+O Mestre poderá narrar pequenas consequências
+apropriadas à situação, sem causar punições
+excessivas ao personagem.
+
+Essas consequências são opcionais e não fazem
+parte obrigatória da resolução de uma falha crítica.
+
+### Resultados Naturais em Outros Testes
+
+As regras gerais de acerto e falha crítica aplicam-se
+exclusivamente às jogadas de ataque.
+
+Resultados naturais de 1 e 20 não representam
+automaticamente falha ou sucesso em:
+
+- Testes de atributo.
+- Testes de perícia.
+- Testes de resistência.
+- Testes de Esquiva.
+- Testes resistidos.
+- Testes de concentração.
+- Rolagens de iniciativa.
+
+Essas rolagens seguem suas respectivas regras,
+considerando o resultado total e os modificadores
+aplicáveis.
+
+### Regras Específicas
+
+Habilidades, magias, condições, equipamentos,
+artefatos e outras mecânicas podem estabelecer
+efeitos específicos para determinados resultados
+naturais no d20.
+
+Nesses casos, a regra específica prevalece sobre
+a regra geral.
+
+---
 
 ---
 
