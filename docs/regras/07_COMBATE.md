@@ -506,7 +506,7 @@ O dano deve ser resolvido na seguinte ordem:
 1. Calcular o dano original, incluindo dados, modificadores, bônus e acertos críticos.
 2. Aplicar todas as reduções numéricas válidas.
 3. Aplicar sucessivamente as reduções proporcionais válidas.
-4. Aplicar a Resistência ao tipo de dano correspondente.
+4. Aplicar Resistência, Vulnerabilidade ou Imunidade aos tipos de dano correspondentes.
 5. Arredondar o resultado final para baixo e aplicar o dano.
 
 O dano nunca pode ser inferior a zero.
@@ -522,13 +522,92 @@ Por exemplo, duas reduções de 50% aplicadas sobre um dano de 40 resultam em:
 - Após a segunda redução: 10.
 - Dano final: 10.
 
-##### Acúmulo de Resistências
+##### Resistência, Vulnerabilidade e Imunidade
 
-Múltiplas fontes de Resistência ao mesmo tipo de dano não se acumulam.
+Resistência, Vulnerabilidade e Imunidade modificam
+o dano recebido conforme o tipo de dano correspondente.
 
-Um personagem que possua duas ou mais fontes de Resistência ao mesmo tipo de dano aplica essa Resistência apenas uma vez.
+| Mecânica | Efeito |
+|---|---|
+| Resistência | Reduz o dano pela metade |
+| Vulnerabilidade | Dobra o dano recebido |
+| Imunidade | Reduz o dano recebido a zero |
 
-Entretanto, Resistências podem ser combinadas com outras reduções numéricas ou proporcionais que não sejam classificadas como Resistência.
+Essas mecânicas são aplicadas após as reduções
+numéricas e proporcionais de dano.
+
+###### Acúmulo e Interação
+
+Múltiplas fontes de Resistência ao mesmo tipo
+de dano não se acumulam.
+
+Múltiplas fontes de Vulnerabilidade ao mesmo tipo
+de dano também não se acumulam.
+
+Quando Resistência e Vulnerabilidade forem
+simultaneamente aplicáveis ao mesmo dano,
+ambas se anulam.
+
+A Imunidade prevalece sobre a Resistência
+e a Vulnerabilidade.
+
+| Características Aplicáveis | Multiplicador |
+|---|---|
+| Nenhuma | x1 |
+| Resistência | x0,5 |
+| Vulnerabilidade | x2 |
+| Imunidade | x0 |
+| Resistência e Vulnerabilidade | x1 |
+| Resistência e Imunidade | x0 |
+| Vulnerabilidade e Imunidade | x0 |
+| Resistência, Vulnerabilidade e Imunidade | x0 |
+
+Resistências podem ser combinadas com outras
+reduções numéricas ou proporcionais que não
+sejam classificadas como Resistência.
+
+###### Múltiplos Tipos de Dano
+
+Quando um ataque ou efeito causar mais de um
+tipo de dano, cada tipo deverá ser considerado
+individualmente para a aplicação de Resistência,
+Vulnerabilidade e Imunidade.
+
+A proteção ou fraqueza relacionada a um tipo
+de dano não modifica automaticamente os demais
+tipos de dano presentes no mesmo ataque.
+
+Por exemplo:
+
+Uma espada encantada causa 12 pontos de dano
+cortante e 8 pontos de dano de Fogo.
+
+Caso o alvo possua Resistência a Fogo:
+
+- Dano cortante: 12.
+- Dano de Fogo: 8 x 0,5 = 4.
+- Dano total recebido: 16.
+
+Caso o alvo possua Imunidade a Fogo:
+
+- Dano cortante: 12.
+- Dano de Fogo: 0.
+- Dano total recebido: 12.
+
+###### Efeitos que Ignoram Proteções
+
+Uma habilidade ou efeito que ignore Resistências
+não ignora automaticamente Imunidades.
+
+Ignorar Resistência também não remove
+Vulnerabilidades aplicáveis ao dano causado.
+
+Caso uma Resistência seja ignorada, ela não
+participará do cálculo do dano.
+
+Habilidades, magias, equipamentos, artefatos
+e outros efeitos podem estabelecer exceções
+específicas a essas regras.
 
 ##### Exemplo de Reduções Combinadas
 
