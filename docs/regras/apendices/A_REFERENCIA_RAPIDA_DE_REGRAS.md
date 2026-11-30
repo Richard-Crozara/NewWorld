@@ -380,10 +380,12 @@ ao mesmo dano, salvo exceção explícita.
 A ordem de aplicação é:
 
 1. Cálculo do dano original.
-2. Reduções numéricas.
-3. Reduções proporcionais.
-4. Resistência, Vulnerabilidade e Imunidade.
-5. Arredondamento para baixo e aplicação do dano final.
+2. Reduções numéricas específicas.
+3. Reduções numéricas gerais.
+4. Reduções proporcionais.
+5. Resistência, Vulnerabilidade e Imunidade.
+6. Soma dos componentes de dano restantes.
+7. Arredondamento para baixo e aplicação do dano final.
 
 Reduções proporcionais são aplicadas
 sucessivamente, e não somadas.
@@ -392,6 +394,48 @@ Resistências podem ser combinadas com outras
 formas de redução de dano.
 
 O dano final nunca pode ser inferior a zero.
+
+Regras específicas podem estabelecer exceções.
+
+### Distribuição de Reduções em Danos Mistos
+
+Cada tipo de dano mantém seu próprio valor
+durante a resolução.
+
+Reduções numéricas específicas são aplicadas
+primeiro e afetam exclusivamente os componentes
+permitidos por suas regras.
+
+Reduções numéricas gerais são distribuídas
+proporcionalmente entre os componentes aplicáveis
+restantes.
+
+A redução não é multiplicada pela quantidade
+de tipos de dano presentes no ataque.
+
+Reduções proporcionais são aplicadas
+individualmente aos componentes que podem afetar.
+
+#### Exemplo
+
+Um ataque causa 12 pontos de dano cortante
+e 8 pontos de dano de Fogo.
+
+| Componente | Dano Original | Redução | Dano Restante |
+|---|---|---|---|
+| Cortante | 12 | 3 | 9 |
+| Fogo | 8 | 2 | 6 |
+| Total | 20 | 5 | 15 |
+
+#### Arredondamento
+
+Valores fracionários são preservados durante
+todas as etapas do cálculo.
+
+O arredondamento para baixo ocorre somente
+após a soma dos componentes finais.
+
+Nenhum componente pode possuir dano negativo.
 
 Regras específicas podem estabelecer exceções.
 
