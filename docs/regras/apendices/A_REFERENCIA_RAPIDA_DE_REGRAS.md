@@ -198,6 +198,29 @@ Regras específicas de armas, habilidades ou características podem estabelecer 
 
 Se o resultado igualar ou superar a Classe de Armadura do alvo, o ataque acerta, respeitando as regras de acerto e falha crítica.
 
+### Dano dos Ataques Físicos
+
+**Dano = Dados de dano base + Modificador do atributo + Bônus fixos + Dados adicionais**
+
+Ataques convencionais com armas adicionam, por padrão, o modificador do atributo utilizado na jogada de ataque.
+
+| Tipo de Ataque | Modificador de Dano |
+|---|---|
+| Arma corpo a corpo | Força |
+| Arma com Acuidade | Força ou Destreza, conforme escolhido para o ataque |
+| Arma à distância | Destreza |
+| Arma de fogo | Destreza |
+| Ataque desarmado | Conforme suas regras específicas |
+| Ataque natural | Conforme suas regras específicas |
+
+O Bônus de Proficiência não é adicionado automaticamente ao dano.
+
+Modificadores negativos são aplicados normalmente.
+
+O dano original nunca pode ser inferior a zero.
+
+Regras específicas podem estabelecer exceções.
+
 ---
 
 ## 10. Ataque Mágico
@@ -213,6 +236,16 @@ O Bônus de Proficiência é aplicado automaticamente aos ataques mágicos.
 Se o resultado da jogada de ataque igualar ou superar a Classe de Armadura (CA) do alvo, o ataque é bem-sucedido.
 
 Caso uma habilidade possua uma regra específica para determinar o atributo utilizado, essa regra prevalece sobre a regra geral.
+
+### Dano dos Ataques Mágicos
+
+Magias e habilidades especiais utilizam as fórmulas de dano estabelecidas em suas respectivas descrições.
+
+Modificadores de atributos, bônus fixos e dados adicionais são incluídos quando previstos pelas regras aplicáveis.
+
+O Bônus de Proficiência não é adicionado automaticamente ao dano.
+
+O dano original nunca pode ser inferior a zero.
 
 ---
 
@@ -536,6 +569,9 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 | Furtividade | 1d20 + Destreza + BP (quando proficiente) |
 | Percepção Ativa | 1d20 + Sabedoria + BP (quando proficiente) |
 | Percepção Passiva | 10 + Modificador Total de Percepção |
+| Dano com Arma | Dados de dano + Modificador do atributo + Bônus fixos + Dados adicionais |
+| Dano Mágico | Conforme a descrição da magia |
+| Dano de Habilidade Especial | Conforme a descrição da habilidade |
 
 ---
 
