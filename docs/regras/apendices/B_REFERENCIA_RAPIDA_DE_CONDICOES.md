@@ -239,9 +239,42 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 
 ## 22. Quebra de Guarda
 
-- Ignora resistências concedidas por defesa.
-- Ignora bônus temporários de proteção.
-- Não ignora imunidades.
+Propriedade de ataques ou efeitos que permite
+ignorar determinadas proteções defensivas.
+
+### Proteções Ignoradas
+
+- Bloqueio.
+- Bônus temporários de proteção na CA.
+- Resistências concedidas por armaduras.
+- Resistências concedidas por posturas defensivas.
+- Resistências concedidas por habilidades
+  de proteção defensiva.
+- Reduções de dano concedidas por proteções
+  temporárias.
+
+### Proteções Preservadas
+
+- Classe de Armadura permanente.
+- Esquiva.
+- Cobertura.
+- Resistências raciais ou naturais.
+- Imunidades.
+- Testes de Resistência.
+- Demais reduções de dano não classificadas
+  como proteções defensivas ignoradas.
+
+Vulnerabilidades aplicáveis permanecem válidas.
+
+### Regras Gerais
+
+- Não garante acerto automático.
+- O defensor deve ser informado antes de
+  decidir utilizar suas Reações.
+- Ignora proteções apenas durante a resolução
+  do ataque ou efeito correspondente.
+- Não remove permanentemente as proteções.
+- Regras específicas podem estabelecer exceções.
 
 ---
 
