@@ -498,11 +498,33 @@ Regras específicas podem estabelecer exceções.
 
 ## 18. Falha Crítica
 
-Ao obter um 1 natural no d20:
+Ao obter um resultado natural 1 no d20 em uma
+jogada de ataque:
 
-O ataque falha automaticamente.
+- O ataque falha automaticamente, independentemente
+  dos modificadores, bônus e da CA do alvo.
 
-O Mestre pode narrar pequenas consequências apropriadas à situação, sem causar punições excessivas ao jogador.
+O Mestre pode narrar pequenas consequências
+apropriadas à situação, sem causar punições
+excessivas ao personagem.
+
+Essas consequências são opcionais.
+
+### Resultados Naturais em Outros Testes
+
+As regras gerais de acerto e falha crítica aplicam-se
+exclusivamente às jogadas de ataque.
+
+Nos demais testes e rolagens, resultados naturais
+de 1 e 20 não representam automaticamente falha
+ou sucesso.
+
+Cada rolagem segue suas respectivas regras e
+considera os modificadores aplicáveis.
+
+Regras específicas podem estabelecer exceções.
+
+---
 
 ---
 
