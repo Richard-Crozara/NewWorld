@@ -370,25 +370,62 @@ Regras específicas podem estabelecer exceções.
 
 ### Acúmulo de Reduções de Dano
 
-Reduções de dano provenientes de fontes distintas podem ser combinadas, desde que seus requisitos, custos, gatilhos e limitações sejam respeitados.
+Reduções de dano provenientes de fontes distintas
+podem ser combinadas, desde que seus requisitos,
+custos, gatilhos e limitações sejam respeitados.
 
-A mesma fonte não pode ser aplicada repetidamente ao mesmo dano, salvo exceção explícita.
+A mesma fonte não pode ser aplicada repetidamente
+ao mesmo dano, salvo exceção explícita.
 
 A ordem de aplicação é:
 
 1. Cálculo do dano original.
 2. Reduções numéricas.
 3. Reduções proporcionais.
-4. Resistência.
+4. Resistência, Vulnerabilidade e Imunidade.
 5. Arredondamento para baixo e aplicação do dano final.
 
-Reduções proporcionais são aplicadas sucessivamente, e não somadas.
+Reduções proporcionais são aplicadas
+sucessivamente, e não somadas.
 
-Múltiplas Resistências ao mesmo tipo de dano não se acumulam.
-
-Resistências podem ser combinadas com outras formas de redução de dano.
+Resistências podem ser combinadas com outras
+formas de redução de dano.
 
 O dano final nunca pode ser inferior a zero.
+
+Regras específicas podem estabelecer exceções.
+
+### Resistência, Vulnerabilidade e Imunidade
+
+| Mecânica | Efeito |
+|---|---|
+| Resistência | Dano reduzido pela metade |
+| Vulnerabilidade | Dano dobrado |
+| Imunidade | Dano reduzido a zero |
+
+Resistências ao mesmo tipo de dano não se acumulam.
+
+Vulnerabilidades ao mesmo tipo de dano também
+não se acumulam.
+
+Resistência e Vulnerabilidade simultaneamente
+aplicáveis ao mesmo dano se anulam.
+
+A Imunidade prevalece sobre ambas.
+
+#### Múltiplos Tipos de Dano
+
+Cada tipo de dano deve ser considerado
+individualmente para a aplicação de Resistência,
+Vulnerabilidade e Imunidade.
+
+Uma proteção ou fraqueza relacionada a um tipo
+de dano não modifica automaticamente os demais.
+
+#### Efeitos que Ignoram Proteções
+
+Ignorar Resistência não significa ignorar
+Imunidade ou remover Vulnerabilidade.
 
 Regras específicas podem estabelecer exceções.
 
