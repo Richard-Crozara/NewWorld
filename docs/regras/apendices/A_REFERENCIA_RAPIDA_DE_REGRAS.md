@@ -446,6 +446,46 @@ das mecânicas de Vantagem e Desvantagem.
 O cancelamento de Vantagem e Desvantagem não
 remove os bônus ou penalidades numéricas aplicáveis.
 
+#### Acúmulo de Modificadores
+
+Bônus e penalidades provenientes de efeitos
+distintos podem ser acumulados.
+
+Aplicações repetidas de um mesmo efeito ou
+de efeitos equivalentes não se acumulam
+automaticamente, mesmo quando provenientes
+de personagens diferentes.
+
+Entre bônus não cumulativos, prevalece o maior.
+
+Entre penalidades não cumulativas, prevalece
+a mais intensa.
+
+Os modificadores aplicáveis são somados
+algebricamente.
+
+#### Exemplos
+
+| Modificadores | Resultado |
+|---|---|
+| Bônus distintos de +2 e +3 | +5 |
+| Bônus equivalentes de +2 e +3 | +3 |
+| Penalidades distintas de -2 e -3 | -5 |
+| Penalidades equivalentes de -2 e -3 | -3 |
+| Bônus de +3 e penalidade de -2 | +1 |
+
+#### Duração dos Efeitos
+
+Efeitos não cumulativos continuam seguindo
+suas durações e condições originais.
+
+Quando o efeito mais intenso terminar, outro
+efeito não cumulativo que ainda esteja ativo
+poderá voltar a contribuir para o valor final.
+
+Regras específicas de acúmulo prevalecem
+sobre as regras gerais.
+
 ### 16.5. Percepção Passiva
 
 | Circunstância | Modificador |
