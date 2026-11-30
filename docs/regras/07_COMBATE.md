@@ -596,9 +596,66 @@ Caso um personagem possua ambas ao mesmo tempo, elas se anulam.
 Quando um ataque obtém um resultado natural 20 no d20:
 
 - O ataque acerta automaticamente.
-- Todos os dados de dano são dobrados.
+- A quantidade de dados de dano integrantes do ataque é dobrada.
 
-Modificadores fixos não são dobrados.
+### Cálculo do Dano Crítico
+
+O acerto crítico dobra a quantidade de dados de dano rolados, e não o resultado obtido na rolagem.
+
+Modificadores de atributos e bônus fixos de dano não são dobrados.
+
+São dobrados:
+
+- Dados de dano base da arma.
+- Dados de dano base da magia.
+- Dados adicionais provenientes de habilidades.
+- Dados adicionais provenientes de encantamentos.
+- Outros dados que integrem diretamente o dano do ataque.
+
+Todos os requisitos, custos e limitações das fontes de dano adicional devem ser respeitados.
+
+### Dados Exclusivos de Acertos Críticos
+
+Dados adicionais concedidos exclusivamente pela ocorrência de um acerto crítico são acrescentados após a duplicação dos dados convencionais do ataque.
+
+Esses dados adicionais não são dobrados novamente.
+
+### Danos Independentes
+
+Danos independentes do ataque original não são automaticamente dobrados pela ocorrência de um acerto crítico.
+
+Isso inclui:
+
+- Danos periódicos.
+- Danos causados por condições em turnos posteriores.
+- Danos de efeitos secundários independentes.
+- Danos causados a outras criaturas por efeitos secundários do ataque.
+
+### Exemplos
+
+#### Ataque Convencional
+
+Uma arma causa 1d8 de dano e recebe um modificador de atributo igual a +4.
+
+- Dano normal: 1d8 + 4.
+- Dano crítico: 2d8 + 4.
+
+#### Ataque com Dados Adicionais
+
+Uma arma causa 1d8 de dano, recebe um modificador de atributo igual a +4 e possui um encantamento que adiciona 1d6 de dano ao ataque.
+
+- Dano normal: 1d8 + 1d6 + 4.
+- Dano crítico: 2d8 + 2d6 + 4.
+
+#### Ataque com Dados Exclusivos do Crítico
+
+Uma arma causa 1d12 de dano e recebe um modificador de atributo igual a +4.
+
+Uma habilidade concede 1d12 adicional exclusivamente quando ocorre um acerto crítico.
+
+- Dano normal: 1d12 + 4.
+- Dano crítico: 2d12 + 1d12 + 4.
+- Dano crítico total: 3d12 + 4.
 
 ### Interação com Defesas
 
@@ -609,6 +666,18 @@ Uma Esquiva bem-sucedida pode evitar completamente um acerto crítico.
 O Bloqueio reduz normalmente o dano causado por um acerto crítico, desde que o ataque possa ser bloqueado.
 
 Ambas as defesas seguem suas respectivas regras, custos, condições e limitações.
+
+O dano crítico deve ser calculado integralmente antes da aplicação das reduções de dano.
+
+### Regras Específicas
+
+Armas, magias, habilidades, encantamentos, artefatos e outros efeitos podem estabelecer regras específicas para o cálculo do dano crítico.
+
+Essas regras podem impedir ou modificar a duplicação de determinados dados de dano.
+
+Nesses casos, a regra específica prevalece sobre a regra geral.
+
+---
 
 ---
 
