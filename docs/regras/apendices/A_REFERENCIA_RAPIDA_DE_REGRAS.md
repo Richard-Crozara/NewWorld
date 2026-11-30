@@ -287,6 +287,18 @@ Esse limite aplica-se exclusivamente à Esquiva e ao Bloqueio. Outras habilidade
 
 Regras específicas podem estabelecer exceções.
 
+### Bloqueio contra Acertos Críticos
+
+Acertos críticos podem ser bloqueados normalmente, desde que o ataque possa ser bloqueado.
+
+A ocorrência de um acerto crítico não altera a capacidade de redução do Bloqueio.
+
+A redução é aplicada após o cálculo do dano crítico e antes da aplicação de Resistências.
+
+O Bloqueio pode reduzir o dano crítico a zero.
+
+Regras específicas podem estabelecer exceções.
+
 ---
 
 ## 14. Ataque de Oportunidade
@@ -338,6 +350,8 @@ Ao obter um 20 natural no d20:
 - Todos os dados de dano são rolados duas vezes.
 
 Bônus fixos não são duplicados.
+
+Acertos críticos podem ser evitados por Esquiva ou ter seu dano reduzido por Bloqueio, respeitando as regras de cada defesa.
 
 ---
 
