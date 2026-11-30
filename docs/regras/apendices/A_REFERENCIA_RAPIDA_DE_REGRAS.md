@@ -253,7 +253,9 @@ O dano original nunca pode ser inferior a zero.
 
 A Classe de Armadura (CA) representa a dificuldade para acertar um personagem.
 
-Ataques só acertam quando igualam ou superam esse valor.
+Uma jogada de ataque é bem-sucedida quando seu resultado iguala ou supera a Classe de Armadura (CA) do alvo, respeitando as regras de Acerto Crítico e Falha Crítica.
+
+Uma jogada de ataque bem-sucedida ainda pode ser evitada por meio de uma Esquiva, conforme suas respectivas regras.
 
 ---
 
@@ -560,7 +562,7 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 | Ataque à Distância | 1d20 + Destreza + BP (quando proficiente) |
 | Ataque Mágico | 1d20 + Atributo Mágico + Bônus de Proficiência |
 | Esquiva | 1d20 + Destreza + Bônus de Proficiência |
-| Redução por Bloqueio | Constituição + bônus de escudos ou habilidades |
+| Redução por Bloqueio | Constituição + bônus de escudos ou habilidades (mínimo 0) |
 | Teste de Resistência | 1d20 + atributo indicado + BP (quando proficiente) |
 | CD das Habilidades | 8 + Modificador do Atributo Principal + Bônus de Proficiência |
 | Vantagem | Maior resultado de 2d20 |
@@ -578,10 +580,10 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 ## Observações de Documentação
 
 - Este apêndice possui finalidade de consulta rápida.
-- As fórmulas foram mantidas conforme o texto original.
-- Eventuais diferenças em relação aos capítulos principais serão analisadas durante a revisão geral.
-- A utilização dos atributos ou de seus modificadores deverá ser confirmada durante a revisão.
-- Nenhuma regra adicional foi estabelecida nesta etapa.
+- Seu conteúdo deve permanecer atualizado conforme as regras estabelecidas nos capítulos principais.
+- As fórmulas que utilizam atributos referem-se aos seus respectivos modificadores, salvo indicação contrária.
+- Em caso de divergência, devem ser consultadas as regras completas dos capítulos correspondentes.
+- Regras específicas de habilidades, magias, equipamentos e outros efeitos prevalecem sobre as regras gerais.
 
 ---
 
