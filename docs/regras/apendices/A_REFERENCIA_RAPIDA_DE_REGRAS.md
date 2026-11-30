@@ -216,7 +216,15 @@ seguindo os mesmos critérios de uma Esquiva convencional.
 
 ## 13. Bloqueio
 
-Também utiliza a Reação.
+O Bloqueio consome uma Reação disponível.
+
+Deve ser declarado após a confirmação do acerto do ataque, mas antes da rolagem de dano.
+
+O defensor deve conhecer o resultado total do ataque e saber se ocorreu um acerto crítico antes de decidir se utilizará sua Reação.
+
+Após a declaração do Bloqueio, a Reação é consumida, o dano é rolado e a redução correspondente é aplicada.
+
+Ataques que erram naturalmente não exigem um Bloqueio.
 
 O dano recebido é reduzido em:
 
