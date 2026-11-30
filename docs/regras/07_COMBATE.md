@@ -695,8 +695,6 @@ Esses testes representam o risco de utilizar um poder além dos próprios limite
 
 ## 17. Rolagens e Fórmulas
 
-> Esta seção está identificada no livro original como "CAPÍTULO ?: ROLAGENS E FÓRMULAS", ainda sem numeração definitiva.
-
 Sempre que uma ação exigir um teste, utilize as fórmulas abaixo.
 
 ### 17.1. Ataque Corpo a Corpo
@@ -950,7 +948,7 @@ BP = Bônus de Proficiência.
 | Percepção Ativa | 1d20 + Sabedoria + BP (quando proficiente) |
 | Percepção Passiva | 10 + Modificador Total de Percepção |
 | CD de Magias | 8 + Atributo Mágico + BP |
-| Bloqueio | Constituição + Bônus do escudo |
+| Bloqueio | Constituição + bônus de escudos ou habilidades (mínimo 0) |
 | Teste de Resistência | 1d20 + Atributo Indicado + BP (quando proficiente) |
 | Dano com Arma | Dados de dano + Modificador do atributo + Bônus fixos + Dados adicionais |
 | Dano Mágico | Conforme a descrição da magia |
