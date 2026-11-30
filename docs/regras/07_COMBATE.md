@@ -574,7 +574,8 @@ Essa opção representa um personagem focado exclusivamente em sobreviver durant
 
 ## 12. Vantagem e Desvantagem
 
-Diversas habilidades podem conceder Vantagem ou Desvantagem.
+Diversas habilidades, condições e circunstâncias
+podem conceder Vantagem ou Desvantagem.
 
 ### 12.1. Vantagem
 
@@ -586,9 +587,76 @@ Role dois d20 e utilize o menor resultado.
 
 ### 12.3. Acúmulo e Anulação
 
-Vantagens e Desvantagens não se acumulam.
+Múltiplas fontes de Vantagem não se acumulam
+entre si.
 
-Caso um personagem possua ambas ao mesmo tempo, elas se anulam.
+Múltiplas fontes de Desvantagem também não se
+acumulam entre si.
+
+Quando uma mesma rolagem possuir pelo menos uma
+fonte de Vantagem e uma fonte de Desvantagem,
+ambas as mecânicas são anuladas.
+
+Nesse caso, o personagem realiza a rolagem
+utilizando apenas um d20, independentemente
+da quantidade de fontes de cada tipo.
+
+Apenas fontes aplicáveis à rolagem em questão
+devem ser consideradas.
+
+#### Exemplos
+
+| Vantagens | Desvantagens | Rolagem |
+|---|---|---|
+| 0 | 0 | 1d20 |
+| 1 | 0 | Maior de 2d20 |
+| 3 | 0 | Maior de 2d20 |
+| 0 | 1 | Menor de 2d20 |
+| 0 | 3 | Menor de 2d20 |
+| 1 | 1 | 1d20 |
+| 3 | 1 | 1d20 |
+| 1 | 3 | 1d20 |
+
+### 12.4. Bônus e Penalidades Numéricas
+
+Vantagem e Desvantagem são mecânicas distintas
+dos bônus e penalidades numéricas.
+
+Bônus numéricos acrescentam valores ao resultado
+da rolagem.
+
+Penalidades numéricas subtraem valores do resultado
+da rolagem.
+
+O cancelamento entre Vantagem e Desvantagem não
+remove os bônus ou penalidades numéricas aplicáveis.
+
+Um personagem pode receber Vantagem ou Desvantagem
+e, simultaneamente, receber bônus ou penalidades
+numéricas na mesma rolagem.
+
+### 12.5. Interação com a Percepção Passiva
+
+Na Percepção Passiva, Vantagem e Desvantagem
+seguem as regras de acúmulo e anulação.
+
+- Uma ou mais fontes de Vantagem: +5.
+- Uma ou mais fontes de Desvantagem: -5.
+- Fontes simultâneas de Vantagem e Desvantagem:
+  nenhum modificador decorrente dessas mecânicas.
+
+Os demais modificadores aplicáveis são preservados.
+
+### 12.6. Regras Específicas
+
+Habilidades, magias, condições, equipamentos,
+artefatos e outros efeitos podem estabelecer
+exceções às regras gerais de Vantagem e Desvantagem.
+
+Nesses casos, a regra específica prevalece sobre
+a regra geral.
+
+---
 
 ---
 
