@@ -212,6 +212,12 @@ Uma Esquiva bem-sucedida evita todo o dano.
 Acertos críticos também podem ser esquivados,
 seguindo os mesmos critérios de uma Esquiva convencional.
 
+Cada personagem pode realizar apenas uma tentativa de Esquiva contra um mesmo ataque.
+
+Caso a Esquiva seja malsucedida, o defensor poderá utilizar outra Reação disponível para Bloquear o ataque, antes da rolagem de dano e desde que o ataque possa ser bloqueado.
+
+Regras específicas podem estabelecer exceções.
+
 ---
 
 ## 13. Bloqueio
@@ -256,6 +262,19 @@ Efeitos em área, ataques exclusivamente mentais e
 danos contínuos não podem ser bloqueados, salvo
 quando uma regra específica permitir.
 
+### Combinação de Defesas
+
+Contra um mesmo ataque, o defensor pode realizar, no máximo, uma tentativa de Esquiva e um Bloqueio.
+
+O Bloqueio pode ser utilizado após uma Esquiva malsucedida, consumindo outra Reação disponível.
+
+Não é permitido repetir a mesma defesa ou tentar Esquivar após declarar um Bloqueio.
+
+Ambas as defesas devem ser declaradas antes da rolagem de dano.
+
+Esse limite aplica-se exclusivamente à Esquiva e ao Bloqueio. Outras habilidades reativas seguem seus próprios gatilhos, custos e limitações.
+
+Regras específicas podem estabelecer exceções.
 
 ---
 
