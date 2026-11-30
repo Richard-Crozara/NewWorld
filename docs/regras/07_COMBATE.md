@@ -503,13 +503,104 @@ Habilidades que exigem Reações continuam consumindo suas respectivas Reações
 
 O dano deve ser resolvido na seguinte ordem:
 
-1. Calcular o dano original, incluindo dados, modificadores, bônus e acertos críticos.
-2. Aplicar todas as reduções numéricas válidas.
-3. Aplicar sucessivamente as reduções proporcionais válidas.
-4. Aplicar Resistência, Vulnerabilidade ou Imunidade aos tipos de dano correspondentes.
-5. Arredondar o resultado final para baixo e aplicar o dano.
+1. Calcular o dano original, incluindo dados,
+   modificadores, bônus e acertos críticos.
+2. Aplicar as reduções numéricas específicas.
+3. Aplicar as reduções numéricas gerais.
+4. Aplicar sucessivamente as reduções proporcionais
+   válidas.
+5. Aplicar Resistência, Vulnerabilidade ou Imunidade
+   aos tipos de dano correspondentes.
+6. Somar os componentes de dano restantes.
+7. Arredondar o resultado final para baixo e
+   aplicar o dano.
 
-O dano nunca pode ser inferior a zero.
+Valores fracionários devem ser preservados durante
+todas as etapas do cálculo.
+
+Nenhum componente de dano pode possuir valor
+inferior a zero.
+
+O dano final também nunca pode ser inferior a zero.
+
+##### Distribuição das Reduções Numéricas
+
+Quando um ataque ou efeito causar múltiplos tipos
+de dano, cada componente deverá manter seu próprio
+valor durante a resolução.
+
+Uma redução numérica não é multiplicada pela
+quantidade de tipos de dano presentes no ataque.
+
+###### Reduções Numéricas Específicas
+
+Reduções específicas afetam exclusivamente os
+componentes de dano permitidos por suas regras.
+
+Essas reduções são aplicadas antes das reduções
+numéricas gerais.
+
+Caso uma redução específica seja superior ao dano
+que pode afetar, seu valor excedente não poderá
+ser transferido para componentes incompatíveis.
+
+Por exemplo:
+
+Um ataque causa 12 pontos de dano cortante e
+8 pontos de dano de Fogo.
+
+Uma habilidade reduz 5 pontos de dano físico.
+
+- Dano cortante restante: 7.
+- Dano de Fogo restante: 8.
+- Dano total restante: 15.
+
+###### Reduções Numéricas Gerais
+
+Reduções numéricas gerais são distribuídas
+proporcionalmente entre os componentes de dano
+que podem ser afetados.
+
+A proporção deve considerar os valores restantes
+após a aplicação das reduções numéricas específicas.
+
+A redução efetivamente aplicada não pode superar
+a soma dos componentes de dano aplicáveis.
+
+A distribuição segue a fórmula:
+
+Redução do componente = Redução efetiva x
+(Dano do componente / Dano total aplicável)
+
+Caso o dano total aplicável seja igual a zero,
+nenhuma redução adicional será aplicada.
+
+Por exemplo:
+
+Um ataque causa 12 pontos de dano cortante e
+8 pontos de dano de Fogo.
+
+O defensor utiliza um Bloqueio que reduz
+5 pontos de dano.
+
+- Dano total original: 20.
+- Proporção do dano cortante: 60%.
+- Proporção do dano de Fogo: 40%.
+- Redução do dano cortante: 3.
+- Redução do dano de Fogo: 2.
+- Dano cortante restante: 9.
+- Dano de Fogo restante: 6.
+- Dano total restante: 15.
+
+###### Limitações
+
+A distribuição proporcional deve considerar
+apenas os componentes que a redução pode afetar.
+
+Nenhum componente pode possuir dano negativo.
+
+Regras específicas podem estabelecer métodos
+diferentes de distribuição.
 
 ##### Reduções Proporcionais
 
@@ -521,6 +612,16 @@ Por exemplo, duas reduções de 50% aplicadas sobre um dano de 40 resultam em:
 - Após a primeira redução: 20.
 - Após a segunda redução: 10.
 - Dano final: 10.
+
+Quando um ataque possuir múltiplos tipos de dano,
+cada redução proporcional deverá ser aplicada
+individualmente aos componentes que puder afetar.
+
+Reduções proporcionais provenientes de fontes
+distintas são aplicadas sucessivamente.
+
+Os valores fracionários resultantes devem ser
+preservados até o cálculo do dano total final.
 
 ##### Resistência, Vulnerabilidade e Imunidade
 
@@ -593,6 +694,34 @@ Caso o alvo possua Imunidade a Fogo:
 - Dano cortante: 12.
 - Dano de Fogo: 0.
 - Dano total recebido: 12.
+
+Após a aplicação de todas as reduções, Resistências,
+Vulnerabilidades e Imunidades, os componentes
+restantes devem ser somados.
+
+O arredondamento para baixo ocorre somente após
+a soma de todos os componentes de dano.
+
+Valores individuais não devem ser arredondados
+durante as etapas intermediárias.
+
+Por exemplo:
+
+Um ataque causa 7 pontos de dano cortante e
+3 pontos de dano de Fogo.
+
+Uma redução numérica geral de 5 pontos é aplicada.
+
+- Dano cortante restante: 3,5.
+- Dano de Fogo restante: 1,5.
+- Dano total restante: 5.
+
+Caso o alvo também possua Resistência a Fogo:
+
+- Dano cortante final: 3,5.
+- Dano de Fogo final: 0,75.
+- Soma dos componentes: 4,25.
+- Dano final recebido: 4.
 
 ###### Efeitos que Ignoram Proteções
 
