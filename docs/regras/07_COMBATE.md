@@ -178,7 +178,21 @@ Caso tente realizar várias interações complexas, o Mestre poderá exigir o us
 
 ## 8. Esquiva
 
-Quando um ataque acertaria o personagem, ele pode gastar sua Reação para tentar evitá-lo completamente.
+Quando um ataque acertaria o personagem, ele pode gastar uma Reação disponível para tentar evitá-lo completamente.
+
+### Momento de Utilização
+
+A Esquiva deve ser declarada após a confirmação do acerto do ataque, mas antes da rolagem de dano.
+
+Antes de decidir se utilizará a Esquiva, o defensor deve conhecer:
+
+- O resultado total da jogada de ataque;
+- A confirmação de que o ataque acertaria;
+- A ocorrência de um acerto crítico, quando aplicável.
+
+O defensor não deve conhecer o resultado da rolagem de dano antes de tomar essa decisão.
+
+Ataques que erram naturalmente não exigem uma tentativa de Esquiva e não consomem uma Reação do defensor.
 
 ### Rolagem
 
