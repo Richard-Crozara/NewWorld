@@ -227,6 +227,34 @@ Essa decisão deve ocorrer antes da rolagem de dano.
 
 Regras específicas podem estabelecer exceções.
 
+#### Interação com Gatilhos de Erro de Ataque
+
+Uma Esquiva bem-sucedida não altera o resultado original da jogada de ataque, mas impede que o ataque atinja o defensor.
+
+Para fins de resolução, existem três resultados possíveis:
+
+- **Ataque errado:** a jogada de ataque falhou contra a Classe de Armadura (CA) ou ocorreu uma falha crítica.
+- **Ataque evitado:** a jogada de ataque foi bem-sucedida, mas o defensor evitou o ataque por meio de uma Esquiva.
+- **Ataque acertado:** a jogada de ataque foi bem-sucedida e o ataque não foi evitado.
+
+Para fins de ativação de habilidades reativas do defensor, um ataque evitado por Esquiva é considerado equivalente a um ataque que errou.
+
+O defensor ainda deve atender aos demais requisitos, custos e limitações da habilidade utilizada.
+
+Habilidades do atacante que permitem repetir, corrigir ou transformar jogadas de ataque malsucedidas em acertos não são ativadas exclusivamente porque o defensor realizou uma Esquiva bem-sucedida.
+
+Regras específicas podem estabelecer exceções.
+
+##### Exemplo
+
+Um inimigo realiza um ataque corpo a corpo contra um Guerreiro e obtém um resultado suficiente para acertá-lo.
+
+O Guerreiro utiliza uma Reação para Esquivar e obtém sucesso.
+
+Caso possua outra Reação disponível e atenda aos requisitos de uma habilidade de contra-ataque, poderá utilizá-la.
+
+O atacante, entretanto, não poderá utilizar uma habilidade destinada a corrigir uma jogada de ataque malsucedida apenas porque seu ataque foi evitado pela Esquiva.
+
 ---
 
 ## 9. Bloqueio
