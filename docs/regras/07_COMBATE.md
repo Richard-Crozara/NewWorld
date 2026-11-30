@@ -264,9 +264,10 @@ Cada tentativa de Esquiva consome uma Reação disponível do personagem.
 Acertos críticos também podem ser evitados por meio
 da Esquiva.
 
-O resultado natural 20 em uma jogada de ataque garante
-o acerto contra a Classe de Armadura (CA), mas não
-impede que o defensor utilize sua Reação para Esquivar.
+Um resultado natural dentro da margem de acerto
+crítico aplicável garante o acerto automático contra
+a Classe de Armadura (CA), mas não impede que o
+defensor utilize sua Reação para Esquivar.
 
 A Esquiva segue sua regra convencional: se o resultado
 for igual ou superior ao resultado do ataque, o golpe
@@ -593,10 +594,49 @@ Caso um personagem possua ambas ao mesmo tempo, elas se anulam.
 
 ## 13. Acerto Crítico
 
-Quando um ataque obtém um resultado natural 20 no d20:
+Quando o resultado natural de uma jogada de ataque estiver dentro da margem de acerto crítico aplicável:
 
-- O ataque acerta automaticamente.
+- O ataque acerta automaticamente, independentemente da Classe de Armadura (CA) do alvo.
 - A quantidade de dados de dano integrantes do ataque é dobrada.
+
+A margem convencional de acerto crítico corresponde ao resultado natural 20 no d20.
+
+### Margem de Acerto Crítico Aprimorada
+
+Habilidades, equipamentos, encantamentos, artefatos e outros efeitos podem ampliar a margem de acerto crítico de um ataque.
+
+Qualquer resultado natural dentro da margem aplicável garante um acerto crítico, independentemente da Classe de Armadura (CA) do alvo.
+
+| Margem de Acerto Crítico | Resultados Naturais | Probabilidade Base |
+|---|---|---|
+| Convencional | 20 | 5% |
+| Aprimorada | 19–20 | 10% |
+| Superior | 18–20 | 15% |
+
+As probabilidades apresentadas consideram uma rolagem convencional de d20, sem Vantagem ou Desvantagem.
+
+#### Acúmulo de Margens de Acerto Crítico
+
+Quando múltiplas fontes estabelecerem margens de acerto crítico diferentes para um mesmo ataque, prevalece a margem mais abrangente entre as fontes aplicáveis.
+
+Margens de acerto crítico não se acumulam automaticamente.
+
+Por exemplo:
+
+- Duas fontes que concedem margem de 19–20 resultam em uma margem de 19–20.
+- Uma fonte que concede margem de 19–20 e outra que concede margem de 18–20 resultam em uma margem de 18–20.
+
+Uma regra específica pode permitir a ampliação adicional de uma margem existente.
+
+#### Limitações
+
+A ampliação da margem de acerto crítico não elimina os demais requisitos necessários para realizar um ataque válido.
+
+O acerto automático contra a Classe de Armadura não permite atingir alvos que não possam ser atacados normalmente.
+
+Acertos críticos aprimorados seguem as mesmas regras de cálculo de dano, Esquiva e Bloqueio dos acertos críticos convencionais.
+
+Regras específicas podem estabelecer exceções.
 
 ### Cálculo do Dano Crítico
 
