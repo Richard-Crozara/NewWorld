@@ -223,7 +223,25 @@ for igual ou superior ao resultado do ataque, o golpe
 
 ## 9. Bloqueio
 
-Em vez de tentar evitar completamente um golpe, o personagem pode utilizar sua Reação para absorver parte do impacto.
+Em vez de tentar evitar completamente um golpe, o personagem pode utilizar uma Reação disponível para absorver parte do impacto.
+
+### Momento de Utilização
+
+O Bloqueio deve ser declarado após a confirmação do acerto do ataque, mas antes da rolagem de dano.
+
+Antes de decidir se utilizará o Bloqueio, o defensor deve conhecer:
+
+- O resultado total da jogada de ataque;
+- A confirmação de que o ataque acertaria;
+- A ocorrência de um acerto crítico, quando aplicável.
+
+O defensor não deve conhecer o resultado da rolagem de dano antes de tomar essa decisão.
+
+Após a declaração do Bloqueio, a Reação é consumida e o dano do ataque é rolado normalmente.
+
+A redução do Bloqueio é então aplicada ao dano recebido, respeitando as regras de redução mínima, dano mínimo e interação com Resistências.
+
+Ataques que erram naturalmente não exigem um Bloqueio e não consomem uma Reação do defensor.
 
 Ao bloquear um ataque, o dano recebido é reduzido em:
 
