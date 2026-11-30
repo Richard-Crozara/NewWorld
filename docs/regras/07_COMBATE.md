@@ -850,6 +850,89 @@ Exemplos:
 | Sabedoria | Resistir a medo, encantamentos e manipulações mentais |
 | Carisma | Resistir a possessões, banimentos e efeitos que afetam a própria essência |
 
+### 17.11. Cálculo do Dano
+
+O dano original de um ataque é calculado pela combinação dos dados de dano base, modificadores de atributos aplicáveis, bônus fixos e dados adicionais.
+
+**Dano original = Dados de dano base + Modificadores aplicáveis + Bônus fixos + Dados adicionais**
+
+Componentes que não se aplicam ao ataque possuem valor zero.
+
+#### Ataques Físicos
+
+Ataques convencionais com armas adicionam, por padrão, o modificador do atributo utilizado na jogada de ataque.
+
+| Tipo de Ataque | Modificador de Dano |
+|---|---|
+| Arma corpo a corpo | Força |
+| Arma com Acuidade | Força ou Destreza, conforme escolhido para o ataque |
+| Arma à distância | Destreza |
+| Arma de fogo | Destreza |
+| Ataque desarmado | Conforme suas regras específicas |
+| Ataque natural | Conforme suas regras específicas |
+
+#### Magias e Habilidades Especiais
+
+Magias e habilidades especiais utilizam as fórmulas de dano estabelecidas em suas respectivas descrições.
+
+O modificador de atributo somente é adicionado quando previsto pelas regras da magia ou habilidade.
+
+#### Bônus Fixos e Dados Adicionais
+
+Bônus fixos e dados adicionais provenientes de habilidades, equipamentos, encantamentos, magias, artefatos ou outros efeitos são incluídos quando suas condições de aplicação forem atendidas.
+
+Todos os requisitos, custos e limitações dessas fontes devem ser respeitados.
+
+#### Bônus de Proficiência
+
+O Bônus de Proficiência não é adicionado automaticamente ao dano.
+
+Sua aplicação ao dano somente ocorre quando uma regra específica determinar.
+
+#### Modificadores Negativos e Dano Mínimo
+
+Modificadores negativos são aplicados normalmente ao cálculo do dano.
+
+Entretanto, o dano original nunca pode ser inferior a zero.
+
+Caso o resultado do cálculo seja negativo, o dano original será considerado zero.
+
+#### Exemplos
+
+**Ataque com arma corpo a corpo**
+
+Uma arma causa 1d8 de dano e seu usuário possui modificador de Força igual a +4.
+
+Dano = 1d8 + 4.
+
+**Ataque com arma encantada**
+
+Uma adaga causa 1d4 de dano, possui um encantamento que adiciona 1d6 de dano e recebe um bônus fixo de +2.
+
+Seu usuário utiliza Destreza, com modificador igual a +4.
+
+Dano = 1d4 + 4 + 1d6 + 2.
+
+**Magia sem modificador de atributo**
+
+Uma magia cuja descrição estabelece 3d8 de dano causa:
+
+Dano = 3d8.
+
+**Magia com modificador de atributo**
+
+Uma magia cuja descrição estabelece 3d8 + Inteligência, utilizada por um personagem com modificador de Inteligência igual a +4, causa:
+
+Dano = 3d8 + 4.
+
+#### Regras Específicas
+
+Armas, magias, habilidades e outros efeitos podem estabelecer fórmulas próprias de dano, incluindo a remoção, substituição ou adição de modificadores.
+
+Nesses casos, a regra específica prevalece sobre a regra geral.
+
+Após o cálculo do dano original, são aplicadas as regras de redução de dano estabelecidas neste capítulo.
+
 ---
 
 ## 18. Resumo Rápido
@@ -869,6 +952,9 @@ BP = Bônus de Proficiência.
 | CD de Magias | 8 + Atributo Mágico + BP |
 | Bloqueio | Constituição + Bônus do escudo |
 | Teste de Resistência | 1d20 + Atributo Indicado + BP (quando proficiente) |
+| Dano com Arma | Dados de dano + Modificador do atributo + Bônus fixos + Dados adicionais |
+| Dano Mágico | Conforme a descrição da magia |
+| Dano de Habilidade Especial | Conforme a descrição da habilidade |
 
 Quando o personagem possuir Especialização na perícia
 utilizada, o Bônus de Proficiência correspondente é
