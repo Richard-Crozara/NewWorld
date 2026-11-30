@@ -635,6 +635,78 @@ Um personagem pode receber Vantagem ou Desvantagem
 e, simultaneamente, receber bônus ou penalidades
 numéricas na mesma rolagem.
 
+#### Acúmulo de Efeitos Distintos
+
+Bônus e penalidades numéricas provenientes de
+efeitos distintos podem ser acumulados, desde
+que sejam aplicáveis à mesma rolagem ou valor.
+
+Os modificadores aplicáveis são somados
+algebricamente.
+
+Por exemplo:
+
+- Um bônus de +2 e outro de +3 resultam em +5.
+- Uma penalidade de -2 e outra de -3 resultam em -5.
+- Um bônus de +3 e uma penalidade de -2 resultam em +1.
+
+#### Acúmulo de Efeitos Iguais ou Equivalentes
+
+Aplicações repetidas de um mesmo efeito ou de
+efeitos equivalentes não se acumulam automaticamente.
+
+Essa restrição também se aplica quando os efeitos
+são provenientes de personagens diferentes.
+
+Entre bônus não cumulativos, prevalece o maior valor.
+
+Entre penalidades não cumulativas, prevalece
+a penalidade mais intensa.
+
+A equivalência entre efeitos deve considerar
+suas regras e características, e não apenas
+seus valores numéricos.
+
+Em situações ambíguas, cabe ao Mestre determinar
+se os efeitos são equivalentes.
+
+#### Duração dos Efeitos Não Cumulativos
+
+Efeitos que deixam de contribuir para o valor
+final devido às regras de acúmulo continuam
+seguindo suas durações e condições originais.
+
+Caso o efeito mais intenso termine, outro efeito
+não cumulativo que ainda esteja ativo poderá
+voltar a contribuir para o valor final.
+
+Por exemplo:
+
+Um personagem recebe duas aplicações de um mesmo
+efeito, uma concedendo +2 e outra concedendo +3.
+
+Enquanto ambas estiverem ativas, considera-se
+apenas o bônus de +3.
+
+Caso o efeito de +3 termine enquanto o efeito
+de +2 permanecer ativo, considera-se o bônus de +2.
+
+#### Regras Específicas de Acúmulo
+
+As regras gerais de acúmulo não substituem
+as regras específicas de outras mecânicas.
+
+Proficiência, Especialização, Classe de Armadura,
+margens de acerto crítico, reduções de dano,
+resistências, condições e demais efeitos seguem
+suas respectivas regras.
+
+Regras específicas podem permitir, restringir
+ou impedir o acúmulo de determinados modificadores.
+
+Nesses casos, a regra específica prevalece sobre
+a regra geral.
+
 ### 12.5. Interação com a Percepção Passiva
 
 Na Percepção Passiva, Vantagem e Desvantagem
