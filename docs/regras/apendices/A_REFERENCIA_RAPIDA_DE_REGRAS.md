@@ -437,10 +437,34 @@ Caso ambas existam ao mesmo tempo, elas se anulam.
 
 ## 17. Acerto Crítico
 
-Ao obter um 20 natural no d20:
+Ao obter um resultado natural dentro da margem de acerto crítico aplicável:
 
-- O ataque acerta automaticamente;
+- O ataque acerta automaticamente, independentemente da Classe de Armadura (CA);
 - A quantidade de dados de dano integrantes do ataque é dobrada.
+
+A margem convencional de acerto crítico corresponde ao resultado natural 20 no d20.
+
+### Margem de Acerto Crítico Aprimorada
+
+Habilidades e outros efeitos podem ampliar a margem de acerto crítico.
+
+| Margem | Resultados Naturais | Probabilidade Base |
+|---|---|---|
+| Convencional | 20 | 5% |
+| Aprimorada | 19–20 | 10% |
+| Superior | 18–20 | 15% |
+
+As probabilidades consideram uma rolagem convencional, sem Vantagem ou Desvantagem.
+
+Quando múltiplas fontes estabelecerem margens diferentes, prevalece a margem mais abrangente aplicável ao ataque.
+
+Margens de acerto crítico não se acumulam automaticamente.
+
+Acertos críticos aprimorados seguem as mesmas regras de dano e defesa dos acertos críticos convencionais.
+
+O acerto automático contra a CA não elimina os demais requisitos necessários para realizar um ataque válido.
+
+Regras específicas podem estabelecer exceções.
 
 ### Cálculo do Dano Crítico
 
