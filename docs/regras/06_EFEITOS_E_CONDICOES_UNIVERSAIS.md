@@ -165,13 +165,121 @@ Cobertura representa obstáculos entre atacante e alvo.
 
 ## 9. Quebra de Guarda
 
+Quebra de Guarda é uma propriedade de ataques
+ou efeitos capazes de atravessar determinadas
+proteções defensivas do alvo.
+
+Essa propriedade não garante um acerto automático
+e não elimina todas as formas de defesa.
+
+### 9.1. Proteções Ignoradas
+
 Ataques ou efeitos com Quebra de Guarda ignoram:
 
-- Resistência concedida por defesa.
-- Bônus temporários de proteção.
-- Postura defensiva comum.
+- Bloqueio.
+- Bônus temporários de proteção na Classe de Armadura.
+- Resistências concedidas por armaduras.
+- Resistências concedidas por posturas defensivas.
+- Resistências concedidas por habilidades ou
+  efeitos de proteção defensiva.
+- Reduções de dano concedidas por proteções
+  temporárias.
 
-Não ignora imunidades.
+### 9.2. Proteções Preservadas
+
+Quebra de Guarda não ignora:
+
+- Classe de Armadura base.
+- Modificadores de atributos aplicáveis à CA.
+- Classe de Armadura concedida por armaduras.
+- Bônus permanentes de escudos na CA.
+- Esquiva.
+- Cobertura.
+- Resistências raciais ou naturais.
+- Reduções passivas de dano que não sejam
+  classificadas como proteções defensivas ignoradas.
+- Imunidades.
+- Testes de Resistência.
+
+Vulnerabilidades aplicáveis ao dano também
+permanecem válidas.
+
+### 9.3. Interação com a Classe de Armadura
+
+Quando um ataque possuir Quebra de Guarda,
+os bônus temporários de proteção na CA do alvo
+não serão considerados para a resolução
+daquele ataque.
+
+O resultado da jogada de ataque ainda deverá
+igualar ou superar a CA aplicável do alvo,
+respeitando as regras de acerto crítico
+e falha crítica.
+
+Por exemplo:
+
+Um personagem possui:
+
+- CA concedida pela armadura: 17.
+- Bônus de escudo: +2.
+- Bônus temporário de proteção: +3.
+- CA total: 22.
+
+Contra um ataque com Quebra de Guarda,
+sua CA efetiva será 19.
+
+### 9.4. Interação com Reações
+
+O defensor deve ser informado de que um ataque
+possui Quebra de Guarda antes de decidir utilizar
+suas Reações contra ele.
+
+O Bloqueio não pode reduzir o dano de um ataque
+com Quebra de Guarda.
+
+A Esquiva permanece disponível e segue suas
+regras convencionais.
+
+Outras habilidades reativas permanecem sujeitas
+aos seus respectivos requisitos, gatilhos,
+custos e limitações.
+
+Proteções concedidas por essas habilidades
+seguem as regras de Quebra de Guarda.
+
+### 9.5. Interação com o Dano
+
+Resistências e reduções de dano ignoradas
+pela Quebra de Guarda não participam
+do cálculo do dano correspondente.
+
+As demais reduções, Resistências, Vulnerabilidades
+e Imunidades aplicáveis seguem a ordem
+convencional de resolução de dano.
+
+### 9.6. Duração e Limitações
+
+Quebra de Guarda ignora as proteções aplicáveis
+exclusivamente durante a resolução do ataque
+ou efeito que possui essa propriedade.
+
+Por si só, Quebra de Guarda não:
+
+- Destrói armaduras ou escudos.
+- Encerra magias de proteção.
+- Remove Resistências permanentemente.
+- Reduz permanentemente a Classe de Armadura.
+- Impede a utilização de proteções contra
+  ataques posteriores.
+
+### 9.7. Regras Específicas
+
+Habilidades, magias, equipamentos, artefatos
+e outros efeitos podem estabelecer exceções
+às regras gerais de Quebra de Guarda.
+
+Nesses casos, a regra específica prevalece
+sobre a regra geral.
 
 ---
 
