@@ -417,21 +417,52 @@ Até o início do próximo turno:
 
 ### 16.1. Vantagem
 
-Sempre que possuir Vantagem:
-
 Role 2d20 e utilize o maior resultado.
 
 ### 16.2. Desvantagem
 
-Sempre que possuir Desvantagem:
-
 Role 2d20 e utilize o menor resultado.
 
-### 16.3. Acúmulo
+### 16.3. Acúmulo e Anulação
 
-Vantagem e Desvantagem não se acumulam.
+Vantagens não se acumulam entre si.
 
-Caso ambas existam ao mesmo tempo, elas se anulam.
+Desvantagens não se acumulam entre si.
+
+Caso uma mesma rolagem possua pelo menos uma
+fonte de Vantagem e uma fonte de Desvantagem,
+ambas as mecânicas são anuladas.
+
+Nesse caso, utiliza-se apenas 1d20,
+independentemente da quantidade de fontes.
+
+Apenas fontes aplicáveis à rolagem são consideradas.
+
+### 16.4. Bônus e Penalidades Numéricas
+
+Bônus e penalidades numéricas são independentes
+das mecânicas de Vantagem e Desvantagem.
+
+O cancelamento de Vantagem e Desvantagem não
+remove os bônus ou penalidades numéricas aplicáveis.
+
+### 16.5. Percepção Passiva
+
+| Circunstância | Modificador |
+|---|---|
+| Uma ou mais Vantagens, sem Desvantagem | +5 |
+| Uma ou mais Desvantagens, sem Vantagem | -5 |
+| Vantagem e Desvantagem simultâneas | 0 |
+| Nenhuma das duas | 0 |
+
+Os demais modificadores aplicáveis são preservados.
+
+### 16.6. Regras Específicas
+
+Regras específicas podem estabelecer exceções
+às regras gerais de Vantagem e Desvantagem.
+
+---
 
 ---
 
