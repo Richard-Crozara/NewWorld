@@ -194,7 +194,11 @@ Ataques só acertam quando igualam ou superam esse valor.
 
 A Esquiva utiliza a Reação do personagem.
 
-Após um ataque ser declarado contra você, antes do dano ser rolado, é possível tentar esquivar.
+A Esquiva deve ser declarada após a confirmação do acerto do ataque, mas antes da rolagem de dano.
+
+O defensor deve conhecer o resultado total do ataque e saber se ocorreu um acerto crítico antes de decidir se utilizará sua Reação.
+
+Ataques que erram naturalmente não exigem uma tentativa de Esquiva.
 
 **Rolagem:**
 
