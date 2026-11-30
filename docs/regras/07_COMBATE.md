@@ -425,6 +425,74 @@ Quando o defensor possuir Resistência ao tipo de dano recebido, ela será aplic
 
 Regras específicas podem estabelecer exceções.
 
+#### Acúmulo de Reduções de Dano
+
+Reduções de dano provenientes de fontes distintas podem ser combinadas contra um mesmo ataque ou efeito, desde que todos os requisitos, custos, gatilhos e limitações sejam respeitados.
+
+Essas reduções podem ser provenientes de:
+
+- Bloqueio;
+- Habilidades de classe;
+- Características raciais;
+- Equipamentos;
+- Magias;
+- Artefatos;
+- Outros efeitos defensivos.
+
+A mesma fonte de redução não pode ser aplicada repetidamente ao mesmo dano, salvo quando uma regra específica permitir.
+
+Habilidades que exigem Reações continuam consumindo suas respectivas Reações.
+
+##### Ordem de Aplicação
+
+O dano deve ser resolvido na seguinte ordem:
+
+1. Calcular o dano original, incluindo dados, modificadores, bônus e acertos críticos.
+2. Aplicar todas as reduções numéricas válidas.
+3. Aplicar sucessivamente as reduções proporcionais válidas.
+4. Aplicar a Resistência ao tipo de dano correspondente.
+5. Arredondar o resultado final para baixo e aplicar o dano.
+
+O dano nunca pode ser inferior a zero.
+
+##### Reduções Proporcionais
+
+Reduções proporcionais provenientes de fontes distintas são aplicadas sucessivamente, e não somadas.
+
+Por exemplo, duas reduções de 50% aplicadas sobre um dano de 40 resultam em:
+
+- Dano original: 40.
+- Após a primeira redução: 20.
+- Após a segunda redução: 10.
+- Dano final: 10.
+
+##### Acúmulo de Resistências
+
+Múltiplas fontes de Resistência ao mesmo tipo de dano não se acumulam.
+
+Um personagem que possua duas ou mais fontes de Resistência ao mesmo tipo de dano aplica essa Resistência apenas uma vez.
+
+Entretanto, Resistências podem ser combinadas com outras reduções numéricas ou proporcionais que não sejam classificadas como Resistência.
+
+##### Exemplo de Reduções Combinadas
+
+Um personagem recebe um ataque que causa 30 pontos de dano e possui diferentes fontes de proteção aplicáveis:
+
+- Dano original: 30.
+- Redução por Bloqueio: 5.
+- Redução por habilidade defensiva: 7.
+- Redução por proteção passiva: 3.
+- Dano restante: 15.
+- Resistência ao tipo de dano: 50%.
+- Dano após a Resistência: 7,5.
+- Dano final: 7.
+
+##### Exceções
+
+Habilidades e efeitos específicos podem estabelecer restrições, incompatibilidades ou ordens de aplicação diferentes.
+
+Nesses casos, a regra específica prevalece sobre a regra geral.
+
 ---
 
 ## 10. Ataque de Oportunidade
