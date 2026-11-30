@@ -411,6 +411,20 @@ A utilização de Esquiva ou Bloqueio não impede automaticamente a utilização
 
 Regras específicas podem estabelecer exceções aos limites e à ordem de utilização dessas defesas.
 
+#### Bloqueio contra Acertos Críticos
+
+Acertos críticos podem ser bloqueados normalmente, desde que o ataque atenda às condições necessárias para ser bloqueado.
+
+A ocorrência de um acerto crítico não altera a capacidade de redução de dano do Bloqueio.
+
+O dano crítico deve ser calculado integralmente antes da aplicação da redução do Bloqueio.
+
+Caso a redução seja igual ou superior ao dano causado, o dano recebido será zero.
+
+Quando o defensor possuir Resistência ao tipo de dano recebido, ela será aplicada após a redução do Bloqueio.
+
+Regras específicas podem estabelecer exceções.
+
 ---
 
 ## 10. Ataque de Oportunidade
@@ -462,6 +476,16 @@ Quando um ataque obtém um resultado natural 20 no d20:
 - Todos os dados de dano são dobrados.
 
 Modificadores fixos não são dobrados.
+
+### Interação com Defesas
+
+Um acerto crítico não impede a utilização de Esquiva ou Bloqueio.
+
+Uma Esquiva bem-sucedida pode evitar completamente um acerto crítico.
+
+O Bloqueio reduz normalmente o dano causado por um acerto crítico, desde que o ataque possa ser bloqueado.
+
+Ambas as defesas seguem suas respectivas regras, custos, condições e limitações.
 
 ---
 
