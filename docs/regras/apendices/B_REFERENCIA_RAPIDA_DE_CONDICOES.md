@@ -88,13 +88,59 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 
 ## 7. Cobertura
 
-### 7.1. Meia Cobertura
+Proteção proporcionada por obstáculos entre
+a origem de um ataque ou efeito e seu alvo.
 
-- +2 na Classe de Armadura.
+### 7.1. Cobertura Leve
 
-### 7.2. Cobertura Total
+- Protege aproximadamente metade do corpo.
+- Concede +2 na Classe de Armadura.
+- Pode conceder +2 nos Testes de Resistência
+  de Destreza.
 
-- O alvo não pode ser atingido diretamente.
+### 7.2. Cobertura Média
+
+- Protege a maior parte do corpo.
+- Concede +5 na Classe de Armadura.
+- Pode conceder +5 nos Testes de Resistência
+  de Destreza.
+
+### 7.3. Cobertura Total
+
+- Protege completamente contra a trajetória
+  direta do ataque ou efeito.
+- Impede que o alvo seja diretamente alvejado
+  através do obstáculo.
+- Acertos críticos não ignoram automaticamente
+  essa proteção.
+- Efeitos em área podem alcançar o alvo,
+  dependendo de sua propagação.
+
+### 7.4. Nomenclatura
+
+- Meia Cobertura corresponde à Cobertura Leve.
+- Cobertura Parcial representa Cobertura
+  Leve ou Média.
+- Valores explicitamente definidos por
+  habilidades devem ser respeitados.
+
+### 7.5. Regras Gerais
+
+- Depende da posição relativa entre a origem
+  do ataque ou efeito, o alvo e os obstáculos.
+- Bônus de Cobertura não se acumulam.
+- Considera-se a proteção efetivamente
+  oferecida pelo conjunto dos obstáculos.
+- Pode ser combinada com outras fontes de CA.
+- Bônus nos Testes de Resistência de Destreza
+  somente são aplicados quando o obstáculo
+  oferecer proteção efetiva contra o efeito.
+- Quebra de Guarda não ignora Cobertura.
+- Esquiva e Bloqueio seguem suas regras
+  convencionais.
+- O Mestre determina o nível de Cobertura
+  e a propagação de efeitos quando necessário.
+- Regras específicas podem estabelecer exceções.
 
 ---
 
