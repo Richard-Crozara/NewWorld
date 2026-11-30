@@ -217,7 +217,15 @@ A Esquiva segue sua regra convencional: se o resultado
 for igual ou superior ao resultado do ataque, o golpe
 é completamente evitado, incluindo todo o dano crítico.
 
+#### Limite de Tentativas de Esquiva
 
+Cada personagem pode realizar apenas uma tentativa de Esquiva contra um mesmo ataque, independentemente da quantidade de Reações disponíveis.
+
+Caso a Esquiva seja malsucedida, o defensor poderá utilizar outra Reação disponível para Bloquear o mesmo ataque, desde que ele possa ser bloqueado.
+
+Essa decisão deve ocorrer antes da rolagem de dano.
+
+Regras específicas podem estabelecer exceções.
 
 ---
 
@@ -344,6 +352,36 @@ estabelecer exceções a essa regra.
 Em situações ambíguas, o Mestre determina se o ataque
 pode ser bloqueado.
 
+#### Combinação de Esquiva e Bloqueio
+
+Contra um mesmo ataque, o defensor pode realizar, no máximo, uma tentativa de Esquiva e um Bloqueio.
+
+Caso possua Reações suficientes, o defensor poderá:
+
+- Tentar Esquivar do ataque;
+- Caso a Esquiva seja malsucedida, utilizar outra Reação para Bloquear o ataque.
+
+Cada defesa consome uma Reação disponível.
+
+Não é permitido:
+
+- Realizar múltiplas tentativas de Esquiva contra o mesmo ataque;
+- Realizar múltiplos Bloqueios contra o mesmo ataque;
+- Tentar Esquivar após declarar um Bloqueio.
+
+Uma Esquiva bem-sucedida evita completamente o ataque, tornando desnecessário o Bloqueio.
+
+Todas essas decisões devem ocorrer antes da rolagem de dano.
+
+#### Interação com Habilidades Reativas
+
+O limite estabelecido nesta seção aplica-se exclusivamente às mecânicas universais de Esquiva e Bloqueio.
+
+Outras habilidades que utilizam Reações continuam seguindo seus próprios gatilhos, custos, condições e limitações.
+
+A utilização de Esquiva ou Bloqueio não impede automaticamente a utilização de outra habilidade reativa, desde que o personagem possua Reações disponíveis e atenda aos requisitos da habilidade.
+
+Regras específicas podem estabelecer exceções aos limites e à ordem de utilização dessas defesas.
 
 ---
 
