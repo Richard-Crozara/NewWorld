@@ -127,6 +127,40 @@ Reações padrão não utilizadas não são acumuladas.
 
 Habilidades, características ou efeitos específicos podem conceder Reações adicionais, respeitando suas próprias condições, duração e limitações.
 
+### Momento de Ativação
+
+O momento de ativação de uma habilidade reativa depende do gatilho descrito em suas regras.
+
+| Gatilho | Momento |
+|---|---|
+| Quando uma criatura realizar um ataque | Antes da confirmação do acerto |
+| Quando você for atingido | Após o acerto, antes da rolagem de dano |
+| Quando o dano for determinado | Após a rolagem de dano, antes de sua aplicação |
+| Após sofrer dano | Após a aplicação efetiva do dano |
+
+Esquiva e Bloqueio convencionais são declarados antes da rolagem de dano.
+
+Habilidades que expressamente permitem reagir ao dano determinado podem ser utilizadas após conhecer seu valor, mas antes de sua aplicação.
+
+Proteções passivas são aplicadas automaticamente.
+
+Habilidades ativadas após sofrer dano não reduzem retroativamente esse mesmo dano, salvo exceção explícita.
+
+Regras específicas podem estabelecer momentos de ativação diferentes.
+
+### Etapas de Resolução de um Ataque
+
+1. Declaração do ataque.
+2. Rolagem de ataque e confirmação do acerto ou erro.
+3. Defesas anteriores à rolagem de dano.
+4. Rolagem de dano.
+5. Defesas posteriores à rolagem de dano.
+6. Cálculo do dano final.
+7. Aplicação do dano.
+8. Consequências posteriores ao dano.
+
+Ataques errados ou completamente evitados por Esquiva não prosseguem para a resolução do dano.
+
 ---
 
 ## 8. Interação Livre
