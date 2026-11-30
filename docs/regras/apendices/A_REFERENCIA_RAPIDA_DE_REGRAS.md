@@ -440,11 +440,35 @@ Caso ambas existam ao mesmo tempo, elas se anulam.
 Ao obter um 20 natural no d20:
 
 - O ataque acerta automaticamente;
-- Todos os dados de dano são rolados duas vezes.
+- A quantidade de dados de dano integrantes do ataque é dobrada.
 
-Bônus fixos não são duplicados.
+### Cálculo do Dano Crítico
+
+Dados de dano base e dados adicionais integrantes do ataque são dobrados.
+
+Modificadores de atributos e bônus fixos não são duplicados.
+
+Dados concedidos exclusivamente pela ocorrência de um acerto crítico são acrescentados após a duplicação dos dados convencionais, sem serem dobrados novamente.
+
+Danos independentes, periódicos ou secundários não são automaticamente dobrados.
+
+### Exemplos
+
+| Dano Normal | Dano Crítico |
+|---|---|
+| 1d8 + 4 | 2d8 + 4 |
+| 1d8 + 1d6 + 4 | 2d8 + 2d6 + 4 |
+| 1d12 + 4, com 1d12 adicional exclusivo do crítico | 3d12 + 4 |
+
+### Interação com Defesas
 
 Acertos críticos podem ser evitados por Esquiva ou ter seu dano reduzido por Bloqueio, respeitando as regras de cada defesa.
+
+O dano crítico é calculado antes da aplicação das reduções de dano.
+
+Regras específicas podem estabelecer exceções.
+
+---
 
 ---
 
