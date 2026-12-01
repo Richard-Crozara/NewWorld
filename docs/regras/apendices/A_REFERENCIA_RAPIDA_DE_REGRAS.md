@@ -466,12 +466,39 @@ Reduções numéricas específicas são aplicadas
 primeiro e afetam exclusivamente os componentes
 permitidos por suas regras.
 
+#### Prioridade das Reduções Específicas
+
+Reduções específicas são aplicadas da mais
+restritiva para a mais abrangente.
+
+A prioridade é determinada pela quantidade
+de tipos de dano que cada redução pode afetar.
+
+Em caso de empate, o defensor determina
+a ordem de aplicação.
+
+Essa escolha não permite a ativação
+retroativa de habilidades.
+
+#### Distribuição Proporcional
+
+Reduções numéricas específicas que afetam
+múltiplos componentes são distribuídas
+proporcionalmente entre os componentes
+elegíveis restantes.
+
 Reduções numéricas gerais são distribuídas
 proporcionalmente entre os componentes aplicáveis
-restantes.
+restantes após as reduções específicas.
 
 A redução não é multiplicada pela quantidade
 de tipos de dano presentes no ataque.
+
+A redução efetivamente aplicada não pode
+superar o dano total aplicável.
+
+Valores excedentes não podem ser transferidos
+para componentes incompatíveis.
 
 Reduções proporcionais são aplicadas
 individualmente aos componentes que podem afetar.
@@ -481,11 +508,26 @@ individualmente aos componentes que podem afetar.
 Um ataque causa 12 pontos de dano cortante
 e 8 pontos de dano de Fogo.
 
+Uma redução numérica geral reduz 5 pontos
+do dano total.
+
 | Componente | Dano Original | Redução | Dano Restante |
 |---|---|---|---|
 | Cortante | 12 | 3 | 9 |
 | Fogo | 8 | 2 | 6 |
 | Total | 20 | 5 | 15 |
+
+#### Arredondamento
+
+Valores fracionários são preservados durante
+todas as etapas do cálculo.
+
+O arredondamento para baixo ocorre somente
+após a soma dos componentes finais.
+
+Nenhum componente pode possuir dano negativo.
+
+Regras específicas podem estabelecer exceções.
 
 #### Arredondamento
 
