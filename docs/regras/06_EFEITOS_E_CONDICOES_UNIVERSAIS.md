@@ -37,6 +37,7 @@ Sempre que um efeito utilizar um destes termos, ele segue exatamente as regras d
 - [27. Sangramento](#27-sangramento)
 - [28. Petrificado](#28-petrificado)
 - [29. Acúmulo de Condições](#29-acúmulo-de-condições)
+- [30. Incapacitado](#30-incapacitado)
 
 ---
 
@@ -508,7 +509,7 @@ O corpo deixa de responder aos comandos.
 Enquanto estiver Paralisado:
 
 - Deslocamento igual a 0.
-- Não pode realizar ações, ações bônus ou reações.
+- Fica Incapacitado.
 - Ataques corpo a corpo contra ele possuem Vantagem.
 - Qualquer ataque realizado a até 1,5 metro pode causar Acerto Crítico automático, caso acerte.
 
@@ -533,7 +534,8 @@ A criatura encontra-se completamente desacordada.
 Enquanto estiver Inconsciente:
 
 - Fica Caída.
-- Não pode agir.
+- Fica Incapacitada.
+- Deslocamento igual a 0.
 - Não percebe o ambiente.
 - Ataques corpo a corpo possuem Vantagem.
 - Ataques bem-sucedidos realizados a até 1,5 metro causam Acerto Crítico automático.
@@ -595,6 +597,7 @@ Uma criatura perde a Concentração quando:
 
 - Conjura outra habilidade que exija Concentração.
 - Fica Inconsciente.
+- Fica Incapacitada.
 - A descrição da habilidade indicar outra condição.
 
 O Mestre também pode solicitar um teste de Constituição caso o usuário receba dano muito elevado enquanto mantém a concentração.
@@ -683,6 +686,7 @@ O corpo da criatura transforma-se em pedra ou material semelhante.
 Enquanto estiver Petrificado:
 
 - Fica Incapacitado.
+- Deslocamento igual a 0.
 - Torna-se imune a venenos e doenças.
 - Recebe resistência a dano físico.
 - Falha automaticamente em testes de Destreza.
@@ -694,6 +698,88 @@ Enquanto estiver Petrificado:
 Condições iguais não se acumulam, salvo quando a própria habilidade informar o contrário.
 
 Caso um personagem seja afetado pela mesma condição mais de uma vez, aplica-se apenas a duração mais longa ou o efeito mais intenso.
+
+---
+
+## 30. Incapacitado
+
+A criatura perde temporariamente a capacidade
+de realizar ações e reagir ao ambiente.
+
+Enquanto estiver Incapacitada:
+
+- Não pode realizar Ações.
+- Não pode realizar Ações Bônus.
+- Não pode realizar Reações.
+- Perde imediatamente a Concentração.
+
+### 30.1. Limitações da Condição
+
+A condição Incapacitado, por si só:
+
+- Não impede o deslocamento.
+- Não impede a percepção do ambiente.
+- Não torna a criatura Inconsciente.
+- Não concede Vantagem aos ataques realizados contra ela.
+- Não provoca falhas automáticas em testes.
+- Não desativa automaticamente características passivas.
+
+A criatura continua possuindo seus turnos
+normalmente e realizando Testes de Resistência
+quando exigidos.
+
+Danos periódicos e outros efeitos ativos
+continuam sendo resolvidos conforme suas
+respectivas regras.
+
+### 30.2. Interação com Outras Condições
+
+As seguintes condições também provocam
+Incapacitado:
+
+- Paralisado.
+- Inconsciente.
+- Petrificado.
+
+Essas condições mantêm seus efeitos adicionais
+e suas respectivas limitações.
+
+Perder a capacidade de utilizar Reações
+não significa necessariamente estar Incapacitado.
+
+Condições como Atordoado e Eletrificado
+não provocam Incapacitado automaticamente.
+
+### 30.3. Interação com a Concentração
+
+Uma criatura perde imediatamente a Concentração
+ao ficar Incapacitada.
+
+Quando a condição terminar, a Concentração
+perdida não será restaurada automaticamente.
+
+### 30.4. Duração e Acúmulo
+
+A duração da condição é determinada pela
+habilidade ou efeito responsável por provocá-la.
+
+Os efeitos de Incapacitado não se acumulam.
+
+Quando múltiplas fontes provocarem Incapacitado,
+a criatura permanece sob essa condição enquanto
+pelo menos uma dessas fontes continuar ativa.
+
+O encerramento de uma fonte não remove a condição
+enquanto outra fonte continuar provocando-a.
+
+### 30.5. Regras Específicas
+
+Habilidades, magias e outros efeitos podem
+estabelecer restrições adicionais ou exceções
+ao funcionamento da condição.
+
+Nesses casos, a regra específica prevalece
+sobre a regra geral.
 
 ---
 
