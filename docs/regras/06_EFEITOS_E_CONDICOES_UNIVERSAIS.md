@@ -1153,16 +1153,80 @@ no Capítulo 7.
 
 ## 22. Concentração
 
-Algumas habilidades permanecem ativas apenas enquanto o usuário mantiver foco.
+Algumas habilidades, magias
+e outros efeitos permanecem
+ativos apenas enquanto
+a criatura mantiver foco.
 
-Uma criatura perde a Concentração quando:
+Uma criatura pode manter
+apenas um efeito que exija
+Concentração por vez.
 
-- Conjura outra habilidade que exija Concentração.
-- Fica Inconsciente.
+### 22.1. Teste de Concentração
+
+Sempre que sofrer dano
+enquanto mantém Concentração,
+a criatura deve realizar
+um Teste de Resistência
+de Constituição.
+
+A Classe de Dificuldade
+corresponde ao maior valor entre:
+
+- 10.
+- Metade do dano final sofrido, arredondada para baixo.
+
+Cada ocorrência independente
+de dano exige seu próprio teste.
+
+Múltiplos tipos de dano
+pertencentes à mesma ocorrência
+exigem apenas um teste.
+
+Dano final igual a 0
+não exige um teste
+provocado por dano.
+
+Perturbações ambientais
+excepcionais também podem
+exigir testes, conforme
+determinação do Mestre.
+
+### 22.2. Encerramento da Concentração
+
+Uma criatura perde a
+Concentração quando:
+
+- Falha em um Teste de Concentração.
+- Inicia outro efeito que exija Concentração.
 - Fica Incapacitada.
-- A descrição da habilidade indicar outra condição.
+- Fica Inconsciente.
+- Morre.
+- Encerra voluntariamente a Concentração.
+- A duração do efeito termina.
+- Um requisito específico de encerramento é atendido.
 
-O Mestre também pode solicitar um teste de Constituição caso o usuário receba dano muito elevado enquanto mantém a concentração.
+O encerramento voluntário
+não consome Ação, Ação Bônus
+ou Reação e pode ocorrer
+durante ou fora do próprio turno.
+
+A remoção de uma condição
+que tenha provocado a perda
+da Concentração não restaura
+automaticamente o efeito
+anteriormente encerrado.
+
+### 22.3. Regras Complementares
+
+As regras completas de
+manutenção, testes e
+encerramento da Concentração
+estão disponíveis no
+Capítulo 5 — Magia.
+
+Regras específicas podem
+estabelecer exceções.
 
 ---
 
