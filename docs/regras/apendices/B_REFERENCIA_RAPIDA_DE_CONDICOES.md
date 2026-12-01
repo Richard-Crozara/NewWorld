@@ -35,6 +35,7 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 - [27. Surdo](#27-surdo)
 - [28. Regras Gerais](#28-regras-gerais)
 - [29. Incapacitado](#29-incapacitado)
+- [30. Lento](#30-lento)
 
 ---
 
@@ -43,6 +44,10 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 - Recebe +3 m de deslocamento.
 - Possui Vantagem em testes de Iniciativa.
 - Levantar-se da condição Caído não consome deslocamento.
+- O bônus de deslocamento é aplicado antes dos modificadores proporcionais.
+- Não permite ignorar restrições absolutas de deslocamento.
+- Levantar-se sem custo não permite ignorar outros impedimentos.
+- Pode coexistir com Lento.
 
 ---
 
@@ -74,7 +79,10 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 
 - Ataques corpo a corpo contra a criatura possuem Vantagem.
 - Ataques à distância possuem Desvantagem.
-- Levantar-se consome metade do deslocamento.
+- Levantar-se consome metade do deslocamento máximo atual.
+- A criatura deve possuir deslocamento restante suficiente.
+- Uma criatura com deslocamento igual a 0 não pode levantar-se normalmente.
+- Regras específicas podem modificar o custo ou permitir ignorar impedimentos.
 
 ---
 
@@ -169,9 +177,11 @@ a origem de um ataque ou efeito e seu alvo.
 
 ## 11. Deslocamento Forçado
 
-- Não gasta deslocamento.
+- Não gasta deslocamento próprio.
 - Não provoca Ataques de Oportunidade.
 - Não ativa efeitos ligados a movimento voluntário.
+- Pode afetar criaturas com deslocamento igual a 0, salvo indicação contrária.
+- Movimentos voluntários concedidos por habilidades não são automaticamente considerados deslocamento forçado.
 
 ---
 
@@ -231,6 +241,15 @@ da criatura.
 
 O deslocamento igual a 0 prevalece
 sobre a redução pela metade.
+
+A redução proporcional de deslocamento
+provocada pela Exaustão não se acumula
+automaticamente com reduções
+proporcionais equivalentes,
+como a condição Lento.
+
+As regras de cálculo de deslocamento
+estão disponíveis no Capítulo 7.
 
 ### 14.4. Interação com Inconsciente
 
@@ -700,11 +719,25 @@ Incapacitado automaticamente.
 
 ---
 
+## 30. Lento
+
+- Seu deslocamento é reduzido pela metade.
+- Não pode realizar Ataques de Oportunidade.
+- A redução é aplicada após os modificadores numéricos de deslocamento.
+- Bônus numéricos não sofrem uma redução proporcional separada.
+- Reduções proporcionais equivalentes não se acumulam automaticamente.
+- Pode coexistir com Acelerado.
+
+As regras completas estão disponíveis
+nos capítulos 6 e 7.
+
+---
+
 ## Observações de Documentação
 
 - Este apêndice possui finalidade de consulta rápida.
 - O conteúdo acompanha as regras e alterações aprovadas durante a revisão geral do sistema.
-- O apêndice contém 28 entradas de condições e efeitos, além das regras gerais.
+- O apêndice contém 29 entradas de condições e efeitos, além das regras gerais.
 - A tabela de Exaustão foi elaborada exclusivamente com os valores apresentados no texto original.
 - O Capítulo 6 apresenta as definições completas das condições e efeitos universais.
 - Eventuais omissões ou diferenças serão analisadas durante a revisão geral.
