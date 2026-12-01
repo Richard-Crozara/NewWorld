@@ -193,35 +193,91 @@ a origem de um ataque ou efeito e seu alvo.
 
 ## 14. Exaustão
 
-### Nível 1
+Condição cumulativa que representa
+o desgaste físico ou mental
+da criatura.
 
-- Desvantagem em testes físicos.
-
-### Nível 2
-
-- Deslocamento reduzido pela metade.
-
-### Nível 3
-
-- Desvantagem em ataques e testes de resistência.
-
-### Nível 4
-
-- Deslocamento igual a 0.
-
-### Nível 5
-
-- A criatura fica Inconsciente.
-
-### 14.1. Tabela de Referência
+### 14.1. Níveis de Exaustão
 
 | Nível | Efeito |
 |---|---|
-| 1 | Desvantagem em testes físicos de Força, Destreza e Constituição, excluindo Testes de Resistência |
+| 0 | Nenhuma penalidade de Exaustão |
+| 1 | Desvantagem em testes físicos |
 | 2 | Deslocamento reduzido pela metade |
-| 3 | Desvantagem em ataques e em todos os Testes de Resistência |
-| 4 | Deslocamento reduzido a 0 |
-| 5 | O personagem fica Inconsciente |
+| 3 | Desvantagem em ataques e testes de resistência |
+| 4 | Deslocamento igual a 0 |
+| 5 | A criatura fica Inconsciente |
+
+### 14.2. Acúmulo e Limites
+
+- Cada nível mantém as penalidades aplicáveis dos níveis anteriores.
+- Níveis recebidos são adicionados ao nível atual.
+- O nível mínimo é 0.
+- O nível máximo é 5.
+- Níveis excedentes são desconsiderados.
+- Atingir o nível máximo não provoca morte automaticamente.
+- Penalidades equivalentes não são aplicadas repetidamente.
+
+### 14.3. Penalidades Cumulativas
+
+| Penalidade | Nível 1 | Nível 2 | Nível 3 | Nível 4 | Nível 5 |
+|---|---|---|---|---|---|
+| Desvantagem em testes físicos | Sim | Sim | Sim | Sim | Sim |
+| Deslocamento pela metade | Não | Sim | Sim | Sim | Sim |
+| Desvantagem em ataques | Não | Não | Sim | Sim | Sim |
+| Desvantagem em testes de resistência | Não | Não | Sim | Sim | Sim |
+| Deslocamento igual a 0 | Não | Não | Não | Sim | Sim |
+| Inconsciente | Não | Não | Não | Não | Sim |
+
+O deslocamento igual a 0 prevalece
+sobre a redução pela metade.
+
+### 14.4. Interação com Inconsciente
+
+- O nível 5 impõe a condição Inconsciente.
+- As condições derivadas de Inconsciente também são aplicadas.
+- Remover apenas Inconsciente não elimina a Exaustão responsável.
+- Reduzir a Exaustão abaixo do nível 5 encerra a aplicação de Inconsciente provocada por ela.
+- Outras aplicações independentes de condições permanecem ativas.
+
+### 14.5. Duração
+
+A Exaustão não possui duração
+numérica por padrão.
+
+Seus níveis não são removidos
+automaticamente pelo encerramento
+de turnos, rodadas ou combates.
+
+A recuperação de Pontos de Vida
+ou Pontos de Mana também não
+remove automaticamente Exaustão.
+
+### 14.6. Recuperação
+
+| Método | Níveis Removidos |
+|---|---|
+| Descanso Curto | 0 |
+| Descanso Longo adequado | 1 |
+| Magia | Conforme descrição |
+| Habilidade | Conforme descrição |
+| Evento específico | Conforme determinado pelo Mestre |
+
+A recuperação natural exige
+alimentação, hidratação e condições
+adequadas de descanso.
+
+### 14.7. Remoção de Exaustão
+
+- Efeitos específicos podem remover um ou mais níveis.
+- A remoção completa reduz a Exaustão para o nível 0.
+- A recuperação não pode reduzir o nível abaixo de 0.
+- Efeitos genéricos de remoção de condições não removem automaticamente Exaustão.
+- Regras específicas possuem prioridade.
+
+As regras completas da condição
+Exaustão estão disponíveis no
+Capítulo 6.
 
 ---
 
