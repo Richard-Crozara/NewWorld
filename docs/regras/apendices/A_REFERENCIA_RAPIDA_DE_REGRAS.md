@@ -69,6 +69,51 @@ Durante seu turno, um personagem pode realizar:
 - Interação Livre;
 - Reações disponíveis, dentro ou fora do próprio turno, quando seus respectivos gatilhos permitirem.
 
+### Turnos e Rodadas
+
+- Turno: período individual de atuação de uma criatura.
+- Rodada: ciclo completo da ordem de iniciativa.
+- Cada rodada representa aproximadamente 6 segundos.
+- A quantidade de participantes não altera a duração de uma rodada.
+
+| Tempo | Rodadas |
+|---|---|
+| 6 segundos | 1 rodada |
+| 12 segundos | 2 rodadas |
+| 30 segundos | 5 rodadas |
+| 1 minuto | 10 rodadas |
+| 10 minutos | 100 rodadas |
+
+### Ordem de Resolução do Turno
+
+| Etapa | Resolução |
+|---|---|
+| 1 | Encerramento dos efeitos que expiram no início do turno |
+| 2 | Recuperação dos recursos aplicáveis |
+| 3 | Resolução dos efeitos de início do turno |
+| 4 | Atuação da criatura |
+| 5 | Resolução dos efeitos de final do turno |
+| 6 | Atualização das durações e encerramento dos efeitos expirados |
+
+Criaturas impedidas de agir continuam
+possuindo seus turnos.
+
+Efeitos simultâneos sem ordem específica
+são resolvidos na sequência determinada
+pelo Mestre.
+
+### Contagem das Durações
+
+- Condições com duração genérica em turnos utilizam os turnos completos da criatura afetada.
+- A duração é reduzida ao final de cada turno completo.
+- O turno que já estava em andamento no momento da aplicação não é contabilizado como completo.
+- Durações em rodadas utilizam ciclos completos da ordem de iniciativa.
+- Efeitos periódicos respeitam seus próprios gatilhos.
+- Momentos explícitos de encerramento possuem prioridade.
+
+As regras completas estão disponíveis
+nos capítulos 6 e 7.
+
 ---
 
 ## 4. Movimento
