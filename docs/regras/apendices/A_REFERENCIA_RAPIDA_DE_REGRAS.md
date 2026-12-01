@@ -664,8 +664,6 @@ Regras específicas podem estabelecer exceções
 
 ---
 
----
-
 ## 17. Acerto Crítico
 
 Ao obter um resultado natural dentro da margem de acerto crítico aplicável:
@@ -725,8 +723,6 @@ Regras específicas podem estabelecer exceções.
 
 ---
 
----
-
 ## 18. Falha Crítica
 
 Ao obter um resultado natural 1 no d20 em uma
@@ -754,8 +750,6 @@ Cada rolagem segue suas respectivas regras e
 considera os modificadores aplicáveis.
 
 Regras específicas podem estabelecer exceções.
-
----
 
 ---
 
