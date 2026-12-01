@@ -1147,9 +1147,65 @@ O atributo principal depende da habilidade utilizada.
 
 ## 23. Concentração
 
-O personagem só pode manter uma habilidade com Concentração por vez.
+Uma criatura pode manter
+apenas um efeito que exija
+Concentração por vez.
 
-Ao iniciar outra habilidade que também exija Concentração, a anterior termina imediatamente.
+Ao iniciar outro efeito
+que exija Concentração,
+o anterior termina imediatamente.
+
+### 23.1. Teste de Concentração
+
+**Teste = 1d20 + Modificador de Constituição + Bônus de Proficiência, se aplicável**
+
+O Bônus de Proficiência
+somente é adicionado caso
+a criatura possua proficiência
+em Testes de Resistência
+de Constituição.
+
+**CD = maior valor entre 10 e metade do dano final sofrido, arredondada para baixo.**
+
+- Sofrer dano exige um teste.
+- Dano final igual a 0 não exige um teste provocado por dano.
+- Cada ocorrência independente de dano exige seu próprio teste.
+- Múltiplos tipos de dano da mesma ocorrência exigem apenas um teste.
+- Danos periódicos exigem um teste por ocorrência independente.
+- O resultado deve igualar ou superar a CD.
+- Falhar encerra imediatamente a Concentração.
+
+Perturbações ambientais
+excepcionais também podem
+exigir testes, conforme
+determinação do Mestre.
+
+### 23.2. Encerramento da Concentração
+
+| Evento | Resultado |
+|---|---|
+| Falha no Teste de Concentração | Encerra |
+| Início de outro efeito de Concentração | Encerra o anterior |
+| Incapacitado | Encerra |
+| Inconsciente | Encerra |
+| Morte | Encerra |
+| Encerramento voluntário | Encerra |
+| Término da duração | Encerra |
+| Requisito específico de encerramento | Conforme o efeito |
+
+Encerrar voluntariamente
+a Concentração não consome
+Ação, Ação Bônus ou Reação.
+
+O encerramento voluntário
+pode ocorrer durante ou
+fora do próprio turno.
+
+Uma Concentração perdida
+não é restaurada automaticamente.
+
+As regras completas estão
+disponíveis no Capítulo 5 — Magia.
 
 ---
 
