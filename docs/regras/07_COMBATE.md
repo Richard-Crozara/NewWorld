@@ -540,9 +540,50 @@ componentes de dano permitidos por suas regras.
 Essas reduções são aplicadas antes das reduções
 numéricas gerais.
 
+Quando múltiplas reduções específicas forem
+aplicáveis ao mesmo ataque, devem ser resolvidas
+da mais restritiva para a mais abrangente.
+
+A prioridade é determinada pela quantidade
+de tipos de dano que cada redução pode afetar.
+
+| Prioridade | Tipos de Dano Afetados |
+|---|---|
+| 1ª | Um tipo de dano |
+| 2ª | Dois tipos de dano |
+| 3ª | Três tipos de dano |
+| Demais | Ordem crescente de abrangência |
+
+Caso duas ou mais reduções possuam a mesma
+prioridade, o defensor determina a ordem
+de aplicação entre elas.
+
+A escolha dessa ordem não permite a ativação
+retroativa de habilidades cujos momentos
+de ativação já tenham passado.
+
+Quando uma redução específica puder afetar
+múltiplos componentes de dano, seu valor
+deverá ser distribuído proporcionalmente
+entre os componentes elegíveis restantes.
+
+A redução efetivamente aplicada não pode
+superar a soma dos componentes elegíveis.
+
+A distribuição segue a fórmula:
+
+Redução do componente = Redução efetiva x
+(Dano do componente / Dano total aplicável)
+
+Caso o dano total aplicável seja igual a zero,
+nenhuma redução adicional será aplicada.
+
 Caso uma redução específica seja superior ao dano
 que pode afetar, seu valor excedente não poderá
 ser transferido para componentes incompatíveis.
+
+Os valores fracionários devem ser preservados
+durante todas as etapas do cálculo.
 
 Por exemplo:
 
@@ -555,6 +596,39 @@ Uma habilidade reduz 5 pontos de dano físico.
 - Dano de Fogo restante: 8.
 - Dano total restante: 15.
 
+Exemplo com múltiplas reduções específicas:
+
+Um ataque causa:
+
+- 10 pontos de dano cortante.
+- 10 pontos de dano perfurante.
+- 10 pontos de dano de Fogo.
+
+O defensor possui duas proteções:
+
+- Proteção A: reduz 10 pontos de dano cortante.
+- Proteção B: reduz 10 pontos de dano cortante
+  ou perfurante, distribuídos entre os componentes
+  elegíveis.
+
+A Proteção A é aplicada primeiro, pois afeta
+uma quantidade menor de tipos de dano.
+
+| Componente | Dano Original | Após Proteção A | Após Proteção B |
+|---|---|---|---|
+| Cortante | 10 | 0 | 0 |
+| Perfurante | 10 | 10 | 0 |
+| Fogo | 10 | 10 | 10 |
+| Total | 30 | 20 | 10 |
+
+O dano restante após as reduções numéricas
+específicas é de 10 pontos.
+
+As demais etapas de resolução do dano
+são aplicadas normalmente.
+
+Regras específicas podem estabelecer
+exceções à ordem e à distribuição das reduções.
 ###### Reduções Numéricas Gerais
 
 Reduções numéricas gerais são distribuídas
