@@ -1032,6 +1032,12 @@ Permite recuperar habilidades que indiquem "por descanso curto".
 
 O Mestre determina o tempo necessário conforme a situação da campanha.
 
+### Recuperação de Exaustão
+
+Um Descanso Curto não remove automaticamente níveis de Exaustão.
+
+Habilidades e efeitos específicos podem estabelecer exceções.
+
 ---
 
 ## 25. Descanso Longo
@@ -1044,6 +1050,38 @@ Recupera completamente:
 - Reações e recursos semelhantes.
 
 Também remove efeitos temporários, conforme descrito nas condições.
+
+### Recuperação de Exaustão
+
+Um Descanso Longo adequado remove
+1 nível de Exaustão.
+
+A recuperação natural exige:
+
+- Descanso Longo concluído.
+- Alimentação adequada.
+- Hidratação adequada.
+- Condições ambientais favoráveis à recuperação.
+- Ausência de fatores que impeçam a recuperação natural.
+
+O Mestre determina se as condições
+do descanso permitem a recuperação
+da Exaustão.
+
+Um Descanso Longo realizado em
+condições inadequadas pode recuperar
+outros recursos sem remover
+níveis de Exaustão.
+
+A recuperação não pode reduzir
+a Exaustão abaixo do nível 0.
+
+Regras específicas podem estabelecer
+outros métodos ou quantidades
+de recuperação.
+
+As regras completas de Exaustão
+estão disponíveis no Capítulo 6.
 
 ---
 
