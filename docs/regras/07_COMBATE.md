@@ -1452,6 +1452,54 @@ Exemplos:
 | Sabedoria | Resistir a medo, encantamentos e manipulações mentais |
 | Carisma | Resistir a possessões, banimentos e efeitos que afetam a própria essência |
 
+#### 17.10.1. Falhas Automáticas
+
+Algumas condições e habilidades podem
+determinar que uma criatura falhe
+automaticamente em determinados testes.
+
+Quando uma falha automática for aplicável,
+não será necessário realizar a rolagem,
+salvo quando uma regra específica determinar
+o contrário.
+
+Uma falha automática não pode ser anulada
+por:
+
+- Vantagem.
+- Bônus de Proficiência.
+- Modificadores de atributos.
+- Bônus numéricos.
+- Bônus provenientes de Cobertura.
+
+Falhas automáticas não são consideradas
+Falhas Críticas.
+
+As consequências da falha são determinadas
+pela habilidade ou efeito responsável
+pelo teste.
+
+#### 17.10.2. Condições e Testes de Resistência
+
+Condições podem provocar Desvantagem
+ou falhas automáticas em determinados
+Testes de Resistência.
+
+A condição Incapacitado, por si só,
+não provoca falhas automáticas.
+
+As condições Paralisado, Inconsciente
+e Petrificado provocam falhas automáticas
+nos Testes de Resistência de Força
+e Destreza.
+
+As demais penalidades devem seguir
+as descrições das respectivas condições
+no Capítulo 6.
+
+Regras específicas podem estabelecer
+exceções.
+
 ### 17.11. Cálculo do Dano
 
 O dano original de um ataque é calculado pela combinação dos dados de dano base, modificadores de atributos aplicáveis, bônus fixos e dados adicionais.
@@ -1666,6 +1714,86 @@ Habilidades, magias, equipamentos, artefatos
 e outras características podem modificar
 o alcance dos ataques ou eliminar determinadas
 penalidades relacionadas à distância.
+
+Nesses casos, a regra específica prevalece
+sobre a regra geral.
+
+### 17.13. Classificação dos Testes
+
+As regras do sistema distinguem testes de
+atributo, testes de perícia, Testes de
+Resistência e jogadas de ataque.
+
+Essas categorias possuem funções distintas,
+mesmo quando utilizam o mesmo atributo.
+
+#### 17.13.1. Testes Físicos
+
+Testes físicos são testes de atributo ou
+perícia que utilizam:
+
+- Força.
+- Destreza.
+- Constituição.
+
+A expressão testes físicos não inclui
+automaticamente jogadas de ataque ou
+Testes de Resistência.
+
+#### 17.13.2. Testes Mentais
+
+Testes mentais são testes de atributo ou
+perícia que utilizam:
+
+- Inteligência.
+- Sabedoria.
+- Carisma.
+
+A expressão testes mentais não inclui
+automaticamente jogadas de ataque ou
+Testes de Resistência.
+
+#### 17.13.3. Testes de um Atributo Específico
+
+Quando uma regra mencionar genericamente
+testes de determinado atributo, seus efeitos
+se aplicam aos:
+
+- Testes de atributo correspondentes.
+- Testes de perícia que utilizem esse atributo.
+- Testes de Resistência desse atributo.
+
+Jogadas de ataque não são afetadas
+automaticamente por essa expressão.
+
+Por exemplo:
+
+Uma condição que provoca Desvantagem
+em testes de Destreza afeta:
+
+- Testes convencionais de Destreza.
+- Testes de Acrobacia.
+- Testes de Furtividade.
+- Testes de Resistência de Destreza.
+
+Entretanto, não provoca automaticamente
+Desvantagem em ataques que utilizem Destreza.
+
+#### 17.13.4. Resumo das Categorias
+
+| Expressão | Testes de Atributo e Perícia | Testes de Resistência | Jogadas de Ataque |
+|---|---|---|---|
+| Testes físicos | FOR, DES e CON | Não | Não |
+| Testes mentais | INT, SAB e CAR | Não | Não |
+| Testes de determinado atributo | Atributo indicado | Atributo indicado | Não |
+| Testes de Resistência | Não | Sim | Não |
+| Jogadas de ataque | Não | Não | Sim |
+
+#### 17.13.5. Regras Específicas
+
+Habilidades, condições e outros efeitos podem
+estabelecer categorias específicas de testes
+afetados por seus benefícios ou penalidades.
 
 Nesses casos, a regra específica prevalece
 sobre a regra geral.
