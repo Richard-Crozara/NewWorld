@@ -679,7 +679,7 @@ A criatura é percorrida por descargas elétricas.
 Enquanto estiver Eletrificada:
 
 - Não pode realizar Reações.
-- O primeiro ataque recebido até o início do próximo turno causa +1d4 de dano elétrico.
+- O primeiro ataque recebido até o início do próximo turno da criatura Eletrificada causa +1d4 de dano elétrico.
 - Criaturas utilizando armaduras metálicas podem sofrer Desvantagem no teste para resistir ao efeito, a critério do Mestre.
 
 ---
@@ -981,6 +981,157 @@ específicas de acúmulo, duração,
 intensidade ou remoção, essas regras
 prevalecem sobre as regras gerais
 desta seção.
+
+### 29.10. Início das Condições
+
+Uma condição começa a produzir seus
+efeitos imediatamente após sua
+aplicação válida, salvo quando sua
+descrição estabelecer outro momento.
+
+O início da condição não provoca
+automaticamente seus efeitos periódicos.
+
+Efeitos periódicos devem respeitar
+seus respectivos gatilhos de ativação.
+
+### 29.11. Duração em Turnos
+
+Quando a duração de uma condição
+for expressa genericamente em turnos,
+sua contagem utiliza os turnos
+da criatura afetada.
+
+A duração restante é reduzida em
+1 ao final de cada turno completo
+da criatura afetada.
+
+Quando a duração restante atingir 0,
+a aplicação correspondente é encerrada.
+
+Os turnos de outras criaturas não
+reduzem essa duração.
+
+Cada aplicação mantém sua própria
+contagem, conforme as regras de
+acúmulo de condições.
+
+### 29.12. Aplicação Durante o Próprio Turno
+
+Quando uma condição for aplicada após
+o início do turno da criatura afetada,
+aquele turno não será contabilizado
+como um turno completo para sua duração.
+
+A condição produz seus efeitos
+imediatamente, mas sua primeira
+redução de duração ocorre ao final
+do próximo turno completo da criatura.
+
+Por exemplo:
+
+Uma criatura recebe Paralisado durante
+seu próprio turno, com duração de 1 turno.
+
+A criatura permanece Paralisada durante
+o restante daquele turno e durante
+seu próximo turno completo.
+
+A condição termina ao final desse
+próximo turno, salvo quando for
+removida antecipadamente.
+
+### 29.13. Momentos Explícitos de Encerramento
+
+Quando um efeito determinar um momento
+específico de encerramento, sua duração
+não utiliza automaticamente a contagem
+genérica de turnos.
+
+| Descrição | Encerramento |
+|---|---|
+| Até o início do próximo turno do usuário | No início do próximo turno do usuário |
+| Até o final do próximo turno do usuário | No final do próximo turno do usuário |
+| Até o início do próximo turno do alvo | No início do próximo turno do alvo |
+| Até o final do próximo turno do alvo | No final do próximo turno do alvo |
+| Durante 2 turnos | Ao final do segundo turno completo da criatura afetada |
+| Durante 1 rodada | No momento correspondente da ordem de iniciativa após 1 ciclo completo |
+| Durante 1 minuto | Após 10 rodadas completas de duração |
+
+Quando a contagem utilizar os turnos
+de uma criatura diferente daquela
+afetada, essa informação deve estar
+indicada na descrição do efeito.
+
+### 29.14. Efeitos Periódicos
+
+Condições que provocam efeitos
+periódicos devem respeitar seus
+momentos específicos de resolução.
+
+Uma condição que provoca dano no
+início do turno não provoca esse
+dano automaticamente no momento
+de sua aplicação.
+
+Os efeitos periódicos são resolvidos
+enquanto a aplicação correspondente
+estiver ativa e apta a produzir
+seus efeitos.
+
+Por exemplo:
+
+Uma criatura recebe Queimando durante
+3 turnos completos.
+
+| Turno | Início do Turno | Final do Turno |
+|---|---|---|
+| 1 | Sofre 1d6 de dano de fogo | Duração restante: 2 |
+| 2 | Sofre 1d6 de dano de fogo | Duração restante: 1 |
+| 3 | Sofre 1d6 de dano de fogo | Condição encerrada |
+| 4 | Nenhum dano | Sem condição |
+
+Caso a condição seja removida antes
+de um gatilho periódico, o efeito
+correspondente não será aplicado.
+
+### 29.15. Condições sem Duração Numérica
+
+Nem todas as condições possuem
+uma duração expressa numericamente.
+
+| Tipo de Duração | Encerramento |
+|---|---|
+| Instantânea | Após a resolução do efeito |
+| Por turnos | Conforme os turnos definidos |
+| Por rodadas | Conforme os ciclos completos da iniciativa |
+| Por tempo | Após o período determinado |
+| Por Concentração | Quando a Concentração terminar ou atingir seu limite |
+| Por Sustentação | Conforme seus requisitos e limites |
+| Até ser removida | Quando seus requisitos de remoção forem atendidos |
+| Permanente | Quando uma regra específica permitir seu encerramento |
+
+Condições sem duração numérica não
+são encerradas automaticamente pela
+passagem de turnos ou rodadas.
+
+### 29.16. Interação com Outras Regras
+
+A contagem das durações continua
+normalmente mesmo quando uma criatura
+estiver impedida de agir.
+
+Aplicações temporariamente suprimidas
+também continuam tendo suas durações
+contabilizadas.
+
+A resolução dos efeitos de início
+e final do turno segue a ordem
+estabelecida no Capítulo 7.
+
+Regras específicas de duração,
+ativação e encerramento prevalecem
+sobre as regras gerais.
 
 ---
 
