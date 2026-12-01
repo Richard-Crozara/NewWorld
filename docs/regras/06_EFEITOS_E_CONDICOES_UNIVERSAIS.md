@@ -110,9 +110,25 @@ O alvo fica Caído.
 
 Enquanto Caído:
 
-- Ataques corpo a corpo contra ele possuem vantagem.
-- Ataques à distância possuem desvantagem.
-- Levantar exige metade do deslocamento.
+- Ataques corpo a corpo contra ele possuem Vantagem.
+- Ataques à distância possuem Desvantagem.
+- Levantar-se exige metade do deslocamento máximo atual.
+
+A criatura deve possuir deslocamento
+restante suficiente para pagar
+o custo de levantar-se.
+
+Uma criatura com deslocamento
+igual a 0 não pode levantar-se
+normalmente.
+
+Habilidades e condições específicas
+podem modificar o custo de
+levantar-se ou permitir ignorar
+determinados impedimentos.
+
+As regras de cálculo de deslocamento
+estão disponíveis no Capítulo 7.
 
 ---
 
@@ -130,13 +146,34 @@ Enquanto Restringido:
 
 ## 6. Deslocamento Forçado
 
-Qualquer movimento causado por efeitos externos é considerado deslocamento forçado.
+Movimento provocado por um efeito
+externo que desloca a criatura
+sem que ela realize sua própria
+movimentação.
 
 Deslocamento forçado:
 
 - Não gasta deslocamento da criatura.
-- Não provoca ataques de oportunidade.
+- Não provoca Ataques de Oportunidade.
 - Não ativa efeitos baseados em movimento voluntário.
+
+Uma criatura com deslocamento
+igual a 0 ainda pode ser afetada
+por deslocamento forçado, salvo
+quando uma regra específica
+impedir esse movimento.
+
+Uma habilidade concedida por
+outra criatura pode permitir
+movimento voluntário.
+
+A origem externa da habilidade
+não caracteriza automaticamente
+seu movimento como forçado.
+
+As regras de movimento voluntário,
+deslocamento forçado e teletransporte
+estão disponíveis no Capítulo 7.
 
 ---
 
@@ -966,25 +1003,69 @@ Enquanto estiver Silenciada:
 
 ## 20. Lento
 
-A movimentação da criatura torna-se comprometida.
+A movimentação da criatura torna-se
+comprometida.
 
 Enquanto estiver Lenta:
 
 - Seu deslocamento é reduzido pela metade.
 - Não pode realizar Ataques de Oportunidade.
-- Habilidades que concedem deslocamento adicional têm seus bônus reduzidos pela metade.
+
+A redução proporcional é aplicada
+após os bônus e penalidades
+numéricas de deslocamento.
+
+Bônus numéricos de deslocamento
+não sofrem uma redução separada.
+
+Reduções proporcionais equivalentes
+não se acumulam automaticamente
+com a redução de Lento.
+
+A condição Lento pode coexistir
+com Acelerado.
+
+Os demais efeitos de ambas
+as condições permanecem aplicáveis.
+
+As regras de cálculo e acúmulo
+de deslocamento estão disponíveis
+no Capítulo 7.
 
 ---
 
 ## 21. Acelerado
 
-A Essência Arcana potencializa os reflexos da criatura.
+A Essência Arcana potencializa
+os reflexos da criatura.
 
 Enquanto estiver Acelerada:
 
 - Recebe +3 metros de deslocamento.
 - Possui Vantagem em testes de Iniciativa.
 - Pode levantar-se da condição Caído sem gastar deslocamento.
+
+O bônus de deslocamento é aplicado
+antes dos modificadores proporcionais.
+
+A condição Acelerado não permite
+ignorar restrições absolutas
+de deslocamento.
+
+Levantar-se sem gastar deslocamento
+não permite ignorar impedimentos
+que impossibilitem a criatura
+de levantar-se.
+
+A condição Acelerado pode coexistir
+com Lento.
+
+Os demais efeitos de ambas
+as condições permanecem aplicáveis.
+
+As regras de cálculo e acúmulo
+de deslocamento estão disponíveis
+no Capítulo 7.
 
 ---
 
