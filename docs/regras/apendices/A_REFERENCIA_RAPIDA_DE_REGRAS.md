@@ -846,6 +846,54 @@ Se o resultado igualar ou superar a CD da habilidade, o teste é bem-sucedido.
 
 O efeito pode ser reduzido ou anulado, conforme a descrição da habilidade utilizada.
 
+### Classificação dos Testes
+
+| Categoria | Atributos ou Testes Afetados |
+|---|---|
+| Testes físicos | Testes de atributo e perícia de FOR, DES e CON |
+| Testes mentais | Testes de atributo e perícia de INT, SAB e CAR |
+| Testes de determinado atributo | Testes de atributo, perícia e resistência correspondentes |
+| Testes de Resistência | Apenas Testes de Resistência |
+| Jogadas de ataque | Apenas jogadas de ataque |
+
+Testes físicos e mentais não incluem
+automaticamente Testes de Resistência
+ou jogadas de ataque.
+
+### Falhas Automáticas
+
+Quando uma regra determinar falha automática:
+
+- Não é necessário realizar a rolagem.
+- Vantagem não anula a falha.
+- Proficiência e bônus numéricos não anulam a falha.
+- A falha não é considerada uma Falha Crítica.
+
+As consequências seguem a descrição
+da habilidade ou efeito responsável.
+
+### Interação com Condições
+
+| Condição | Testes de Resistência | Penalidade |
+|---|---|---|
+| Amedrontado | SAB | Desvantagem |
+| Atordoado | FOR e DES | Desvantagem |
+| Restringido | DES | Desvantagem |
+| Congelado | DES | Desvantagem |
+| Paralisado | FOR e DES | Falha automática |
+| Inconsciente | FOR e DES | Falha automática |
+| Petrificado | FOR e DES | Falha automática |
+| Exaustão nível 3 ou superior | Todos | Desvantagem |
+
+Incapacitado, por si só, não provoca
+falhas automáticas em Testes de Resistência.
+
+Cego e Surdo provocam falhas automáticas
+em testes que dependam necessariamente
+do sentido comprometido.
+
+Regras específicas podem estabelecer exceções.
+
 ---
 
 ## 22. CD das Habilidades
