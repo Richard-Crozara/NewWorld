@@ -84,6 +84,15 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 - Uma criatura com deslocamento igual a 0 não pode levantar-se normalmente.
 - Regras específicas podem modificar o custo ou permitir ignorar impedimentos.
 
+### 5.1. Permanência e Encerramento
+
+- Caído representa a postura física da criatura.
+- O encerramento do efeito que provocou Caído não restaura automaticamente sua postura.
+- Recuperar a consciência não encerra a condição Caído.
+- A criatura deve levantar-se ou receber um efeito específico que encerre a condição.
+- Enquanto outra condição continuar impondo a postura Caído, sua remoção convencional não permite que a criatura permaneça de pé.
+- Regras específicas podem estabelecer exceções.
+
 ---
 
 ## 6. Cego
@@ -355,6 +364,28 @@ o acerto da jogada de ataque.
 
 Efeitos que exigem apenas Testes de Resistência
 não recebem esse benefício.
+
+### 15.1. Recuperação da Consciência
+
+Quando Inconsciente é encerrada:
+
+- A aplicação derivada de Incapacitado é encerrada.
+- A criatura permanece Caída.
+- Outras aplicações independentes permanecem ativas.
+
+A criatura deve levantar-se
+conforme as regras de deslocamento
+ou receber um efeito específico
+que encerre a condição Caído.
+
+Enquanto permanecer Inconsciente,
+não pode levantar-se normalmente.
+
+Uma criatura que recupere
+a consciência, mas permaneça
+com deslocamento igual a 0,
+também não pode levantar-se
+normalmente.
 
 ---
 
@@ -643,7 +674,7 @@ novamente conforme suas regras.
 | Condição Principal | Condição Derivada |
 |---|---|
 | Paralisado | Incapacitado |
-| Inconsciente | Incapacitado e Caído |
+| Inconsciente | Incapacitado e Caído (postura persistente) |
 | Petrificado | Incapacitado |
 | Congelado | Restringido |
 | Exaustão nível 5 | Inconsciente |
@@ -660,6 +691,26 @@ O encerramento da condição principal
 encerra as aplicações derivadas que
 dependam de sua permanência, preservando
 outras aplicações independentes.
+
+#### 28.4.1. Exceção de Postura Física
+
+Caído provocado por Inconsciente
+constitui uma exceção às regras
+gerais de encerramento das
+condições derivadas.
+
+Quando Inconsciente é encerrada:
+
+- Incapacitado derivado é encerrado.
+- Caído permanece ativo.
+
+A condição Caído deve ser
+encerrada conforme suas
+próprias regras.
+
+As demais condições derivadas
+continuam seguindo as regras
+gerais de encerramento.
 
 ### 28.5. Efeitos Vinculados à Fonte
 
