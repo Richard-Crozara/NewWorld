@@ -383,9 +383,96 @@ Vulnerabilidades aplicáveis permanecem válidas.
 
 ## 28. Regras Gerais
 
-- Condições iguais não se acumulam, salvo indicação contrária.
-- Caso uma criatura receba a mesma condição novamente, aplica-se apenas a duração mais longa ou o efeito mais intenso.
-- Sempre que houver conflito entre uma condição e a descrição de uma habilidade, a habilidade tem prioridade.
+### 28.1. Acúmulo de Condições
+
+- Condições iguais não acumulam seus efeitos automaticamente.
+- Cada aplicação mantém sua própria fonte, intensidade e duração.
+- Entre efeitos equivalentes, prevalece o mais intenso.
+- Efeitos equivalentes de mesma intensidade são aplicados uma única vez.
+- Aplicações menos intensas permanecem ativas, com seus efeitos equivalentes temporariamente suprimidos.
+- Quando a aplicação predominante termina, outra aplicação ainda válida pode voltar a produzir seus efeitos.
+- A intensidade de uma aplicação não pode ser combinada com a duração de outra.
+
+### 28.2. Duração e Reaplicação
+
+- Cada aplicação possui duração independente.
+- A duração continua sendo contabilizada mesmo quando seus efeitos estiverem suprimidos.
+- Reaplicar uma condição não soma automaticamente suas durações.
+- O encerramento de uma aplicação não elimina as demais.
+- A condição permanece enquanto existir pelo menos uma aplicação válida.
+
+### 28.3. Remoção de Condições
+
+| Tipo de Remoção | Resultado |
+|---|---|
+| Encerramento natural | Encerra somente a aplicação correspondente |
+| Remoção de uma fonte específica | Encerra somente a aplicação vinculada àquela fonte |
+| Remoção genérica da condição | Encerra todas as aplicações removíveis |
+
+Aplicações com requisitos específicos
+de remoção devem respeitar suas
+respectivas regras.
+
+Remover uma condição não elimina
+necessariamente sua fonte.
+
+Caso a fonte permaneça ativa,
+a condição poderá ser aplicada
+novamente conforme suas regras.
+
+### 28.4. Condições Derivadas
+
+| Condição Principal | Condição Derivada |
+|---|---|
+| Paralisado | Incapacitado |
+| Inconsciente | Incapacitado e Caído |
+| Petrificado | Incapacitado |
+| Congelado | Restringido |
+| Exaustão nível 5 | Inconsciente |
+
+Remover uma condição derivada não
+encerra automaticamente sua condição
+principal.
+
+Enquanto a condição principal continuar
+impondo a condição derivada, seus efeitos
+permanecem aplicáveis.
+
+O encerramento da condição principal
+encerra as aplicações derivadas que
+dependam de sua permanência, preservando
+outras aplicações independentes.
+
+### 28.5. Efeitos Vinculados à Fonte
+
+- Restrições associadas a fontes diferentes permanecem aplicáveis individualmente.
+- Penalidades equivalentes não são multiplicadas automaticamente.
+- Condições como Amedrontado e Marcado devem respeitar suas regras específicas de interação com as fontes.
+
+### 28.6. Exceções ao Não Acúmulo
+
+Condições com regras próprias de
+acúmulo, como Exaustão, seguem
+suas respectivas descrições.
+
+Habilidades podem estabelecer
+expressamente exceções às regras
+gerais de acúmulo, duração,
+intensidade e remoção.
+
+### 28.7. Prioridade das Regras
+
+Regras específicas prevalecem
+sobre as regras gerais.
+
+Interações entre efeitos que não
+possam ser comparados diretamente
+por intensidade devem ser avaliadas
+pelo Mestre.
+
+As regras completas de acúmulo,
+duração e remoção de condições
+estão disponíveis no Capítulo 6..
 
 ---
 
