@@ -187,25 +187,353 @@ Efeitos que normalmente exigem Concentração incluem:
 
 ### 5.2. Teste de Concentração
 
-Sempre que sofrer dano enquanto mantém Concentração, o conjurador deve realizar um teste de resistência de Constituição.
+Sempre que sofrer dano enquanto
+mantém Concentração, a criatura
+deve realizar um Teste de
+Resistência de Constituição.
 
-**CD da Concentração:**
+Esse teste determina se a
+criatura consegue manter
+o efeito ativo.
 
-- 10; ou
-- Metade do dano sofrido.
+#### 5.2.1. Cálculo do Teste
 
-Utiliza-se o maior dos dois valores.
+O Teste de Concentração utiliza
+a seguinte fórmula:
 
-Em caso de falha, a magia termina imediatamente.
+**1d20 + Modificador de Constituição + Bônus de Proficiência, se aplicável**
+
+O Bônus de Proficiência somente
+é adicionado caso a criatura
+possua proficiência em Testes
+de Resistência de Constituição.
+
+As regras gerais de Testes
+de Resistência permanecem
+aplicáveis.
+
+O resultado deve igualar
+ou superar a Classe de
+Dificuldade do teste.
+
+#### 5.2.2. Classe de Dificuldade
+
+A Classe de Dificuldade
+do Teste de Concentração
+corresponde ao maior valor entre:
+
+- 10.
+- Metade do dano final sofrido, arredondada para baixo.
+
+**CD = máximo entre 10 e metade do dano final sofrido, arredondada para baixo.**
+
+| Dano Final Sofrido | CD |
+|---|---|
+| 1 | 10 |
+| 10 | 10 |
+| 19 | 10 |
+| 20 | 10 |
+| 21 | 10 |
+| 22 | 11 |
+| 30 | 15 |
+| 35 | 17 |
+| 40 | 20 |
+| 60 | 30 |
+
+#### 5.2.3. Dano Final Sofrido
+
+O cálculo da Classe de
+Dificuldade considera
+exclusivamente o dano final
+efetivamente sofrido pela criatura.
+
+Todas as reduções, resistências,
+vulnerabilidades, imunidades
+e demais proteções aplicáveis
+devem ser resolvidas antes
+do cálculo da CD.
+
+##### Exemplo
+
+Uma criatura recebe um ataque
+que causa inicialmente
+40 pontos de dano.
+
+Após aplicar Bloqueio e
+Resistência, sofre apenas
+15 pontos de dano.
+
+A Classe de Dificuldade
+do Teste de Concentração
+será igual a 10.
+
+O dano original do ataque
+não é utilizado diretamente
+no cálculo da CD.
+
+#### 5.2.4. Dano Reduzido a Zero
+
+Uma ocorrência de dano
+cujo resultado final seja
+igual a 0 não exige um
+Teste de Concentração
+provocado por dano.
+
+Isso inclui situações como:
+
+- Ataques que não acertam.
+- Esquivas bem-sucedidas.
+- Bloqueios que eliminam todo o dano.
+- Imunidades que eliminam todo o dano.
+- Outras proteções que reduzem o dano final a 0.
+
+Entretanto, efeitos que
+encerrem diretamente a
+Concentração continuam
+aplicáveis, mesmo quando
+não causam dano.
+
+#### 5.2.5. Múltiplas Ocorrências de Dano
+
+Cada ocorrência independente
+de dano exige seu próprio
+Teste de Concentração.
+
+Danos provenientes de ataques
+ou efeitos independentes
+não são somados para calcular
+uma única Classe de Dificuldade.
+
+##### Exemplo
+
+Uma criatura recebe três
+ataques consecutivos enquanto
+mantém Concentração.
+
+| Ataque | Dano Final Sofrido | CD |
+|---|---|---|
+| Primeiro | 8 | 10 |
+| Segundo | 12 | 10 |
+| Terceiro | 24 | 12 |
+
+Cada ataque exige um teste
+independente, desde que
+a Concentração permaneça ativa.
+
+Caso a criatura falhe em
+qualquer um dos testes,
+a Concentração termina
+imediatamente.
+
+Ocorrências posteriores
+de dano não exigem novos
+testes para o efeito
+anteriormente encerrado.
+
+#### 5.2.6. Múltiplos Tipos de Dano
+
+Uma única ocorrência de dano
+pode possuir múltiplos
+tipos de dano.
+
+Nessa situação, realiza-se
+apenas um Teste de Concentração,
+considerando o dano final
+total daquela ocorrência.
+
+##### Exemplo
+
+Um ataque causa:
+
+- 14 pontos de dano cortante.
+- 8 pontos de dano de fogo.
+- 6 pontos de dano elétrico.
+
+Considerando que esses valores
+representam os componentes
+finais do dano, a criatura
+sofre um total de 28 pontos.
+
+Será realizado apenas um
+Teste de Concentração
+com CD igual a 14.
+
+A quantidade de dados,
+tipos de dano ou componentes
+adicionais não determina
+a quantidade de testes.
+
+Acertos Críticos também
+não exigem testes adicionais
+apenas por serem críticos.
+
+#### 5.2.7. Danos Periódicos
+
+Danos periódicos exigem
+Testes de Concentração
+normalmente.
+
+Cada ocorrência independente
+de dano periódico deve
+ser resolvida separadamente.
+
+Por exemplo, uma criatura
+que esteja simultaneamente
+Queimando e Sangrando
+deve realizar um teste
+para cada ocorrência
+independente de dano.
+
+A ordem de resolução
+segue as regras gerais
+de turnos e efeitos
+periódicos.
+
+#### 5.2.8. Interação com Outras Regras
+
+Por utilizar um Teste de
+Resistência de Constituição,
+o Teste de Concentração
+está sujeito às regras
+gerais de:
+
+- Proficiência.
+- Vantagem e Desvantagem.
+- Bônus e penalidades.
+- Falhas automáticas, quando aplicáveis.
+- Condições e outros efeitos.
+
+Resultados naturais de 1
+ou 20 não representam
+automaticamente falha
+ou sucesso.
+
+Condições que encerrem
+diretamente a Concentração
+não exigem um teste
+para determinar sua perda.
+
+#### 5.2.9. Perturbações Ambientais
+
+Situações ambientais
+excepcionais podem exigir
+Testes de Concentração,
+mesmo quando não causam dano.
+
+Exemplos incluem:
+
+- Terremotos intensos.
+- Ondas violentas.
+- Turbulência extrema.
+- Perturbações arcanas.
+- Outros acontecimentos capazes de comprometer o foco.
+
+Nessas situações, o Mestre
+determina a necessidade
+do teste e sua Classe
+de Dificuldade conforme
+a intensidade do acontecimento.
+
+Essa possibilidade não
+substitui a obrigatoriedade
+dos testes provocados
+por dano.
+
+#### 5.2.10. Resultado do Teste
+
+Em caso de sucesso,
+a Concentração permanece ativa.
+
+Em caso de falha,
+a Concentração e o efeito
+que depende dela terminam
+imediatamente.
+
+Regras específicas podem
+estabelecer exceções.
 
 ### 5.3. Encerramento da Concentração
 
-A Concentração também termina se:
+A Concentração termina
+imediatamente quando:
 
-- O conjurador ficar Inconsciente.
-- Ficar Incapacitado.
-- Morrer.
-- Encerrar o efeito voluntariamente.
+- A criatura falha em um Teste de Concentração.
+- Inicia outro efeito que exija Concentração.
+- Fica Incapacitada.
+- Fica Inconsciente.
+- Morre.
+- Encerra voluntariamente a Concentração.
+- A duração do efeito termina.
+- Um requisito específico de encerramento é atendido.
+
+O encerramento da Concentração
+também encerra o efeito
+que depende de sua manutenção,
+salvo indicação contrária.
+
+#### 5.3.1. Encerramento Voluntário
+
+Uma criatura pode encerrar
+voluntariamente sua
+Concentração.
+
+Esse encerramento:
+
+- Não consome Ação.
+- Não consome Ação Bônus.
+- Não consome Reação.
+- Pode ocorrer durante o próprio turno.
+- Pode ocorrer fora do próprio turno.
+
+O encerramento produz efeitos
+a partir do momento em que
+ocorre.
+
+Acontecimentos anteriormente
+resolvidos não são desfeitos.
+
+#### 5.3.2. Interação com Incapacitado
+
+Uma criatura perde imediatamente
+a Concentração ao ficar
+Incapacitada.
+
+Não é necessário realizar
+um Teste de Concentração
+nessa situação.
+
+A remoção de Incapacitado
+ou a recuperação da consciência
+não restaura automaticamente
+uma Concentração anteriormente
+perdida.
+
+#### 5.3.3. Substituição da Concentração
+
+Uma criatura pode manter
+apenas um efeito que exija
+Concentração por vez.
+
+Ao iniciar outro efeito
+que também exija Concentração,
+o efeito anterior termina
+imediatamente.
+
+Essa substituição não permite
+manter o efeito anterior
+suspenso para retomá-lo
+posteriormente.
+
+#### 5.3.4. Regras Específicas
+
+Habilidades, magias e outros
+efeitos podem estabelecer
+requisitos específicos
+de manutenção ou encerramento
+da Concentração.
+
+Regras específicas prevalecem
+sobre as regras gerais.
 
 ### 5.4. Limites de Efeitos Persistentes
 
@@ -341,15 +669,40 @@ Em caso de sucesso, o efeito pode ser reduzido ou anulado.
 
 ### 12.3. Concentração
 
-Magias contínuas exigem foco absoluto.
+Magias contínuas podem exigir
+foco constante do conjurador.
 
-Ao sofrer dano, o conjurador deve realizar um teste:
+Sempre que sofrer dano
+enquanto mantém Concentração,
+a criatura deve realizar
+um Teste de Resistência
+de Constituição.
 
-**CD = 10 ou metade do dano recebido**
+A Classe de Dificuldade
+corresponde ao maior valor entre:
 
-Em caso de falha, a magia é encerrada.
+- 10.
+- Metade do dano final sofrido, arredondada para baixo.
 
-A mente que perde o controle… perde também a magia.
+Cada ocorrência independente
+de dano exige seu próprio teste.
+
+Dano final igual a 0 não
+exige um teste provocado
+por dano.
+
+Em caso de falha,
+a Concentração termina
+imediatamente.
+
+As regras completas de
+manutenção e encerramento
+da Concentração estão
+disponíveis na seção 5
+deste capítulo.
+
+A mente que perde o controle…
+perde também a magia.
 
 ---
 
@@ -828,25 +1181,37 @@ Caso uma classe possua formas alternativas de Expressão Arcana, sua caracterís
 
 ### 19.10. Concentração
 
-Magias persistentes exigem foco contínuo.
+Magias persistentes podem
+exigir foco contínuo.
 
-Regras:
+Regras gerais:
 
-- Apenas 1 magia de concentração por vez.
-- Sofrer dano exige teste de Constituição.
-- Falha encerra o efeito.
+- Apenas um efeito de Concentração pode permanecer ativo por criatura.
+- Sofrer dano exige um Teste de Resistência de Constituição.
+- A CD corresponde ao maior valor entre 10 e metade do dano final sofrido, arredondada para baixo.
+- Cada ocorrência independente de dano exige seu próprio teste.
+- Múltiplos tipos de dano pertencentes à mesma ocorrência exigem apenas um teste.
+- Dano final igual a 0 não exige um teste provocado por dano.
+- Falhar no teste encerra imediatamente a Concentração.
 
-**CD:**
+A Concentração também termina
+quando a criatura:
 
-- 10; ou
-- Metade do dano sofrido.
+- Inicia outro efeito que exija Concentração.
+- Fica Incapacitada.
+- Fica Inconsciente.
+- Morre.
+- Encerra voluntariamente a Concentração.
+- Atinge o término da duração do efeito.
+- Atende a um requisito específico de encerramento.
 
-Concentração termina se:
+O encerramento voluntário
+não consome Ação, Ação Bônus
+ou Reação.
 
-- Ficar inconsciente.
-- Ficar incapacitado.
-- Morrer.
-- Conjurar outra magia de concentração.
+As regras completas estão
+disponíveis na seção 5
+deste capítulo.
 
 #### 19.10.1. Acúmulo de Efeitos
 
