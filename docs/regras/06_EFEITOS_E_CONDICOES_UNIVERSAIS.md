@@ -1230,6 +1230,83 @@ Exaustão, desde que estabeleçam
 expressamente sua duração e seus
 requisitos de encerramento.
 
+#### 23.5.1. Exaustão Permanente e Temporária
+
+Os níveis de Exaustão são
+classificados em duas categorias:
+
+- Exaustão Permanente.
+- Exaustão Temporária.
+
+A Exaustão Permanente não possui
+duração numérica e permanece
+até ser removida por um método
+válido de recuperação.
+
+A Exaustão Temporária possui
+uma duração ou um requisito
+específico de encerramento.
+
+Por padrão, níveis recebidos
+são considerados permanentes,
+salvo indicação contrária.
+
+Ambas as categorias contribuem
+igualmente para o nível total
+de Exaustão da criatura.
+
+As penalidades são determinadas
+pelo nível total, independentemente
+da categoria dos níveis recebidos.
+
+#### 23.5.2. Controle das Aplicações Temporárias
+
+Cada aplicação de Exaustão
+Temporária mantém individualmente:
+
+- Sua fonte de aplicação.
+- Sua quantidade de níveis restantes.
+- Sua duração restante.
+- Seus requisitos de encerramento.
+
+O encerramento de uma aplicação
+temporária remove exclusivamente
+os níveis restantes provenientes
+daquela aplicação.
+
+Níveis provenientes de outras
+fontes permanecem inalterados.
+
+A contagem das durações segue
+as regras gerais estabelecidas
+na seção 29.
+
+#### 23.5.3. Limite de Níveis
+
+O limite máximo de 5 níveis
+considera a soma dos níveis
+permanentes e temporários.
+
+Níveis excedentes são descartados
+imediatamente no momento
+da aplicação.
+
+Esses níveis não permanecem
+armazenados ou suprimidos
+para aplicação posterior.
+
+Por exemplo, uma criatura com
+4 níveis permanentes que receba
+3 níveis temporários terá apenas
+1 nível temporário aplicado.
+
+Os outros 2 níveis serão
+desconsiderados.
+
+O encerramento de níveis
+temporários não restaura
+níveis anteriormente descartados.
+
 ### 23.6. Recuperação de Exaustão
 
 Níveis de Exaustão podem ser
@@ -1300,6 +1377,123 @@ níveis de Exaustão.
 A recuperação parcial encerra apenas
 as penalidades correspondentes aos
 níveis que deixaram de estar ativos.
+
+#### 23.8.1. Prioridade de Remoção
+
+Quando um efeito remove níveis
+de Exaustão sem especificar
+sua categoria ou fonte,
+a remoção segue esta prioridade:
+
+1. Níveis permanentes.
+2. Níveis temporários com maior duração restante.
+3. Níveis temporários com menor duração restante.
+
+Caso existam aplicações temporárias
+com durações restantes iguais,
+o beneficiário escolhe qual
+aplicação será afetada.
+
+Quando não for possível comparar
+objetivamente as durações ou
+os requisitos de encerramento,
+o beneficiário escolhe entre
+as aplicações temporárias elegíveis.
+
+Essa prioridade também se aplica
+à recuperação natural através
+de um Descanso Longo adequado.
+
+#### 23.8.2. Remoção de Aplicações Temporárias
+
+Quando um efeito remove níveis
+de uma aplicação temporária,
+sua quantidade de níveis
+restantes deve ser atualizada.
+
+Caso todos os níveis daquela
+aplicação sejam removidos,
+a aplicação de Exaustão
+é encerrada.
+
+Níveis removidos antecipadamente
+não podem ser descontados
+novamente quando a duração
+original da aplicação terminar.
+
+O encerramento da aplicação
+de Exaustão não encerra
+automaticamente outros efeitos
+independentes da mesma habilidade.
+
+#### 23.8.3. Remoção Específica
+
+Efeitos que especificam uma
+categoria ou fonte de Exaustão
+afetam exclusivamente os níveis
+correspondentes.
+
+| Descrição | Funcionamento |
+|---|---|
+| Remove 1 nível de Exaustão | Segue a prioridade geral |
+| Remove 2 níveis de Exaustão | Segue a prioridade geral |
+| Remove níveis de Exaustão Permanente | Afeta apenas níveis permanentes |
+| Remove níveis de Exaustão Temporária | Afeta apenas níveis temporários |
+| Remove Exaustão de uma fonte específica | Afeta apenas os níveis restantes daquela fonte |
+| Remove toda a Exaustão | Remove todos os níveis permanentes e temporários |
+
+A remoção específica prevalece
+sobre a prioridade geral
+de recuperação.
+
+#### 23.8.4. Exemplos de Recuperação
+
+Uma criatura possui:
+
+- 3 níveis permanentes.
+- 2 níveis temporários.
+- 5 níveis totais de Exaustão.
+
+Uma magia remove 1 nível
+de Exaustão sem especificar
+sua categoria.
+
+O resultado será:
+
+- 2 níveis permanentes.
+- 2 níveis temporários.
+- 4 níveis totais de Exaustão.
+
+Quando a aplicação temporária
+terminar, a criatura permanecerá
+com 2 níveis de Exaustão.
+
+Em outro exemplo, uma criatura
+possui exclusivamente:
+
+- 2 níveis temporários com duração restante de 2 turnos.
+- 2 níveis temporários com duração restante de 4 turnos.
+
+Uma magia remove 1 nível
+de Exaustão.
+
+A remoção afeta prioritariamente
+a aplicação com duração restante
+de 4 turnos.
+
+O resultado será:
+
+- 2 níveis temporários com duração restante de 2 turnos.
+- 1 nível temporário com duração restante de 4 turnos.
+- 3 níveis totais de Exaustão.
+
+Quando a primeira aplicação
+terminar, permanecerá apenas
+1 nível de Exaustão.
+
+Quando a segunda aplicação
+terminar, a Exaustão será
+reduzida ao nível 0.
 
 ### 23.9. Regras Específicas
 
