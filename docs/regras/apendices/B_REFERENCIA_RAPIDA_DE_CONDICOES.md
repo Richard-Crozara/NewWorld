@@ -272,6 +272,21 @@ A recuperação de Pontos de Vida
 ou Pontos de Mana também não
 remove automaticamente Exaustão.
 
+#### 14.5.1. Exaustão Permanente e Temporária
+
+| Categoria | Funcionamento |
+|---|---|
+| Permanente | Permanece até ser removida por um método válido de recuperação |
+| Temporária | Possui duração ou requisito específico de encerramento |
+
+- Por padrão, níveis recebidos são permanentes.
+- Ambas as categorias contribuem igualmente para o nível total.
+- Cada aplicação temporária mantém sua fonte, quantidade de níveis restantes e duração individual.
+- O encerramento de uma aplicação temporária remove apenas seus níveis restantes.
+- O limite máximo de 5 considera ambas as categorias.
+- Níveis excedentes são descartados imediatamente.
+- Níveis descartados não são restaurados posteriormente.
+
 ### 14.6. Recuperação
 
 | Método | Níveis Removidos |
@@ -293,6 +308,31 @@ adequadas de descanso.
 - A recuperação não pode reduzir o nível abaixo de 0.
 - Efeitos genéricos de remoção de condições não removem automaticamente Exaustão.
 - Regras específicas possuem prioridade.
+
+#### 14.7.1. Prioridade de Recuperação
+
+Salvo indicação contrária,
+a remoção segue esta ordem:
+
+1. Níveis permanentes.
+2. Níveis temporários com maior duração restante.
+3. Níveis temporários com menor duração restante.
+
+Em caso de empate ou quando
+as durações não puderem ser
+comparadas, o beneficiário
+escolhe a aplicação afetada.
+
+Essa prioridade também se aplica
+ao Descanso Longo adequado.
+
+#### 14.7.2. Remoção Específica
+
+- Efeitos que especificam uma categoria afetam apenas aquela categoria.
+- Efeitos que especificam uma fonte afetam apenas os níveis restantes daquela fonte.
+- Níveis temporários removidos antecipadamente não são descontados novamente quando sua duração termina.
+- A remoção completa elimina todos os níveis permanentes e temporários.
+- Regras específicas prevalecem sobre a prioridade geral.
 
 As regras completas da condição
 Exaustão estão disponíveis no
