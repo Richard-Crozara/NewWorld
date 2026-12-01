@@ -1005,27 +1005,240 @@ O Mestre também pode solicitar um teste de Constituição caso o usuário receb
 
 ## 23. Exaustão
 
-O esforço físico ou mental ultrapassou os limites do personagem.
+O esforço físico ou mental ultrapassou
+os limites do personagem.
 
-Cada nível de Exaustão acumula com os anteriores.
+A Exaustão representa um desgaste
+acumulado que compromete progressivamente
+as capacidades da criatura.
+
+Diferentemente das condições convencionais,
+a Exaustão possui níveis cumulativos.
 
 ### 23.1. Níveis de Exaustão
 
 | Nível | Efeito |
 |---|---|
-| 1 | Desvantagem em testes físicos de Força, Destreza e Constituição, excluindo Testes de Resistência |
+| 0 | Nenhuma penalidade de Exaustão |
+| 1 | Desvantagem em testes físicos |
 | 2 | Deslocamento reduzido pela metade |
-| 3 | Desvantagem em ataques e em todos os Testes de Resistência |
+| 3 | Desvantagem em ataques e testes de resistência |
 | 4 | Deslocamento reduzido a 0 |
-| 5 | O personagem fica Inconsciente |
+| 5 | A criatura fica Inconsciente |
 
-### 23.2. Remoção de Exaustão
+Cada nível de Exaustão mantém os
+efeitos aplicáveis dos níveis anteriores.
 
-O Mestre pode remover níveis de Exaustão através de:
+Os testes físicos seguem a classificação
+estabelecida no Capítulo 7.
 
-- Descanso.
-- Magia.
-- Eventos específicos.
+### 23.2. Acúmulo de Exaustão
+
+Quando uma criatura recebe níveis
+de Exaustão, esses níveis são
+adicionados ao seu nível atual.
+
+A Exaustão possui os seguintes limites:
+
+- Nível mínimo: 0.
+- Nível máximo: 5.
+
+Níveis recebidos acima do limite
+máximo são desconsiderados.
+
+Por exemplo:
+
+| Nível Atual | Níveis Recebidos | Nível Final |
+|---|---|---|
+| 0 | 1 | 1 |
+| 1 | 2 | 3 |
+| 3 | 1 | 4 |
+| 4 | 2 | 5 |
+| 5 | 1 | 5 |
+
+Atingir ou ultrapassar o nível máximo
+não provoca morte automaticamente.
+
+Outras consequências da habilidade
+ou efeito responsável pela Exaustão
+continuam sendo aplicadas normalmente.
+
+### 23.3. Aplicação Cumulativa das Penalidades
+
+As penalidades dos níveis de Exaustão
+são cumulativas.
+
+Entretanto, penalidades equivalentes
+não são aplicadas repetidamente.
+
+Uma criatura com 3 níveis de Exaustão
+possui:
+
+- Desvantagem em testes físicos.
+- Deslocamento reduzido pela metade.
+- Desvantagem em ataques.
+- Desvantagem em testes de resistência.
+
+A redução de deslocamento do nível 2
+não é aplicada novamente a cada
+nível adicional.
+
+Ao atingir o nível 4, o deslocamento
+da criatura torna-se igual a 0.
+
+Múltiplas fontes de Desvantagem
+seguem as regras gerais de Vantagem
+e Desvantagem do Capítulo 7.
+
+### 23.4. Interação com Outras Condições
+
+Ao atingir o nível 5 de Exaustão,
+a criatura recebe a condição
+Inconsciente.
+
+Consequentemente, também recebe
+as condições derivadas de Inconsciente,
+conforme suas respectivas regras.
+
+Enquanto permanecer no nível 5,
+a Exaustão continua impondo
+a condição Inconsciente.
+
+Remover apenas Inconsciente não
+elimina a Exaustão responsável
+por sua aplicação.
+
+Quando a Exaustão for reduzida
+para um nível inferior a 5,
+a aplicação de Inconsciente
+provocada pela Exaustão é encerrada.
+
+O encerramento das condições derivadas
+segue as regras da seção 29.
+
+Outras aplicações independentes
+de condições permanecem ativas,
+conforme suas próprias regras.
+
+As penalidades correspondentes ao
+nível restante de Exaustão
+continuam sendo aplicadas.
+
+### 23.5. Duração da Exaustão
+
+Por padrão, a Exaustão não possui
+duração numérica.
+
+Seus níveis permanecem até que
+sejam removidos por um método
+válido de recuperação.
+
+As seguintes situações não removem
+automaticamente níveis de Exaustão:
+
+- Encerramento de um turno.
+- Encerramento de uma rodada.
+- Encerramento do combate.
+- Passagem de tempo.
+- Recuperação de Pontos de Vida.
+- Recuperação de Pontos de Mana.
+
+Habilidades e outros efeitos podem
+aplicar níveis temporários de
+Exaustão, desde que estabeleçam
+expressamente sua duração e seus
+requisitos de encerramento.
+
+### 23.6. Recuperação de Exaustão
+
+Níveis de Exaustão podem ser
+removidos através de:
+
+- Descanso Longo adequado.
+- Magias específicas.
+- Habilidades específicas.
+- Eventos determinados pelo Mestre.
+
+| Método | Níveis Removidos |
+|---|---|
+| Descanso Curto | 0 |
+| Descanso Longo adequado | 1 |
+| Magia | Conforme sua descrição |
+| Habilidade | Conforme sua descrição |
+| Evento específico | Conforme determinado pelo Mestre |
+
+A recuperação nunca pode reduzir
+o nível de Exaustão abaixo de 0.
+
+Ao atingir o nível 0, a criatura
+deixa de possuir a condição
+Exaustão.
+
+### 23.7. Requisitos da Recuperação Natural
+
+Para remover um nível de Exaustão
+através de um Descanso Longo,
+a criatura deve possuir:
+
+- Descanso Longo concluído.
+- Alimentação adequada.
+- Hidratação adequada.
+- Condições ambientais que permitam sua recuperação.
+- Ausência de fatores que impeçam a recuperação natural.
+
+O Mestre determina se as condições
+do descanso são suficientes para
+permitir a recuperação da Exaustão.
+
+Um Descanso Longo realizado em
+condições inadequadas pode recuperar
+outros recursos sem necessariamente
+remover níveis de Exaustão.
+
+### 23.8. Remoção Parcial e Completa
+
+A Exaustão constitui uma exceção
+às regras convencionais de remoção
+de condições.
+
+Efeitos que removam Exaustão devem
+estabelecer quantos níveis são
+removidos ou indicar expressamente
+sua remoção completa.
+
+| Descrição | Resultado |
+|---|---|
+| Remove 1 nível de Exaustão | Reduz o nível atual em 1 |
+| Remove 2 níveis de Exaustão | Reduz o nível atual em 2 |
+| Remove toda a Exaustão | Reduz o nível atual para 0 |
+
+Efeitos genéricos de remoção de
+condições não removem automaticamente
+níveis de Exaustão.
+
+A recuperação parcial encerra apenas
+as penalidades correspondentes aos
+níveis que deixaram de estar ativos.
+
+### 23.9. Regras Específicas
+
+Magias, habilidades e outros efeitos
+podem estabelecer regras específicas
+de aplicação, duração e recuperação
+da Exaustão.
+
+A utilização do termo Exaustão no
+nome ou na descrição narrativa de
+uma habilidade não significa,
+por si só, que ela aplique níveis
+da condição universal Exaustão.
+
+A aplicação de níveis deve estar
+prevista expressamente nas regras
+do efeito responsável.
+
+Regras específicas prevalecem
+sobre as regras gerais desta seção.
 
 ---
 
