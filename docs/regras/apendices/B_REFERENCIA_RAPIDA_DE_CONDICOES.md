@@ -34,6 +34,7 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 - [26. Silenciado](#26-silenciado)
 - [27. Surdo](#27-surdo)
 - [28. Regras Gerais](#28-regras-gerais)
+- [29. Incapacitado](#29-incapacitado)
 
 ---
 
@@ -148,7 +149,7 @@ a origem de um ataque ou efeito e seu alvo.
 
 - Apenas uma habilidade com Concentração pode permanecer ativa.
 - Ao conjurar outra, a anterior termina.
-- Também é encerrada ao ficar Inconsciente ou quando indicado pela habilidade.
+- Também é encerrada ao ficar Inconsciente, Incapacitado ou quando indicado pela habilidade.
 
 ---
 
@@ -226,7 +227,8 @@ a origem de um ataque ou efeito e seu alvo.
 
 ## 15. Inconsciente
 
-- Não pode agir.
+- Fica Incapacitada.
+- Deslocamento igual a 0.
 - Não percebe o ambiente.
 - Ataques corpo a corpo possuem Vantagem.
 - Ataques corpo a corpo bem-sucedidos causam Acerto Crítico automático.
@@ -260,7 +262,7 @@ a origem de um ataque ou efeito e seu alvo.
 ## 19. Paralisado
 
 - Deslocamento igual a 0.
-- Não pode realizar ações, ações bônus ou reações.
+- Fica Incapacitado.
 - Ataques corpo a corpo possuem Vantagem.
 - Ataques corpo a corpo bem-sucedidos causam Acerto Crítico automático.
 
@@ -269,6 +271,7 @@ a origem de um ataque ou efeito e seu alvo.
 ## 20. Petrificado
 
 - Fica Incapacitado.
+- Deslocamento igual a 0.
 - Recebe resistência a dano físico.
 - Torna-se imune a venenos e doenças.
 - Falha automaticamente em testes de Destreza.
@@ -371,14 +374,43 @@ Vulnerabilidades aplicáveis permanecem válidas.
 
 ---
 
+## 29. Incapacitado
+
+- Não pode realizar Ações, Ações Bônus ou Reações.
+- Perde imediatamente a Concentração.
+- Pode deslocar-se e perceber o ambiente normalmente.
+- Continua realizando Testes de Resistência quando exigidos.
+- Não concede Vantagem automaticamente aos ataques inimigos.
+- Não provoca falhas automáticas em testes.
+- Não desativa automaticamente características passivas.
+
+### 29.1. Interação com Outras Condições
+
+Paralisado, Inconsciente e Petrificado
+também provocam Incapacitado.
+
+Atordoado e Eletrificado não provocam
+Incapacitado automaticamente.
+
+### 29.2. Duração e Acúmulo
+
+- A duração depende da fonte responsável pela condição.
+- Seus efeitos não se acumulam.
+- A condição permanece enquanto pelo menos uma fonte de incapacitação continuar ativa.
+- A Concentração perdida não é restaurada automaticamente quando a condição termina.
+- Regras específicas podem estabelecer exceções.
+
+---
+
 ## Observações de Documentação
 
 - Este apêndice possui finalidade de consulta rápida.
-- O conteúdo foi preservado conforme o texto original.
-- O apêndice contém 27 entradas de condições e efeitos, além das regras gerais.
+- O conteúdo acompanha as regras e alterações aprovadas durante a revisão geral do sistema.
+- O apêndice contém 28 entradas de condições e efeitos, além das regras gerais.
 - A tabela de Exaustão foi elaborada exclusivamente com os valores apresentados no texto original.
-- Eventuais omissões ou diferenças em relação ao Capítulo 6 serão analisadas durante a revisão geral.
-- Nenhuma condição adicional foi criada nesta etapa.
+- O Capítulo 6 apresenta as definições completas das condições e efeitos universais.
+- Eventuais omissões ou diferenças serão analisadas durante a revisão geral.
+- Regras específicas podem estabelecer exceções às regras gerais.
 
 ---
 
