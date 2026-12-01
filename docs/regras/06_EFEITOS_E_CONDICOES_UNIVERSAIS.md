@@ -142,14 +142,191 @@ Deslocamento forçado:
 
 ## 7. Marcado
 
-Um alvo Marcado fica sob pressão direta de um efeito, criatura ou habilidade.
+Um alvo Marcado fica sob pressão direta
+de um efeito, criatura ou habilidade.
 
-Salvo descrição contrária:
+Cada marcação estabelece um vínculo
+entre sua fonte e a criatura marcada.
 
-- O marcador sempre sabe a localização aproximada do alvo.
-- O primeiro ataque contra o alvo marcado a cada turno recebe bônus definido pela habilidade.
+Os benefícios, penalidades, gatilhos,
+frequências e limitações da marcação
+são determinados pela habilidade ou
+efeito responsável por sua aplicação.
 
-Efeitos Marcados iguais não acumulam.
+### 7.1. Benefícios da Marcação
+
+A condição Marcado não concede
+automaticamente:
+
+- Bônus nas jogadas de ataque.
+- Dano adicional.
+- Vantagem.
+- Penalidades na Classe de Armadura.
+- Ataques adicionais.
+
+Esses efeitos somente são aplicados
+quando estiverem previstos na descrição
+da habilidade responsável pela marcação.
+
+Por padrão, os benefícios da marcação
+pertencem à criatura responsável por
+aplicá-la.
+
+Outras criaturas somente recebem esses
+benefícios quando a habilidade estabelecer
+expressamente essa possibilidade.
+
+### 7.2. Localização do Alvo
+
+Salvo descrição contrária, o marcador
+conhece a localização aproximada
+da criatura marcada.
+
+Conhecer a localização aproximada
+de uma criatura não equivale a
+enxergá-la ou conhecer sua posição exata.
+
+Esse conhecimento não permite
+automaticamente:
+
+- Enxergar através de obstáculos.
+- Ignorar Cobertura Total.
+- Ignorar limitações de alcance.
+- Remover a condição Invisível.
+- Ignorar penalidades relacionadas à incapacidade de enxergar o alvo.
+
+Habilidades podem estabelecer limites
+de distância, requisitos de percepção
+ou maior precisão na localização
+da criatura marcada.
+
+### 7.3. Frequência dos Benefícios
+
+Cada marcação respeita os gatilhos
+e frequências estabelecidos pela
+habilidade responsável.
+
+Não existe uma limitação universal
+ao primeiro ataque do turno.
+
+| Expressão | Funcionamento |
+|---|---|
+| Seus ataques | Todos os ataques elegíveis |
+| Suas jogadas de ataque | Todas as jogadas de ataque elegíveis |
+| Primeiro ataque do turno | Primeira jogada de ataque elegível, independentemente de seu resultado |
+| Primeiro acerto do turno | Primeiro ataque bem-sucedido elegível |
+| Uma vez por turno | Uma ativação por turno elegível |
+| Uma vez por rodada | Uma ativação por rodada |
+
+Quando uma habilidade vincular seus
+benefícios aos ataques do marcador
+e mencionar genericamente uma frequência
+de uma vez por turno, considera-se
+o turno do próprio marcador.
+
+A ativação durante os turnos de outras
+criaturas deve estar prevista nas
+regras da habilidade.
+
+Habilidades reativas respeitam seus
+próprios gatilhos, custos, frequências
+e requisitos de ativação.
+
+### 7.4. Consumo dos Benefícios
+
+Quando uma marcação conceder um
+benefício ao primeiro ataque do turno,
+esse benefício será consumido pela
+primeira jogada de ataque elegível,
+mesmo que o ataque erre.
+
+Quando o benefício estiver vinculado
+ao primeiro acerto do turno, somente
+um ataque bem-sucedido poderá consumi-lo.
+
+As demais frequências e requisitos
+de consumo devem seguir a descrição
+da habilidade responsável.
+
+### 7.5. Múltiplas Marcações
+
+Uma criatura pode receber múltiplas
+marcações provenientes de fontes
+diferentes.
+
+Cada marcação mantém individualmente:
+
+- Sua fonte.
+- Seus beneficiários.
+- Seus benefícios e penalidades.
+- Seus gatilhos de ativação.
+- Sua frequência de utilização.
+- Sua duração.
+- Seus requisitos de encerramento.
+
+Marcações com efeitos distintos podem
+coexistir, respeitando as regras gerais
+de acúmulo de condições e modificadores.
+
+Efeitos equivalentes não se acumulam
+automaticamente sobre o mesmo teste,
+ataque ou outro efeito.
+
+Restrições vinculadas a fontes diferentes
+permanecem aplicáveis individualmente.
+
+Por exemplo:
+
+Uma criatura recebe duas marcações
+que impõem uma penalidade de -1
+em ataques contra criaturas diferentes
+dos respectivos marcadores.
+
+Caso ataque uma terceira criatura,
+a penalidade equivalente será aplicada
+uma única vez, resultando em -1,
+e não em -2.
+
+Cada marcador mantém seus próprios
+gatilhos e benefícios, respeitando
+as limitações de suas habilidades.
+
+### 7.6. Duração e Encerramento
+
+Cada marcação possui sua própria
+duração e seus próprios requisitos
+de encerramento.
+
+O encerramento de uma marcação não
+remove automaticamente outras
+marcações ainda válidas.
+
+Quando uma habilidade limitar a
+quantidade de marcações simultâneas,
+essa limitação deve ser respeitada.
+
+A condição Incapacitado não encerra
+automaticamente uma marcação.
+
+Marcações também não exigem
+Concentração automaticamente.
+
+Essas limitações somente são aplicadas
+quando estiverem previstas nas regras
+da habilidade ou efeito responsável.
+
+A remoção de marcações segue as
+regras gerais de remoção de condições
+estabelecidas na seção 29.
+
+### 7.7. Regras Específicas
+
+Sempre que uma habilidade estabelecer
+regras específicas de marcação,
+seus benefícios, penalidades, gatilhos,
+frequências, durações e limitações
+prevalecem sobre as regras gerais
+desta seção.
 
 ---
 
