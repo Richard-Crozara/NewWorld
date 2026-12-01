@@ -237,15 +237,383 @@ prevalece sobre a regra geral.
 
 ## 3. Movimento
 
-Cada personagem pode se deslocar até seu valor de deslocamento.
+Cada criatura possui um valor de
+deslocamento que determina a distância
+que pode percorrer voluntariamente
+durante seu turno.
 
-O movimento pode ser dividido antes e depois da ação.
+O movimento pode ser dividido antes
+e depois da ação.
 
 ### Exemplo
+
+Uma criatura com 9 metros de
+deslocamento pode:
 
 - Caminhar 6 metros.
 - Atacar um inimigo.
 - Caminhar mais 3 metros.
+
+### 3.1. Deslocamento Base
+
+O deslocamento base de uma criatura
+é determinado por suas características
+raciais, naturais ou específicas.
+
+Transformações, habilidades e outros
+efeitos podem substituir o deslocamento
+base da criatura.
+
+A substituição do deslocamento base
+não representa um bônus numérico.
+
+### 3.2. Classificação dos Modificadores
+
+Os modificadores de deslocamento
+podem ser classificados da seguinte forma:
+
+| Categoria | Descrição |
+|---|---|
+| Deslocamento base | Valor inicial da criatura |
+| Substituição | Altera o valor base utilizado |
+| Modificador numérico | Adiciona ou subtrai uma distância |
+| Modificador proporcional | Multiplica ou reduz proporcionalmente o deslocamento |
+| Restrição absoluta | Determina um limite absoluto para o deslocamento |
+
+### 3.3. Ordem de Aplicação
+
+O deslocamento máximo atual deve
+ser calculado na seguinte ordem:
+
+1. Determinar o deslocamento base.
+2. Aplicar substituições do deslocamento base.
+3. Aplicar bônus e penalidades numéricas.
+4. Aplicar modificadores proporcionais.
+5. Aplicar restrições absolutas.
+6. Garantir que o resultado final não seja inferior a 0.
+
+A ordem em que os efeitos foram
+recebidos não altera a ordem
+de aplicação dos modificadores.
+
+#### Exemplo
+
+Uma criatura possui:
+
+- Deslocamento base de 9 metros.
+- Acelerado, concedendo +3 metros.
+- Uma penalidade de 3 metros.
+- Exaustão de nível 2.
+
+Seu deslocamento será calculado
+da seguinte forma:
+
+| Etapa | Resultado |
+|---|---|
+| Deslocamento base | 9 m |
+| Bônus de Acelerado | 12 m |
+| Penalidade numérica | 9 m |
+| Redução de Exaustão | 4,5 m |
+
+O deslocamento máximo atual
+da criatura será de 4,5 metros.
+
+### 3.4. Acúmulo de Modificadores Numéricos
+
+Bônus e penalidades numéricas
+de deslocamento seguem as regras
+gerais de acúmulo de modificadores.
+
+Efeitos distintos e cumulativos
+são somados ou subtraídos.
+
+Efeitos iguais ou equivalentes
+não se acumulam automaticamente.
+
+Regras específicas podem estabelecer
+exceções.
+
+### 3.5. Acúmulo de Modificadores Proporcionais
+
+Modificadores proporcionais são
+aplicados após os modificadores
+numéricos.
+
+Reduções proporcionais equivalentes
+não se acumulam automaticamente,
+mesmo quando provenientes de
+condições diferentes.
+
+Quando reduções equivalentes
+possuírem intensidades diferentes,
+aplica-se apenas a mais intensa.
+
+Modificadores proporcionais distintos
+que possam ser acumulados são
+aplicados sucessivamente.
+
+Seus percentuais não são somados
+diretamente.
+
+#### Exemplos
+
+Considerando uma criatura com
+12 metros de deslocamento:
+
+| Efeito | Deslocamento Final |
+|---|---|
+| Lento | 6 m |
+| Exaustão de nível 2 | 6 m |
+| Lento e Exaustão de nível 2 | 6 m |
+| Duas aplicações de Lento | 6 m |
+| Reduções distintas e cumulativas de 50% e 25% | 4,5 m |
+
+Habilidades específicas podem
+permitir expressamente o acúmulo
+de reduções proporcionais equivalentes.
+
+### 3.6. Interação entre Acelerado e Lento
+
+As condições Acelerado e Lento
+podem permanecer ativas
+simultaneamente.
+
+O bônus numérico de Acelerado
+é aplicado antes da redução
+proporcional de Lento.
+
+A redução de Lento é aplicada
+uma única vez sobre o deslocamento
+resultante.
+
+Os bônus numéricos não sofrem
+uma redução proporcional separada
+antes do cálculo total.
+
+#### Exemplo
+
+Uma criatura com deslocamento
+base de 9 metros possui:
+
+| Condição | Deslocamento Final |
+|---|---|
+| Nenhuma | 9 m |
+| Acelerado | 12 m |
+| Lento | 4,5 m |
+| Acelerado e Lento | 6 m |
+
+Os demais benefícios e penalidades
+dessas condições permanecem
+aplicáveis normalmente.
+
+### 3.7. Restrições Absolutas de Deslocamento
+
+Efeitos que determinam que o
+deslocamento de uma criatura
+seja igual a 0 prevalecem
+sobre os demais modificadores.
+
+Entre esses efeitos estão:
+
+- Restringido.
+- Congelado, por meio de Restringido.
+- Paralisado.
+- Inconsciente.
+- Petrificado.
+- Exaustão de nível 4 ou superior.
+
+Enquanto uma restrição absoluta
+estiver ativa, bônus de deslocamento
+não permitem que a criatura
+se movimente voluntariamente.
+
+Quando a restrição terminar,
+o deslocamento é recalculado
+considerando os demais efeitos
+que permanecerem ativos.
+
+Regras específicas podem permitir
+ignorar determinadas restrições.
+
+### 3.8. Deslocamento Máximo, Gasto e Restante
+
+O movimento durante um turno
+considera três valores:
+
+- Deslocamento máximo atual: distância permitida após a aplicação dos modificadores.
+- Deslocamento gasto: quantidade de deslocamento já utilizada durante o turno.
+- Deslocamento restante: quantidade de deslocamento ainda disponível.
+
+O deslocamento restante é calculado
+pela seguinte fórmula:
+
+Deslocamento Restante =
+máximo(0, Deslocamento Máximo Atual - Deslocamento Gasto)
+
+O deslocamento gasto é reiniciado
+no início do próprio turno
+da criatura.
+
+### 3.9. Alterações Durante o Turno
+
+Quando uma criatura recebe ou perde
+um modificador de deslocamento
+durante seu turno, seu deslocamento
+máximo atual deve ser recalculado.
+
+O deslocamento já gasto permanece
+inalterado.
+
+Caso o deslocamento máximo atual
+se torne inferior ao deslocamento
+gasto, o deslocamento restante
+torna-se igual a 0.
+
+A criatura não retorna à posição
+anterior em razão dessa redução.
+
+#### Exemplo
+
+Uma criatura começa seu turno
+com 9 metros de deslocamento.
+
+| Evento | Máximo | Gasto | Restante |
+|---|---|---|---|
+| Início do turno | 9 m | 0 m | 9 m |
+| Caminha 6 metros | 9 m | 6 m | 3 m |
+| Recebe Lento | 4,5 m | 6 m | 0 m |
+| Lento é removido | 9 m | 6 m | 3 m |
+| Recebe Acelerado | 12 m | 6 m | 6 m |
+
+Receber bônus ou remover penalidades
+não reinicia o deslocamento gasto.
+
+### 3.10. Levantar-se da Condição Caído
+
+Levantar-se da condição Caído
+consome metade do deslocamento
+máximo atual da criatura.
+
+A criatura deve possuir deslocamento
+restante suficiente para pagar
+esse custo.
+
+Uma criatura com deslocamento
+igual a 0 não pode levantar-se
+normalmente.
+
+A condição Acelerado permite
+levantar-se sem gastar deslocamento,
+mas não permite ignorar restrições
+absolutas de deslocamento ou outros
+impedimentos aplicáveis.
+
+Regras específicas podem estabelecer
+exceções.
+
+### 3.11. Valores Fracionários
+
+Valores fracionários de deslocamento
+são preservados durante os cálculos.
+
+Não existe arredondamento automático
+dos modificadores de deslocamento.
+
+Por exemplo:
+
+- Metade de 9 metros corresponde a 4,5 metros.
+- Metade de 7,5 metros corresponde a 3,75 metros.
+- Metade de 4,5 metros corresponde a 2,25 metros.
+
+A representação dessas distâncias
+em mapas de combate segue suas
+regras específicas.
+
+### 3.12. Movimento Voluntário e Forçado
+
+Movimento voluntário ocorre quando
+a criatura realiza sua própria
+movimentação.
+
+Movimento forçado ocorre quando
+um efeito externo desloca a criatura
+sem que ela realize sua própria
+movimentação.
+
+Uma habilidade concedida por outra
+criatura pode permitir movimento
+voluntário.
+
+A origem externa da habilidade
+não torna automaticamente o
+movimento forçado.
+
+O deslocamento forçado:
+
+- Não consome o deslocamento próprio da criatura.
+- Não provoca Ataques de Oportunidade.
+- Não ativa efeitos dependentes de movimento voluntário.
+
+Uma criatura com deslocamento
+igual a 0 ainda pode ser afetada
+por deslocamento forçado, salvo
+quando uma regra específica
+impedir esse movimento.
+
+Movimentos voluntários concedidos
+por habilidades respeitam os
+requisitos, limites e custos
+estabelecidos pelo efeito responsável.
+
+### 3.13. Teletransporte
+
+O teletransporte não consome
+automaticamente o deslocamento
+próprio da criatura.
+
+Uma criatura com deslocamento
+igual a 0 pode ser teleportada
+por um efeito válido.
+
+O teletransporte não provoca
+Ataques de Oportunidade.
+
+Os requisitos e impedimentos
+específicos do efeito utilizado
+continuam aplicáveis.
+
+### 3.14. Interação com Ataques de Oportunidade
+
+Movimentos voluntários podem
+provocar Ataques de Oportunidade
+quando atenderem aos requisitos
+estabelecidos na seção 10.
+
+Isso inclui movimentos voluntários
+concedidos por habilidades,
+salvo indicação contrária.
+
+Movimentos forçados e teletransportes
+não provocam Ataques de Oportunidade.
+
+A condição Lento impede a criatura
+afetada de realizar Ataques de
+Oportunidade, mesmo quando outros
+efeitos aumentarem seu deslocamento.
+
+### 3.15. Regras Específicas
+
+Raças, classes, magias, equipamentos
+e outros efeitos podem estabelecer
+regras específicas de deslocamento.
+
+Essas regras podem modificar
+a ordem de aplicação, os limites,
+os custos e as restrições
+estabelecidas nesta seção.
+
+Regras específicas prevalecem
+sobre as regras gerais.
 
 ---
 
@@ -1025,8 +1393,14 @@ de Oportunidade.
 
 ### Limitações
 
-Movimentos forçados não provocam
-Ataques de Oportunidade.
+Movimentos forçados e teletransportes
+não provocam Ataques de Oportunidade.
+
+Movimentos voluntários concedidos
+por habilidades podem provocar
+Ataques de Oportunidade, salvo
+quando uma regra específica
+estabelecer o contrário.
 
 O personagem deve possuir uma Reação disponível
 e respeitar os requisitos do ataque utilizado.
@@ -1034,6 +1408,8 @@ e respeitar os requisitos do ataque utilizado.
 Habilidades específicas podem modificar
 os gatilhos, o alcance e as demais regras
 dos Ataques de Oportunidade.
+
+
 
 ---
 
