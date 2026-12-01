@@ -865,6 +865,73 @@ Vantagem concede +5 à Percepção Passiva, enquanto Desvantagem aplica -5, quan
 
 Em disputas entre Furtividade e Percepção, um empate preserva o estado atual.
 
+### 19.2. Estados de Percepção
+
+| Estado | Descrição |
+|---|---|
+| Visível | Pode ser enxergado normalmente |
+| Invisível | Não pode ser enxergado por meios visuais convencionais |
+| Escondido | Evitou a detecção do observador |
+| Detectado | Teve sua presença ou localização identificada |
+
+Esses estados são considerados
+individualmente para cada observador.
+
+Uma criatura Invisível não está
+automaticamente Escondida.
+
+### 19.3. Localização e Percepção Efetiva
+
+| Estado | Informação Disponível |
+|---|---|
+| Localização desconhecida | Posição desconhecida |
+| Localização aproximada | Região onde a criatura se encontra |
+| Localização exata | Posição atual da criatura |
+| Percepção efetiva | Percepção suficiente para combater normalmente |
+
+Conhecer a localização de uma
+criatura não concede automaticamente
+percepção efetiva.
+
+### 19.4. Invisibilidade em Combate
+
+| Percepção do Observador | Ataques contra o Invisível | Ataques do Invisível contra o Observador |
+|---|---|---|
+| Localização desconhecida | Desvantagem, caso o ataque possa ser direcionado | Vantagem |
+| Localização aproximada | Desvantagem | Vantagem |
+| Localização exata | Desvantagem | Vantagem |
+| Percepção efetiva | Normal | Normal |
+
+Os resultados da tabela consideram
+exclusivamente os modificadores
+provenientes da Invisibilidade.
+
+Outras fontes de Vantagem e
+Desvantagem continuam aplicáveis.
+
+### 19.5. Ataques contra Posições Presumidas
+
+- Uma criatura pode atacar uma posição presumida.
+- A posição deve respeitar os requisitos do ataque.
+- Caso o alvo não esteja na posição escolhida, o ataque erra automaticamente.
+- Caso esteja na posição escolhida, o ataque segue suas regras convencionais.
+- Acertos Críticos não atingem alvos ausentes da posição atacada.
+- Os recursos utilizados são consumidos normalmente.
+
+### 19.6. Regras Complementares
+
+- Invisibilidade não concede Furtividade automática.
+- Criaturas Invisíveis podem ser detectadas por sons, rastros e sentidos especiais.
+- Conhecer a localização do alvo não equivale a enxergá-lo.
+- Marcado não neutraliza automaticamente Invisibilidade.
+- Compartilhar a localização não concede automaticamente percepção efetiva.
+- Invisibilidade não protege automaticamente contra efeitos em área.
+- Ser detectado não encerra automaticamente Invisibilidade.
+- Regras específicas possuem prioridade.
+
+As regras completas estão disponíveis
+nos capítulos 6 e 7.
+
 ---
 
 ## 20. Magias
