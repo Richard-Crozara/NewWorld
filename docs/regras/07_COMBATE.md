@@ -565,6 +565,255 @@ por habilidades respeitam os
 requisitos, limites e custos
 estabelecidos pelo efeito responsável.
 
+#### 3.12.1. Movimentação Concedida por Habilidades
+
+Habilidades, magias e outros efeitos
+podem conceder movimentação
+voluntária adicional à criatura.
+
+Por padrão, essa movimentação
+é independente do deslocamento
+convencional da criatura.
+
+A movimentação concedida:
+
+- Não consome o deslocamento convencional restante.
+- Não aumenta o deslocamento máximo atual.
+- Não reinicia o deslocamento gasto.
+- Não consome antecipadamente o deslocamento do próximo turno.
+
+Essas regras são aplicáveis
+tanto durante quanto fora
+do próprio turno da criatura.
+
+A utilização dessa movimentação
+respeita os custos, requisitos
+e momentos de ativação
+estabelecidos pela habilidade.
+
+#### 3.12.2. Distâncias Fixas e Proporcionais
+
+A descrição do efeito determina
+como a movimentação concedida
+deve ser calculada.
+
+| Descrição | Funcionamento |
+|---|---|
+| Recebe +3 metros de deslocamento | Modifica o deslocamento máximo atual |
+| Pode mover-se até 3 metros | Concede movimentação independente de até 3 metros |
+| Pode mover-se até metade do deslocamento | Concede movimentação independente calculada proporcionalmente |
+
+Quando uma habilidade utiliza
+o deslocamento da criatura
+como referência, considera-se
+seu deslocamento máximo atual
+no momento da movimentação.
+
+Todos os modificadores aplicáveis
+devem ser considerados conforme
+a ordem estabelecida nesta seção.
+
+O deslocamento convencional
+anteriormente gasto não interfere
+nesse cálculo.
+
+Distâncias fixas concedidas
+por habilidades não são
+automaticamente alteradas
+por modificadores numéricos
+ou proporcionais de deslocamento.
+
+Restrições absolutas e outros
+impedimentos de movimentação
+continuam aplicáveis.
+
+##### Exemplo
+
+Uma habilidade permite que
+uma criatura se movimente
+até metade de seu deslocamento.
+
+Considerando um deslocamento
+base de 9 metros:
+
+| Condição | Deslocamento Máximo Atual | Movimentação Concedida |
+|---|---|---|
+| Nenhuma | 9 m | 4,5 m |
+| Acelerado | 12 m | 6 m |
+| Lento | 4,5 m | 2,25 m |
+| Acelerado e Lento | 6 m | 3 m |
+| Restrição absoluta | 0 m | 0 m |
+
+Os valores fracionários
+são preservados.
+
+#### 3.12.3. Movimentação Fora do Próprio Turno
+
+Uma criatura pode realizar
+movimentação voluntária fora
+de seu próprio turno quando
+uma habilidade ou outro efeito
+permitir expressamente.
+
+Essa movimentação não exige
+deslocamento convencional restante.
+
+Caso a habilidade exija
+uma Reação, a criatura deve
+possuir uma Reação disponível
+e atender aos demais requisitos
+de ativação.
+
+A movimentação concedida
+não consome automaticamente
+o deslocamento do próximo turno.
+
+##### Exemplo
+
+Uma criatura possui 9 metros
+de deslocamento máximo atual.
+
+Durante seu turno, utiliza
+todos os 9 metros disponíveis.
+
+Posteriormente, uma habilidade
+permite que ela utilize sua
+Reação para mover-se até
+metade de seu deslocamento.
+
+A criatura poderá percorrer
+até 4,5 metros, mesmo que
+seu deslocamento convencional
+restante seja igual a 0.
+
+No início de seu próximo turno,
+o deslocamento gasto será
+reiniciado normalmente.
+
+#### 3.12.4. Movimentação Durante o Próprio Turno
+
+Movimentações concedidas durante
+o próprio turno também são
+independentes do deslocamento
+convencional, salvo indicação
+contrária.
+
+##### Exemplo
+
+Uma criatura possui 9 metros
+de deslocamento máximo atual.
+
+| Evento | Deslocamento Convencional Restante |
+|---|---|
+| Início do turno | 9 m |
+| Caminha 6 metros | 3 m |
+| Habilidade permite mover-se 4,5 metros | 3 m |
+| Caminha mais 3 metros | 0 m |
+
+A criatura percorreu um total
+de 13,5 metros:
+
+- 9 metros de movimentação convencional.
+- 4,5 metros de movimentação concedida.
+
+#### 3.12.5. Interação com Condições
+
+Movimentações voluntárias
+concedidas por habilidades
+continuam sujeitas às condições
+e aos impedimentos aplicáveis
+à criatura.
+
+Condições que modificam
+o deslocamento máximo atual
+afetam movimentações concedidas
+que utilizem esse valor
+como referência.
+
+Restrições absolutas de
+deslocamento impedem
+movimentações voluntárias
+concedidas, mesmo quando
+possuírem uma distância fixa.
+
+A condição Incapacitado,
+isoladamente, não impede
+movimentação voluntária.
+
+Entretanto, impede a utilização
+de habilidades que exijam
+Ações, Ações Bônus ou Reações
+da criatura incapacitada.
+
+Regras específicas podem
+estabelecer exceções.
+
+#### 3.12.6. Interação com Ataques de Oportunidade
+
+Movimentações voluntárias
+concedidas por habilidades
+podem provocar Ataques
+de Oportunidade normalmente.
+
+Uma habilidade pode estabelecer
+que sua movimentação não
+provoque Ataques de Oportunidade.
+
+Essa proteção pode ser:
+
+- Geral, impedindo todos os Ataques de Oportunidade provocados pela movimentação.
+- Específica, impedindo apenas Ataques de Oportunidade de determinadas criaturas.
+
+Os limites da proteção
+são determinados pela
+descrição da habilidade.
+
+#### 3.12.7. Utilização e Armazenamento
+
+A movimentação concedida
+deve ser utilizada no momento
+estabelecido pelo efeito
+responsável.
+
+Distâncias concedidas que
+não forem utilizadas são
+descartadas.
+
+Essas distâncias não são
+armazenadas para utilização
+posterior nem adicionadas
+ao deslocamento convencional.
+
+Uma habilidade pode permitir
+expressamente o armazenamento
+ou a utilização posterior
+da movimentação concedida.
+
+#### 3.12.8. Interação com a Condição Caído
+
+Uma movimentação concedida
+não permite automaticamente
+levantar-se da condição Caído.
+
+O custo para levantar-se
+continua seguindo as regras
+estabelecidas na seção 3.10.
+
+Uma habilidade pode permitir
+expressamente:
+
+- Levantar-se da condição Caído.
+- Utilizar parte da movimentação concedida para pagar o custo de levantar-se.
+- Ignorar determinados impedimentos de movimentação.
+
+A condição Acelerado continua
+permitindo levantar-se sem
+gastar deslocamento, respeitando
+os demais requisitos aplicáveis.
+
+Regras específicas prevalecem
+sobre as regras gerais.
+
 ### 3.13. Teletransporte
 
 O teletransporte não consome
