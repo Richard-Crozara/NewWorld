@@ -302,6 +302,7 @@ Capítulo 6.
 
 ## 15. Inconsciente
 
+- Fica Caída.
 - Fica Incapacitada.
 - Deslocamento igual a 0.
 - Falha automaticamente em Testes de Resistência de Força e Destreza.
@@ -738,7 +739,6 @@ nos capítulos 6 e 7.
 - Este apêndice possui finalidade de consulta rápida.
 - O conteúdo acompanha as regras e alterações aprovadas durante a revisão geral do sistema.
 - O apêndice contém 29 entradas de condições e efeitos, além das regras gerais.
-- A tabela de Exaustão foi elaborada exclusivamente com os valores apresentados no texto original.
 - O Capítulo 6 apresenta as definições completas das condições e efeitos universais.
 - Eventuais omissões ou diferenças serão analisadas durante a revisão geral.
 - Regras específicas podem estabelecer exceções às regras gerais.
