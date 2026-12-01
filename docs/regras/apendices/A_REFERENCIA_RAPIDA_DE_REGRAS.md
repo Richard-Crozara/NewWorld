@@ -221,6 +221,48 @@ O dano original nunca pode ser inferior a zero.
 
 Regras específicas podem estabelecer exceções.
 
+### Alcance dos Ataques Físicos
+
+| Tipo de Ataque | Alcance Padrão |
+|---|---|
+| Ataque desarmado | 1,5 metro |
+| Arma corpo a corpo | 1,5 metro |
+| Arma com a propriedade Alcance | 3 metros |
+| Ataque natural | Conforme descrição |
+| Habilidade especial | Conforme descrição |
+
+#### Ataques à Distância
+
+O primeiro valor de alcance de uma arma
+representa seu alcance normal.
+
+O segundo valor representa seu alcance máximo.
+
+| Distância | Efeito |
+|---|---|
+| Até o alcance normal | Sem penalidade por distância |
+| Acima do normal e até o máximo | Desvantagem |
+| Acima do alcance máximo | Ataque impossível |
+
+Vantagem e acertos críticos não permitem
+ultrapassar o alcance máximo.
+
+#### Ataques à Distância em Combate Próximo
+
+Ataques à distância sofrem Desvantagem
+quando existir uma criatura hostil
+a até 1,5 metro do atacante que:
+
+- Possa percebê-lo.
+- Não esteja incapacitada.
+
+A criatura hostil não precisa ser o alvo
+do ataque.
+
+Múltiplas fontes de Desvantagem não se acumulam.
+
+Regras específicas podem estabelecer exceções.
+
 ---
 
 ## 10. Ataque Mágico
@@ -246,6 +288,24 @@ Modificadores de atributos, bônus fixos e dados adicionais são incluídos quan
 O Bônus de Proficiência não é adicionado automaticamente ao dano.
 
 O dano original nunca pode ser inferior a zero.
+
+### Alcance dos Ataques Mágicos
+
+Magias utilizam o alcance estabelecido
+em suas respectivas descrições.
+
+Alcance e área de efeito são medidas distintas.
+
+Ataques mágicos à distância seguem as regras
+de Desvantagem por ameaças próximas.
+
+Magias que exigem apenas Testes de Resistência
+não recebem automaticamente essa penalidade.
+
+A divisão entre alcance normal e alcance máximo
+não é aplicada automaticamente às magias.
+
+Regras específicas podem estabelecer exceções.
 
 ---
 
@@ -477,9 +537,28 @@ Regras específicas podem estabelecer exceções.
 
 ## 14. Ataque de Oportunidade
 
-Quando uma criatura sai voluntariamente do alcance corpo a corpo de um inimigo, este pode utilizar sua Reação para realizar um ataque.
+Quando uma criatura sai voluntariamente
+do alcance corpo a corpo de um inimigo,
+este pode utilizar sua Reação para realizar
+um ataque corpo a corpo, salvo quando uma
+regra permitir evitar esse ataque.
 
-Movimentos forçados nunca provocam Ataques de Oportunidade.
+O alcance considerado corresponde ao alcance
+do ataque corpo a corpo utilizado.
+
+O ataque ocorre imediatamente antes de
+a criatura sair desse alcance.
+
+Movimentos forçados não provocam
+Ataques de Oportunidade.
+
+Entrar no alcance de um inimigo não provoca
+automaticamente um Ataque de Oportunidade.
+
+Cada Ataque de Oportunidade consome
+uma Reação disponível.
+
+Regras específicas podem estabelecer exceções.
 
 ---
 
