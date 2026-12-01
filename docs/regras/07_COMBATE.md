@@ -761,9 +761,48 @@ Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ## 10. Ataque de Oportunidade
 
-Sempre que uma criatura sair voluntariamente do alcance corpo a corpo de um inimigo sem utilizar uma habilidade que permita isso, o oponente pode utilizar sua Reação para realizar um ataque corpo a corpo.
+Sempre que uma criatura sair voluntariamente
+do alcance corpo a corpo de um inimigo sem
+utilizar uma habilidade que permita isso,
+o oponente pode utilizar sua Reação para
+realizar um ataque corpo a corpo.
 
-Cada Ataque de Oportunidade consome uma Reação disponível do personagem.
+Cada Ataque de Oportunidade consome uma
+Reação disponível do personagem.
+
+### Alcance do Ataque de Oportunidade
+
+O alcance utilizado para determinar
+um Ataque de Oportunidade corresponde
+ao alcance corpo a corpo do ataque
+que será realizado.
+
+Por exemplo:
+
+- Uma espada convencional possui alcance
+  padrão de 1,5 metro.
+- Uma arma com a propriedade Alcance
+  possui alcance padrão de 3 metros.
+
+O Ataque de Oportunidade é realizado
+imediatamente antes de a criatura sair
+do alcance aplicável.
+
+Entrar no alcance corpo a corpo de um inimigo
+não provoca automaticamente um Ataque
+de Oportunidade.
+
+### Limitações
+
+Movimentos forçados não provocam
+Ataques de Oportunidade.
+
+O personagem deve possuir uma Reação disponível
+e respeitar os requisitos do ataque utilizado.
+
+Habilidades específicas podem modificar
+os gatilhos, o alcance e as demais regras
+dos Ataques de Oportunidade.
 
 ---
 
@@ -1428,6 +1467,141 @@ Armas, magias, habilidades e outros efeitos podem estabelecer fórmulas própria
 Nesses casos, a regra específica prevalece sobre a regra geral.
 
 Após o cálculo do dano original, são aplicadas as regras de redução de dano estabelecidas neste capítulo.
+
+### 17.12. Alcance e Distância dos Ataques
+
+O alcance determina a distância máxima na qual
+um ataque pode atingir seu alvo.
+
+Um ataque não pode ser realizado contra um alvo
+fora de seu alcance máximo, salvo quando uma
+regra específica permitir.
+
+Vantagem, bônus numéricos e acertos críticos
+não permitem ultrapassar o alcance máximo
+de um ataque.
+
+#### 17.12.1. Ataques Corpo a Corpo
+
+| Tipo de Ataque | Alcance Padrão |
+|---|---|
+| Ataque desarmado | 1,5 metro |
+| Arma corpo a corpo convencional | 1,5 metro |
+| Arma com a propriedade Alcance | 3 metros |
+| Ataque natural | Conforme sua descrição |
+| Habilidade especial | Conforme sua descrição |
+
+Uma arma pode atingir alvos em qualquer
+distância dentro de seu alcance, salvo
+quando possuir uma restrição específica.
+
+#### 17.12.2. Ataques à Distância
+
+Armas que possuem dois valores de alcance
+utilizam o primeiro como alcance normal
+e o segundo como alcance máximo.
+
+| Distância | Efeito |
+|---|---|
+| Até o alcance normal | Sem penalidade por distância |
+| Acima do alcance normal e até o alcance máximo | Desvantagem |
+| Acima do alcance máximo | Ataque impossível |
+
+Por exemplo:
+
+Uma arma possui alcance de 18/54 metros.
+
+- Até 18 metros: ataque sem penalidade por distância.
+- Acima de 18 e até 54 metros: ataque com Desvantagem.
+- Acima de 54 metros: ataque impossível.
+
+Essas regras também se aplicam às armas
+arremessadas e às armas de fogo que utilizem
+dois valores de alcance.
+
+#### 17.12.3. Ataques à Distância em Combate Próximo
+
+Um personagem sofre Desvantagem em ataques
+à distância quando existir uma criatura hostil
+a até 1,5 metro dele que:
+
+- Possa percebê-lo.
+- Não esteja incapacitada.
+
+A criatura hostil não precisa ser o alvo
+do ataque realizado.
+
+Essa regra se aplica a:
+
+- Ataques com armas à distância.
+- Ataques com armas de fogo.
+- Ataques com armas arremessadas.
+- Ataques mágicos à distância.
+
+Magias e habilidades que exigem apenas
+Testes de Resistência não recebem
+automaticamente essa penalidade.
+
+#### 17.12.4. Vantagem e Desvantagem
+
+Desvantagens provenientes da distância
+e de ameaças próximas seguem as regras
+convencionais de Vantagem e Desvantagem.
+
+Múltiplas fontes de Desvantagem não se acumulam.
+
+A existência simultânea de Vantagem
+e Desvantagem resulta em uma rolagem normal.
+
+O cancelamento de Desvantagem não permite
+realizar ataques contra alvos fora
+do alcance máximo.
+
+#### 17.12.5. Alcance das Magias
+
+Magias e habilidades mágicas utilizam
+o alcance estabelecido em suas descrições.
+
+A divisão entre alcance normal e alcance máximo
+não é aplicada automaticamente às magias.
+
+Quando uma magia possuir dois valores
+de alcance, devem ser respeitadas suas
+regras específicas.
+
+Alcance e área de efeito são medidas distintas.
+
+O alcance determina a distância na qual
+o alvo ou ponto de origem da magia pode
+ser selecionado.
+
+A área de efeito determina a região afetada
+a partir desse ponto de origem.
+
+Por exemplo:
+
+Uma magia possui alcance de 18 metros
+e área circular com raio de 3 metros.
+
+Seu ponto de origem pode ser posicionado
+a até 18 metros do conjurador.
+
+Parte da área de efeito poderá se estender
+além dessa distância, respeitando as demais
+regras da magia.
+
+As regras de Cobertura e propagação
+de efeitos continuam aplicáveis.
+
+#### 17.12.6. Regras Específicas
+
+Habilidades, magias, equipamentos, artefatos
+e outras características podem modificar
+o alcance dos ataques ou eliminar determinadas
+penalidades relacionadas à distância.
+
+Nesses casos, a regra específica prevalece
+sobre a regra geral.
 
 ---
 
