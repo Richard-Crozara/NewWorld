@@ -511,7 +511,20 @@ Enquanto estiver Paralisado:
 - Deslocamento igual a 0.
 - Fica Incapacitado.
 - Ataques corpo a corpo contra ele possuem Vantagem.
-- Qualquer ataque realizado a até 1,5 metro pode causar Acerto Crítico automático, caso acerte.
+- Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
+
+O Acerto Crítico automático não garante que
+o ataque acerte.
+
+A jogada de ataque deve ser resolvida normalmente,
+respeitando as regras de alcance, Classe de Armadura,
+Vantagem, Desvantagem e Falha Crítica.
+
+Essa regra não se aplica a efeitos que exigem
+apenas Testes de Resistência.
+
+O dano crítico segue as regras estabelecidas
+no Capítulo 7 — Combate.
 
 ---
 
@@ -537,8 +550,21 @@ Enquanto estiver Inconsciente:
 - Fica Incapacitada.
 - Deslocamento igual a 0.
 - Não percebe o ambiente.
-- Ataques corpo a corpo possuem Vantagem.
-- Ataques bem-sucedidos realizados a até 1,5 metro causam Acerto Crítico automático.
+- Ataques corpo a corpo contra ela possuem Vantagem.
+- Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
+
+O Acerto Crítico automático não garante que
+o ataque acerte.
+
+A jogada de ataque deve ser resolvida normalmente,
+respeitando as regras de alcance, Classe de Armadura,
+Vantagem, Desvantagem e Falha Crítica.
+
+Essa regra não se aplica a efeitos que exigem
+apenas Testes de Resistência.
+
+O dano crítico segue as regras estabelecidas
+no Capítulo 7 — Combate.
 
 ---
 
