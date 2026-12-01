@@ -244,9 +244,55 @@ não recebem esse benefício.
 
 ## 16. Invisível
 
-- Seus ataques possuem Vantagem.
-- Ataques contra ela possuem Desvantagem.
-- Algumas magias ou habilidades podem revelar sua posição.
+Uma criatura Invisível não pode ser
+enxergada pelos meios visuais
+convencionais.
+
+### 16.1. Efeitos em Combate
+
+- Seus ataques contra criaturas que não possuam percepção efetiva sobre ela possuem Vantagem.
+- Ataques realizados por criaturas que não possuam percepção efetiva sobre ela possuem Desvantagem.
+- A percepção efetiva neutraliza esses modificadores em relação ao observador correspondente.
+- Outras fontes de Vantagem e Desvantagem continuam aplicáveis.
+
+### 16.2. Detecção e Localização
+
+- Invisibilidade não torna automaticamente uma criatura Escondida.
+- A criatura pode ser detectada por sons, rastros e sentidos especiais.
+- Conhecer sua localização aproximada ou exata não concede automaticamente percepção efetiva.
+- A detecção é determinada individualmente para cada observador.
+- Compartilhar informações de localização não concede automaticamente percepção efetiva.
+
+### 16.3. Ataques e Outros Efeitos
+
+- É possível atacar uma posição presumida, respeitando os requisitos do ataque.
+- Atacar uma posição incorreta resulta em erro automático.
+- Os recursos utilizados são consumidos normalmente.
+- Marcado não neutraliza automaticamente Invisibilidade.
+- Invisibilidade não protege automaticamente contra efeitos em área.
+- Testes de Resistência não recebem modificadores automaticamente por Invisibilidade.
+- Habilidades que exijam enxergar o alvo respeitam seus requisitos específicos.
+
+### 16.4. Encerramento
+
+As seguintes situações não encerram
+automaticamente Invisibilidade:
+
+- Realizar ataques.
+- Conjurar magias.
+- Sofrer dano.
+- Ser detectado.
+- Receber uma marcação.
+
+Cada aplicação respeita sua própria
+duração e seus requisitos
+de encerramento.
+
+Regras específicas possuem prioridade.
+
+As regras completas da condição
+Invisível estão disponíveis no
+Capítulo 6.
 
 ---
 
