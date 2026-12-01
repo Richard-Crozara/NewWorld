@@ -749,13 +749,207 @@ no Capítulo 7 — Combate.
 
 ## 18. Invisível
 
-A criatura torna-se invisível aos sentidos comuns.
+Uma criatura Invisível não pode ser
+enxergada pelos meios visuais
+convencionais.
 
-Enquanto permanecer Invisível:
+Entretanto, ainda pode produzir sons,
+deixar rastros, deslocar objetos e
+provocar outras alterações perceptíveis
+no ambiente.
 
-- Ataques contra criaturas que não consigam detectá-la possuem Vantagem.
-- Ataques contra ela possuem Desvantagem.
-- Algumas magias ou habilidades podem revelar sua posição.
+A condição Invisível não torna
+automaticamente uma criatura Escondida.
+
+### 18.1. Efeitos em Combate
+
+Enquanto estiver Invisível:
+
+- Seus ataques contra criaturas que não possuam percepção efetiva sobre ela possuem Vantagem.
+- Ataques realizados por criaturas que não possuam percepção efetiva sobre ela possuem Desvantagem.
+
+Criaturas que possuam percepção efetiva
+sobre o alvo Invisível não sofrem
+nem concedem esses modificadores
+provenientes da Invisibilidade.
+
+Outras fontes de Vantagem e Desvantagem
+continuam sendo aplicadas normalmente.
+
+### 18.2. Invisibilidade e Furtividade
+
+Tornar-se Invisível não elimina
+automaticamente o conhecimento
+que outras criaturas possuem
+sobre sua localização.
+
+Uma criatura Invisível pode ser
+localizada por meio de sons,
+rastros, alterações ambientais
+ou sentidos especiais.
+
+Para ocultar sua presença e localização,
+a criatura pode utilizar Furtividade,
+respeitando as regras de Percepção
+estabelecidas no Capítulo 7.
+
+Uma criatura pode estar simultaneamente
+Invisível e Escondida.
+
+### 18.3. Localização e Percepção Efetiva
+
+O conhecimento que um observador
+possui sobre uma criatura pode
+ser classificado da seguinte forma:
+
+| Estado | Descrição |
+|---|---|
+| Localização desconhecida | O observador não sabe onde a criatura está |
+| Localização aproximada | O observador conhece a região onde a criatura se encontra |
+| Localização exata | O observador conhece a posição atual da criatura |
+| Percepção efetiva | O observador consegue perceber a criatura com precisão suficiente para combater normalmente |
+
+Conhecer a localização aproximada
+ou exata de uma criatura não
+equivale automaticamente a possuir
+percepção efetiva sobre ela.
+
+Sentidos especiais, magias e habilidades
+podem conceder percepção efetiva,
+conforme suas respectivas descrições.
+
+A percepção efetiva neutraliza os
+modificadores de combate provenientes
+da Invisibilidade em relação ao
+observador correspondente.
+
+Isso não remove a condição Invisível.
+
+### 18.4. Ataques contra Posições Presumidas
+
+Uma criatura pode tentar atacar
+uma posição presumida quando não
+conhecer a localização exata
+de seu alvo.
+
+A posição escolhida deve respeitar
+o alcance, a cobertura e os demais
+requisitos do ataque.
+
+Caso o alvo não esteja na posição
+escolhida, o ataque erra automaticamente.
+
+Um Acerto Crítico não permite atingir
+uma criatura que não esteja na
+posição atacada.
+
+Caso o alvo esteja na posição
+escolhida, o ataque será resolvido
+normalmente, considerando a
+Desvantagem proveniente da
+Invisibilidade e os demais
+modificadores aplicáveis.
+
+Independentemente do resultado,
+o ataque consome seus recursos
+convencionais, incluindo ações,
+munição e Pontos de Mana,
+quando aplicáveis.
+
+### 18.5. Interação com Marcado
+
+Uma criatura Marcada não perde
+suas marcações ao tornar-se Invisível.
+
+O conhecimento aproximado ou exato
+da localização concedido por uma
+marcação não neutraliza automaticamente
+os modificadores da Invisibilidade.
+
+Uma marcação somente concede
+percepção efetiva quando essa
+capacidade estiver prevista na
+habilidade responsável.
+
+As regras de alcance, cobertura
+e percepção continuam aplicáveis.
+
+### 18.6. Magias e Efeitos em Área
+
+A condição Invisível não concede
+proteção automática contra
+magias e efeitos em área.
+
+Uma criatura Invisível pode ser
+afetada normalmente quando estiver
+dentro da área válida de um efeito.
+
+Testes de Resistência não recebem
+Vantagem ou Desvantagem automaticamente
+em razão da Invisibilidade.
+
+Magias e habilidades que exijam
+enxergar o alvo continuam respeitando
+esse requisito.
+
+Uma capacidade de percepção especial
+somente substitui esse requisito
+quando suas regras permitirem.
+
+### 18.7. Percepção Individual
+
+A detecção de uma criatura Invisível
+é determinada individualmente
+para cada observador.
+
+Uma criatura pode possuir percepção
+efetiva sobre um alvo Invisível,
+enquanto outras criaturas conhecem
+apenas sua localização aproximada,
+exata ou desconhecem sua posição.
+
+Uma criatura pode comunicar aos
+aliados as informações que possui
+sobre a localização do alvo.
+
+Compartilhar essas informações não
+concede automaticamente percepção
+efetiva aos demais observadores.
+
+### 18.8. Encerramento da Invisibilidade
+
+As seguintes situações não encerram
+automaticamente a condição Invisível:
+
+- Realizar ataques.
+- Conjurar magias.
+- Sofrer dano.
+- Ser detectado.
+- Receber uma marcação.
+
+Uma criatura pode deixar de estar
+Escondida ao atacar ou produzir
+sinais perceptíveis sem perder
+sua Invisibilidade.
+
+Cada aplicação da condição possui
+sua própria duração e seus próprios
+requisitos de encerramento.
+
+Quando a Invisibilidade depender
+de Concentração, seu encerramento
+segue as regras correspondentes.
+
+### 18.9. Regras Específicas
+
+Magias, habilidades, sentidos especiais
+e outros efeitos podem estabelecer
+regras específicas de detecção,
+percepção e encerramento da
+Invisibilidade.
+
+Nesses casos, a regra específica
+prevalece sobre a regra geral.
 
 ---
 
