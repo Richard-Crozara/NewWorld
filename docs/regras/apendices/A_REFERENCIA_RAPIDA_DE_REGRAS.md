@@ -118,11 +118,88 @@ nos capítulos 6 e 7.
 
 ## 4. Movimento
 
-Cada criatura possui um deslocamento definido.
+Cada criatura possui um deslocamento
+definido.
 
-O deslocamento pode ser dividido antes e depois de uma ação.
+O deslocamento pode ser dividido
+antes e depois de uma ação.
 
-Levantar-se da condição Caído consome metade do deslocamento.
+### 4.1. Ordem de Aplicação
+
+1. Determinar o deslocamento base.
+2. Aplicar substituições do deslocamento base.
+3. Aplicar bônus e penalidades numéricas.
+4. Aplicar modificadores proporcionais.
+5. Aplicar restrições absolutas.
+6. Garantir um resultado mínimo de 0.
+
+### 4.2. Acúmulo de Modificadores
+
+- Modificadores numéricos seguem as regras gerais de acúmulo.
+- Reduções proporcionais equivalentes não se acumulam automaticamente.
+- Entre reduções equivalentes, aplica-se a mais intensa.
+- Modificadores proporcionais distintos e cumulativos são aplicados sucessivamente.
+- Restrições absolutas prevalecem sobre os demais modificadores.
+- Valores fracionários são preservados.
+
+### 4.3. Acelerado e Lento
+
+Acelerado concede +3 metros
+de deslocamento.
+
+Lento reduz o deslocamento
+resultante pela metade.
+
+As duas condições podem coexistir.
+
+| Condição | Exemplo com Deslocamento Base de 9 m |
+|---|---|
+| Nenhuma | 9 m |
+| Acelerado | 12 m |
+| Lento | 4,5 m |
+| Acelerado e Lento | 6 m |
+| Lento e Exaustão de nível 2 | 4,5 m |
+| Restrição absoluta de deslocamento | 0 m |
+
+### 4.4. Deslocamento Restante
+
+Deslocamento Restante =
+máximo(0, Deslocamento Máximo Atual - Deslocamento Gasto)
+
+Alterações de deslocamento durante
+o turno recalculam o valor máximo
+atual sem reiniciar o valor gasto.
+
+O deslocamento gasto é reiniciado
+no início do próprio turno.
+
+### 4.5. Levantar-se da Condição Caído
+
+- Consome metade do deslocamento máximo atual.
+- Exige deslocamento restante suficiente.
+- Não é permitido normalmente quando o deslocamento é igual a 0.
+- Acelerado elimina o custo, mas não ignora impedimentos ou restrições absolutas.
+
+### 4.6. Movimento Voluntário e Forçado
+
+| Movimento | Consome Deslocamento Próprio | Provoca Ataques de Oportunidade |
+|---|---|---|
+| Voluntário convencional | Sim | Conforme os requisitos |
+| Voluntário concedido por habilidade | Conforme a habilidade | Conforme os requisitos |
+| Forçado | Não | Não |
+| Teletransporte | Não automaticamente | Não |
+
+Deslocamento igual a 0 não impede
+automaticamente deslocamento
+forçado ou teletransporte.
+
+### 4.7. Regras Específicas
+
+Habilidades e outros efeitos
+podem estabelecer exceções.
+
+As regras completas de deslocamento
+estão disponíveis no Capítulo 7.
 
 ---
 
@@ -636,8 +713,13 @@ do ataque corpo a corpo utilizado.
 O ataque ocorre imediatamente antes de
 a criatura sair desse alcance.
 
-Movimentos forçados não provocam
-Ataques de Oportunidade.
+Movimentos forçados e teletransportes
+não provocam Ataques de Oportunidade.
+
+Movimentos voluntários concedidos
+por habilidades podem provocar
+Ataques de Oportunidade, salvo
+indicação contrária.
 
 Entrar no alcance de um inimigo não provoca
 automaticamente um Ataque de Oportunidade.
