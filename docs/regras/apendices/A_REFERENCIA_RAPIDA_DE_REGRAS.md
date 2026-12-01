@@ -185,13 +185,58 @@ no início do próprio turno.
 | Movimento | Consome Deslocamento Próprio | Provoca Ataques de Oportunidade |
 |---|---|---|
 | Voluntário convencional | Sim | Conforme os requisitos |
-| Voluntário concedido por habilidade | Conforme a habilidade | Conforme os requisitos |
+| Voluntário concedido por habilidade | Não, salvo regra específica | Conforme os requisitos |
 | Forçado | Não | Não |
 | Teletransporte | Não automaticamente | Não |
 
 Deslocamento igual a 0 não impede
 automaticamente deslocamento
 forçado ou teletransporte.
+
+#### 4.6.1. Movimentação Concedida por Habilidades
+
+- É independente do deslocamento convencional, salvo indicação contrária.
+- Pode ocorrer durante ou fora do próprio turno, conforme a habilidade.
+- Não exige deslocamento convencional restante.
+- Não consome antecipadamente o deslocamento do próximo turno.
+- Não aumenta o deslocamento máximo atual.
+- Não reinicia o deslocamento gasto.
+- Respeita os custos e requisitos da habilidade responsável.
+
+#### 4.6.2. Cálculo da Movimentação Concedida
+
+| Descrição | Funcionamento |
+|---|---|
+| Recebe +3 metros de deslocamento | Modifica o deslocamento máximo atual |
+| Pode mover-se até 3 metros | Concede movimentação independente de até 3 metros |
+| Pode mover-se até metade do deslocamento | Utiliza metade do deslocamento máximo atual |
+
+Distâncias proporcionais consideram
+todos os modificadores aplicáveis
+ao deslocamento máximo atual.
+
+Distâncias fixas não são
+automaticamente modificadas
+por bônus ou penalidades
+de deslocamento.
+
+Restrições absolutas continuam
+impedindo movimentações
+voluntárias concedidas.
+
+#### 4.6.3. Limitações da Movimentação Concedida
+
+- Distâncias não utilizadas são descartadas.
+- Não podem ser armazenadas, salvo indicação contrária.
+- Podem provocar Ataques de Oportunidade.
+- Proteções contra Ataques de Oportunidade respeitam os limites da habilidade.
+- Não permitem automaticamente levantar-se da condição Caído.
+- Incapacitado impede habilidades que exijam Ações, Ações Bônus ou Reações, mas não impede movimentação isoladamente.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas de movimentação
+concedida estão disponíveis
+no Capítulo 7.
 
 ### 4.7. Regras Específicas
 
