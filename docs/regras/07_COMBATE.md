@@ -1577,6 +1577,173 @@ Em caso de empate, a situação permanece inalterada:
 
 Regras específicas de habilidades ou efeitos prevalecem sobre essas regras gerais.
 
+#### 17.8.5. Estados de Percepção
+
+A percepção de uma criatura é
+determinada individualmente em
+relação a cada observador.
+
+Uma criatura pode estar:
+
+- Visível: pode ser enxergada normalmente pelo observador.
+- Invisível: não pode ser enxergada pelos meios visuais convencionais.
+- Escondida: conseguiu evitar a detecção do observador.
+- Detectada: teve sua presença ou localização identificada pelo observador.
+
+Esses estados não são necessariamente
+exclusivos.
+
+Uma criatura pode estar Invisível
+e Escondida simultaneamente, assim
+como pode estar Invisível e ter
+sua localização conhecida.
+
+Estar Escondido ou Detectado
+representa um estado de percepção
+relativo ao observador, e não
+uma condição universal independente.
+
+#### 17.8.6. Níveis de Conhecimento da Localização
+
+O conhecimento que um observador
+possui sobre outra criatura pode
+ser classificado da seguinte forma:
+
+| Estado | Informação Disponível |
+|---|---|
+| Localização desconhecida | Não conhece a posição da criatura |
+| Localização aproximada | Conhece a região onde a criatura se encontra |
+| Localização exata | Conhece a posição atual da criatura |
+| Percepção efetiva | Consegue perceber a criatura com precisão suficiente para combater normalmente |
+
+Identificar a localização de uma
+criatura não concede automaticamente
+percepção efetiva sobre ela.
+
+O grau de informação obtido depende
+dos sentidos disponíveis, das
+circunstâncias e das regras
+da habilidade utilizada.
+
+O Mestre determina as informações
+obtidas quando não houver uma
+regra específica.
+
+#### 17.8.7. Detecção de Criaturas Invisíveis
+
+Uma criatura Invisível ainda pode
+ser detectada por meio de sons,
+rastros, alterações ambientais
+ou sentidos especiais.
+
+A Invisibilidade não concede
+automaticamente sucesso em testes
+de Furtividade.
+
+Quando uma criatura Invisível
+utilizar Furtividade, sua detecção
+segue as regras convencionais
+de Percepção Ativa e Passiva,
+considerando os sentidos disponíveis
+ao observador.
+
+Um teste de Percepção não permite
+enxergar uma criatura Invisível
+por meios visuais convencionais.
+
+Entretanto, pode permitir identificar
+sua presença ou localização por
+meio de outros sinais perceptíveis.
+
+#### 17.8.8. Percepção Efetiva em Combate
+
+Uma criatura possui percepção efetiva
+quando consegue perceber seu alvo
+com precisão suficiente para
+combater normalmente.
+
+A percepção efetiva pode ser
+obtida por meio de visão adequada,
+sentidos especiais, magias ou
+habilidades que concedam essa
+capacidade.
+
+Conhecer apenas a localização
+aproximada ou exata do alvo
+não é suficiente para neutralizar
+os modificadores da Invisibilidade.
+
+| Percepção do Observador | Ataques contra o Invisível | Ataques do Invisível contra o Observador |
+|---|---|---|
+| Localização desconhecida | Desvantagem, caso o ataque possa ser direcionado | Vantagem |
+| Localização aproximada | Desvantagem | Vantagem |
+| Localização exata | Desvantagem | Vantagem |
+| Percepção efetiva | Sem modificador de Invisibilidade | Sem modificador de Invisibilidade |
+
+Outras fontes de Vantagem e
+Desvantagem continuam sendo
+aplicadas normalmente.
+
+#### 17.8.9. Ataques contra Alvos não Localizados
+
+Quando uma criatura não conhecer
+a localização exata de seu alvo,
+poderá tentar atacar uma posição
+presumida.
+
+A posição escolhida deve respeitar
+os requisitos de alcance, cobertura
+e direcionamento do ataque.
+
+Caso o alvo não esteja na posição
+escolhida, o ataque erra automaticamente,
+independentemente de seu resultado.
+
+Caso esteja na posição escolhida,
+o ataque será resolvido conforme
+as regras convencionais e os
+modificadores aplicáveis.
+
+Um Acerto Crítico não permite
+atingir um alvo ausente da
+posição atacada.
+
+Os recursos utilizados para realizar
+o ataque são consumidos normalmente.
+
+#### 17.8.10. Compartilhamento de Informações
+
+Uma criatura pode comunicar aos
+aliados as informações que possui
+sobre a presença ou localização
+de outra criatura.
+
+As informações compartilhadas
+correspondem ao conhecimento
+disponível no momento da comunicação.
+
+Conhecer uma localização informada
+por outra criatura não concede
+automaticamente percepção efetiva.
+
+A detecção e a percepção continuam
+sendo determinadas individualmente
+para cada observador.
+
+#### 17.8.11. Regras Específicas
+
+Sentidos especiais, magias,
+habilidades e condições podem
+estabelecer regras específicas
+de percepção e detecção.
+
+Essas regras possuem prioridade
+sobre as regras gerais.
+
+As regras completas da condição
+Invisível estão disponíveis no
+Capítulo 6.
+
 ### 17.9. Bloqueio
 
 Redução de dano igual a:
