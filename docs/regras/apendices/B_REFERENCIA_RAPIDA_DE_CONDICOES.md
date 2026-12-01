@@ -178,7 +178,7 @@ a origem de um ataque ou efeito e seu alvo.
 ## 12. Eletrificado
 
 - Não pode realizar Reações.
-- O primeiro ataque recebido até o próximo turno causa +1d4 de dano elétrico.
+- O primeiro ataque recebido até o início do próximo turno da criatura Eletrificada causa +1d4 de dano elétrico.
 - Armaduras metálicas podem dificultar resistir ao efeito.
 
 ---
@@ -473,6 +473,44 @@ pelo Mestre.
 As regras completas de acúmulo,
 duração e remoção de condições
 estão disponíveis no Capítulo 6..
+
+### 28.8. Início e Duração das Condições
+
+- Condições começam a produzir seus efeitos imediatamente após sua aplicação válida.
+- Durações genéricas em turnos utilizam os turnos completos da criatura afetada.
+- A duração restante é reduzida em 1 ao final de cada turno completo.
+- O turno que já estava em andamento no momento da aplicação não é contabilizado como completo.
+- Quando a duração restante atingir 0, a aplicação correspondente é encerrada.
+- Criaturas impedidas de agir continuam possuindo seus turnos.
+- Aplicações suprimidas continuam tendo suas durações contabilizadas.
+
+### 28.9. Momentos de Encerramento
+
+| Duração | Encerramento |
+|---|---|
+| Por turnos | Ao final dos turnos completos previstos |
+| Por rodadas | Após os ciclos completos previstos |
+| Até o início do próximo turno | No início do turno da criatura indicada |
+| Até o final do próximo turno | No final do turno da criatura indicada |
+| Por Concentração | Conforme suas regras e limites |
+| Por Sustentação | Conforme seus requisitos e limites |
+| Até ser removida | Quando seus requisitos de remoção forem atendidos |
+| Permanente | Quando uma regra específica permitir |
+
+Uma rodada representa aproximadamente
+6 segundos, independentemente da
+quantidade de participantes.
+
+### 28.10. Efeitos Periódicos
+
+- Efeitos periódicos respeitam seus respectivos gatilhos de início ou final do turno.
+- A aplicação de uma condição não provoca automaticamente seus efeitos periódicos.
+- Efeitos de aplicações encerradas ou suprimidas não são resolvidos.
+- A ordem de resolução do turno segue as regras do Capítulo 7.
+
+Regras específicas possuem prioridade
+sobre as regras gerais de duração
+e encerramento.
 
 ---
 
