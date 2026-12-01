@@ -124,7 +124,7 @@ Enquanto Restringido:
 
 - Ataques contra ele possuem vantagem.
 - Seus ataques possuem desvantagem.
-- Ele possui desvantagem em testes de Destreza.
+- Possui Desvantagem em testes de Destreza, incluindo Testes de Resistência desse atributo.
 
 ---
 
@@ -459,7 +459,7 @@ Uma criatura Cega não consegue enxergar o ambiente ao seu redor.
 
 Enquanto estiver Cega:
 
-- Falha automaticamente em testes baseados em visão.
+- Falha automaticamente em testes que dependam necessariamente da visão, incluindo Testes de Resistência quando aplicável.
 - Ataques realizados por ela possuem Desvantagem.
 - Ataques contra ela possuem Vantagem.
 - Não pode utilizar habilidades que exijam enxergar o alvo.
@@ -472,7 +472,7 @@ Uma criatura Surda não consegue ouvir sons ao seu redor.
 
 Enquanto estiver Surda:
 
-- Falha em testes que dependam da audição.
+- Falha automaticamente em testes que dependam necessariamente da audição, incluindo Testes de Resistência quando aplicável.
 - Não pode perceber criaturas apenas pelo som.
 - Torna-se imune a efeitos baseados exclusivamente em voz ou música.
 
@@ -486,7 +486,7 @@ Enquanto estiver Amedrontada:
 
 - Possui Desvantagem em ataques contra a fonte do medo.
 - Não pode se aproximar voluntariamente da criatura que provocou essa condição.
-- Sofre Desvantagem em testes de Sabedoria.
+- Sofre Desvantagem em testes de Sabedoria, incluindo Testes de Resistência desse atributo.
 
 ---
 
@@ -497,7 +497,7 @@ O corpo da criatura é afetado por substâncias nocivas.
 Enquanto estiver Envenenada:
 
 - Possui Desvantagem em ataques.
-- Possui Desvantagem em testes físicos.
+- Possui Desvantagem em testes físicos de Força, Destreza e Constituição, sem afetar automaticamente os Testes de Resistência.
 - Alguns venenos podem causar dano contínuo, conforme a habilidade utilizada.
 
 ---
@@ -510,6 +510,7 @@ Enquanto estiver Paralisado:
 
 - Deslocamento igual a 0.
 - Fica Incapacitado.
+- Falha automaticamente em Testes de Resistência de Força e Destreza.
 - Ataques corpo a corpo contra ele possuem Vantagem.
 - Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
 
@@ -536,7 +537,7 @@ Enquanto estiver Atordoada:
 
 - Não pode utilizar Reações.
 - Ataques contra ela possuem Vantagem.
-- Testes de Força e Destreza possuem Desvantagem.
+- Possui Desvantagem em testes de Força e Destreza, incluindo Testes de Resistência desses atributos.
 
 ---
 
@@ -549,6 +550,7 @@ Enquanto estiver Inconsciente:
 - Fica Caída.
 - Fica Incapacitada.
 - Deslocamento igual a 0.
+- Falha automaticamente em Testes de Resistência de Força e Destreza.
 - Não percebe o ambiente.
 - Ataques corpo a corpo contra ela possuem Vantagem.
 - Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
@@ -640,9 +642,9 @@ Cada nível de Exaustão acumula com os anteriores.
 
 | Nível | Efeito |
 |---|---|
-| 1 | Desvantagem em testes físicos |
+| 1 | Desvantagem em testes físicos de Força, Destreza e Constituição, excluindo Testes de Resistência |
 | 2 | Deslocamento reduzido pela metade |
-| 3 | Desvantagem em ataques e testes de resistência |
+| 3 | Desvantagem em ataques e em todos os Testes de Resistência |
 | 4 | Deslocamento reduzido a 0 |
 | 5 | O personagem fica Inconsciente |
 
@@ -715,7 +717,8 @@ Enquanto estiver Petrificado:
 - Deslocamento igual a 0.
 - Torna-se imune a venenos e doenças.
 - Recebe resistência a dano físico.
-- Falha automaticamente em testes de Destreza.
+- Falha automaticamente em testes de Destreza, incluindo Testes de Resistência desse atributo.
+- Falha automaticamente em Testes de Resistência de Força.
 
 ---
 
