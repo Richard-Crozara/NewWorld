@@ -130,6 +130,36 @@ determinados impedimentos.
 As regras de cálculo de deslocamento
 estão disponíveis no Capítulo 7.
 
+### 4.1. Permanência da Condição Caído
+
+A condição Caído representa
+a postura física da criatura.
+
+Uma vez aplicada, sua permanência
+não depende necessariamente
+da continuidade do efeito
+responsável por provocá-la.
+
+O encerramento desse efeito
+não restaura automaticamente
+a postura anterior da criatura.
+
+A condição Caído pode ser
+encerrada quando a criatura:
+
+- Levanta-se conforme as regras de deslocamento.
+- Recebe um efeito específico que remove a condição.
+- Recebe um efeito específico que restaura sua postura.
+
+Enquanto outra condição continuar
+impondo a postura Caído,
+sua remoção convencional
+não permite que a criatura
+permaneça de pé.
+
+Regras específicas podem
+estabelecer exceções.
+
 ---
 
 ## 5. Restringir
@@ -781,6 +811,58 @@ apenas Testes de Resistência.
 
 O dano crítico segue as regras estabelecidas
 no Capítulo 7 — Combate.
+
+### 17.1. Recuperação da Consciência
+
+Quando a condição Inconsciente
+é encerrada:
+
+- A aplicação derivada de Incapacitado é encerrada.
+- A criatura permanece Caída.
+- Outras condições e aplicações independentes permanecem ativas.
+
+Recuperar a consciência não
+restaura automaticamente
+a postura física da criatura.
+
+Para deixar de estar Caída,
+a criatura deve levantar-se
+conforme as regras de deslocamento
+ou receber um efeito específico
+que permita encerrar essa condição.
+
+Enquanto permanecer Inconsciente,
+a criatura não pode levantar-se
+normalmente.
+
+A remoção convencional da condição
+Caído também não permite que
+uma criatura Inconsciente
+permaneça de pé.
+
+Regras específicas podem
+estabelecer exceções.
+
+### 17.2. Interação com Exaustão
+
+Uma criatura que deixe de estar
+Inconsciente devido à redução
+da Exaustão permanece Caída.
+
+Caso ainda possua 4 níveis
+de Exaustão, seu deslocamento
+permanece igual a 0.
+
+Consequentemente, a criatura
+não pode levantar-se normalmente
+até que esse impedimento
+seja encerrado.
+
+A condição Acelerado elimina
+o custo de deslocamento
+para levantar-se, mas não
+elimina impedimentos que
+impossibilitem esse movimento.
 
 ---
 
@@ -1750,7 +1832,7 @@ condições como parte de seus efeitos.
 | Condição Principal | Condição Derivada |
 |---|---|
 | Paralisado | Incapacitado |
-| Inconsciente | Incapacitado e Caído |
+| Inconsciente | Incapacitado e Caído (postura persistente) |
 | Petrificado | Incapacitado |
 | Congelado | Restringido |
 | Exaustão nível 5 | Inconsciente |
@@ -1781,6 +1863,40 @@ que dependa de sua permanência.
 
 Outras aplicações independentes da
 condição derivada permanecem válidas.
+
+#### 29.6.1. Exceção de Postura Física
+
+A condição Caído provocada
+por Inconsciente constitui
+uma exceção às regras gerais
+de encerramento das condições
+derivadas.
+
+Enquanto Inconsciente permanecer
+ativa, a criatura continua
+obrigatoriamente Caída,
+salvo regra específica.
+
+Quando Inconsciente é encerrada,
+a aplicação derivada de
+Incapacitado também é encerrada,
+mas a condição Caído permanece.
+
+A permanência de Caído passa
+a depender exclusivamente
+de seus próprios requisitos
+de encerramento e de outras
+condições que continuem
+impondo essa postura.
+
+A criatura deve levantar-se
+normalmente ou receber um
+efeito específico que permita
+encerrar a condição Caído.
+
+Essa exceção não modifica
+as regras de encerramento
+das demais condições derivadas.
 
 ### 29.7. Efeitos Vinculados à Fonte
 
