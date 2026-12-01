@@ -230,8 +230,14 @@ a origem de um ataque ou efeito e seu alvo.
 - Fica Incapacitada.
 - Deslocamento igual a 0.
 - Não percebe o ambiente.
-- Ataques corpo a corpo possuem Vantagem.
-- Ataques corpo a corpo bem-sucedidos causam Acerto Crítico automático.
+- Ataques corpo a corpo contra ela possuem Vantagem.
+- Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
+
+O Acerto Crítico automático não garante
+o acerto da jogada de ataque.
+
+Efeitos que exigem apenas Testes de Resistência
+não recebem esse benefício.
 
 ---
 
@@ -263,8 +269,14 @@ a origem de um ataque ou efeito e seu alvo.
 
 - Deslocamento igual a 0.
 - Fica Incapacitado.
-- Ataques corpo a corpo possuem Vantagem.
-- Ataques corpo a corpo bem-sucedidos causam Acerto Crítico automático.
+- Ataques corpo a corpo contra ele possuem Vantagem.
+- Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
+
+O Acerto Crítico automático não garante
+o acerto da jogada de ataque.
+
+Efeitos que exigem apenas Testes de Resistência
+não recebem esse benefício.
 
 ---
 
