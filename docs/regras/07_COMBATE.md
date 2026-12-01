@@ -604,9 +604,12 @@ diferentes de distribuição.
 
 ##### Reduções Proporcionais
 
-Reduções proporcionais provenientes de fontes distintas são aplicadas sucessivamente, e não somadas.
+Reduções proporcionais provenientes de fontes
+distintas são aplicadas sucessivamente,
+e não somadas.
 
-Por exemplo, duas reduções de 50% aplicadas sobre um dano de 40 resultam em:
+Por exemplo, duas reduções de 50% aplicadas
+sobre um dano de 40 resultam em:
 
 - Dano original: 40.
 - Após a primeira redução: 20.
@@ -617,12 +620,8 @@ Quando um ataque possuir múltiplos tipos de dano,
 cada redução proporcional deverá ser aplicada
 individualmente aos componentes que puder afetar.
 
-Reduções proporcionais provenientes de fontes
-distintas são aplicadas sucessivamente.
-
 Os valores fracionários resultantes devem ser
 preservados até o cálculo do dano total final.
-
 ##### Resistência, Vulnerabilidade e Imunidade
 
 Resistência, Vulnerabilidade e Imunidade modificam
@@ -977,8 +976,6 @@ a regra geral.
 
 ---
 
----
-
 ## 13. Acerto Crítico
 
 Quando o resultado natural de uma jogada de ataque estiver dentro da margem de acerto crítico aplicável:
@@ -1106,8 +1103,6 @@ Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 
----
-
 ## 14. Falha Crítica
 
 Quando um ataque obtém um resultado natural 1 no d20:
@@ -1154,8 +1149,6 @@ naturais no d20.
 
 Nesses casos, a regra específica prevalece sobre
 a regra geral.
-
----
 
 ---
 
