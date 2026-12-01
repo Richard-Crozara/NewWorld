@@ -164,9 +164,47 @@ a origem de um ataque ou efeito e seu alvo.
 
 ## 8. Concentração
 
-- Apenas uma habilidade com Concentração pode permanecer ativa.
-- Ao conjurar outra, a anterior termina.
-- Também é encerrada ao ficar Inconsciente, Incapacitado ou quando indicado pela habilidade.
+- Apenas um efeito de Concentração pode permanecer ativo por criatura.
+- Ao iniciar outro efeito que exija Concentração, o anterior termina.
+
+### 8.1. Manutenção
+
+- Sofrer dano exige um Teste de Resistência de Constituição.
+- A CD corresponde ao maior valor entre 10 e metade do dano final sofrido, arredondada para baixo.
+- Cada ocorrência independente de dano exige seu próprio teste.
+- Múltiplos tipos de dano da mesma ocorrência exigem apenas um teste.
+- Dano final igual a 0 não exige um teste provocado por dano.
+- Danos periódicos exigem testes normalmente.
+- Falhar no teste encerra imediatamente a Concentração.
+
+Perturbações ambientais
+excepcionais também podem
+exigir testes, conforme
+determinação do Mestre.
+
+### 8.2. Encerramento
+
+A Concentração termina quando:
+
+- A criatura falha no Teste de Concentração.
+- Inicia outro efeito que exija Concentração.
+- Fica Incapacitada.
+- Fica Inconsciente.
+- Morre.
+- Encerra voluntariamente a Concentração.
+- A duração do efeito termina.
+- Um requisito específico de encerramento é atendido.
+
+O encerramento voluntário
+não consome Ação, Ação Bônus
+ou Reação e pode ocorrer
+durante ou fora do próprio turno.
+
+Uma Concentração perdida
+não é restaurada automaticamente.
+
+As regras completas estão
+disponíveis no Capítulo 5 — Magia.
 
 ---
 
