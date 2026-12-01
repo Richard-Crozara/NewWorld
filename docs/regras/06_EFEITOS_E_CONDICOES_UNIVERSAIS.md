@@ -724,9 +724,263 @@ Enquanto estiver Petrificado:
 
 ## 29. Acúmulo de Condições
 
-Condições iguais não se acumulam, salvo quando a própria habilidade informar o contrário.
+Condições iguais não acumulam seus efeitos
+automaticamente, salvo quando uma regra
+específica permitir.
 
-Caso um personagem seja afetado pela mesma condição mais de uma vez, aplica-se apenas a duração mais longa ou o efeito mais intenso.
+Uma criatura pode receber múltiplas aplicações
+da mesma condição, provenientes de uma ou
+mais fontes.
+
+Cada aplicação mantém individualmente suas
+características, intensidade, duração e
+requisitos de remoção.
+
+### 29.1. Intensidade dos Efeitos
+
+Quando múltiplas aplicações da mesma condição
+produzirem efeitos equivalentes, aplica-se
+apenas o efeito mais intenso.
+
+Efeitos equivalentes de mesma intensidade
+são aplicados uma única vez.
+
+As aplicações menos intensas permanecem
+ativas, mas seus efeitos equivalentes
+ficam temporariamente suprimidos.
+
+Quando a aplicação mais intensa terminar,
+a próxima aplicação ainda ativa poderá
+produzir seus efeitos normalmente.
+
+A intensidade de uma aplicação não deve
+ser combinada com a duração de outra.
+
+Quando não for possível determinar qual
+efeito é mais intenso, a interação deverá
+ser avaliada pelo Mestre, respeitando as
+regras específicas das habilidades envolvidas.
+
+### 29.2. Duração Individual
+
+Cada aplicação de uma condição possui
+sua própria duração.
+
+A duração de uma aplicação continua sendo
+contabilizada normalmente, mesmo quando
+seus efeitos estiverem suprimidos por
+outra aplicação mais intensa.
+
+A reaplicação de uma condição não soma
+automaticamente suas durações.
+
+Quando uma aplicação atingir o final
+de sua duração, apenas aquela aplicação
+será encerrada.
+
+A criatura permanece sob a condição
+enquanto existir pelo menos uma aplicação
+válida responsável por mantê-la.
+
+### 29.3. Exemplo de Intensidade e Duração
+
+Uma criatura recebe duas aplicações
+hipotéticas da condição Queimando:
+
+- Fonte A: 1d6 de dano por turno durante 5 turnos.
+- Fonte B: 2d6 de dano por turno durante 2 turnos.
+
+Considerando que ambas as aplicações
+iniciem simultaneamente:
+
+| Turno | Dano Aplicado |
+|---|---|
+| 1 | 2d6 |
+| 2 | 2d6 |
+| 3 | 1d6 |
+| 4 | 1d6 |
+| 5 | 1d6 |
+| 6 | Nenhum |
+
+Durante os dois primeiros turnos,
+a Fonte B prevalece por possuir
+maior intensidade.
+
+A duração da Fonte A continua sendo
+contabilizada normalmente.
+
+Quando a Fonte B termina, a Fonte A
+volta a produzir seus efeitos durante
+os três turnos restantes.
+
+### 29.4. Reaplicação de Condições
+
+Receber novamente uma condição não
+encerra automaticamente suas aplicações
+anteriores.
+
+Por exemplo:
+
+Uma criatura possui uma aplicação de
+Atordoado com duração restante de
+1 turno.
+
+Caso receba uma nova aplicação de
+Atordoado com duração de 3 turnos,
+ambas serão contabilizadas individualmente.
+
+A criatura permanecerá Atordoada por
+3 turnos, e não por 4 turnos, considerando
+que nenhuma outra regra interfira.
+
+Os efeitos equivalentes da condição
+não serão multiplicados.
+
+### 29.5. Remoção de Condições
+
+A remoção de uma condição depende
+da natureza do efeito responsável
+por encerrá-la.
+
+#### Encerramento Natural
+
+Quando a duração de uma aplicação
+terminar, somente aquela aplicação
+será encerrada.
+
+Outras aplicações ainda válidas
+permanecem ativas.
+
+#### Remoção de uma Fonte Específica
+
+Quando um efeito remover uma aplicação
+associada a determinada fonte, apenas
+a aplicação correspondente será encerrada.
+
+Por exemplo:
+
+Destruir uma armadilha mágica responsável
+por provocar Restringido não remove
+automaticamente outra aplicação de
+Restringido provocada por uma corda.
+
+#### Remoção Completa da Condição
+
+Quando uma habilidade determinar
+genericamente a remoção de uma condição,
+todas as aplicações removíveis daquela
+condição serão encerradas.
+
+Aplicações que possuam requisitos
+específicos de remoção devem respeitar
+suas respectivas regras.
+
+Remover uma condição não elimina
+necessariamente a fonte responsável
+por provocá-la.
+
+Caso a fonte continue ativa, a condição
+poderá ser aplicada novamente, conforme
+as regras do efeito responsável.
+
+### 29.6. Condições Derivadas
+
+Algumas condições provocam outras
+condições como parte de seus efeitos.
+
+| Condição Principal | Condição Derivada |
+|---|---|
+| Paralisado | Incapacitado |
+| Inconsciente | Incapacitado e Caído |
+| Petrificado | Incapacitado |
+| Congelado | Restringido |
+| Exaustão nível 5 | Inconsciente |
+
+Remover uma condição derivada não
+encerra automaticamente a condição
+principal responsável por provocá-la.
+
+Enquanto a condição principal continuar
+impondo a condição derivada, seus
+efeitos permanecem aplicáveis.
+
+Por exemplo:
+
+Remover Incapacitado de uma criatura
+Paralisada não permite que ela volte
+a agir enquanto permanecer Paralisada.
+
+Para encerrar essa incapacitação,
+é necessário remover a condição
+Paralisado ou utilizar um efeito
+que estabeleça expressamente uma
+exceção.
+
+O encerramento da condição principal
+também encerra a aplicação derivada
+que dependa de sua permanência.
+
+Outras aplicações independentes da
+condição derivada permanecem válidas.
+
+### 29.7. Efeitos Vinculados à Fonte
+
+Algumas condições possuem efeitos
+ou restrições vinculados à identidade
+da fonte responsável por provocá-las.
+
+Quando uma criatura receber essas
+condições de fontes diferentes,
+as restrições vinculadas a cada
+fonte permanecem aplicáveis.
+
+Penalidades equivalentes não são
+multiplicadas automaticamente.
+
+Por exemplo:
+
+Uma criatura Amedrontada por dois
+inimigos diferentes:
+
+- Não pode se aproximar voluntariamente de nenhuma das duas fontes do medo.
+- Possui Desvantagem em ataques contra ambas as fontes do medo.
+- Possui Desvantagem em testes de Sabedoria, aplicada uma única vez.
+
+Condições como Marcado devem respeitar
+esse princípio, considerando também
+seus gatilhos, benefícios e limitações
+específicos.
+
+### 29.8. Exceções ao Não Acúmulo
+
+Algumas condições possuem regras
+próprias de acúmulo.
+
+A condição Exaustão, por exemplo,
+possui níveis cumulativos definidos
+em sua descrição.
+
+Essas condições devem seguir suas
+respectivas regras, sem serem
+limitadas automaticamente pelas
+regras gerais de não acúmulo.
+
+Habilidades também podem permitir
+expressamente:
+
+- Acúmulo de intensidade.
+- Acúmulo de duração.
+- Múltiplas aplicações simultâneas de efeitos equivalentes.
+- Requisitos específicos de remoção.
+
+### 29.9. Regras Específicas
+
+Sempre que uma condição, habilidade
+ou outro efeito estabelecer regras
+específicas de acúmulo, duração,
+intensidade ou remoção, essas regras
+prevalecem sobre as regras gerais
+desta seção.
 
 ---
 
