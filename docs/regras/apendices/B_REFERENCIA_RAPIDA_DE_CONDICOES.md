@@ -252,9 +252,65 @@ não recebem esse benefício.
 
 ## 17. Marcado
 
-- O marcador conhece a localização aproximada do alvo.
-- O primeiro ataque contra o alvo recebe o bônus indicado pela habilidade.
-- Efeitos iguais não se acumulam.
+Uma marcação estabelece um vínculo
+entre sua fonte e a criatura marcada.
+
+### 17.1. Benefícios
+
+- O marcador conhece a localização aproximada do alvo, salvo descrição contrária.
+- Benefícios e penalidades são definidos pela habilidade responsável.
+- Os benefícios pertencem ao marcador, salvo quando a habilidade permitir seu compartilhamento.
+- Não concede automaticamente bônus de ataque, dano adicional ou Vantagem.
+- Não possui uma limitação universal ao primeiro ataque do turno.
+
+Conhecer a localização aproximada
+do alvo não equivale a enxergá-lo,
+ignorar Cobertura Total ou remover
+a condição Invisível.
+
+### 17.2. Frequência e Consumo
+
+| Expressão | Funcionamento |
+|---|---|
+| Seus ataques | Todos os ataques elegíveis |
+| Suas jogadas de ataque | Todas as jogadas elegíveis |
+| Primeiro ataque do turno | Consumido pela primeira jogada elegível, mesmo que erre |
+| Primeiro acerto do turno | Consumido pelo primeiro ataque bem-sucedido elegível |
+| Uma vez por turno | Uma ativação por turno elegível |
+| Uma vez por rodada | Uma ativação por rodada |
+
+Quando um benefício estiver vinculado
+aos ataques do marcador e possuir
+frequência genérica de uma vez por
+turno, considera-se o turno do
+próprio marcador.
+
+Ativações durante os turnos de outras
+criaturas devem respeitar as regras
+específicas da habilidade.
+
+### 17.3. Múltiplas Marcações
+
+- Marcações de fontes diferentes podem coexistir.
+- Cada marcação mantém seus próprios benefícios, penalidades, gatilhos e duração.
+- Efeitos equivalentes não se acumulam automaticamente.
+- Restrições vinculadas a fontes diferentes permanecem aplicáveis individualmente.
+- Limites específicos de marcações simultâneas devem ser respeitados.
+
+### 17.4. Duração e Encerramento
+
+- Cada marcação possui duração independente.
+- O encerramento de uma marcação não elimina automaticamente as demais.
+- Incapacitado não encerra automaticamente marcações.
+- Marcações não exigem Concentração automaticamente.
+- A remoção segue as regras gerais de condições.
+
+Regras específicas da habilidade
+responsável possuem prioridade.
+
+As regras completas da condição
+Marcado estão disponíveis no
+Capítulo 6.
 
 ---
 
