@@ -75,6 +75,164 @@ Além disso, cada personagem possui uma Reação padrão, recuperada no início 
 
 Reações podem ser utilizadas dentro ou fora do próprio turno, desde que seus respectivos gatilhos permitam.
 
+### 2.1. Turnos e Rodadas
+
+O combate é organizado em turnos e rodadas.
+
+Um turno representa o período individual
+de atuação de uma criatura.
+
+Uma rodada representa um ciclo completo
+da ordem de iniciativa, durante o qual
+cada participante possui seu turno.
+
+Cada rodada representa aproximadamente
+6 segundos de tempo dentro do mundo.
+
+Embora os turnos sejam resolvidos
+individualmente, as ações dos participantes
+ocorrem dentro do mesmo intervalo narrativo.
+
+A quantidade de participantes não altera
+a duração de uma rodada.
+
+| Tempo | Rodadas |
+|---|---|
+| 6 segundos | 1 rodada |
+| 12 segundos | 2 rodadas |
+| 30 segundos | 5 rodadas |
+| 1 minuto | 10 rodadas |
+| 10 minutos | 100 rodadas |
+
+### 2.2. Ordem de Resolução do Turno
+
+Cada turno segue uma sequência geral
+de resolução.
+
+#### 1. Início do Turno
+
+São encerrados os efeitos cuja duração
+termina no início daquele turno.
+
+#### 2. Recuperação de Recursos
+
+São recuperadas as Reações e os demais
+recursos que possuam regras de recuperação
+no início do turno.
+
+Cada recurso deve respeitar suas próprias
+regras, limitações e condições de recuperação.
+
+#### 3. Efeitos de Início do Turno
+
+São resolvidos os efeitos que possuem
+gatilhos no início do turno, incluindo:
+
+- Sustentação de magias.
+- Danos periódicos.
+- Testes exigidos por condições.
+- Habilidades com gatilhos de início do turno.
+
+#### 4. Atuação da Criatura
+
+A criatura pode realizar suas atividades
+permitidas, incluindo:
+
+- Movimento.
+- Ação.
+- Ação Bônus.
+- Interações livres.
+- Outras atividades permitidas por suas habilidades.
+
+Essas atividades respeitam as condições,
+recursos e limitações da criatura.
+
+#### 5. Efeitos de Final do Turno
+
+São resolvidos os efeitos que possuem
+gatilhos no final do turno, incluindo:
+
+- Danos periódicos.
+- Testes de Resistência.
+- Habilidades com gatilhos de final do turno.
+
+#### 6. Atualização das Durações
+
+São reduzidas as durações dos efeitos
+cuja contagem utiliza aquele turno.
+
+Também são encerrados os efeitos cuja
+duração tenha atingido seu limite ou
+cujo encerramento esteja previsto para
+o final daquele turno.
+
+### 2.3. Criaturas Impedidas de Agir
+
+Uma criatura continua possuindo seu turno
+mesmo quando estiver Incapacitada ou sob
+outros efeitos que impeçam sua atuação.
+
+Os efeitos de início e final do turno,
+a recuperação de recursos e a contagem
+das durações continuam sendo resolvidos,
+respeitando as limitações específicas
+da criatura.
+
+Possuir um turno não significa que
+a criatura esteja autorizada a realizar
+ações, ações bônus ou reações.
+
+### 2.4. Efeitos Simultâneos
+
+Quando múltiplos efeitos precisarem ser
+resolvidos no mesmo momento e não
+possuírem uma ordem específica, o Mestre
+determina sua sequência de resolução.
+
+Reações podem ser utilizadas durante
+a resolução desses efeitos, desde que
+seus gatilhos, custos e demais requisitos
+sejam atendidos.
+
+### 2.5. Durações em Combate
+
+Efeitos podem possuir durações expressas
+em turnos, rodadas, unidades de tempo
+ou momentos específicos do combate.
+
+Uma duração expressa em rodadas termina
+quando o combate alcançar novamente
+o momento correspondente da ordem de
+iniciativa, após a quantidade de ciclos
+completos determinada pelo efeito.
+
+Por exemplo:
+
+Um efeito aplicado durante o turno
+do Guerreiro, com duração de 1 rodada,
+permanece ativo até o momento
+correspondente do próximo turno
+do Guerreiro.
+
+A duração de uma condição expressa
+genericamente em turnos utiliza os
+turnos completos da criatura afetada,
+conforme as regras do Capítulo 6.
+
+Efeitos com momentos explícitos de
+encerramento devem respeitar suas
+respectivas descrições.
+
+### 2.6. Regras Específicas
+
+Habilidades, magias, condições e outros
+efeitos podem estabelecer momentos
+específicos de ativação, resolução,
+recuperação ou encerramento.
+
+Nesses casos, a regra específica
+prevalece sobre a regra geral.
+
 ---
 
 ## 3. Movimento
