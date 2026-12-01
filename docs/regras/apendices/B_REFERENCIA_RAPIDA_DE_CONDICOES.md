@@ -50,7 +50,7 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 
 - Não pode se aproximar voluntariamente da fonte do medo.
 - Possui Desvantagem em ataques contra ela.
-- Sofre Desvantagem em testes de Sabedoria.
+- Sofre Desvantagem em testes de Sabedoria, incluindo Testes de Resistência desse atributo.
 
 ---
 
@@ -66,7 +66,7 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 
 - Não pode realizar Reações.
 - Ataques contra a criatura possuem Vantagem.
-- Possui Desvantagem em testes de Força e Destreza.
+- Possui Desvantagem em testes de Força e Destreza, incluindo Testes de Resistência desses atributos.
 
 ---
 
@@ -80,7 +80,7 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 
 ## 6. Cego
 
-- Falha em testes baseados em visão.
+- Falha automaticamente em testes que dependam necessariamente da visão, incluindo Testes de Resistência quando aplicável.
 - Seus ataques possuem Desvantagem.
 - Ataques contra ele possuem Vantagem.
 - Não pode utilizar habilidades que exijam enxergar o alvo.
@@ -186,7 +186,7 @@ a origem de um ataque ou efeito e seu alvo.
 ## 13. Envenenado
 
 - Possui Desvantagem em ataques.
-- Possui Desvantagem em testes físicos.
+- Possui Desvantagem em testes físicos de Força, Destreza e Constituição, sem afetar automaticamente os Testes de Resistência.
 - Alguns venenos causam dano contínuo.
 
 ---
@@ -217,11 +217,11 @@ a origem de um ataque ou efeito e seu alvo.
 
 | Nível | Efeito |
 |---|---|
-| 1 | Desvantagem em testes físicos |
+| 1 | Desvantagem em testes físicos de Força, Destreza e Constituição, excluindo Testes de Resistência |
 | 2 | Deslocamento reduzido pela metade |
-| 3 | Desvantagem em ataques e testes de resistência |
-| 4 | Deslocamento igual a 0 |
-| 5 | A criatura fica Inconsciente |
+| 3 | Desvantagem em ataques e em todos os Testes de Resistência |
+| 4 | Deslocamento reduzido a 0 |
+| 5 | O personagem fica Inconsciente |
 
 ---
 
@@ -229,6 +229,7 @@ a origem de um ataque ou efeito e seu alvo.
 
 - Fica Incapacitada.
 - Deslocamento igual a 0.
+- Falha automaticamente em Testes de Resistência de Força e Destreza.
 - Não percebe o ambiente.
 - Ataques corpo a corpo contra ela possuem Vantagem.
 - Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
@@ -269,6 +270,7 @@ não recebem esse benefício.
 
 - Deslocamento igual a 0.
 - Fica Incapacitado.
+- Falha automaticamente em Testes de Resistência de Força e Destreza.
 - Ataques corpo a corpo contra ele possuem Vantagem.
 - Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
 
@@ -286,7 +288,8 @@ não recebem esse benefício.
 - Deslocamento igual a 0.
 - Recebe resistência a dano físico.
 - Torna-se imune a venenos e doenças.
-- Falha automaticamente em testes de Destreza.
+- Falha automaticamente em testes de Destreza, incluindo Testes de Resistência desse atributo.
+- Falha automaticamente em Testes de Resistência de Força.
 
 ---
 
@@ -352,7 +355,7 @@ Vulnerabilidades aplicáveis permanecem válidas.
 - Deslocamento igual a 0.
 - Ataques contra ele possuem Vantagem.
 - Seus ataques possuem Desvantagem.
-- Possui Desvantagem em testes de Destreza.
+- Possui Desvantagem em testes de Destreza, incluindo Testes de Resistência desse atributo.
 
 ---
 
@@ -372,7 +375,7 @@ Vulnerabilidades aplicáveis permanecem válidas.
 
 ## 27. Surdo
 
-- Falha em testes baseados em audição.
+- Falha automaticamente em testes que dependam necessariamente da audição, incluindo Testes de Resistência quando aplicável.
 - Não percebe criaturas apenas pelo som.
 - É imune a efeitos exclusivamente sonoros.
 
