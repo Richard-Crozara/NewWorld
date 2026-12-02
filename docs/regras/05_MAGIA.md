@@ -1150,23 +1150,396 @@ Magias com maior área, duração prolongada, efeitos de controle ou múltiplas 
 
 #### 19.8.1. Sustentação de Magias
 
-Algumas magias de grande duração ou impacto contínuo exigem um esforço constante para manter sua conexão com a Essência Arcana.
+Algumas magias de grande duração
+ou impacto contínuo exigem
+um esforço constante para
+manter sua conexão com
+a Essência Arcana.
 
-Quando uma magia possuir a característica Sustentação, seu custo inicial é pago normalmente ao ser conjurada.
+A Sustentação representa
+o consumo contínuo de Mana
+necessário para manter
+determinados efeitos ativos.
 
-Além disso, o conjurador deve gastar o custo de sustentação indicado no início de cada um de seus turnos para manter o efeito ativo.
+Magias com grande área de efeito,
+transformações poderosas,
+invocações prolongadas ou
+efeitos persistentes de alto
+impacto costumam utilizar
+essa mecânica para representar
+o desgaste contínuo causado
+pela manipulação da Essência Arcana.
 
-Caso não possa ou não deseje pagar esse custo, a magia é encerrada imediatamente.
+##### 19.8.1.1. Sustentação e Concentração
 
-A Sustentação representa o esforço contínuo para alimentar a magia e não substitui a Concentração.
+Sustentação e Concentração
+são mecânicas independentes.
+
+A Sustentação representa
+a alimentação contínua
+da magia com Essência Arcana.
+
+A Concentração representa
+o foco necessário para
+manter determinado efeito ativo.
 
 Uma magia pode exigir:
 
+- Nenhuma dessas mecânicas.
 - Apenas Sustentação.
 - Apenas Concentração.
-- Ambas, conforme sua descrição.
+- Sustentação e Concentração simultaneamente.
 
-Magias com grande área de efeito, transformações poderosas, invocações prolongadas ou efeitos persistentes de alto impacto costumam utilizar essa mecânica para representar o desgaste contínuo causado pela manipulação da Essência Arcana.
+Quando uma magia exigir
+ambas as mecânicas, todos
+os requisitos devem ser
+atendidos simultaneamente.
+
+A perda de qualquer um
+desses requisitos encerra
+a magia imediatamente.
+
+Pagar o custo de Sustentação
+não impede a perda
+da Concentração.
+
+Manter a Concentração
+não elimina a necessidade
+de pagar a Sustentação.
+
+##### 19.8.1.2. Custo Inicial e Manutenção
+
+Quando uma magia possuir
+a característica Sustentação,
+seu custo inicial é pago
+normalmente ao ser conjurada.
+
+O custo inicial mantém
+a magia até o início
+do próximo turno do conjurador,
+desde que seus demais
+requisitos sejam atendidos.
+
+O primeiro pagamento
+de Sustentação ocorre
+no início do próximo
+turno do conjurador.
+
+Os pagamentos posteriores
+ocorrem no início de
+cada um de seus turnos,
+enquanto a magia permanecer ativa.
+
+O custo de Sustentação
+não é cobrado adicionalmente
+no momento da conjuração,
+salvo indicação contrária.
+
+###### Exemplo
+
+Uma magia possui:
+
+- Custo inicial: 6 PM.
+- Sustentação: 2 PM por turno.
+
+Considerando um conjurador
+com 20 PM disponíveis:
+
+| Momento | Custo | Mana Restante |
+|---|---|---|
+| Conjuração | 6 PM | 14 PM |
+| Início do próximo turno | 2 PM | 12 PM |
+| Início do terceiro turno | 2 PM | 10 PM |
+| Início do quarto turno | 2 PM | 8 PM |
+| Início do quinto turno | 2 PM | 6 PM |
+
+##### 19.8.1.3. Momento do Pagamento
+
+O pagamento da Sustentação
+respeita a ordem geral
+de resolução do turno.
+
+No início do turno:
+
+1. São encerrados os efeitos cuja duração termina naquele momento.
+2. São recuperados os recursos aplicáveis.
+3. São pagos os custos de Sustentação dos efeitos ainda ativos.
+4. São resolvidos os demais efeitos de início do turno.
+
+O pagamento da Sustentação
+ocorre antes dos demais
+efeitos periódicos de
+início do turno.
+
+Uma magia cuja duração
+já tenha terminado não
+exige um novo pagamento.
+
+Uma magia que não seja
+mantida não produz os
+benefícios periódicos que
+dependeriam de sua continuidade
+naquele turno.
+
+As regras completas de
+resolução dos turnos estão
+disponíveis no Capítulo 7.
+
+##### 19.8.1.4. Mana Insuficiente
+
+O custo de Sustentação
+deve ser pago integralmente.
+
+Caso o conjurador não possa
+ou não deseje pagar esse
+custo, a magia termina
+imediatamente.
+
+Por padrão, a Sustentação
+não permite:
+
+- Pagamentos parciais.
+- Mana negativa.
+- Dívidas de Mana.
+- Conversão automática de Vigor em Mana.
+- Aplicação automática de níveis de Exaustão.
+
+Quando não houver Mana
+suficiente para realizar
+o pagamento integral,
+nenhum pagamento parcial
+será efetuado.
+
+| Mana Disponível | Custo | Resultado | Mana Restante |
+|---|---|---|---|
+| 5 PM | 2 PM | Mantém | 3 PM |
+| 2 PM | 2 PM | Mantém | 0 PM |
+| 1 PM | 2 PM | Encerra | 1 PM |
+| 0 PM | 2 PM | Encerra | 0 PM |
+
+Regras específicas podem
+estabelecer exceções.
+
+##### 19.8.1.5. Mana Igual a Zero
+
+Atingir 0 PM não encerra
+automaticamente uma magia
+cujo custo de Sustentação
+já tenha sido pago.
+
+A magia permanece ativa
+enquanto seus demais
+requisitos forem atendidos.
+
+No próximo momento de
+pagamento, o conjurador
+deverá possuir Mana
+suficiente para realizar
+a manutenção normalmente.
+
+Caso contrário, a magia
+será encerrada.
+
+##### 19.8.1.6. Múltiplas Magias Sustentadas
+
+A Sustentação não possui
+um limite universal próprio
+de efeitos simultâneos.
+
+Uma criatura pode manter
+múltiplas magias sustentadas,
+desde que consiga pagar
+seus respectivos custos
+e respeite os demais
+limites do sistema.
+
+Continuam aplicáveis:
+
+- O limite de Concentração.
+- As restrições de efeitos de grande impacto.
+- As regras de acúmulo de efeitos.
+- Os requisitos individuais das magias.
+- A quantidade de Mana disponível.
+
+A possibilidade de sustentar
+múltiplas magias não permite
+ignorar essas limitações.
+
+Cada magia mantém seu
+próprio custo, duração
+e requisitos de encerramento.
+
+##### 19.8.1.7. Prioridade de Pagamento
+
+Quando uma criatura possuir
+múltiplas magias sustentadas,
+ela poderá escolher quais
+efeitos deseja manter.
+
+Cada custo de Sustentação
+deve ser pago integralmente.
+
+Não existe uma ordem
+obrigatória de pagamento
+baseada no círculo, custo
+ou antiguidade das magias.
+
+Os efeitos cujos custos
+não forem pagos são
+encerrados imediatamente.
+
+###### Exemplo
+
+Uma criatura mantém três
+magias sustentadas:
+
+| Magia | Custo de Sustentação |
+|---|---|
+| Magia A | 2 PM |
+| Magia B | 3 PM |
+| Magia C | 4 PM |
+
+O custo total corresponde
+a 9 PM por turno.
+
+Caso possua apenas 5 PM,
+a criatura poderá escolher
+manter as magias A e B,
+pagando um total de 5 PM.
+
+Também poderá escolher
+manter apenas a magia C,
+pagando 4 PM e permanecendo
+com 1 PM.
+
+As magias não mantidas
+são encerradas.
+
+##### 19.8.1.8. Interação com Condições
+
+Sofrer dano não exige
+um teste de manutenção
+de Sustentação por si só.
+
+Caso a magia também exija
+Concentração, os respectivos
+testes continuam obrigatórios.
+
+Uma criatura Incapacitada
+não pode realizar voluntariamente
+novos pagamentos de Sustentação.
+
+Uma magia que exija apenas
+Sustentação não termina
+automaticamente quando
+seu conjurador fica
+Incapacitado ou Inconsciente.
+
+Ela poderá permanecer ativa
+até o próximo momento
+de pagamento, desde que
+seus demais requisitos
+sejam atendidos.
+
+Caso o impedimento permaneça
+no momento do pagamento,
+a magia será encerrada.
+
+Caso a criatura recupere
+sua capacidade antes desse
+momento, poderá realizar
+o pagamento normalmente.
+
+Magias que também exijam
+Concentração continuam
+sujeitas ao encerramento
+imediato provocado pela
+perda da Concentração.
+
+A morte do conjurador
+encerra imediatamente
+suas magias sustentadas,
+salvo indicação contrária.
+
+| Situação | Apenas Sustentação | Sustentação e Concentração |
+|---|---|---|
+| Sofrer dano | Não exige teste por si só | Exige Teste de Concentração |
+| Falhar em Concentração | Não se aplica | Encerra |
+| Ficar Incapacitado | Pode permanecer até o próximo pagamento | Encerra imediatamente |
+| Ficar Inconsciente | Pode permanecer até o próximo pagamento | Encerra imediatamente |
+| Morrer | Encerra imediatamente | Encerra imediatamente |
+| Não pagar a Sustentação | Encerra | Encerra |
+
+##### 19.8.1.9. Encerramento Voluntário
+
+Uma criatura pode encerrar
+voluntariamente uma magia
+que esteja sustentando.
+
+Esse encerramento:
+
+- Não consome Ação.
+- Não consome Ação Bônus.
+- Não consome Reação.
+- Pode ocorrer durante o próprio turno.
+- Pode ocorrer fora do próprio turno.
+
+O encerramento produz efeitos
+a partir do momento em que
+ocorre.
+
+Acontecimentos anteriormente
+resolvidos não são desfeitos.
+
+O custo inicial e os custos
+de Sustentação anteriormente
+pagos não são devolvidos.
+
+Uma magia encerrada não
+pode ser retomada apenas
+mediante um novo pagamento
+de Sustentação.
+
+Para restaurar o efeito,
+será necessário conjurar
+novamente a magia,
+salvo indicação contrária.
+
+##### 19.8.1.10. Duração Máxima
+
+A Sustentação não aumenta
+automaticamente a duração
+máxima de uma magia.
+
+Uma magia pode possuir
+simultaneamente:
+
+- Custo inicial.
+- Custo de Sustentação.
+- Concentração.
+- Duração máxima.
+- Requisitos específicos de encerramento.
+
+O pagamento da Sustentação
+mantém o efeito dentro
+de seus limites de duração.
+
+Ao atingir sua duração
+máxima, a magia termina,
+mesmo que o conjurador
+ainda possua Mana suficiente
+para continuar pagando.
+
+##### 19.8.1.11. Regras Específicas
+
+Magias, habilidades e outros
+efeitos podem estabelecer
+custos, limites, requisitos
+e momentos específicos
+de Sustentação.
+
+Regras específicas prevalecem
+sobre as regras gerais.
 
 ### 19.9. Testes de Resistência
 
