@@ -1275,6 +1275,61 @@ As regras completas
 estão disponíveis no
 Capítulo 6.
 
+### 20.6. Classificação dos Efeitos Mágicos
+
+| Classificação | Características |
+|---|---|
+| Convencional | Manifestação complementar de menor impacto. |
+| Maior | Manifestação prolongada de grande impacto. |
+
+Nem toda transformação,
+invocação ou área
+persistente é automaticamente
+classificada como um
+efeito maior.
+
+A classificação deve
+ser estabelecida durante
+a criação e aprovação
+da manifestação.
+
+### 20.7. Limites de Manutenção
+
+| Mecânica | Limite Geral |
+|---|---|
+| Concentração | Um efeito simultâneo. |
+| Sustentação | Conforme os recursos disponíveis e demais limitações. |
+| Efeito Maior | Um efeito simultâneo. |
+| Efeitos Convencionais | Sem limite universal de quantidade. |
+
+- Os limites são independentes.
+- Uma manifestação pode ocupar múltiplos limites simultaneamente.
+- Possuir Mana suficiente não permite ignorar o limite de efeitos maiores.
+- Manter um efeito maior não impede automaticamente a utilização de magias instantâneas ou convencionais.
+- As regras de acúmulo e supressão continuam aplicáveis.
+
+### 20.8. Substituição de Efeitos Maiores
+
+- Um efeito maior pode ser substituído por outro.
+- O efeito anterior é encerrado antes de o novo entrar em vigor.
+- Recursos anteriormente utilizados não são recuperados.
+- O efeito encerrado não pode ser retomado automaticamente.
+- Caso a nova manifestação não possa ser realizada por falta de recursos ou requisitos, o efeito anterior permanece ativo, salvo outra regra de encerramento.
+
+### 20.9. Responsabilidade pela Manutenção
+
+- O limite pertence à criatura responsável pela manutenção.
+- Receber um efeito maior de um aliado não ocupa automaticamente o limite do beneficiário.
+- Itens mágicos e Artefatos seguem suas regras específicas de manutenção.
+- Manifestações naturais do ambiente não ocupam automaticamente o limite das criaturas presentes.
+- Exceções devem estar expressamente previstas.
+- Exceções ao limite de efeitos maiores não modificam automaticamente os limites de Concentração ou Sustentação.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 17.5.
+
 ---
 
 ## 21. Testes de Resistência
