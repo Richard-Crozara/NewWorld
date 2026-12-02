@@ -1239,6 +1239,29 @@ Elas não existem para uso constante.
 
 Elas existem para momentos decisivos.
 
+Manifestações prolongadas
+de grande impacto
+podem ser classificadas
+como efeitos maiores.
+
+A classificação de
+uma manifestação como
+efeito maior não
+depende exclusivamente
+de seu Círculo Arcano.
+
+Magias de alto impacto
+continuam sujeitas
+às limitações próprias
+de seus respectivos
+círculos.
+
+As regras de classificação
+e manutenção de efeitos
+maiores estão disponíveis
+na subseção 17.5
+deste capítulo.
+
 ---
 
 ## 11. Relação entre Magia e Combate
@@ -1402,12 +1425,311 @@ Escolha apenas UMA:
 
 ### 17.5. Efeitos de Grande Poder
 
-Apenas um ativo por vez:
+Manifestações mágicas podem
+possuir diferentes níveis
+de impacto sobre o usuário,
+outras criaturas e o
+campo de batalha.
 
-- Transformações.
-- Invocações.
-- Áreas persistentes.
-- Buffs massivos.
+Para determinar suas
+limitações de manutenção,
+essas manifestações são
+classificadas como efeitos
+convencionais ou efeitos
+maiores.
+
+#### 17.5.1. Efeitos Convencionais
+
+Efeitos convencionais
+complementam as capacidades
+do personagem sem produzir
+alterações prolongadas
+de grande impacto.
+
+São exemplos:
+
+- Imbuimentos de armas.
+- Pequenas barreiras elementais.
+- Aprimoramentos temporários de menor intensidade.
+- Pequenas áreas de controle.
+- Invocações de menor impacto.
+- Manifestações auxiliares.
+
+Efeitos convencionais
+não possuem um limite
+universal de quantidade
+simultânea.
+
+Entretanto, continuam
+sujeitos às regras de:
+
+- Concentração.
+- Sustentação.
+- Duração.
+- Acúmulo.
+- Economia de ações.
+- Limitações específicas.
+
+#### 17.5.2. Efeitos Maiores
+
+Efeitos maiores são
+manifestações mágicas
+capazes de alterar
+significativamente as
+capacidades de uma
+criatura ou o campo
+de batalha de maneira
+prolongada.
+
+São exemplos:
+
+- Transformações de grande impacto.
+- Invocações poderosas.
+- Grandes áreas de controle elemental.
+- Barreiras de grande escala.
+- Manipulações significativas do terreno.
+- Aprimoramentos mágicos massivos.
+
+Nem toda transformação,
+invocação ou área
+persistente é automaticamente
+classificada como um
+efeito maior.
+
+A classificação depende
+das características,
+intensidade, duração
+e impacto da manifestação.
+
+Essa classificação deve
+ser estabelecida durante
+a criação e aprovação
+da magia ou habilidade
+pelo Mestre.
+
+#### 17.5.3. Limite de Efeitos Maiores
+
+Salvo descrição contrária,
+uma criatura pode manter
+apenas um efeito mágico
+maior ativo simultaneamente.
+
+Esse limite é independente
+das regras de Concentração
+e Sustentação.
+
+Possuir Mana suficiente
+para manter múltiplas
+manifestações não permite
+ignorar o limite de
+efeitos maiores.
+
+A ausência de requisitos
+de Concentração ou
+Sustentação também não
+permite ignorar esse
+limite.
+
+#### 17.5.4. Concentração e Sustentação
+
+Os limites de Concentração,
+Sustentação e efeitos
+maiores são independentes.
+
+| Mecânica | Limite Geral |
+|---|---|
+| Concentração | Um efeito simultâneo. |
+| Sustentação | Conforme os recursos disponíveis e demais limitações. |
+| Efeito Maior | Um efeito simultâneo. |
+| Efeitos Convencionais | Sem limite universal de quantidade. |
+
+Uma manifestação pode
+estar sujeita a mais
+de uma dessas limitações.
+
+Um efeito maior que
+exige Concentração ocupa
+simultaneamente o limite
+de efeitos maiores e
+o limite de Concentração.
+
+Um efeito maior que
+exige Sustentação ocupa
+o limite de efeitos
+maiores e exige o
+pagamento dos custos
+de manutenção.
+
+Quando uma manifestação
+exige Concentração e
+Sustentação, ambas as
+regras devem ser atendidas.
+
+#### 17.5.5. Combinações de Efeitos
+
+A manutenção de um
+efeito maior não impede
+automaticamente a utilização
+de outras manifestações
+mágicas.
+
+| Primeiro Efeito | Segundo Efeito | Permitido |
+|---|---|---|
+| Convencional sem Concentração | Convencional sem Concentração | Sim |
+| Convencional com Concentração | Convencional com Concentração | Não |
+| Maior sem Concentração | Convencional com Concentração | Sim |
+| Maior com Concentração | Convencional sem Concentração | Sim |
+| Maior com Sustentação | Convencional com Sustentação | Sim |
+| Maior com Concentração | Maior com Sustentação | Não |
+| Maior sem Concentração | Maior sem Concentração | Não |
+| Maior com Sustentação | Maior com Sustentação | Não |
+
+As combinações apresentadas
+consideram que todos
+os demais requisitos
+e limitações foram
+atendidos.
+
+Ataques mágicos instantâneos
+e manifestações convencionais
+podem ser utilizados
+durante a manutenção
+de um efeito maior.
+
+#### 17.5.6. Substituição de Efeitos Maiores
+
+Uma criatura pode
+substituir um efeito
+maior ativo por
+uma nova manifestação
+classificada como efeito
+maior.
+
+O efeito anterior
+é encerrado imediatamente
+antes de o novo
+efeito entrar em vigor.
+
+Os recursos utilizados
+na manifestação anterior
+não são recuperados.
+
+O efeito encerrado
+não pode ser retomado
+automaticamente.
+
+Caso a nova manifestação
+não possa ser realizada
+por falta de recursos
+ou requisitos, o efeito
+anterior permanece ativo,
+desde que nenhuma outra
+regra determine seu
+encerramento.
+
+As regras de Concentração
+e Sustentação continuam
+aplicáveis durante
+a substituição.
+
+#### 17.5.7. Responsabilidade pela Manutenção
+
+O limite de efeitos
+maiores é aplicado
+à criatura responsável
+pela manutenção da
+manifestação.
+
+Receber os benefícios
+de um efeito maior
+mantido por outra
+criatura não ocupa
+automaticamente o limite
+de efeitos maiores
+do beneficiário.
+
+Uma criatura pode
+manter seu próprio
+efeito maior e receber
+efeitos maiores provenientes
+de outras criaturas.
+
+As regras de equivalência,
+intensidade, acúmulo
+e supressão continuam
+aplicáveis.
+
+#### 17.5.8. Itens Mágicos e Artefatos
+
+Manifestações provenientes
+de itens mágicos e
+Artefatos podem possuir
+regras próprias de
+manutenção.
+
+Quando uma manifestação
+é classificada como
+efeito maior, sua
+descrição deve estabelecer
+se ocupa o limite
+de efeitos maiores
+do usuário.
+
+A responsabilidade pela
+manutenção deve ser
+considerada durante
+essa classificação.
+
+A utilização de um
+item mágico ou Artefato
+não concede automaticamente
+uma exceção ao limite
+de efeitos maiores.
+
+As regras específicas
+de equipamentos,
+encantamentos e Artefatos
+continuam aplicáveis.
+
+#### 17.5.9. Manifestações Ambientais
+
+Manifestações naturais
+do ambiente não ocupam
+automaticamente o limite
+de efeitos maiores
+das criaturas presentes.
+
+Entretanto, uma manifestação
+ambiental produzida e
+mantida por uma criatura
+segue as regras de
+classificação e manutenção
+correspondentes.
+
+#### 17.5.10. Regras Específicas
+
+Magias, habilidades,
+características de classe
+e Artefatos podem
+estabelecer exceções
+ao limite geral
+de efeitos maiores.
+
+Essas exceções devem
+estar expressamente
+previstas em suas
+descrições.
+
+Uma exceção ao limite
+de efeitos maiores
+não concede automaticamente
+uma exceção às regras
+de Concentração,
+Sustentação ou acúmulo.
+
+Regras específicas
+prevalecem sobre
+as regras gerais.
 
 ### 17.6. Regra de Equilíbrio
 
@@ -1608,6 +1930,7 @@ Toda magia deve possuir os seguintes elementos:
 | Concentração | Se exige foco contínuo |
 | Efeito Secundário | Impacto adicional leve |
 | Limitação | Preço ou condição especial |
+| Classificação do Efeito | Se é convencional ou maior |
 
 ### 19.1. Nome da Magia
 
@@ -2607,6 +2930,39 @@ Exemplos:
 - Risco narrativo.
 
 Quanto maior o impacto, maior deve ser a limitação.
+
+#### 19.12.1. Classificação do Efeito
+
+A descrição de uma
+magia deve informar
+sua classificação como
+efeito convencional
+ou efeito maior.
+
+Essa classificação
+deve considerar as
+características e o
+impacto da manifestação.
+
+A classificação não
+substitui os requisitos
+de Concentração,
+Sustentação, duração
+ou demais limitações.
+
+Quando uma magia
+possuir uma exceção
+ao limite de efeitos
+maiores, essa exceção
+deve estar expressamente
+prevista em sua
+descrição.
+
+As regras completas
+de classificação e
+manutenção estão
+disponíveis na
+subseção 17.5.
 
 ---
 
