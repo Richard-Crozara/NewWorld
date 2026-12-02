@@ -540,10 +540,60 @@ sobre as regras gerais.
 Salvo descrição contrária:
 
 - Efeitos persistentes duram até 1 minuto.
-- Áreas persistentes não podem se sobrepor múltiplas vezes no mesmo espaço.
+- Áreas persistentes podem ocupar regiões parcialmente ou completamente sobrepostas.
 - Efeitos equivalentes seguem as regras de acúmulo, intensidade e duração estabelecidas na subseção 19.10.1.
 
 Magias persistentes devem gerar vantagem estratégica gradual, e não substituir completamente ações contínuas de combate.
+
+A sobreposição espacial
+não permite ignorar
+os limites de Concentração,
+Sustentação ou manutenção
+dos efeitos.
+
+As regras completas de
+sobreposição de áreas
+persistentes estão disponíveis
+no Capítulo 6.
+
+#### 5.4.1. Interações Elementais
+
+A Essência Arcana manifesta-se
+de diferentes formas através
+dos elementos.
+
+Quando manifestações elementais
+entram em contato, suas
+características podem provocar
+interações entre os efeitos.
+
+Essas interações podem modificar
+a maneira como determinadas
+magias afetam o ambiente
+e as criaturas presentes.
+
+As interações elementais
+representam uma possibilidade
+estratégica de combinar,
+enfraquecer, transformar
+ou propagar efeitos.
+
+A simples presença de
+elementos diferentes não
+garante automaticamente
+uma reação específica.
+
+A ocorrência e as consequências
+de uma interação dependem
+das características dos
+efeitos envolvidos, das
+regras específicas e da
+avaliação do Mestre.
+
+As regras gerais de
+interações elementais entre
+áreas persistentes estão
+disponíveis no Capítulo 6.
 
 ---
 
