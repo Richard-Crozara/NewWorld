@@ -218,6 +218,7 @@ Após realizar todas as escolhas, registre:
 
 - Pontos de Vida;
 - Mana (quando aplicável);
+- Afinidade Elemental;
 - Classe de Armadura;
 - Deslocamento;
 - Proficiências;
@@ -225,6 +226,49 @@ Após realizar todas as escolhas, registre:
 - Habilidades;
 - Equipamentos;
 - Magias (caso possua).
+
+### Afinidade Elemental
+
+Cada personagem nasce
+com apenas uma afinidade
+elemental.
+
+Durante a criação de
+personagens, os jogadores
+podem selecionar um
+dos seguintes elementos:
+
+| Elemento Principal | Elemento Derivado |
+|---|---|
+| Fogo | Raio |
+| Água | Gelo |
+| Terra | Metal |
+| Vento | Indisponível |
+| Luz | Cura |
+| Escuridão | Indisponível |
+
+Os elementos derivados
+Etéreo e Umbra são
+extremamente raros e
+não estão disponíveis
+para seleção pelos
+jogadores.
+
+A relação entre elementos
+principais e derivados
+não concede automaticamente
+domínio sobre ambos.
+
+A utilização de itens
+mágicos de outros
+elementos não modifica
+a afinidade natural
+do personagem.
+
+As regras completas de
+identidade e afinidade
+elemental estão disponíveis
+no Capítulo 5 — Magia.
 
 ---
 
