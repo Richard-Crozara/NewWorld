@@ -61,9 +61,73 @@ Este apêndice resume todas as condições e efeitos universais do sistema para 
 
 ## 3. Área Persistente
 
-- Permanece ativa por vários turnos.
+Efeito que permanece ativo
+no campo de batalha por
+múltiplos turnos.
+
 - Exige Concentração, salvo descrição contrária.
-- Não acumula consigo mesma no mesmo espaço.
+- Pode exigir Sustentação, conforme sua descrição.
+- Mantém seus próprios requisitos de duração e encerramento.
+
+### 3.1. Sobreposição de Áreas
+
+- Áreas persistentes podem ocupar simultaneamente uma mesma região.
+- A sobreposição pode ser parcial ou completa.
+- Efeitos equivalentes não acumulam automaticamente.
+- Entre efeitos equivalentes aplicáveis ao mesmo acontecimento, prevalece o mais intenso.
+- Efeitos distintos podem coexistir.
+- Cada área mantém suas próprias características e requisitos.
+
+### 3.2. Supressão e Manutenção
+
+- A supressão é determinada individualmente para cada criatura e efeito aplicável.
+- Áreas parcialmente sobrepostas continuam produzindo seus efeitos nas regiões em que não estejam suprimidos.
+- A supressão não interrompe a duração.
+- Os requisitos de Concentração e Sustentação continuam aplicáveis.
+- O encerramento de uma área não encerra automaticamente outras áreas sobrepostas.
+- Efeitos suprimidos ainda válidos podem voltar a produzir suas consequências.
+
+### 3.3. Gatilhos e Propagação
+
+- Cada área respeita seus próprios gatilhos de ativação.
+- A sobreposição não cria automaticamente novos gatilhos ou ocorrências de dano.
+- Cada área mantém suas próprias regras de propagação e interação com obstáculos.
+- As regras de Cobertura continuam aplicáveis.
+
+### 3.4. Interações Elementais
+
+Áreas de natureza elemental
+podem interagir quando
+seus efeitos entram em contato.
+
+As interações podem resultar em:
+
+- Amplificação.
+- Neutralização.
+- Transformação.
+- Propagação.
+- Alteração Ambiental.
+- Coexistência.
+
+Suas consequências dependem
+dos elementos envolvidos,
+da intensidade, dos círculos
+das magias, do ambiente
+e das regras específicas.
+
+A sobreposição elemental
+não garante automaticamente
+uma reação específica.
+
+Interações não previstas
+por regras específicas
+são avaliadas pelo Mestre.
+
+As regras completas de
+Área Persistente e
+interações elementais
+estão disponíveis no
+Capítulo 6.
 
 ---
 
