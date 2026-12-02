@@ -879,32 +879,311 @@ Capítulo 5 — Magia.
 
 ### 10.6. Gatilhos de Ativação
 
-Cada área persistente
-produz seus efeitos conforme
-os gatilhos estabelecidos
-em sua descrição.
+Áreas persistentes podem
+produzir efeitos contínuos
+ou efeitos ativados através
+de gatilhos específicos.
 
-Esses gatilhos podem incluir:
+Cada área deve informar
+em sua descrição as
+circunstâncias necessárias
+para a ativação de
+seus efeitos.
 
-- Entrar na área.
-- Iniciar o turno dentro da área.
-- Encerrar o turno dentro da área.
-- Permanecer dentro da área.
-- Ativação específica realizada pelo conjurador.
+A existência de uma
+área persistente não
+determina automaticamente
+todos os seus gatilhos.
 
-A sobreposição de áreas
-não cria automaticamente
-novos gatilhos de ativação.
+#### 10.6.1. Tipos de Gatilhos
 
-Também não provoca
-automaticamente ocorrências
-adicionais de dano.
+| Gatilho | Momento de Ativação |
+|---|---|
+| Criação | Quando a área é criada sobre uma criatura. |
+| Entrada | Quando uma criatura entra em uma área existente. |
+| Início do Turno | Quando uma criatura inicia seu turno dentro da área. |
+| Final do Turno | Quando uma criatura termina seu turno dentro da área. |
+| Deslocamento da Área | Quando uma área móvel alcança uma criatura. |
+| Ativação Específica | Quando uma circunstância prevista na descrição ocorre. |
 
-Quando efeitos equivalentes
-forem aplicáveis ao mesmo
-acontecimento, são utilizadas
-as regras gerais de acúmulo
-e intensidade.
+Uma área pode possuir
+um ou mais gatilhos
+de ativação.
+
+A existência de múltiplos
+gatilhos não permite
+ignorar as limitações
+de frequência estabelecidas
+nesta seção.
+
+#### 10.6.2. Entrada Voluntária e Forçada
+
+O gatilho de entrada
+pode ser ativado através
+de movimentação voluntária
+ou deslocamento forçado.
+
+São exemplos:
+
+- Caminhar para dentro da área.
+- Correr para dentro da área.
+- Ser empurrado para dentro da área.
+- Ser puxado para dentro da área.
+- Ser arremessado para dentro da área.
+- Teletransportar-se para dentro da área.
+
+O deslocamento forçado
+não impede automaticamente
+a ativação dos efeitos
+de uma área persistente.
+
+Uma criatura que se
+teletransporta de um
+ponto externo para
+outro ponto externo
+não ativa os gatilhos
+das áreas localizadas
+entre esses pontos.
+
+O teletransporte não
+representa movimentação
+através do espaço
+intermediário.
+
+#### 10.6.3. Criação da Área
+
+Criar uma área persistente
+sobre uma criatura não
+representa automaticamente
+uma entrada.
+
+A ativação imediata
+de seus efeitos depende
+da existência de um
+gatilho de criação
+ou de outra regra
+específica.
+
+Uma magia pode produzir
+efeitos instantâneos
+durante sua conjuração
+e estabelecer uma
+área persistente.
+
+Cada efeito deve seguir
+as regras correspondentes
+à sua natureza.
+
+#### 10.6.4. Deslocamento da Área
+
+Uma área persistente
+pode possuir a capacidade
+de alterar sua posição,
+conforme sua descrição.
+
+Quando uma área móvel
+alcança uma criatura,
+a ativação de seus
+efeitos depende da
+existência de um gatilho
+de deslocamento da área
+ou de outra regra
+específica.
+
+O deslocamento da área
+não representa automaticamente
+uma entrada realizada
+pela criatura.
+
+#### 10.6.5. Frequência de Ativação
+
+Salvo descrição contrária,
+uma mesma criatura pode
+sofrer apenas uma ativação
+de um mesmo efeito
+persistente durante
+cada turno.
+
+Essa limitação considera
+o turno atualmente
+em andamento,
+independentemente de
+qual criatura esteja
+realizando suas ações.
+
+O limite não corresponde
+a uma ativação por rodada
+nem a uma ativação
+por turno da criatura
+afetada.
+
+Uma criatura pode sofrer
+novas ativações do mesmo
+efeito durante turnos
+diferentes de uma
+mesma rodada.
+
+#### 10.6.6. Múltiplos Gatilhos
+
+Quando um mesmo efeito
+persistente possui
+múltiplos gatilhos,
+todos compartilham
+o limite geral de
+frequência daquele efeito.
+
+A primeira ativação
+válida durante o turno
+consome sua disponibilidade
+para aquela criatura.
+
+Ativações posteriores
+do mesmo efeito durante
+o mesmo turno não
+produzem novas ocorrências.
+
+Por exemplo:
+
+Uma área causa dano
+quando uma criatura
+entra nela ou inicia
+seu turno em seu interior.
+
+Caso a criatura sofra
+o dano no início
+de seu turno, sair
+e entrar novamente
+na área durante esse
+mesmo turno não
+provoca uma nova
+ocorrência de dano.
+
+#### 10.6.7. Controle Individual
+
+A frequência de ativação
+deve ser controlada
+individualmente para
+cada criatura afetada.
+
+A ativação de um efeito
+sobre determinada criatura
+não impede sua ativação
+sobre outras criaturas
+durante o mesmo turno.
+
+O início de um novo
+turno permite novas
+ativações, desde que
+os gatilhos e demais
+requisitos sejam atendidos.
+
+A saída e a reentrada
+de uma criatura na área
+não reiniciam o limite
+de ativação durante
+o mesmo turno.
+
+#### 10.6.8. Efeitos Contínuos
+
+Efeitos contínuos permanecem
+aplicáveis enquanto
+a criatura atender
+às condições necessárias
+para sua manifestação.
+
+São exemplos:
+
+- Reduções de deslocamento.
+- Limitações de visão.
+- Obstruções visuais.
+- Dificuldades de movimentação.
+- Bônus defensivos.
+
+Esses efeitos não
+representam ocorrências
+individuais de ativação.
+
+Portanto, não estão
+sujeitos ao limite
+geral de uma ativação
+por turno.
+
+Sua aplicação, manutenção
+e encerramento seguem
+as regras específicas
+do efeito e as regras
+gerais de acúmulo
+e supressão.
+
+#### 10.6.9. Sobreposição de Áreas
+
+Áreas persistentes
+mantêm suas respectivas
+regras de ativação
+e frequência.
+
+A existência de
+múltiplas áreas não
+permite ignorar as
+regras de equivalência,
+intensidade, acúmulo
+e supressão.
+
+Efeitos equivalentes
+não são acumulados
+automaticamente durante
+uma mesma ocorrência.
+
+Efeitos distintos podem
+produzir consequências
+independentes, respeitando
+seus próprios gatilhos
+e limites de frequência.
+
+A sobreposição não
+reinicia automaticamente
+os limites de ativação.
+
+#### 10.6.10. Interações Elementais
+
+A frequência de ativação
+das áreas persistentes
+não impede a ocorrência
+de interações elementais.
+
+Essas interações seguem
+suas próprias regras
+de resolução.
+
+Uma interação elemental
+não reinicia automaticamente
+o limite de ativação
+dos efeitos persistentes
+envolvidos.
+
+As limitações referentes
+às reações em cadeia
+continuam aplicáveis.
+
+#### 10.6.11. Regras Específicas
+
+Uma área persistente
+pode estabelecer uma
+frequência de ativação
+diferente da regra geral.
+
+São exemplos:
+
+- Uma vez por rodada.
+- Uma vez por criatura.
+- Uma vez durante toda a duração.
+- Uma vez por turno do conjurador.
+- Sempre que determinado gatilho ocorrer.
+
+Regras específicas
+prevalecem sobre as
+limitações gerais
+estabelecidas nesta seção.
 
 ### 10.7. Interações Elementais
 
