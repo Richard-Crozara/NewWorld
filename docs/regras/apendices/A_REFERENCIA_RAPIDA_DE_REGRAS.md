@@ -1192,6 +1192,54 @@ Magias podem exigir:
 
 Cada magia informa exatamente qual mecânica utiliza.
 
+### 20.1. Afinidades Elementais
+
+| Elemento Principal | Elemento Derivado |
+|---|---|
+| Fogo | Raio |
+| Água | Gelo |
+| Terra | Metal |
+| Vento | Etéreo |
+| Luz | Cura |
+| Escuridão | Umbra |
+
+- Cada indivíduo nasce com apenas uma afinidade elemental.
+- Elementos principais e derivados são independentes.
+- Umbra e Etéreo não estão disponíveis para seleção pelos jogadores.
+- A afinidade elemental não determina a moralidade do indivíduo.
+- Transformações físicas não concedem novas afinidades.
+
+### 20.2. Itens Mágicos
+
+- Itens mágicos podem manifestar elementos diferentes da afinidade do portador.
+- A manifestação é proveniente da energia arcana imbuída no item.
+- A utilização não concede uma nova afinidade.
+- O consumo da energia imbuída provoca desgaste.
+- Ao atingir seu limite de desgaste, o item se quebra.
+- A afinidade do portador não provoca automaticamente desgaste adicional.
+- Artefatos seguem suas próprias regras.
+
+### 20.3. Interações Elementais
+
+Interações podem ocorrer
+entre magias, habilidades,
+itens, artefatos e
+manifestações naturais.
+
+- A simples afinidade elemental não provoca uma reação.
+- A relação entre elementos principais e derivados não garante amplificação.
+- Reações naturais não exigem Mana adicional por padrão.
+- Reações manipuladas podem exigir recursos adicionais.
+- Os círculos das magias não são somados automaticamente.
+- Não existe multiplicador universal de dano.
+- Resistências, Vulnerabilidades e Imunidades continuam aplicáveis.
+- Reações em cadeia não podem reiniciar indefinidamente a ocorrência original.
+- Uma mesma ocorrência não pode atingir repetidamente uma criatura através da mesma reação em cadeia.
+
+As regras completas estão
+disponíveis nos Capítulos
+5 e 6.
+
 ---
 
 ## 21. Testes de Resistência
