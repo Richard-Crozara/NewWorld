@@ -126,12 +126,54 @@ regras, limitações e condições de recuperação.
 #### 3. Efeitos de Início do Turno
 
 São resolvidos os efeitos que possuem
-gatilhos no início do turno, incluindo:
+gatilhos no início do turno.
 
-- Sustentação de magias.
+##### Pagamento de Sustentação
+
+Primeiramente, são resolvidos
+os pagamentos de Sustentação
+dos efeitos que permanecem ativos.
+
+A criatura deve pagar
+integralmente os custos
+dos efeitos que deseja manter,
+respeitando seus requisitos
+e limitações.
+
+Efeitos cujos custos
+não forem pagos são
+encerrados imediatamente.
+
+O pagamento ocorre após
+a recuperação dos recursos
+aplicáveis e antes dos
+demais efeitos de início
+do turno.
+
+As regras completas de
+Sustentação estão disponíveis
+no Capítulo 5 — Magia.
+
+##### Demais Efeitos de Início do Turno
+
+Após resolver os pagamentos
+de Sustentação, são resolvidos
+os demais efeitos que possuem
+gatilhos no início do turno,
+incluindo:
+
 - Danos periódicos.
 - Testes exigidos por condições.
 - Habilidades com gatilhos de início do turno.
+
+Efeitos simultâneos que
+não possuam uma ordem
+específica seguem as regras
+estabelecidas na seção 2.4.
+
+Regras específicas podem
+estabelecer exceções à
+ordem geral de resolução.
 
 #### 4. Atuação da Criatura
 
