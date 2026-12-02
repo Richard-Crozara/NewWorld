@@ -1240,6 +1240,41 @@ As regras completas estão
 disponíveis nos Capítulos
 5 e 6.
 
+### 20.4. Gatilhos de Áreas Persistentes
+
+| Gatilho | Ativação |
+|---|---|
+| Criação | Área criada sobre a criatura. |
+| Entrada | Criatura entra na área existente. |
+| Início do Turno | Criatura inicia seu turno na área. |
+| Final do Turno | Criatura termina seu turno na área. |
+| Deslocamento da Área | Área móvel alcança a criatura. |
+| Específico | Circunstância definida pelo efeito. |
+
+- Cada área possui seus próprios gatilhos.
+- Movimentações voluntárias e forçadas podem ativar gatilhos de entrada.
+- Teletransportar-se para dentro da área pode ativar o gatilho de entrada.
+- Teletransportar-se entre pontos externos não ativa áreas intermediárias.
+- Criar ou deslocar uma área sobre uma criatura não representa automaticamente uma entrada.
+
+### 20.5. Frequência de Ativação
+
+Salvo descrição contrária:
+
+- Uma ativação do mesmo efeito persistente por criatura, a cada turno.
+- O limite considera o turno atualmente em andamento.
+- Uma criatura pode sofrer múltiplas ativações durante uma rodada, desde que ocorram em turnos diferentes.
+- Múltiplos gatilhos do mesmo efeito compartilham o limite de ativação.
+- Sair e entrar novamente na área não reinicia o limite.
+- A frequência é controlada individualmente para cada criatura.
+- Efeitos contínuos não estão sujeitos a esse limite.
+- Sobreposição e interações elementais não reiniciam automaticamente o limite.
+- Regras específicas podem estabelecer frequências diferentes.
+
+As regras completas
+estão disponíveis no
+Capítulo 6.
+
 ---
 
 ## 21. Testes de Resistência
