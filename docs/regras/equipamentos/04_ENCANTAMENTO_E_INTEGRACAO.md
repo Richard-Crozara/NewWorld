@@ -164,6 +164,95 @@ O Mestre pode aplicar:
 
 Especialmente em combinações envolvendo tecnologia e magia.
 
+### 6.1. Afinidade Elemental do Portador
+
+A afinidade elemental
+do portador não impede
+automaticamente a utilização
+de um item mágico de
+outro elemento.
+
+A manifestação elemental
+do item é proveniente
+da energia arcana
+imbuída durante sua
+criação.
+
+A utilização de um
+item mágico não concede
+ao portador uma nova
+afinidade elemental.
+
+A diferença entre o
+elemento do item e
+a afinidade do portador
+não provoca, por si só,
+desgaste adicional.
+
+### 6.2. Energia Arcana e Desgaste
+
+Itens mágicos convencionais
+possuem uma quantidade
+finita de energia arcana
+imbuída em sua estrutura.
+
+A utilização de suas
+propriedades mágicas
+consome essa energia,
+provocando desgaste
+progressivo.
+
+Ao atingir seu limite
+de desgaste, o item
+se quebra.
+
+Esse processo ocorre
+independentemente da
+afinidade elemental
+do portador.
+
+#### Exemplo
+
+Um par de manoplas
+encantadas com Fogo
+produz uma explosão
+flamejante durante
+seus golpes.
+
+Cada ativação dessa
+propriedade consome
+parte da energia
+arcana imbuída
+nas manoplas.
+
+Um usuário de Fogo
+e um usuário de Água
+podem utilizar as
+manoplas, estando
+sujeitos às mesmas
+regras de consumo
+e desgaste.
+
+A manifestação de
+Fogo pertence ao
+encantamento do item,
+não à afinidade
+natural do portador.
+
+### 6.3. Artefatos
+
+As regras gerais de
+desgaste dos itens
+mágicos convencionais
+não são automaticamente
+aplicadas aos Artefatos.
+
+Artefatos possuem
+natureza própria e
+seguem as regras
+estabelecidas no
+Capítulo 9.
+
 ---
 
 ## 7. Processo de Criação
