@@ -66,7 +66,10 @@ A magia não surge do vazio.
 
 Ela assume forma através da identidade de quem a invoca.
 
-Cada personagem está ligado a um elemento ou temática mágica, como fogo, gelo, relâmpago, sombras, vida ou metal.
+Cada indivíduo nasce ligado
+a uma única afinidade elemental,
+que representa uma manifestação
+da sua Essência Arcana.
 
 Esse vínculo não é uma escolha superficial, é uma extensão da própria natureza do personagem.
 
@@ -75,6 +78,336 @@ Um conjurador não controla todos os elementos.
 Ele domina aquele que o reconhece.
 
 E quanto mais fiel for a essa essência, mais poderosa será sua expressão.
+
+### 2.1. Estrutura Elemental
+
+Existem doze elementos
+conhecidos no New World,
+divididos entre seis elementos
+principais e seis elementos
+derivados.
+
+| Elemento Principal | Elemento Derivado |
+|---|---|
+| Fogo | Raio |
+| Água | Gelo |
+| Terra | Metal |
+| Vento | Etéreo |
+| Luz | Cura |
+| Escuridão | Umbra |
+
+Os elementos derivados
+possuem uma relação de
+origem com seus respectivos
+elementos principais.
+
+Essa relação não representa
+uma evolução obrigatória
+ou superioridade elemental.
+
+### 2.2. Independência das Afinidades
+
+Cada indivíduo nasce com
+apenas uma afinidade elemental.
+
+Possuir afinidade com um
+elemento principal não
+concede automaticamente
+domínio sobre seu derivado.
+
+Da mesma forma, possuir
+afinidade com um elemento
+derivado não concede domínio
+sobre seu elemento principal.
+
+Por exemplo:
+
+- Um usuário de Fogo não possui automaticamente domínio sobre Raio.
+- Um usuário de Raio não possui automaticamente domínio sobre Fogo.
+- Um usuário de Água não possui automaticamente domínio sobre Gelo.
+- Um usuário de Gelo não possui automaticamente domínio sobre Água.
+
+Cada elemento possui
+características e possibilidades
+próprias de manifestação.
+
+A afinidade elemental não
+determina a personalidade,
+as intenções ou a moralidade
+de um indivíduo.
+
+### 2.3. Natureza dos Elementos
+
+| Elemento | Natureza |
+|---|---|
+| Fogo | Calor, chamas e combustão. |
+| Raio | Eletricidade e descargas elétricas. |
+| Água | Manipulação da água. |
+| Gelo | Resfriamento, congelamento e manipulação do gelo. |
+| Terra | Solo, rochas e estruturas terrestres. |
+| Metal | Manipulação de materiais metálicos. |
+| Vento | Correntes de ar e pressão atmosférica. |
+| Etéreo | Manifestações imateriais, espirituais, psíquicas e preditivas. |
+| Luz | Luminosidade e manifestações luminosas. |
+| Cura | Restauração e recuperação. |
+| Escuridão | Ausência de luz e manipulação de sombras. |
+| Umbra | Necromancia, controle dos mortos e subjugação de almas. |
+
+Essas características
+representam a identidade
+geral dos elementos.
+
+Não constituem uma lista
+exaustiva de todas as suas
+possíveis manifestações.
+
+A criação de novas técnicas
+deve respeitar a natureza
+do elemento, os limites
+da conjuração e a aprovação
+do Mestre.
+
+### 2.4. Escuridão
+
+Escuridão representa
+a ausência de luz e
+a manipulação de sombras.
+
+Sua natureza constitui
+uma contraposição ao
+elemento Luz.
+
+Entretanto, possuir afinidade
+com Escuridão não significa
+possuir uma natureza maligna.
+
+A utilização desse elemento
+depende das escolhas,
+intenções e capacidades
+de seu usuário.
+
+### 2.5. Umbra
+
+Umbra é um elemento
+derivado da Escuridão.
+
+Sua natureza está relacionada
+à necromancia e à manipulação
+dos mortos.
+
+Suas manifestações podem
+envolver:
+
+- Controle de corpos mortos.
+- Manipulação de espíritos.
+- Aprisionamento de almas.
+- Subjugação forçada de manifestações espirituais.
+
+O domínio sobre os mortos
+e suas almas pode ocorrer
+de maneira forçada,
+independentemente da
+vontade dessas entidades.
+
+Umbra é extremamente raro
+entre os indivíduos do
+New World.
+
+Sua utilização como
+afinidade natural está
+reservada aos personagens
+controlados pelo Mestre.
+
+### 2.6. Etéreo
+
+Etéreo é um elemento
+derivado do Vento.
+
+Sua natureza está relacionada
+às manifestações imateriais,
+espirituais e psíquicas.
+
+Suas possíveis manifestações
+incluem:
+
+- Intangibilidade.
+- Travessia de obstáculos físicos.
+- Vislumbres de acontecimentos futuros.
+- Acesso a memórias.
+- Percepção de sentimentos.
+- Influência sobre manifestações emocionais.
+- Interação com espíritos e almas.
+
+As capacidades manifestadas
+por usuários de Etéreo
+podem variar significativamente
+entre indivíduos.
+
+Possuir afinidade com Etéreo
+não concede automaticamente
+todas essas capacidades.
+
+Determinadas manifestações
+podem permitir que seu
+usuário desestabilize
+emocionalmente uma criatura
+através de suas memórias
+ou sentimentos.
+
+Outras podem permitir
+interações com almas
+aprisionadas, incluindo
+a possibilidade de libertá-las.
+
+Etéreo é extremamente raro
+entre indivíduos, sendo
+encontrado com maior
+frequência em artefatos
+e itens provenientes
+do passado.
+
+Sua utilização como
+afinidade natural está
+reservada aos personagens
+controlados pelo Mestre.
+
+### 2.7. Raridade e Criação de Personagens
+
+Os elementos disponíveis
+para seleção pelos jogadores
+durante a criação de
+personagens são:
+
+- Fogo.
+- Raio.
+- Água.
+- Gelo.
+- Terra.
+- Metal.
+- Vento.
+- Luz.
+- Cura.
+- Escuridão.
+
+Umbra e Etéreo não estão
+disponíveis para seleção
+pelos jogadores durante
+a criação de personagens.
+
+Esses elementos possuem
+raridade excepcional e
+sua presença no mundo
+é determinada pelo Mestre.
+
+A restrição de seleção
+não impede a existência
+de NPCs, criaturas, itens
+ou artefatos que manifestem
+esses elementos.
+
+A aquisição de artefatos
+de Umbra ou Etéreo por
+personagens jogadores
+é excepcional e depende
+da decisão do Mestre.
+
+### 2.8. Transformações Físicas
+
+Uma manifestação elemental
+pode produzir consequências
+físicas relacionadas a
+outros elementos.
+
+Essas consequências não
+representam a aquisição
+de uma nova afinidade.
+
+Exemplos:
+
+- Uma descarga elétrica pode incendiar um material combustível.
+- Uma estrutura de gelo pode derreter e transformar-se em água.
+- Uma fonte externa de frio pode congelar água.
+- Uma manifestação de Fogo pode aquecer uma estrutura metálica.
+- Uma corrente de Vento pode espalhar chamas existentes.
+
+Um usuário de Raio pode
+utilizar uma faísca para
+acender uma tocha.
+
+Isso não concede ao usuário
+a capacidade de conjurar
+ou controlar Fogo diretamente.
+
+Da mesma forma, um usuário
+de Gelo não adquire
+domínio sobre a água
+resultante do derretimento
+de suas manifestações.
+
+Transformações físicas
+dependem das características
+dos efeitos, do ambiente
+e das circunstâncias
+em que ocorrem.
+
+A criatividade dos jogadores
+pode ser utilizada para
+explorar essas possibilidades,
+respeitando as regras
+do sistema.
+
+### 2.9. Utilização de Itens Mágicos
+
+Um indivíduo pode utilizar
+itens mágicos que manifestem
+elementos diferentes de
+sua afinidade natural.
+
+Nesses casos, a manifestação
+elemental é proveniente
+da energia arcana imbuída
+no item.
+
+A utilização do item
+não concede ao portador
+uma nova afinidade elemental.
+
+Itens mágicos convencionais
+possuem energia arcana
+finita, consumida conforme
+a utilização de suas
+propriedades mágicas.
+
+O consumo dessa energia
+provoca o desgaste
+progressivo do item.
+
+Ao atingir seu limite
+de desgaste, o item
+se quebra.
+
+A afinidade elemental
+do portador não altera
+automaticamente esse
+processo de desgaste.
+
+Um usuário de Fogo
+consome a energia de
+um item mágico de Fogo
+da mesma forma que um
+usuário de outro elemento,
+salvo regra específica.
+
+As regras de funcionamento,
+consumo e desgaste dos
+itens mágicos pertencem
+ao sistema de equipamentos
+e encantamentos.
+
+Artefatos possuem natureza
+própria e seguem as regras
+específicas estabelecidas
+no Capítulo 9.
 
 ---
 
@@ -595,6 +928,147 @@ interações elementais entre
 áreas persistentes estão
 disponíveis no Capítulo 6.
 
+#### 5.4.2. Fontes de Interação Elemental
+
+As interações elementais
+não estão restritas
+às áreas persistentes.
+
+Podem ocorrer através
+do contato entre:
+
+- Áreas persistentes.
+- Magias instantâneas.
+- Manifestações elementais naturais.
+- Habilidades de classe.
+- Ataques imbuídos de energia elemental.
+- Itens mágicos.
+- Artefatos.
+- Outros efeitos de natureza elemental.
+
+Para que uma interação
+ocorra, deve existir uma
+manifestação efetivamente
+capaz de interagir.
+
+A simples afinidade
+elemental de uma criatura
+não provoca automaticamente
+uma reação.
+
+Possuir afinidade com Água,
+por exemplo, não torna
+uma criatura automaticamente
+mais vulnerável a Raio.
+
+#### 5.4.3. Reações Naturais
+
+Reações naturais ocorrem
+como consequência do
+contato entre manifestações
+elementais compatíveis.
+
+Por padrão, não exigem
+um custo adicional de Mana.
+
+Os custos e requisitos
+das manifestações originais
+continuam aplicáveis.
+
+A ocorrência de uma reação
+natural depende das
+características dos efeitos
+e das condições necessárias
+para sua realização.
+
+Uma reação natural não
+concede automaticamente
+domínio sobre o elemento
+resultante.
+
+#### 5.4.4. Reações Manipuladas
+
+Uma reação manipulada
+ocorre quando um indivíduo
+tenta controlar, direcionar,
+intensificar ou prolongar
+uma interação além de
+suas consequências naturais.
+
+Conforme a natureza
+da manipulação, podem
+ser exigidos:
+
+- Custos adicionais de Mana.
+- Utilização de ações.
+- Testes apropriados.
+- Concentração.
+- Sustentação.
+- Habilidades específicas.
+- Magias específicas.
+
+A manipulação deve respeitar
+a afinidade elemental
+do indivíduo e os limites
+de suas capacidades.
+
+O Mestre determina os
+requisitos aplicáveis
+quando não existirem
+regras específicas.
+
+#### 5.4.5. Intensidade das Reações
+
+As interações elementais
+podem ser classificadas
+conforme sua intensidade.
+
+| Intensidade | Características |
+|---|---|
+| Leve | Alterações pequenas e vantagens situacionais. |
+| Média | Consequências relevantes e controle localizado. |
+| Pesada | Transformações significativas, grande controle ou neutralização de efeitos poderosos. |
+
+Quanto maior o impacto
+da reação, maiores devem
+ser os cuidados com
+seus requisitos e limitações.
+
+Os círculos das magias
+envolvidas não são
+somados automaticamente.
+
+A combinação de duas
+magias não produz
+automaticamente um efeito
+de círculo superior.
+
+As regras de equilíbrio
+e os limites de poder
+continuam aplicáveis.
+
+#### 5.4.6. Limites de Afinidade
+
+A relação de origem
+entre dois elementos
+não garante automaticamente
+uma interação especial.
+
+Elementos principais e
+derivados não possuem
+amplificação automática
+entre si.
+
+As interações dependem
+das manifestações envolvidas,
+e não apenas da relação
+entre seus elementos.
+
+As regras completas de
+resolução das interações
+elementais estão disponíveis
+no Capítulo 6.
+
 ---
 
 ## 6. Criação de Magias
@@ -1072,22 +1546,43 @@ Exemplos:
 
 Toda magia deve refletir a identidade do usuário.
 
-Exemplos:
-
-- Fogo.
-- Gelo.
-- Relâmpago.
-- Vento.
-- Etc.
+As manifestações naturais
+de um indivíduo devem
+respeitar sua afinidade
+elemental.
 
 O elemento influencia:
 
 - Aparência.
 - Efeitos secundários.
 - Comportamento da técnica.
+- Possibilidades de manifestação.
+- Interações elementais.
 
 Dois personagens podem usar o mesmo elemento de formas completamente diferentes.
 
+A relação entre elementos
+principais e derivados
+não concede domínio
+automático sobre outras
+afinidades.
+
+Transformações físicas
+e interações elementais
+não representam a
+aquisição de uma nova
+afinidade.
+
+Manifestações provenientes
+de itens mágicos e
+artefatos seguem as
+regras de suas respectivas
+fontes.
+
+As regras de identidade
+e afinidade elemental
+estão disponíveis na
+seção 2 deste capítulo.
 ### 19.3. Círculo Arcano
 
 O círculo define o nível de poder da magia.
