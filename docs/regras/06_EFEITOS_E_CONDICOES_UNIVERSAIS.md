@@ -689,11 +689,398 @@ sobre a regra geral.
 
 ## 10. Área Persistente
 
-Efeito que permanece ativo no campo de batalha por múltiplos turnos.
+Efeito que permanece ativo
+no campo de batalha por
+múltiplos turnos.
 
-- Exige Concentração, salvo descrição contrária.
-- Não acumula consigo mesma no mesmo espaço.
-- Criaturas afetadas múltiplas vezes sofrem apenas o efeito mais forte.
+Áreas persistentes podem
+produzir efeitos sobre
+criaturas, objetos ou
+regiões do ambiente,
+conforme suas descrições.
+
+Exigem Concentração,
+salvo descrição contrária.
+
+### 10.1. Sobreposição de Áreas
+
+Áreas persistentes podem
+ocupar simultaneamente
+uma mesma região.
+
+A sobreposição pode ocorrer:
+
+- Entre áreas da mesma magia.
+- Entre áreas de magias diferentes.
+- Entre áreas de conjuradores diferentes.
+- Entre áreas de um mesmo conjurador, respeitando os limites aplicáveis.
+- Parcialmente.
+- Completamente.
+
+A presença de uma área
+persistente não impede
+automaticamente a criação
+de outra área no mesmo espaço.
+
+A sobreposição espacial
+não representa, por si só,
+o acúmulo dos efeitos
+produzidos pelas áreas.
+
+### 10.2. Acúmulo de Efeitos
+
+Os efeitos produzidos por
+áreas persistentes seguem
+as regras gerais de
+acúmulo do sistema.
+
+Efeitos equivalentes não
+se acumulam automaticamente.
+
+Entre efeitos equivalentes
+aplicáveis ao mesmo acontecimento,
+prevalece o mais intenso.
+
+Efeitos equivalentes de
+mesma intensidade são
+aplicados uma única vez.
+
+Efeitos distintos podem
+coexistir e produzir suas
+consequências independentemente,
+respeitando seus respectivos
+requisitos e limitações.
+
+A identidade do conjurador,
+o nome da magia ou seu
+elemento não determinam
+isoladamente a equivalência
+entre os efeitos.
+
+#### Exemplo
+
+Duas áreas persistentes
+produzem efeitos equivalentes
+de dano de fogo e possuem
+o mesmo gatilho de ativação.
+
+| Área | Dano |
+|---|---|
+| Área A | 1d6 |
+| Área B | 2d6 |
+
+Considerando uma criatura
+afetada por essas áreas:
+
+| Localização | Dano Aplicável |
+|---|---|
+| Apenas na Área A | 1d6 |
+| Apenas na Área B | 2d6 |
+| Dentro de ambas | 2d6 |
+| Fora de ambas | Nenhum |
+
+A sobreposição não produz
+automaticamente um total
+de 3d6 de dano.
+
+### 10.3. Independência das Áreas
+
+Cada área persistente
+mantém suas próprias
+características, incluindo:
+
+- Fonte.
+- Posição.
+- Dimensões.
+- Intensidade.
+- Duração.
+- Gatilhos de ativação.
+- Requisitos de manutenção.
+- Condições de encerramento.
+
+A sobreposição não encerra,
+reinicia ou prolonga
+automaticamente as áreas
+envolvidas.
+
+O encerramento de uma área
+não encerra automaticamente
+outras áreas sobrepostas.
+
+### 10.4. Supressão Localizada
+
+A supressão de efeitos
+equivalentes ocorre de
+acordo com os efeitos
+aplicáveis a cada criatura.
+
+Uma área parcialmente
+sobreposta não tem todos
+os seus efeitos automaticamente
+suprimidos.
+
+Nas regiões em que não
+houver outro efeito
+equivalente mais intenso
+aplicável, a área continua
+produzindo seus efeitos
+normalmente.
+
+Uma mesma área pode
+produzir seus efeitos
+sobre uma criatura enquanto
+seus efeitos equivalentes
+permanecem suprimidos
+sobre outra.
+
+Quando um efeito mais
+intenso deixar de ser
+aplicável, outro efeito
+equivalente ainda válido
+poderá voltar a produzir
+suas consequências.
+
+A supressão não interrompe
+a contagem da duração
+nem elimina os requisitos
+de manutenção da área.
+
+### 10.5. Concentração e Sustentação
+
+Áreas persistentes exigem
+Concentração, salvo descrição
+contrária.
+
+Quando uma área também
+possuir Sustentação, seus
+custos devem ser pagos
+normalmente.
+
+A sobreposição não permite
+ignorar os limites de
+Concentração ou os demais
+requisitos de manutenção.
+
+Uma área cujos efeitos
+estejam parcial ou
+completamente suprimidos
+continua sujeita aos seus
+requisitos de manutenção.
+
+A perda de um requisito
+obrigatório encerra a
+respectiva área, conforme
+suas regras.
+
+As regras completas de
+Concentração e Sustentação
+estão disponíveis no
+Capítulo 5 — Magia.
+
+### 10.6. Gatilhos de Ativação
+
+Cada área persistente
+produz seus efeitos conforme
+os gatilhos estabelecidos
+em sua descrição.
+
+Esses gatilhos podem incluir:
+
+- Entrar na área.
+- Iniciar o turno dentro da área.
+- Encerrar o turno dentro da área.
+- Permanecer dentro da área.
+- Ativação específica realizada pelo conjurador.
+
+A sobreposição de áreas
+não cria automaticamente
+novos gatilhos de ativação.
+
+Também não provoca
+automaticamente ocorrências
+adicionais de dano.
+
+Quando efeitos equivalentes
+forem aplicáveis ao mesmo
+acontecimento, são utilizadas
+as regras gerais de acúmulo
+e intensidade.
+
+### 10.7. Interações Elementais
+
+Áreas persistentes de
+natureza elemental podem
+interagir quando seus
+efeitos entram em contato.
+
+Essas interações podem
+produzir consequências
+diferentes daquelas que
+cada área produziria
+isoladamente.
+
+A ocorrência de uma
+interação depende das
+características dos
+efeitos envolvidos.
+
+A sobreposição de elementos
+diferentes não garante
+automaticamente uma reação
+específica.
+
+#### 10.7.1. Tipos de Interação
+
+As interações elementais
+podem apresentar diferentes
+formas de manifestação.
+
+| Interação | Descrição |
+|---|---|
+| Amplificação | Intensificação de determinado efeito. |
+| Neutralização | Enfraquecimento ou cancelamento de um efeito. |
+| Transformação | Formação de um novo efeito. |
+| Propagação | Expansão ou transmissão de determinado efeito. |
+| Alteração Ambiental | Modificação das características do ambiente. |
+| Coexistência | Permanência dos efeitos sem uma reação relevante. |
+
+Uma interação pode envolver
+mais de uma dessas formas,
+conforme sua natureza.
+
+#### 10.7.2. Critérios de Interação
+
+Para determinar a ocorrência
+e as consequências de uma
+interação elemental, devem
+ser considerados:
+
+- Os elementos envolvidos.
+- Os círculos das magias.
+- A intensidade dos efeitos.
+- As dimensões das áreas.
+- A duração dos efeitos.
+- A natureza física ou arcana das manifestações.
+- As características do ambiente.
+- As regras específicas aplicáveis.
+
+O círculo de uma magia
+representa um fator relevante,
+mas não determina isoladamente
+o resultado da interação.
+
+Em situações não previstas
+por regras específicas,
+o Mestre determina a
+ocorrência e as consequências
+da interação.
+
+#### 10.7.3. Região da Interação
+
+Por padrão, uma interação
+elemental ocorre na região
+em que os efeitos envolvidos
+entram em contato.
+
+Suas consequências podem
+se propagar além dessa
+região quando sua natureza
+ou uma regra específica
+permitir.
+
+Uma interação localizada
+não encerra automaticamente
+toda a extensão das áreas
+envolvidas.
+
+#### 10.7.4. Limitações
+
+A ocorrência de uma
+interação elemental não
+concede automaticamente:
+
+- Dano adicional.
+- Ampliação de alcance.
+- Ampliação da área.
+- Aplicação de condições.
+- Aumento da duração.
+- Cancelamento de magias.
+- Redução dos custos de Mana.
+- Reações elementais sucessivas e ilimitadas.
+
+Essas consequências podem
+ocorrer quando justificadas
+pelas características da
+interação, pelas regras
+específicas ou pela
+avaliação do Mestre.
+
+As interações elementais
+devem respeitar os limites
+de poder e as regras
+gerais do sistema.
+
+#### 10.7.5. Exemplos de Interações
+
+As combinações abaixo
+representam possibilidades
+de interação entre elementos.
+
+| Elementos | Possível Consequência |
+|---|---|
+| Fogo e Água | Formação de vapor. |
+| Água e Raio | Condução de energia elétrica. |
+| Fogo e Gelo | Derretimento de estruturas de gelo. |
+| Vento e Fogo | Propagação ou dispersão das chamas. |
+| Água e Gelo | Congelamento de superfícies. |
+| Metal e Raio | Condução de energia elétrica através do metal. |
+| Luz e Escuridão | Disputa pela predominância dos efeitos. |
+
+Esses exemplos não
+estabelecem consequências
+mecânicas obrigatórias.
+
+Valores de dano, duração,
+condições, alcance e demais
+consequências dependem
+das regras específicas
+da interação ou da
+avaliação do Mestre.
+
+### 10.8. Propagação e Cobertura
+
+Cada área persistente
+mantém suas próprias
+regras de propagação,
+alcance e interação
+com obstáculos.
+
+A sobreposição não permite
+automaticamente que uma
+área atravesse obstáculos
+que normalmente impediriam
+seus efeitos.
+
+Uma área capaz de contornar
+ou atravessar obstáculos
+não concede automaticamente
+essa capacidade às demais
+áreas sobrepostas.
+
+As regras de Cobertura
+continuam aplicáveis.
+
+### 10.9. Regras Específicas
+
+Magias, habilidades e
+outros efeitos podem
+estabelecer regras próprias
+de sobreposição, propagação,
+acúmulo, manutenção e
+interações elementais.
+
+Regras específicas prevalecem
+sobre as regras gerais.
 
 ---
 
