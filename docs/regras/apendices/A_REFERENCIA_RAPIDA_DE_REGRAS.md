@@ -90,10 +90,22 @@ Durante seu turno, um personagem pode realizar:
 |---|---|
 | 1 | Encerramento dos efeitos que expiram no início do turno |
 | 2 | Recuperação dos recursos aplicáveis |
-| 3 | Resolução dos efeitos de início do turno |
+| 3 | Pagamento de Sustentação e resolução dos demais efeitos de início do turno |
 | 4 | Atuação da criatura |
 | 5 | Resolução dos efeitos de final do turno |
 | 6 | Atualização das durações e encerramento dos efeitos expirados |
+
+Os pagamentos de Sustentação
+ocorrem após a recuperação
+dos recursos aplicáveis
+e antes dos demais efeitos
+de início do turno.
+
+Efeitos cujos custos
+não forem pagos são
+encerrados antes da
+resolução dos demais
+efeitos de início do turno.
 
 Criaturas impedidas de agir continuam
 possuindo seus turnos.
@@ -1206,6 +1218,90 @@ não é restaurada automaticamente.
 
 As regras completas estão
 disponíveis no Capítulo 5 — Magia.
+
+### 23.3. Sustentação de Mana
+
+A Sustentação representa
+o consumo contínuo de Mana
+necessário para manter
+determinados efeitos ativos.
+
+Sustentação e Concentração
+são mecânicas independentes.
+
+Uma magia pode exigir
+apenas uma delas, ambas
+ou nenhuma.
+
+Quando ambas forem exigidas,
+a perda de qualquer uma
+encerra a magia.
+
+#### 23.3.1. Pagamento
+
+- O custo inicial é pago na conjuração.
+- O primeiro pagamento de Sustentação ocorre no início do próximo turno do conjurador.
+- Os pagamentos posteriores ocorrem no início de cada turno.
+- O custo deve ser pago integralmente.
+- Não são permitidos pagamentos parciais ou Mana negativa.
+- Mana insuficiente encerra a magia.
+- Atingir 0 PM após um pagamento válido não encerra automaticamente o efeito.
+
+O pagamento ocorre após
+a recuperação dos recursos
+aplicáveis e antes dos
+demais efeitos de início
+do turno.
+
+#### 23.3.2. Múltiplos Efeitos Sustentados
+
+A Sustentação não possui
+um limite universal próprio
+de efeitos simultâneos.
+
+Continuam aplicáveis:
+
+- O limite de Concentração.
+- As restrições de efeitos de grande impacto.
+- As regras de acúmulo de efeitos.
+- Os requisitos individuais das magias.
+- A quantidade de Mana disponível.
+
+A criatura escolhe quais
+efeitos deseja manter
+e paga integralmente
+seus respectivos custos.
+
+Efeitos não mantidos
+são encerrados.
+
+#### 23.3.3. Interação com Condições
+
+| Situação | Apenas Sustentação | Sustentação e Concentração |
+|---|---|---|
+| Sofrer dano | Não exige teste por si só | Exige Teste de Concentração |
+| Falhar em Concentração | Não se aplica | Encerra |
+| Incapacitado | Pode permanecer até o próximo pagamento | Encerra imediatamente |
+| Inconsciente | Pode permanecer até o próximo pagamento | Encerra imediatamente |
+| Morte | Encerra imediatamente | Encerra imediatamente |
+| Sustentação não paga | Encerra | Encerra |
+
+Uma criatura Incapacitada
+não pode realizar voluntariamente
+novos pagamentos de Sustentação.
+
+#### 23.3.4. Encerramento e Duração
+
+- O encerramento voluntário não consome Ação, Ação Bônus ou Reação.
+- Pode ocorrer durante ou fora do próprio turno.
+- Custos anteriormente pagos não são devolvidos.
+- Uma magia encerrada não pode ser retomada apenas mediante um novo pagamento.
+- A Sustentação não aumenta automaticamente a duração máxima do efeito.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas de
+Sustentação estão disponíveis
+no Capítulo 5 — Magia.
 
 ---
 
