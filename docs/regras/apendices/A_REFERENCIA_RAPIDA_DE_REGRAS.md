@@ -931,6 +931,56 @@ acúmulo de efeitos mágicos
 estão disponíveis no
 Capítulo 5 — Magia.
 
+#### Sobreposição de Áreas Persistentes
+
+Áreas persistentes podem
+ocupar simultaneamente
+uma mesma região.
+
+- A sobreposição pode ser parcial ou completa.
+- Efeitos equivalentes não acumulam automaticamente.
+- Entre efeitos equivalentes aplicáveis ao mesmo acontecimento, prevalece o mais intenso.
+- Efeitos distintos podem coexistir.
+- Cada área mantém sua própria duração e requisitos de manutenção.
+- A supressão é determinada individualmente para cada criatura e efeito aplicável.
+- A sobreposição não cria automaticamente novos gatilhos de ativação.
+- As regras de Concentração, Sustentação e Cobertura continuam aplicáveis.
+
+#### Interações Elementais
+
+Áreas de natureza elemental
+podem interagir quando
+seus efeitos entram em contato.
+
+| Interação | Resultado Possível |
+|---|---|
+| Amplificação | Intensificação de efeitos. |
+| Neutralização | Enfraquecimento ou cancelamento. |
+| Transformação | Formação de novos efeitos. |
+| Propagação | Expansão ou transmissão. |
+| Alteração Ambiental | Modificação do ambiente. |
+| Coexistência | Ausência de reação relevante. |
+
+A ocorrência e a intensidade
+das interações dependem
+dos elementos, círculos,
+características dos efeitos,
+ambiente e regras específicas.
+
+Interações não previstas
+por regras específicas
+são avaliadas pelo Mestre.
+
+A sobreposição elemental
+não garante automaticamente
+dano adicional, condições,
+ampliação de área ou
+cancelamento de efeitos.
+
+As regras completas estão
+disponíveis no Capítulo 6,
+na seção Área Persistente.
+
 ### 16.5. Percepção Passiva
 
 | Circunstância | Modificador |
