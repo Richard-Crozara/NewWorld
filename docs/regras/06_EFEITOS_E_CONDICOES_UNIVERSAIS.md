@@ -1020,32 +1020,220 @@ devem respeitar os limites
 de poder e as regras
 gerais do sistema.
 
-#### 10.7.5. Exemplos de Interações
+#### 10.7.5. Catálogo Inicial de Interações
 
 As combinações abaixo
 representam possibilidades
-de interação entre elementos.
+de interação entre
+manifestações elementais.
 
-| Elementos | Possível Consequência |
+| Elementos | Possível Interação |
 |---|---|
-| Fogo e Água | Formação de vapor. |
-| Água e Raio | Condução de energia elétrica. |
-| Fogo e Gelo | Derretimento de estruturas de gelo. |
-| Vento e Fogo | Propagação ou dispersão das chamas. |
-| Água e Gelo | Congelamento de superfícies. |
-| Metal e Raio | Condução de energia elétrica através do metal. |
-| Luz e Escuridão | Disputa pela predominância dos efeitos. |
+| Fogo e Água | Vaporização. |
+| Fogo e Gelo | Derretimento. |
+| Fogo e Vento | Propagação ou dispersão das chamas. |
+| Fogo e Terra | Alteração térmica. |
+| Fogo e Metal | Aquecimento de materiais metálicos. |
+| Fogo e Raio | Ignição de materiais combustíveis. |
+| Água e Raio | Condução elétrica. |
+| Água e Gelo | Congelamento. |
+| Água e Terra | Formação de lama. |
+| Água e Vento | Dispersão de líquidos ou formação de névoa. |
+| Gelo e Vento | Formação de nevascas. |
+| Gelo e Terra | Congelamento do solo. |
+| Raio e Metal | Condução elétrica. |
+| Terra e Vento | Formação de tempestades de poeira. |
+| Luz e Escuridão | Disputa pela predominância luminosa. |
+| Umbra e Etéreo | Possibilidade de libertação espiritual. |
 
-Esses exemplos não
-estabelecem consequências
+As combinações apresentadas
+não estabelecem consequências
 mecânicas obrigatórias.
+
+A ocorrência de uma reação
+depende das manifestações
+envolvidas e das condições
+necessárias para sua realização.
+
+Combinações não apresentadas
+neste catálogo não estão
+automaticamente proibidas.
+
+O Mestre pode avaliar
+outras interações conforme
+a natureza dos efeitos
+e as circunstâncias.
 
 Valores de dano, duração,
 condições, alcance e demais
 consequências dependem
 das regras específicas
-da interação ou da
-avaliação do Mestre.
+ou da avaliação do Mestre.
+
+#### 10.7.6. Interações com o Ambiente
+
+Manifestações elementais
+podem interagir com
+elementos naturalmente
+presentes no ambiente.
+
+Exemplos:
+
+| Manifestação | Ambiente | Possível Consequência |
+|---|---|---|
+| Raio | Poça de água | Condução elétrica. |
+| Raio | Material combustível | Ignição. |
+| Raio | Estrutura metálica | Condução elétrica. |
+| Fogo | Vegetação seca | Incêndio. |
+| Gelo | Superfície molhada | Congelamento. |
+| Vento | Ambiente empoeirado | Dispersão de poeira. |
+| Luz | Ambiente escuro | Iluminação. |
+| Água | Solo apropriado | Formação de lama. |
+
+A existência de uma
+manifestação elemental
+não garante automaticamente
+que o ambiente possua
+as condições necessárias
+para determinada reação.
+
+As consequências devem
+respeitar as características
+dos materiais, dos efeitos
+e do ambiente.
+
+#### 10.7.7. Dano das Interações
+
+Interações elementais
+não possuem um multiplicador
+universal de dano.
+
+Uma interação pode
+produzir dano adicional
+quando suas regras
+específicas ou características
+permitirem.
+
+O dano de uma interação
+não recebe automaticamente:
+
+- Multiplicadores de dano crítico.
+- Bônus de Proficiência.
+- Modificadores adicionais de atributo.
+- Duplicação do dano original.
+- Vulnerabilidade automática.
+
+Resistências, Vulnerabilidades,
+Imunidades e reduções
+de dano continuam
+aplicáveis normalmente.
+
+A propagação de um efeito
+não representa necessariamente
+um aumento do dano
+sofrido pelo alvo original.
+
+#### 10.7.8. Reações em Cadeia
+
+Uma interação elemental
+pode provocar outras
+interações através de
+suas consequências.
+
+Essas ocorrências são
+denominadas reações em
+cadeia.
+
+Uma mesma ocorrência
+elemental não pode
+atingir repetidamente
+uma mesma criatura
+através da mesma reação
+em cadeia.
+
+A propagação pode continuar
+enquanto existirem condições
+válidas para sua realização.
+
+Entretanto, a reação
+não pode reiniciar
+indefinidamente a
+ocorrência original.
+
+Uma nova manifestação
+elemental independente
+pode provocar uma
+nova reação.
+
+As regras de alcance,
+propagação, Cobertura
+e acúmulo continuam
+aplicáveis.
+
+#### 10.7.9. Interações Espirituais
+
+Manifestações de Umbra
+e Etéreo podem interagir
+através de suas capacidades
+relacionadas aos mortos,
+espíritos e almas.
+
+Umbra pode manifestar
+efeitos de controle,
+aprisionamento e
+subjugação espiritual.
+
+Determinadas manifestações
+de Etéreo podem permitir
+a interação com essas
+entidades, incluindo
+a possibilidade de
+libertá-las.
+
+Possuir afinidade com
+Etéreo não concede
+automaticamente a
+capacidade de libertar
+almas aprisionadas.
+
+A resolução depende:
+
+- Das capacidades manifestadas.
+- Da natureza do aprisionamento.
+- Da intensidade dos efeitos.
+- Das regras específicas.
+- Da avaliação do Mestre.
+
+A interação espiritual
+não representa uma
+superioridade universal
+de Etéreo sobre Umbra.
+
+#### 10.7.10. Reações Naturais e Manipuladas
+
+Interações elementais
+podem ocorrer naturalmente
+ou através de manipulação
+deliberada.
+
+Reações naturais não
+exigem custos adicionais
+de Mana por padrão.
+
+Reações manipuladas
+podem exigir recursos,
+ações, testes ou outros
+requisitos.
+
+As regras de afinidade,
+intensidade e custos
+das interações estão
+disponíveis no Capítulo 5.
+
+Essas regras também
+se aplicam às interações
+que não envolvam
+áreas persistentes.
 
 ### 10.8. Propagação e Cobertura
 
