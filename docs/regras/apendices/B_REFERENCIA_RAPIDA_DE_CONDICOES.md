@@ -129,6 +129,53 @@ interações elementais
 estão disponíveis no
 Capítulo 6.
 
+### 3.5. Resolução das Interações Elementais
+
+- Interações não estão restritas às áreas persistentes.
+- Podem envolver magias instantâneas, habilidades, itens, artefatos e elementos naturais.
+- A simples afinidade elemental não provoca automaticamente uma reação.
+- Transformações físicas não concedem novas afinidades.
+- Reações naturais não exigem Mana adicional por padrão.
+- Reações manipuladas podem exigir recursos adicionais.
+- Não existe multiplicador universal de dano.
+- Os círculos das magias não são somados automaticamente.
+- Resistências, Vulnerabilidades, Imunidades e reduções de dano continuam aplicáveis.
+
+### 3.6. Reações em Cadeia
+
+- Uma interação pode provocar outras interações.
+- Uma mesma ocorrência elemental não pode atingir repetidamente uma criatura através da mesma reação em cadeia.
+- A propagação depende da existência de condições válidas.
+- Uma reação não pode reiniciar indefinidamente a ocorrência original.
+- Novas manifestações independentes podem provocar novas reações.
+
+### 3.7. Exemplos de Interações
+
+| Elementos | Possível Consequência |
+|---|---|
+| Fogo e Água | Vaporização. |
+| Fogo e Gelo | Derretimento. |
+| Água e Raio | Condução elétrica. |
+| Água e Terra | Formação de lama. |
+| Raio e Metal | Condução elétrica. |
+| Terra e Vento | Tempestade de poeira. |
+| Luz e Escuridão | Oposição luminosa. |
+| Umbra e Etéreo | Possibilidade de libertação espiritual. |
+
+Esses exemplos não
+representam efeitos
+mecânicos obrigatórios.
+
+As regras específicas
+e as condições das
+manifestações determinam
+as consequências de
+cada interação.
+
+O catálogo inicial
+completo está disponível
+no Capítulo 6.
+
 ---
 
 ## 4. Atordoado
