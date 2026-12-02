@@ -541,7 +541,7 @@ Salvo descrição contrária:
 
 - Efeitos persistentes duram até 1 minuto.
 - Áreas persistentes não podem se sobrepor múltiplas vezes no mesmo espaço.
-- Múltiplos efeitos idênticos não acumulam.
+- Efeitos equivalentes seguem as regras de acúmulo, intensidade e duração estabelecidas na subseção 19.10.1.
 
 Magias persistentes devem gerar vantagem estratégica gradual, e não substituir completamente ações contínuas de combate.
 
@@ -1588,9 +1588,361 @@ deste capítulo.
 
 #### 19.10.1. Acúmulo de Efeitos
 
-Salvo indicação contrária, efeitos idênticos provenientes da mesma magia ou de magias equivalentes não se acumulam.
+Os efeitos mágicos seguem
+as regras gerais de acúmulo
+estabelecidas nos Capítulos
+6 e 7.
 
-Caso dois efeitos iguais sejam aplicados, prevalece apenas o mais recente ou o de maior intensidade, conforme decisão do Mestre.
+Efeitos distintos podem
+ser acumulados, desde que
+seus requisitos e limitações
+sejam respeitados.
+
+Aplicações repetidas de
+um mesmo efeito ou de
+efeitos equivalentes não
+se acumulam automaticamente,
+mesmo quando provenientes
+de conjuradores diferentes.
+
+##### 19.10.1.1. Equivalência dos Efeitos
+
+A equivalência entre efeitos
+mágicos considera sua
+natureza, finalidade e
+características mecânicas.
+
+O nome, elemento, círculo
+ou conjurador de uma magia
+não determina isoladamente
+se seus efeitos são
+equivalentes ou cumulativos.
+
+Efeitos que possuem valores
+numéricos semelhantes não
+são necessariamente equivalentes.
+
+Em situações ambíguas,
+o Mestre determina se
+os efeitos são equivalentes.
+
+##### 19.10.1.2. Intensidade dos Efeitos
+
+Quando múltiplas aplicações
+produzirem efeitos equivalentes,
+prevalece o efeito de
+maior intensidade.
+
+Entre bônus equivalentes,
+prevalece o maior valor.
+
+Entre penalidades equivalentes,
+prevalece a penalidade
+mais intensa.
+
+Efeitos equivalentes de
+mesma intensidade são
+aplicados uma única vez.
+
+A aplicação mais recente
+não substitui automaticamente
+uma aplicação mais intensa.
+
+Quando as intensidades
+não puderem ser comparadas
+diretamente, o Mestre
+determina qual efeito
+deve prevalecer.
+
+| Situação | Resultado |
+|---|---|
+| Bônus equivalentes de +2 e +4 | +4 |
+| Bônus equivalentes de +3 e +3 | +3 |
+| Bônus distintos e cumulativos de +2 e +3 | +5 |
+| Penalidades equivalentes de -2 e -4 | -4 |
+| Bônus e penalidades distintos de +3 e -2 | +1 |
+
+As regras gerais de
+Vantagem e Desvantagem
+continuam aplicáveis.
+
+##### 19.10.1.3. Duração Individual
+
+Cada aplicação mágica
+mantém sua própria:
+
+- Fonte.
+- Intensidade.
+- Duração.
+- Requisitos de manutenção.
+- Condições de encerramento.
+
+A aplicação de um efeito
+equivalente não reinicia,
+prolonga ou encerra
+automaticamente a duração
+das aplicações anteriores.
+
+As durações não são somadas.
+
+Não é permitido combinar
+a intensidade de uma
+aplicação com a duração
+de outra.
+
+##### 19.10.1.4. Supressão de Efeitos
+
+Quando um efeito equivalente
+mais intenso prevalecer,
+os efeitos menos intensos
+ficam temporariamente
+suprimidos.
+
+A supressão não representa
+o encerramento da aplicação
+mágica responsável.
+
+Efeitos suprimidos continuam
+seguindo suas durações
+e requisitos originais.
+
+Quando o efeito mais intenso
+terminar, outro efeito
+equivalente que ainda
+esteja ativo poderá voltar
+a produzir seus benefícios
+ou penalidades.
+
+Uma aplicação encerrada
+não pode voltar a produzir
+efeitos apenas porque
+outra aplicação terminou.
+
+###### Exemplo
+
+Duas magias equivalentes
+são aplicadas antes do
+início do primeiro turno
+completo da criatura afetada.
+
+| Magia | Benefício | Duração |
+|---|---|---|
+| Magia A | +2 CA | 5 turnos |
+| Magia B | +4 CA | 2 turnos |
+
+Considerando que ambas
+permaneçam válidas durante
+suas respectivas durações:
+
+| Turno | Bônus Aplicado |
+|---|---|
+| 1º | +4 CA |
+| 2º | +4 CA |
+| 3º | +2 CA |
+| 4º | +2 CA |
+| 5º | +2 CA |
+
+Durante os dois primeiros
+turnos, o benefício da
+Magia A permanece suprimido.
+
+Sua duração continua
+sendo contabilizada normalmente.
+
+Após o encerramento da
+Magia B, a Magia A volta
+a produzir seu benefício
+pelos três turnos restantes.
+
+##### 19.10.1.5. Concentração e Sustentação
+
+A supressão de um efeito
+mágico não elimina seus
+requisitos de manutenção.
+
+Uma magia que possua
+efeitos suprimidos continua
+sujeita às suas regras de:
+
+- Concentração.
+- Testes de Concentração.
+- Sustentação.
+- Duração.
+- Requisitos específicos de manutenção.
+
+Caso a magia exija
+Sustentação, seus custos
+continuam sendo cobrados
+normalmente.
+
+Caso exija Concentração,
+o conjurador deve continuar
+mantendo-a normalmente.
+
+A perda de qualquer
+requisito obrigatório
+encerra a magia conforme
+suas regras.
+
+A supressão não permite
+manter gratuitamente
+uma magia sustentada
+nem liberar o limite
+de Concentração.
+
+##### 19.10.1.6. Magias com Múltiplos Efeitos
+
+Uma magia pode possuir
+múltiplos componentes
+mecânicos.
+
+A supressão de um
+componente equivalente
+não encerra automaticamente
+a magia responsável.
+
+Os demais componentes
+que não forem suprimidos
+continuam produzindo
+seus efeitos normalmente,
+desde que seus requisitos
+sejam atendidos.
+
+###### Exemplo
+
+Duas magias possuem
+os seguintes efeitos:
+
+| Efeito | Magia A | Magia B |
+|---|---|---|
+| Bônus de CA | +2 | +4 |
+| Resistência ao fogo | Sim | Não |
+
+Considerando que os
+bônus de CA sejam
+equivalentes, a criatura
+receberá:
+
+- +4 CA, proveniente da Magia B.
+- Resistência ao fogo, proveniente da Magia A.
+
+Apenas o bônus de CA
+da Magia A permanece
+suprimido.
+
+Sua Resistência ao fogo
+continua aplicável.
+
+##### 19.10.1.7. Dano Instantâneo e Periódico
+
+As regras de acúmulo
+de efeitos persistentes
+não impedem a resolução
+de ocorrências independentes
+de dano instantâneo.
+
+Múltiplas conjurações
+da mesma magia de dano
+instantâneo são resolvidas
+normalmente, respeitando
+seus requisitos e limitações.
+
+Ataques independentes
+concedidos por uma magia
+também são resolvidos
+individualmente.
+
+Aplicações equivalentes
+de dano periódico seguem
+as regras de intensidade
+e não acúmulo.
+
+Apenas o efeito periódico
+equivalente mais intenso
+produz seu dano enquanto
+prevalecer.
+
+Efeitos periódicos distintos
+podem produzir seus danos
+independentemente, conforme
+as regras gerais.
+
+A supressão não pausa
+a duração nem armazena
+ocorrências de dano
+periódico para aplicação
+posterior.
+
+##### 19.10.1.8. Condições Aplicadas por Magias
+
+Condições aplicadas por
+magias seguem as regras
+estabelecidas no Capítulo 6.
+
+Isso inclui suas regras de:
+
+- Intensidade.
+- Acúmulo.
+- Duração.
+- Reaplicação.
+- Remoção.
+- Condições derivadas.
+- Efeitos vinculados à fonte.
+
+Condições que possuam
+regras próprias de acúmulo,
+como Exaustão, continuam
+seguindo suas respectivas
+definições.
+
+A origem mágica de uma
+condição não modifica
+automaticamente suas
+regras universais.
+
+##### 19.10.1.9. Encerramento e Remoção
+
+Cada aplicação mágica
+mantém seus próprios
+requisitos de encerramento
+e remoção.
+
+O encerramento de uma
+aplicação não encerra
+automaticamente outras
+aplicações equivalentes.
+
+A perda de Concentração
+ou a interrupção da
+Sustentação encerra
+os efeitos que dependem
+da respectiva manutenção.
+
+Efeitos suprimidos continuam
+sujeitos às regras de
+remoção e dissipação
+aplicáveis.
+
+A supressão não protege
+uma aplicação contra
+seu encerramento.
+
+Quando uma aplicação
+for encerrada, seus
+efeitos deixam de ser
+considerados no cálculo
+dos efeitos aplicáveis.
+
+##### 19.10.1.10. Regras Específicas
+
+Magias, habilidades e
+outros efeitos podem
+estabelecer regras próprias
+de acúmulo, intensidade,
+duração e manutenção.
+
+Regras específicas prevalecem
+sobre as regras gerais.
 
 ### 19.11. Efeitos Secundários
 
