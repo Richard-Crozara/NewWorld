@@ -872,6 +872,65 @@ poderá voltar a contribuir para o valor final.
 Regras específicas de acúmulo prevalecem
 sobre as regras gerais.
 
+#### Acúmulo de Efeitos Mágicos
+
+Efeitos mágicos seguem
+as regras gerais de
+acúmulo de efeitos.
+
+- Efeitos distintos podem acumular conforme seus requisitos.
+- Efeitos equivalentes não acumulam automaticamente.
+- Entre efeitos equivalentes, prevalece o mais intenso.
+- Efeitos equivalentes de mesma intensidade são aplicados uma única vez.
+- A aplicação mais recente não substitui automaticamente a mais intensa.
+- Cada aplicação mantém sua própria duração e requisitos.
+- Durações independentes não são somadas.
+
+#### Supressão de Efeitos Mágicos
+
+Efeitos equivalentes menos
+intensos permanecem suprimidos
+enquanto outro efeito
+mais intenso prevalecer.
+
+Durante a supressão:
+
+- A duração continua sendo contabilizada.
+- A Concentração continua sendo exigida, quando aplicável.
+- Os custos de Sustentação continuam sendo cobrados.
+- Os requisitos de manutenção permanecem aplicáveis.
+- As regras de encerramento e remoção continuam válidas.
+
+Quando o efeito mais intenso
+terminar, outro efeito
+equivalente ainda ativo
+poderá voltar a produzir
+seus efeitos.
+
+#### Magias com Múltiplos Efeitos
+
+A supressão de um
+componente equivalente
+não encerra automaticamente
+toda a magia.
+
+Componentes distintos
+que não estejam suprimidos
+continuam aplicáveis.
+
+#### Dano e Condições
+
+- Ocorrências independentes de dano instantâneo são resolvidas normalmente.
+- Efeitos equivalentes de dano periódico seguem as regras de não acúmulo.
+- Efeitos periódicos distintos podem produzir dano independentemente.
+- Condições aplicadas por magias seguem as regras do Capítulo 6.
+- Condições com regras próprias de acúmulo preservam suas definições.
+
+As regras completas de
+acúmulo de efeitos mágicos
+estão disponíveis no
+Capítulo 5 — Magia.
+
 ### 16.5. Percepção Passiva
 
 | Circunstância | Modificador |
