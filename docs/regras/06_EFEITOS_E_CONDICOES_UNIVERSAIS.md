@@ -1045,6 +1045,7 @@ manifestações elementais.
 | Terra e Vento | Formação de tempestades de poeira. |
 | Luz e Escuridão | Disputa pela predominância luminosa. |
 | Umbra e Etéreo | Possibilidade de libertação espiritual. |
+| Raio e Gelo | Ruptura criogênica e dispersão de estilhaços eletrificados. |
 
 As combinações apresentadas
 não estabelecem consequências
