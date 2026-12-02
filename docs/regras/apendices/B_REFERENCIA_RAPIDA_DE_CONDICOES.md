@@ -161,6 +161,7 @@ Capítulo 6.
 | Terra e Vento | Tempestade de poeira. |
 | Luz e Escuridão | Oposição luminosa. |
 | Umbra e Etéreo | Possibilidade de libertação espiritual. |
+| Raio e Gelo | Ruptura criogênica |
 
 Esses exemplos não
 representam efeitos
