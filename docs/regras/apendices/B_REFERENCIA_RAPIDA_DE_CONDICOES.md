@@ -89,10 +89,73 @@ múltiplos turnos.
 
 ### 3.3. Gatilhos e Propagação
 
-- Cada área respeita seus próprios gatilhos de ativação.
-- A sobreposição não cria automaticamente novos gatilhos ou ocorrências de dano.
-- Cada área mantém suas próprias regras de propagação e interação com obstáculos.
-- As regras de Cobertura continuam aplicáveis.
+Cada área persistente
+possui gatilhos definidos
+em sua descrição.
+
+| Gatilho | Ativação |
+|---|---|
+| Criação | Área criada sobre a criatura. |
+| Entrada | Criatura entra na área. |
+| Início do Turno | Criatura inicia seu turno na área. |
+| Final do Turno | Criatura termina seu turno na área. |
+| Deslocamento da Área | Área móvel alcança a criatura. |
+| Específico | Circunstância prevista na descrição. |
+
+- Movimentações voluntárias e forçadas podem ativar gatilhos de entrada.
+- Teletransportar-se para dentro da área pode ativar o gatilho de entrada.
+- Áreas intermediárias não são ativadas por teletransporte entre pontos externos.
+- A criação da área não representa automaticamente uma entrada.
+- O deslocamento da área não representa automaticamente uma entrada.
+- A sobreposição de áreas não provoca automaticamente novas ativações.
+- As regras de propagação e Cobertura continuam aplicáveis.
+
+#### 3.3.1. Frequência de Ativação
+
+Salvo descrição contrária,
+cada criatura pode
+sofrer apenas uma
+ativação de um mesmo
+efeito persistente
+durante cada turno.
+
+- O limite considera o turno atualmente em andamento.
+- Turnos diferentes permitem novas ativações.
+- Múltiplos gatilhos do mesmo efeito compartilham o limite.
+- Sair e entrar novamente não reinicia o limite.
+- A frequência é controlada individualmente para cada criatura.
+- Efeitos distintos seguem seus próprios limites.
+- As regras de equivalência e acúmulo continuam aplicáveis.
+
+#### 3.3.2. Efeitos Contínuos
+
+Efeitos contínuos permanecem
+aplicáveis enquanto suas
+condições forem atendidas.
+
+Não estão sujeitos
+ao limite de uma
+ativação por turno.
+
+As regras de acúmulo,
+supressão, duração
+e encerramento
+continuam aplicáveis.
+
+#### 3.3.3. Regras Específicas
+
+Uma área persistente
+pode estabelecer limites
+de frequência diferentes
+da regra geral.
+
+Regras específicas
+prevalecem sobre
+as regras gerais.
+
+As regras completas
+estão disponíveis no
+Capítulo 6.
 
 ### 3.4. Interações Elementais
 
