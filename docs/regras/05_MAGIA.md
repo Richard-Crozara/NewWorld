@@ -1069,6 +1069,91 @@ resolução das interações
 elementais estão disponíveis
 no Capítulo 6.
 
+#### 5.4.7. Gatilhos de Ativação
+
+Magias que estabelecem
+áreas persistentes devem
+informar as circunstâncias
+necessárias para a
+ativação de seus efeitos.
+
+Os gatilhos podem
+estar relacionados:
+
+- À criação da área.
+- À entrada de criaturas.
+- Ao início de seus turnos.
+- Ao final de seus turnos.
+- Ao deslocamento da área.
+- A circunstâncias específicas.
+
+Uma magia pode possuir
+múltiplos gatilhos
+de ativação.
+
+A existência de uma
+área persistente não
+concede automaticamente
+todos esses gatilhos.
+
+#### 5.4.8. Frequência de Ativação
+
+Salvo descrição contrária,
+uma mesma criatura pode
+sofrer apenas uma ativação
+de um mesmo efeito
+persistente durante
+cada turno.
+
+O limite considera
+o turno atualmente
+em andamento,
+independentemente da
+criatura que o realiza.
+
+Múltiplos gatilhos
+de um mesmo efeito
+compartilham esse limite.
+
+A frequência de ativação
+deve ser considerada
+durante a criação
+e o equilíbrio
+de novas magias.
+
+Uma área capaz de
+afetar uma criatura
+durante múltiplos turnos
+de uma mesma rodada
+pode produzir um impacto
+superior ao de uma
+área limitada a uma
+ativação por rodada.
+
+#### 5.4.9. Efeitos Contínuos
+
+Magias persistentes
+podem produzir efeitos
+que permanecem aplicáveis
+enquanto suas condições
+forem atendidas.
+
+Esses efeitos não
+estão sujeitos ao
+limite de frequência
+das ativações individuais.
+
+As regras de duração,
+Concentração, Sustentação,
+acúmulo e supressão
+continuam aplicáveis.
+
+As regras completas
+de gatilhos e frequência
+de ativação estão
+disponíveis no
+Capítulo 6.
+
 ---
 
 ## 6. Criação de Magias
