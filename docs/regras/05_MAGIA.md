@@ -882,6 +882,26 @@ de substituição simultânea
 estabelecidas na
 subseção 17.5.6.
 
+O início de uma
+nova conjuração não
+encerra automaticamente
+a Concentração de
+uma manifestação anterior.
+
+Caso a nova conjuração
+seja interrompida ou
+cancelada antes da
+substituição, a manifestação
+anterior permanece ativa,
+desde que nenhuma outra
+regra determine seu
+encerramento.
+
+As regras de interrupção
+durante a substituição
+estão disponíveis na
+subseção 17.5.6.3.
+
 #### 5.3.4. Regras Específicas
 
 Habilidades, magias e outros
@@ -1805,6 +1825,106 @@ automaticamente.
 Regras específicas
 prevalecem sobre
 as regras gerais.
+
+##### 17.5.6.3. Interrupção Durante a Substituição
+
+O início de uma
+conjuração não encerra
+automaticamente as
+manifestações que deverão
+ser substituídas.
+
+A substituição ocorre
+imediatamente antes de
+a nova manifestação
+entrar em vigor,
+após o atendimento
+de seus requisitos.
+
+Caso a conjuração
+seja interrompida ou
+cancelada antes desse
+momento, a substituição
+não é realizada.
+
+As manifestações anteriores
+permanecem ativas,
+desde que nenhuma
+outra regra determine
+seu encerramento.
+
+###### 17.5.6.3.1. Manutenção das Manifestações Anteriores
+
+Durante a conjuração
+da nova manifestação,
+as manifestações anteriores
+continuam sujeitas às
+suas respectivas regras
+de manutenção.
+
+Continuam aplicáveis:
+
+- Os requisitos de Concentração.
+- Os custos de Sustentação.
+- Os limites de duração.
+- As condições de manutenção.
+- As regras específicas de encerramento.
+
+A tentativa de
+substituição não protege
+as manifestações anteriores
+contra outras causas
+de encerramento.
+
+Uma manifestação encerrada
+por outra regra
+não é restaurada
+caso a nova conjuração
+seja interrompida.
+
+###### 17.5.6.3.2. Conclusão da Substituição
+
+Quando a nova
+manifestação estiver pronta
+para entrar em vigor,
+são encerradas as
+manifestações anteriores
+que ocupam os limites
+necessários.
+
+A substituição respeita
+as regras de
+Concentração e de
+manutenção de Efeitos
+Maiores.
+
+Uma vez realizada
+a substituição, o
+encerramento posterior
+da nova manifestação
+não restaura as
+manifestações substituídas.
+
+###### 17.5.6.3.3. Recursos Utilizados
+
+A preservação das
+manifestações anteriores
+não implica automaticamente
+a recuperação dos
+recursos utilizados na
+nova conjuração.
+
+A resolução dos
+recursos utilizados segue
+as regras aplicáveis
+à interrupção ou
+ao cancelamento da
+conjuração.
+
+Regras específicas
+podem estabelecer
+exceções às regras
+gerais de substituição.
 
 #### 17.5.7. Responsabilidade pela Manutenção
 
