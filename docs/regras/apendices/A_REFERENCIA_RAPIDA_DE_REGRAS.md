@@ -1539,6 +1539,11 @@ de Constituição.
 - A CD considera o dano final antes de sua distribuição entre Pontos de Vida Temporários e Vigor.
 - Dano totalmente absorvido por Pontos de Vida Temporários continua exigindo um Teste de Concentração.
 - Regras específicas podem estabelecer proteções adicionais à Concentração.
+- Em uma transferência de dano, cada criatura considera individualmente o dano final que recebeu.
+- Uma transferência integral que resulte em dano final igual a 0 não exige um teste provocado por dano da criatura originalmente atingida.
+- A criatura receptora realiza seu próprio teste caso receba dano e esteja mantendo Concentração.
+- A absorção do dano transferido por Pontos de Vida Temporários não reduz a CD.
+- A transferência de dano depende de uma regra ou efeito que permita sua realização.
 - Cada ocorrência independente de dano exige seu próprio teste.
 - Múltiplos tipos de dano da mesma ocorrência exigem apenas um teste.
 - Danos periódicos exigem um teste por ocorrência independente.
