@@ -453,6 +453,10 @@ a origem de um ataque ou efeito e seu alvo.
 - Cada ocorrência independente de dano exige seu próprio teste.
 - Múltiplos tipos de dano da mesma ocorrência exigem apenas um teste.
 - Dano final igual a 0 não exige um teste provocado por dano.
+- Pontos de Vida Temporários não reduzem o dano considerado no Teste de Concentração.
+- A CD considera o dano final antes de sua distribuição entre Pontos de Vida Temporários e Vigor.
+- A absorção integral do dano por Pontos de Vida Temporários não elimina a necessidade do teste.
+- Regras específicas podem estabelecer exceções.
 - Danos periódicos exigem testes normalmente.
 - Falhar no teste encerra imediatamente a Concentração.
 
