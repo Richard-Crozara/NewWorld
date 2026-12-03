@@ -1171,6 +1171,202 @@ não reiniciam o limite
 de ativação durante
 o mesmo turno.
 
+##### 10.6.7.1. Frequência Fora de Combate
+
+Fora de combate,
+a resolução dos efeitos
+persistentes utiliza
+o tempo transcorrido
+como referência.
+
+Salvo descrição contrária,
+cada intervalo de
+seis segundos corresponde
+a um período de
+frequência de ativação.
+
+Durante um mesmo
+intervalo, cada criatura
+pode sofrer apenas
+uma ativação de
+um mesmo efeito
+persistente.
+
+O início de um
+novo intervalo restabelece
+a disponibilidade
+de ativação.
+
+A frequência continua
+sendo controlada
+individualmente para
+cada criatura afetada.
+
+A saída e a reentrada
+de uma criatura na área
+não reiniciam sua
+disponibilidade durante
+o mesmo intervalo.
+
+Ativações válidas
+suprimidas por efeitos
+equivalentes também
+consomem sua disponibilidade
+de frequência.
+
+##### 10.6.7.2. Resolução dos Gatilhos
+
+Fora de combate,
+os gatilhos dependentes
+do início ou encerramento
+do turno utilizam
+os limites correspondentes
+dos intervalos de
+seis segundos.
+
+Gatilhos de início
+do turno são resolvidos
+no início do intervalo.
+
+Gatilhos de encerramento
+do turno são resolvidos
+ao final do intervalo.
+
+Os demais gatilhos
+continuam dependendo
+de suas respectivas
+condições de ativação.
+
+| Gatilho | Resolução Fora de Combate |
+|---|---|
+| Entrada | Quando a criatura entra na área. |
+| Criação | Quando a área é criada. |
+| Deslocamento da área | Quando a área é deslocada conforme seus requisitos. |
+| Início do turno | No início do intervalo. |
+| Encerramento do turno | Ao final do intervalo. |
+| Gatilho específico | Conforme sua descrição. |
+
+A existência de
+um novo intervalo
+não provoca automaticamente
+a ativação de gatilhos
+de entrada, criação
+ou deslocamento.
+
+A frequência de
+ativação não substitui
+os requisitos dos
+respectivos gatilhos.
+
+##### 10.6.7.3. Efeitos Contínuos e Sobreposição
+
+Efeitos contínuos
+permanecem aplicáveis
+enquanto suas condições
+forem atendidas.
+
+Esses efeitos não
+dependem dos intervalos
+de frequência de
+ativação.
+
+As regras de equivalência,
+intensidade, acúmulo,
+supressão e comparação
+por ocorrência continuam
+aplicáveis fora de combate.
+
+A sobreposição de
+áreas e as interações
+elementais não reiniciam
+automaticamente os
+limites de frequência.
+
+##### 10.6.7.4. Transição entre Exploração e Combate
+
+O início ou encerramento
+de um combate não
+reinicia automaticamente
+os efeitos persistentes.
+
+Durante a transição:
+
+- A duração transcorrida é preservada.
+- As consequências anteriormente aplicadas são preservadas.
+- Não são concedidas ativações gratuitas.
+- Os limites de frequência não são reiniciados exclusivamente pela transição.
+- Os efeitos não são encerrados exclusivamente pela transição.
+
+O Mestre deve considerar
+o tempo transcorrido
+e as ativações realizadas
+para adequar os efeitos
+à nova forma de
+resolução temporal.
+
+Durante o combate,
+a frequência volta
+a considerar os turnos
+conforme as regras gerais.
+
+##### 10.6.7.5. Controle do Tempo
+
+O Mestre é responsável
+por determinar o tempo
+transcorrido fora de combate.
+
+Quando nenhuma ocorrência
+intermediária modificar
+a resolução dos efeitos,
+múltiplos intervalos
+podem ser considerados
+conjuntamente.
+
+Essa resolução não
+permite ignorar:
+
+- Os requisitos dos gatilhos.
+- Os limites de frequência.
+- A duração dos efeitos.
+- As regras de manutenção.
+- As consequências das ativações anteriores.
+- As regras de acúmulo e supressão.
+
+Quando uma situação
+exigir maior precisão
+temporal, o Mestre
+pode estabelecer uma
+ordem de iniciativa,
+mesmo fora de um
+combate convencional.
+
+##### 10.6.7.6. Limites da Resolução Temporal
+
+Os intervalos de
+seis segundos utilizados
+fora de combate não
+representam turnos
+completos de combate.
+
+Esses intervalos não
+concedem automaticamente:
+
+- Ações.
+- Ações Bônus.
+- Reações.
+- Deslocamento adicional.
+- Recuperação de recursos.
+- Novas utilizações de habilidades.
+
+Essas mecânicas seguem
+suas respectivas regras.
+
+Regras específicas
+podem estabelecer
+outros intervalos,
+gatilhos ou limites
+de frequência.
+
 #### 10.6.8. Efeitos Contínuos
 
 Efeitos contínuos permanecem
