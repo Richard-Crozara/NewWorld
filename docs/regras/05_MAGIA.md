@@ -1173,6 +1173,44 @@ superior ao de uma
 área limitada a uma
 ativação por rodada.
 
+##### 5.4.8.1. Frequência Fora de Combate
+
+Fora de combate,
+a frequência de ativação
+dos efeitos persistentes
+utiliza intervalos
+de seis segundos,
+salvo descrição contrária.
+
+Os gatilhos dependentes
+de turnos utilizam
+os limites correspondentes
+desses intervalos.
+
+Os demais gatilhos
+continuam dependendo
+de suas respectivas
+condições de ativação.
+
+A frequência fora
+de combate deve
+ser considerada durante
+a criação e o
+equilíbrio de magias
+persistentes.
+
+A utilização desses
+intervalos não concede
+automaticamente ações
+ou recuperação de
+recursos.
+
+As regras completas
+de resolução fora
+de combate estão
+disponíveis no Capítulo 6,
+subseção 10.6.7.
+
 #### 5.4.9. Efeitos Contínuos
 
 Magias persistentes
