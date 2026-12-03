@@ -2374,6 +2374,133 @@ As regras completas de
 resolução dos turnos estão
 disponíveis no Capítulo 7.
 
+###### 19.8.1.3.1. Sustentação Fora de Combate
+
+Fora de combate,
+o pagamento da Sustentação
+utiliza o tempo transcorrido
+como referência.
+
+Salvo descrição contrária,
+cada intervalo de
+seis segundos corresponde
+a um intervalo
+de Sustentação.
+
+O custo inicial
+é pago normalmente
+durante a conjuração.
+
+O primeiro pagamento
+de Sustentação ocorre
+seis segundos após
+a conjuração.
+
+Os pagamentos posteriores
+ocorrem a cada novo
+intervalo de seis segundos,
+enquanto a manifestação
+permanecer ativa.
+
+As regras de disponibilidade
+de Mana, pagamento integral,
+Concentração e encerramento
+continuam aplicáveis.
+
+Uma manifestação cuja
+duração tenha terminado
+não exige um novo
+pagamento de Sustentação.
+
+###### 19.8.1.3.2. Controle do Tempo
+
+O Mestre é responsável
+por determinar o tempo
+transcorrido durante
+a exploração e demais
+situações fora de combate.
+
+Não é necessário
+realizar individualmente
+a contagem de cada
+intervalo de seis segundos.
+
+Quando nenhuma ocorrência
+intermediária modificar
+a manutenção da manifestação,
+os custos correspondentes
+a múltiplos intervalos
+podem ser calculados
+conjuntamente.
+
+Esse cálculo não permite
+ignorar os requisitos
+de manutenção de
+cada intervalo.
+
+Caso a criatura não
+possua recursos suficientes
+para manter a manifestação
+durante todo o período,
+o efeito é encerrado
+no primeiro intervalo
+cujo pagamento não
+possa ser realizado.
+
+###### 19.8.1.3.3. Transição entre Exploração e Combate
+
+O início ou encerramento
+de um combate não
+reinicia automaticamente
+a manutenção de uma
+manifestação sustentada.
+
+Durante a transição:
+
+- A duração transcorrida é preservada.
+- Os recursos anteriormente utilizados não são recuperados.
+- Os pagamentos anteriormente realizados permanecem válidos.
+- Não são concedidos intervalos gratuitos de Sustentação.
+- Um mesmo intervalo não pode exigir pagamentos duplicados.
+- A manifestação não é encerrada exclusivamente pela transição.
+
+O Mestre deve considerar
+o tempo transcorrido
+e os pagamentos realizados
+para adequar a manutenção
+à nova forma de
+resolução temporal.
+
+As regras de pagamento
+no início do turno
+continuam aplicáveis
+durante o combate.
+
+###### 19.8.1.3.4. Limites da Resolução Temporal
+
+A utilização de intervalos
+de seis segundos fora
+de combate estabelece
+uma referência para
+o pagamento da Sustentação.
+
+Essa referência não
+determina automaticamente
+a ativação de outros
+efeitos periódicos,
+a recuperação de recursos
+ou a utilização de
+habilidades dependentes
+de turnos.
+
+Essas mecânicas seguem
+suas respectivas regras.
+
+Frequências específicas
+de Sustentação prevalecem
+sobre o intervalo geral
+estabelecido nesta seção.
+
 ##### 19.8.1.4. Mana Insuficiente
 
 O custo de Sustentação
