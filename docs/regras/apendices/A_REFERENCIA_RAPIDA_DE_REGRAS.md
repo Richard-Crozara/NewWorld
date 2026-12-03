@@ -708,18 +708,6 @@ Nenhum componente pode possuir dano negativo.
 
 Regras específicas podem estabelecer exceções.
 
-#### Arredondamento
-
-Valores fracionários são preservados durante
-todas as etapas do cálculo.
-
-O arredondamento para baixo ocorre somente
-após a soma dos componentes finais.
-
-Nenhum componente pode possuir dano negativo.
-
-Regras específicas podem estabelecer exceções.
-
 ### Resistência, Vulnerabilidade e Imunidade
 
 | Mecânica | Efeito |
