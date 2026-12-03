@@ -157,6 +157,34 @@ As regras completas
 estão disponíveis no
 Capítulo 6.
 
+#### 3.3.4. Comparação por Ocorrência
+
+Efeitos persistentes
+ativados por gatilhos
+são comparados
+individualmente para
+cada ocorrência.
+
+| Situação | Resultado |
+|---|---|
+| Apenas o efeito menos intenso possui ativação válida | Aplica o menos intenso. |
+| Apenas o efeito mais intenso possui ativação válida | Aplica o mais intenso. |
+| Efeitos equivalentes com ativações válidas na mesma ocorrência | Aplica o mais intenso. |
+| Efeitos equivalentes de mesma intensidade na mesma ocorrência | Aplica apenas um. |
+| Efeitos equivalentes ativados em ocorrências diferentes | Podem ser resolvidos independentemente. |
+| Efeitos distintos com ativações válidas | Podem coexistir. |
+| Efeitos contínuos equivalentes | Prevalece o mais intenso enquanto aplicável. |
+
+- Os limites individuais de frequência continuam aplicáveis.
+- A sobreposição não reinicia os limites de ativação.
+- Ocorrências de dano suprimidas não são armazenadas.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.9.
+
 ### 3.4. Interações Elementais
 
 Áreas de natureza elemental
