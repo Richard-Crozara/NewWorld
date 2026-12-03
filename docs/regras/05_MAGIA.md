@@ -676,6 +676,108 @@ podem estabelecer
 exceções às regras
 gerais de Concentração.
 
+##### 5.2.3.4. Transferência de Dano
+
+Quando um efeito
+permite transferir dano
+entre criaturas, o
+Teste de Concentração
+considera individualmente
+o dano final recebido
+por cada criatura.
+
+O dano originalmente
+destinado a uma
+criatura não é
+utilizado diretamente
+no cálculo da
+Classe de Dificuldade
+quando parte ou
+a totalidade desse
+dano é transferida.
+
+Cada criatura que
+receber dano enquanto
+mantém Concentração
+deve realizar seu
+próprio teste.
+
+Uma criatura cujo
+dano final seja
+igual a 0 após
+a transferência não
+realiza um Teste
+de Concentração provocado
+por aquele dano.
+
+A absorção do
+dano transferido por
+Pontos de Vida
+Temporários não reduz
+o valor considerado
+no cálculo da
+Classe de Dificuldade.
+
+###### 5.2.3.4.1. Exemplo de Transferência
+
+Uma criatura receberia
+40 pontos de dano.
+
+Um efeito permite
+que outra criatura
+receba metade desse
+dano.
+
+Após a resolução
+da transferência e
+das demais regras
+aplicáveis, cada criatura
+recebe 20 pontos
+de dano final.
+
+Caso ambas estejam
+mantendo Concentração,
+cada uma realiza
+seu próprio teste
+com CD 10.
+
+Caso todo o dano
+seja transferido e
+a criatura originalmente
+atingida não receba
+dano final, apenas
+a criatura receptora
+estará sujeita ao
+teste provocado pelo
+dano recebido, caso
+mantenha Concentração.
+
+###### 5.2.3.4.2. Limites da Transferência
+
+Estas regras estabelecem
+exclusivamente a interação
+entre a transferência
+de dano e os
+Testes de Concentração.
+
+A possibilidade de
+transferir dano depende
+da existência de
+uma regra ou
+efeito que permita
+essa transferência.
+
+A resolução da
+transferência deve respeitar
+os requisitos e
+as limitações do
+efeito responsável.
+
+Regras específicas
+podem estabelecer
+exceções às regras
+gerais de Concentração.
+
 #### 5.2.4. Dano Reduzido a Zero
 
 Uma ocorrência de dano
