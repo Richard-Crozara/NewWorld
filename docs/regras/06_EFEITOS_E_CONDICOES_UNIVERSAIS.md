@@ -1144,6 +1144,166 @@ A sobreposição não
 reinicia automaticamente
 os limites de ativação.
 
+##### 10.6.9.1. Comparação por Ocorrência
+
+Efeitos persistentes
+ativados por gatilhos
+devem ser comparados
+individualmente para
+cada ocorrência.
+
+A comparação considera
+apenas os efeitos que
+possuem uma ativação
+válida naquele momento.
+
+Para possuir uma
+ativação válida,
+o efeito deve atender:
+
+- Aos requisitos de seu gatilho.
+- Aos seus limites de frequência.
+- Às suas condições de aplicação.
+- Às suas demais regras específicas.
+
+A existência de um
+efeito equivalente mais
+intenso não impede
+a ativação de outro
+efeito menos intenso
+quando o primeiro
+não possui uma
+ativação válida.
+
+Quando múltiplos efeitos
+equivalentes possuem
+uma ativação válida
+durante uma mesma
+ocorrência, prevalece
+o mais intenso.
+
+Quando possuem a
+mesma intensidade,
+apenas um deles
+produz suas consequências.
+
+Efeitos distintos podem
+ser resolvidos
+independentemente.
+
+##### 10.6.9.2. Gatilhos Diferentes
+
+Áreas persistentes
+equivalentes podem
+possuir gatilhos
+de ativação diferentes.
+
+A ativação de uma
+área não exige
+automaticamente a
+ativação das demais.
+
+Por exemplo:
+
+Uma área de Fogo
+causa 2d6 de dano
+quando uma criatura
+entra em seu interior.
+
+Outra área equivalente
+causa 4d6 de dano
+quando uma criatura
+inicia seu turno
+em seu interior.
+
+Caso uma criatura
+entre simultaneamente
+nas duas áreas,
+sofre apenas os
+2d6 de dano
+da primeira área.
+
+Ao iniciar seu turno
+dentro das áreas,
+sofre os 4d6 de
+dano da segunda área,
+desde que seus
+requisitos sejam atendidos.
+
+Caso ambas possuam
+uma ativação válida
+durante uma mesma
+ocorrência, prevalece
+o efeito mais intenso.
+
+##### 10.6.9.3. Frequência de Ativação
+
+A comparação por
+ocorrência não modifica
+os limites de frequência
+dos efeitos persistentes.
+
+Cada efeito continua
+sujeito às suas
+próprias limitações
+de ativação.
+
+A existência de
+gatilhos diferentes
+não permite que
+um mesmo efeito
+ignore seu limite
+de frequência.
+
+A sobreposição não
+reinicia os limites
+de ativação.
+
+Ocorrências de dano
+suprimidas não são
+armazenadas para
+aplicação posterior.
+
+##### 10.6.9.4. Efeitos Contínuos
+
+As regras de comparação
+por ocorrência são
+aplicáveis aos efeitos
+ativados por gatilhos.
+
+Efeitos contínuos
+equivalentes continuam
+seguindo as regras
+gerais de intensidade
+e supressão.
+
+Enquanto múltiplos
+efeitos contínuos
+equivalentes forem
+aplicáveis à mesma
+criatura, prevalece
+o mais intenso.
+
+Um efeito contínuo
+suprimido pode voltar
+a produzir suas
+consequências quando
+o efeito predominante
+deixar de ser aplicável,
+desde que permaneça ativo.
+
+##### 10.6.9.5. Regras Específicas
+
+Regras específicas
+podem estabelecer
+outras formas de
+acúmulo, ativação
+ou supressão.
+
+Essas regras prevalecem
+sobre as definições
+gerais desta subseção.
+
 #### 10.6.10. Interações Elementais
 
 A frequência de ativação
