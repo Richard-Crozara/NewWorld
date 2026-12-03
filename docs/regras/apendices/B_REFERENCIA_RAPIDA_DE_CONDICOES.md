@@ -178,6 +178,30 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.
 
+##### 3.3.1.3. Ordem de Resolução dos Intervalos
+
+| Etapa | Resolução |
+|---|---|
+| 1 | Gatilhos de encerramento. |
+| 2 | Encerramento dos efeitos cuja duração terminou. |
+| 3 | Pagamento da Sustentação aplicável. |
+| 4 | Restabelecimento da frequência. |
+| 5 | Gatilhos de início. |
+
+- Gatilhos de encerramento utilizam a disponibilidade do intervalo anterior.
+- Gatilhos de início utilizam a disponibilidade do novo intervalo.
+- Efeitos encerrados não participam das etapas seguintes.
+- Ativações consecutivas de intervalos diferentes são permitidas.
+- A frequência não estabelece um tempo mínimo entre ativações de intervalos diferentes.
+- Ativações válidas suprimidas continuam consumindo sua disponibilidade.
+- Efeitos contínuos seguem suas respectivas regras.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.7.
+
 #### 3.3.2. Efeitos Contínuos
 
 Efeitos contínuos permanecem
