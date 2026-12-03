@@ -1035,7 +1035,11 @@ frequência daquele efeito.
 A primeira ativação
 válida durante o turno
 consome sua disponibilidade
-para aquela criatura.
+para aquela criatura,
+mesmo quando suas
+consequências são
+suprimidas por outro
+efeito equivalente.
 
 Ativações posteriores
 do mesmo efeito durante
@@ -1057,6 +1061,90 @@ na área durante esse
 mesmo turno não
 provoca uma nova
 ocorrência de dano.
+
+##### 10.6.6.1. Consumo da Frequência de Ativação
+
+Uma ativação válida
+consome a disponibilidade
+de frequência do efeito,
+independentemente de
+suas consequências
+serem aplicadas ou
+suprimidas por outro
+efeito equivalente.
+
+| Situação | Consome a Disponibilidade |
+|---|---|
+| Ativação válida com consequências aplicadas | Sim |
+| Ativação válida suprimida por efeito equivalente | Sim |
+| Requisitos de ativação não atendidos | Não |
+
+A supressão das
+consequências de uma
+ativação não devolve
+a disponibilidade
+consumida.
+
+O encerramento ou
+afastamento do efeito
+predominante não
+restabelece automaticamente
+a disponibilidade
+do efeito suprimido.
+
+A disponibilidade
+é restabelecida conforme
+as regras de frequência
+do próprio efeito.
+
+##### 10.6.6.2. Exemplo de Ativação Suprimida
+
+Duas áreas equivalentes
+de Fogo possuem
+gatilhos de entrada
+e frequência de uma
+ativação por turno.
+
+A primeira área causa
+2d6 de dano.
+
+A segunda área causa
+4d6 de dano.
+
+Quando uma criatura
+entra simultaneamente
+nas duas áreas,
+ambos os efeitos
+possuem ativações válidas.
+
+Apenas o efeito
+mais intenso produz
+suas consequências,
+causando 4d6 de dano.
+
+Entretanto, ambos
+consomem suas respectivas
+disponibilidades de
+ativação para aquela
+criatura.
+
+Caso a criatura saia
+das duas áreas e
+entre novamente apenas
+na primeira durante
+o mesmo turno,
+não sofre uma nova
+ocorrência de dano.
+
+Durante um novo turno,
+os efeitos podem
+ser ativados novamente,
+desde que seus requisitos
+sejam atendidos.
+
+Regras específicas
+podem estabelecer
+exceções.
 
 #### 10.6.7. Controle Individual
 
@@ -1263,6 +1351,27 @@ Ocorrências de dano
 suprimidas não são
 armazenadas para
 aplicação posterior.
+
+Ativações válidas
+suprimidas durante
+a comparação por
+ocorrência consomem
+suas respectivas
+disponibilidades de
+frequência.
+
+A supressão não
+permite uma nova
+ativação durante
+o mesmo período
+de frequência quando
+o limite já tiver
+sido atingido.
+
+As regras completas
+de consumo da frequência
+estão disponíveis na
+subseção 10.6.6.1.
 
 ##### 10.6.9.4. Efeitos Contínuos
 
