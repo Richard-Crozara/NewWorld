@@ -1274,6 +1274,52 @@ As regras completas
 estão disponíveis no
 Capítulo 6.
 
+#### 20.5.1. Frequência Fora de Combate
+
+Salvo descrição contrária:
+
+- Cada seis segundos correspondem a um intervalo de frequência de ativação.
+- Cada criatura pode sofrer uma ativação do mesmo efeito persistente por intervalo.
+- O início de um novo intervalo restabelece a disponibilidade.
+- Gatilhos de início do turno são resolvidos no início do intervalo.
+- Gatilhos de encerramento do turno são resolvidos ao final do intervalo.
+- Os demais gatilhos dependem de suas respectivas condições de ativação.
+- Ativações válidas suprimidas consomem sua disponibilidade.
+- Sair e entrar novamente não reinicia o limite.
+- Efeitos contínuos não dependem desses intervalos.
+- As regras de equivalência, acúmulo e supressão continuam aplicáveis.
+
+#### 20.5.2. Transição e Controle do Tempo
+
+O início ou encerramento
+de um combate não
+reinicia automaticamente
+a duração ou os
+limites de frequência
+dos efeitos persistentes.
+
+O Mestre pode utilizar
+uma ordem de iniciativa
+quando a situação
+exigir maior precisão.
+
+Os intervalos de
+seis segundos não
+concedem automaticamente
+ações, reações,
+deslocamento adicional
+ou recuperação de
+recursos.
+
+Regras específicas
+podem estabelecer
+exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.
+
 ### 20.6. Classificação dos Efeitos Mágicos
 
 | Classificação | Características |
