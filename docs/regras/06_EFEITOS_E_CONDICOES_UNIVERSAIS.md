@@ -2720,6 +2720,37 @@ estão disponíveis no
 Capítulo 5,
 subseção 5.2.3.
 
+Quando ocorre uma
+transferência de dano,
+cada criatura considera
+individualmente o dano
+final que recebeu.
+
+Uma criatura que
+não receba dano
+após uma transferência
+integral não realiza
+um Teste de
+Concentração provocado
+por aquele dano.
+
+A criatura receptora
+realiza seu próprio
+teste caso receba
+dano e esteja
+mantendo Concentração.
+
+As regras de
+absorção por Pontos
+de Vida Temporários
+continuam aplicáveis ao
+dano transferido.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 5.2.3.4.
+
 Perturbações ambientais
 excepcionais também podem
 exigir testes, conforme
