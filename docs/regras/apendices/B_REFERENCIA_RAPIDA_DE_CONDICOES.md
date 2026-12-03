@@ -122,6 +122,10 @@ durante cada turno.
 - O limite considera o turno atualmente em andamento.
 - Turnos diferentes permitem novas ativações.
 - Múltiplos gatilhos do mesmo efeito compartilham o limite.
+- Ativações válidas consomem sua disponibilidade mesmo quando suas consequências são suprimidas.
+- Requisitos de ativação não atendidos não consomem a disponibilidade.
+- A supressão não devolve a disponibilidade consumida.
+- A disponibilidade é restabelecida conforme a frequência específica do efeito.
 - Sair e entrar novamente não reinicia o limite.
 - A frequência é controlada individualmente para cada criatura.
 - Efeitos distintos seguem seus próprios limites.
@@ -178,6 +182,7 @@ cada ocorrência.
 - Os limites individuais de frequência continuam aplicáveis.
 - A sobreposição não reinicia os limites de ativação.
 - Ocorrências de dano suprimidas não são armazenadas.
+- Ativações válidas suprimidas durante a comparação consomem suas respectivas disponibilidades de frequência.
 - Regras específicas podem estabelecer exceções.
 
 As regras completas
