@@ -1320,6 +1320,30 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.
 
+#### 20.5.3. Ordem de Resolução dos Intervalos
+
+| Etapa | Resolução |
+|---|---|
+| 1 | Gatilhos de encerramento do intervalo anterior. |
+| 2 | Encerramento dos efeitos cuja duração terminou. |
+| 3 | Pagamento dos custos de Sustentação aplicáveis. |
+| 4 | Restabelecimento da frequência de ativação. |
+| 5 | Gatilhos de início do novo intervalo. |
+
+- Gatilhos de encerramento utilizam a disponibilidade do intervalo anterior.
+- Efeitos encerrados não participam das etapas seguintes.
+- Mana insuficiente encerra a manifestação antes dos gatilhos de início.
+- Ativações de intervalos diferentes são consideradas ocorrências distintas.
+- Ativações consecutivas podem ocorrer no mesmo instante narrativo.
+- A disponibilidade de um intervalo não pode ser utilizada em outro.
+- Não ocorre recuperação automática de ações, reações ou recursos.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.7.
+
 ### 20.6. Classificação dos Efeitos Mágicos
 
 | Classificação | Características |
@@ -1578,6 +1602,25 @@ Salvo descrição contrária:
 - Mana insuficiente encerra a manifestação.
 - Uma manifestação cuja duração tenha terminado não exige novo pagamento.
 - O Mestre pode calcular conjuntamente os custos de múltiplos intervalos, respeitando os requisitos de manutenção.
+
+O pagamento ocorre
+após os gatilhos
+de encerramento do
+intervalo anterior e
+a verificação da
+duração dos efeitos.
+
+O pagamento antecede
+o restabelecimento da
+frequência de ativação
+e os gatilhos de
+início do novo
+intervalo.
+
+A ordem completa
+de resolução está
+disponível na subseção
+20.5.3 deste apêndice.
 
 ##### 23.3.1.2. Transição entre Exploração e Combate
 
