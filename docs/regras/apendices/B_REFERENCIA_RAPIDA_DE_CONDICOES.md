@@ -458,6 +458,10 @@ a origem de um ataque ou efeito e seu alvo.
 - A absorção integral do dano por Pontos de Vida Temporários não elimina a necessidade do teste.
 - Regras específicas podem estabelecer exceções.
 - Danos periódicos exigem testes normalmente.
+- Em uma transferência de dano, cada criatura considera o dano final que recebeu.
+- Uma criatura cujo dano final seja igual a 0 após a transferência não realiza um teste provocado por aquele dano.
+- A criatura receptora realiza seu próprio teste caso receba dano e esteja mantendo Concentração.
+- Pontos de Vida Temporários não reduzem a CD provocada pelo dano transferido.
 - Falhar no teste encerra imediatamente a Concentração.
 
 Perturbações ambientais
