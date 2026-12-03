@@ -1140,6 +1140,24 @@ Múltiplos gatilhos
 de um mesmo efeito
 compartilham esse limite.
 
+Ativações válidas
+consomem a disponibilidade
+de frequência do efeito,
+mesmo quando suas
+consequências são
+suprimidas por outro
+efeito equivalente.
+
+A supressão não
+restabelece automaticamente
+a disponibilidade
+consumida.
+
+As regras completas
+de consumo da frequência
+estão disponíveis no
+Capítulo 6.
+
 A frequência de ativação
 deve ser considerada
 durante a criação
