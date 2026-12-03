@@ -604,6 +604,78 @@ O dano original do ataque
 não é utilizado diretamente
 no cálculo da CD.
 
+##### 5.2.3.1. Pontos de Vida Temporários
+
+A absorção de dano
+por Pontos de Vida
+Temporários não corresponde
+a uma redução
+do dano final sofrido.
+
+O cálculo da Classe
+de Dificuldade do
+Teste de Concentração
+considera o dano final
+antes de sua distribuição
+entre Pontos de Vida
+Temporários e Vigor.
+
+Uma criatura que
+tenha todo o dano
+absorvido por Pontos
+de Vida Temporários
+continua sujeita ao
+Teste de Concentração.
+
+A ausência de perda
+de Vigor não significa
+que a criatura
+não sofreu dano.
+
+##### 5.2.3.2. Redução e Absorção de Dano
+
+Reduções de dano,
+Bloqueio, Resistências,
+Vulnerabilidades e Imunidades
+modificam o dano final
+conforme suas respectivas
+regras.
+
+A absorção por
+Pontos de Vida
+Temporários não modifica
+o valor utilizado
+no cálculo da
+Classe de Dificuldade.
+
+| Dano Final | Dano Absorvido por PV Temporários | Vigor Perdido | CD |
+|---|---|---|---|
+| 8 | 8 | 0 | 10 |
+| 24 | 24 | 0 | 12 |
+| 40 | 30 | 10 | 20 |
+| 40 | 0 | 40 | 20 |
+| 0 | 0 | 0 | Não exige teste. |
+
+##### 5.2.3.3. Regras Específicas
+
+Habilidades, magias,
+itens e demais
+efeitos podem estabelecer
+proteções específicas
+contra a perda
+de Concentração.
+
+A concessão de
+Pontos de Vida
+Temporários não implica
+automaticamente essa
+propriedade.
+
+Regras específicas
+podem estabelecer
+exceções às regras
+gerais de Concentração.
+
 #### 5.2.4. Dano Reduzido a Zero
 
 Uma ocorrência de dano
