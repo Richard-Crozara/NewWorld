@@ -2928,10 +2928,34 @@ de dano periódico seguem
 as regras de intensidade
 e não acúmulo.
 
-Apenas o efeito periódico
-equivalente mais intenso
-produz seu dano enquanto
-prevalecer.
+Entre efeitos periódicos
+equivalentes que possuem
+uma ativação válida
+durante uma mesma
+ocorrência, prevalece
+o mais intenso.
+
+A existência de um
+efeito periódico mais
+intenso não impede
+automaticamente a ativação
+de um efeito equivalente
+menos intenso quando
+o primeiro não possui
+uma ativação válida.
+
+Efeitos ativados em
+ocorrências diferentes
+podem produzir suas
+consequências individualmente,
+respeitando seus respectivos
+gatilhos e limites
+de frequência.
+
+As regras de comparação
+por ocorrência estão
+disponíveis no Capítulo 6,
+na subseção 10.6.9.
 
 Efeitos periódicos distintos
 podem produzir seus danos
