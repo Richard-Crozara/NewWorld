@@ -1367,6 +1367,191 @@ outros intervalos,
 gatilhos ou limites
 de frequência.
 
+##### 10.6.7.7. Ordem de Resolução dos Intervalos
+
+O encerramento de
+um intervalo e o
+início do intervalo
+seguinte são considerados
+etapas distintas de
+resolução, mesmo quando
+ocorrem no mesmo
+instante narrativo.
+
+A resolução segue
+a seguinte ordem:
+
+| Etapa | Resolução |
+|---|---|
+| 1 | Gatilhos de encerramento do intervalo anterior. |
+| 2 | Verificação e encerramento dos efeitos cuja duração terminou. |
+| 3 | Pagamento dos custos de Sustentação aplicáveis. |
+| 4 | Restabelecimento da disponibilidade de ativação. |
+| 5 | Gatilhos de início do novo intervalo. |
+
+Cada etapa deve
+ser concluída antes
+da resolução da
+etapa seguinte.
+
+###### 10.6.7.7.1. Encerramento do Intervalo Anterior
+
+Os gatilhos de
+encerramento utilizam
+a disponibilidade de
+ativação do intervalo
+que está terminando.
+
+Efeitos cuja disponibilidade
+já tenha sido consumida
+não produzem novas
+ativações durante
+essa etapa.
+
+Uma manifestação ainda
+ativa pode produzir
+suas consequências de
+encerramento antes
+de atingir o término
+de sua duração.
+
+As consequências dessa
+etapa podem interferir
+na manutenção das
+manifestações e na
+resolução das etapas
+seguintes.
+
+###### 10.6.7.7.2. Verificação da Duração
+
+Após a resolução
+dos gatilhos de
+encerramento, são
+encerrados os efeitos
+cuja duração termina
+naquele momento.
+
+Esses efeitos não
+participam das etapas
+seguintes.
+
+Uma manifestação encerrada
+não exige um novo
+pagamento de Sustentação
+nem produz novos
+gatilhos de início
+do intervalo.
+
+###### 10.6.7.7.3. Pagamento da Sustentação
+
+Os custos de
+Sustentação aplicáveis
+são pagos após
+a verificação da
+duração dos efeitos.
+
+Manifestações cujo pagamento
+não possa ser realizado
+são encerradas antes
+do início do
+novo intervalo.
+
+O encerramento por
+Mana insuficiente não
+anula retroativamente
+as consequências produzidas
+durante o intervalo
+anterior.
+
+As regras completas
+de Sustentação estão
+disponíveis no Capítulo 5.
+
+###### 10.6.7.7.4. Restabelecimento da Frequência
+
+Após a resolução
+dos pagamentos de
+Sustentação, os efeitos
+ainda ativos recuperam
+suas disponibilidades
+de ativação conforme
+suas respectivas regras
+de frequência.
+
+A disponibilidade do
+novo intervalo não
+pode ser utilizada
+para resolver gatilhos
+pertencentes ao intervalo
+anterior.
+
+###### 10.6.7.7.5. Início do Novo Intervalo
+
+Após o restabelecimento
+das disponibilidades,
+são resolvidos os
+gatilhos de início
+do novo intervalo.
+
+Apenas efeitos ainda
+ativos e que atendam
+aos seus requisitos
+podem produzir novas
+ativações.
+
+As regras de
+equivalência, intensidade,
+acúmulo, supressão
+e consumo da
+frequência continuam
+aplicáveis.
+
+###### 10.6.7.7.6. Ativações Consecutivas
+
+Gatilhos de encerramento
+e de início
+podem produzir ativações
+consecutivas no mesmo
+instante narrativo.
+
+Essas ativações são
+consideradas ocorrências
+distintas, pois pertencem
+a intervalos diferentes.
+
+Cada ativação utiliza
+a disponibilidade de
+seu respectivo intervalo.
+
+A frequência geral
+não estabelece um
+tempo mínimo obrigatório
+entre duas ativações
+pertencentes a intervalos
+diferentes.
+
+Regras específicas
+podem estabelecer
+limitações adicionais.
+
+###### 10.6.7.7.7. Limitações
+
+A ordem de resolução
+dos intervalos não
+concede automaticamente
+ações, reações ou
+recuperação de recursos.
+
+Efeitos contínuos continuam
+aplicáveis enquanto
+suas respectivas condições
+forem atendidas.
+
+Regras específicas
+podem estabelecer
+exceções à ordem
+geral de resolução.
+
 #### 10.6.8. Efeitos Contínuos
 
 Efeitos contínuos permanecem
