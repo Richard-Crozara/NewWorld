@@ -1257,6 +1257,10 @@ Salvo descrição contrária:
 - O limite considera o turno atualmente em andamento.
 - Uma criatura pode sofrer múltiplas ativações durante uma rodada, desde que ocorram em turnos diferentes.
 - Múltiplos gatilhos do mesmo efeito compartilham o limite de ativação.
+- Ativações válidas consomem sua disponibilidade mesmo quando suas consequências são suprimidas por efeitos equivalentes.
+- Gatilhos cujos requisitos não foram atendidos não consomem a disponibilidade.
+- A supressão não devolve a disponibilidade de ativação consumida.
+- A disponibilidade é restabelecida conforme as regras de frequência do próprio efeito.
 - Sair e entrar novamente na área não reinicia o limite.
 - A frequência é controlada individualmente para cada criatura.
 - Efeitos contínuos não estão sujeitos a esse limite.
