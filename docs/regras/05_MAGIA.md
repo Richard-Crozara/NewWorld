@@ -2539,6 +2539,45 @@ de Sustentação prevalecem
 sobre o intervalo geral
 estabelecido nesta seção.
 
+###### 19.8.1.3.5. Ordem de Pagamento Fora de Combate
+
+O pagamento da
+Sustentação fora de
+combate respeita a
+ordem geral de
+resolução dos intervalos.
+
+Os pagamentos aplicáveis
+ocorrem após:
+
+- A resolução dos gatilhos de encerramento do intervalo anterior.
+- O encerramento das manifestações cuja duração terminou.
+
+Os pagamentos ocorrem
+antes:
+
+- Do restabelecimento da frequência de ativação.
+- Da resolução dos gatilhos de início do novo intervalo.
+
+Uma manifestação cujo
+pagamento não possa
+ser realizado é
+encerrada antes de
+produzir consequências
+no novo intervalo.
+
+O encerramento não
+anula retroativamente
+as consequências produzidas
+durante o intervalo
+anterior.
+
+As regras completas
+de resolução dos
+intervalos estão disponíveis
+no Capítulo 6,
+subseção 10.6.7.7.
+
 ##### 19.8.1.4. Mana Insuficiente
 
 O custo de Sustentação
