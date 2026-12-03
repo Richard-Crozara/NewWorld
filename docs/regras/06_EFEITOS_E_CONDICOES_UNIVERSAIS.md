@@ -2692,6 +2692,34 @@ Dano final igual a 0
 não exige um teste
 provocado por dano.
 
+A absorção de dano
+por Pontos de Vida
+Temporários não reduz
+o dano considerado
+no Teste de Concentração.
+
+Mesmo quando todo
+o dano final é
+absorvido por Pontos
+de Vida Temporários,
+a criatura deve
+realizar o teste.
+
+A Classe de Dificuldade
+considera o dano final
+antes de sua distribuição
+entre Pontos de Vida
+Temporários e Vigor.
+
+Regras específicas
+podem estabelecer
+exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 5.2.3.
+
 Perturbações ambientais
 excepcionais também podem
 exigir testes, conforme
