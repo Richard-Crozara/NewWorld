@@ -845,17 +845,42 @@ perdida.
 
 Uma criatura pode manter
 apenas um efeito que exija
-Concentração por vez.
+Concentração por vez,
+salvo regra específica.
 
 Ao iniciar outro efeito
 que também exija Concentração,
-o efeito anterior termina
-imediatamente.
+o efeito anterior é encerrado
+imediatamente antes de
+o novo entrar em vigor.
+
+Antes do encerramento,
+devem ser verificados
+os recursos e requisitos
+necessários para realizar
+a nova manifestação.
+
+Caso a nova manifestação
+não possa ser realizada
+por falta de recursos
+ou requisitos, o efeito
+anterior permanece ativo,
+salvo outra regra
+de encerramento.
 
 Essa substituição não permite
 manter o efeito anterior
 suspenso para retomá-lo
 posteriormente.
+
+Quando uma manifestação
+também estiver sujeita
+ao limite de efeitos
+maiores, devem ser
+observadas as regras
+de substituição simultânea
+estabelecidas na
+subseção 17.5.6.
 
 #### 5.3.4. Regras Específicas
 
@@ -1631,6 +1656,99 @@ As regras de Concentração
 e Sustentação continuam
 aplicáveis durante
 a substituição.
+
+##### 17.5.6.1. Substituição Simultânea de Manifestações
+
+Uma nova manifestação
+pode exigir simultaneamente
+a substituição de efeitos
+de Concentração e
+de efeitos maiores.
+
+Quando isso ocorrer,
+todos os efeitos cuja
+substituição seja necessária
+devem ser identificados
+antes da realização
+da nova manifestação.
+
+| Nova Manifestação | Limites Considerados para Substituição |
+|---|---|
+| Convencional sem Concentração | Nenhum. |
+| Convencional com Concentração | Concentração. |
+| Maior sem Concentração | Efeitos maiores. |
+| Maior com Concentração | Concentração e efeitos maiores. |
+
+A substituição ocorre
+somente quando necessária
+para respeitar os limites
+de manutenção aplicáveis.
+
+Uma manifestação que
+ocupa simultaneamente
+ambos os limites deve
+ser encerrada apenas
+uma vez.
+
+A utilização de uma
+magia instantânea ou
+convencional não encerra
+automaticamente uma
+transformação ou outro
+efeito maior.
+
+O encerramento depende
+dos limites de manutenção
+envolvidos e das regras
+específicas das manifestações.
+
+##### 17.5.6.2. Verificação dos Requisitos
+
+Antes de realizar
+uma substituição,
+devem ser verificados:
+
+- Os recursos necessários.
+- Os requisitos de utilização.
+- Os limites de manutenção.
+- Os efeitos que precisarão ser encerrados.
+- As exceções específicas aplicáveis.
+
+O responsável pela
+manifestação deve ser
+informado sobre os
+efeitos que serão
+encerrados antes de
+confirmar sua utilização.
+
+Caso a nova manifestação
+não possa ser realizada
+por falta de recursos
+ou requisitos, os efeitos
+anteriores permanecem
+ativos, salvo outra
+regra de encerramento.
+
+Após a confirmação
+e o atendimento dos
+requisitos, os efeitos
+que precisam ser
+substituídos são encerrados
+imediatamente antes de
+a nova manifestação
+entrar em vigor.
+
+Os recursos utilizados
+nos efeitos encerrados
+não são recuperados.
+
+Efeitos encerrados não
+podem ser retomados
+automaticamente.
+
+Regras específicas
+prevalecem sobre
+as regras gerais.
 
 #### 17.5.7. Responsabilidade pela Manutenção
 
