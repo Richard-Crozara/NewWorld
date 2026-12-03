@@ -1304,6 +1304,28 @@ da manifestação.
 - O efeito encerrado não pode ser retomado automaticamente.
 - Caso a nova manifestação não possa ser realizada por falta de recursos ou requisitos, o efeito anterior permanece ativo, salvo outra regra de encerramento.
 
+#### 20.8.1. Substituição Simultânea
+
+| Nova Manifestação | Limites Considerados para Substituição |
+|---|---|
+| Convencional sem Concentração | Nenhum. |
+| Convencional com Concentração | Concentração. |
+| Maior sem Concentração | Efeitos maiores. |
+| Maior com Concentração | Ambos. |
+
+- A substituição ocorre somente quando necessária para respeitar os limites aplicáveis.
+- Uma nova manifestação pode substituir múltiplos efeitos simultaneamente.
+- Um efeito que ocupa ambos os limites é encerrado apenas uma vez.
+- Recursos e requisitos devem ser verificados antes do encerramento.
+- O responsável deve conhecer os efeitos que serão encerrados antes de confirmar a utilização.
+- Magias instantâneas ou convencionais não encerram automaticamente transformações ou outros efeitos maiores.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+de substituição estão
+disponíveis no Capítulo 5,
+subseções 5.3.3 e 17.5.6.
+
 ### 20.9. Responsabilidade pela Manutenção
 
 - O limite pertence à criatura responsável pela manutenção.
