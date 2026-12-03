@@ -909,7 +909,7 @@ continuam aplicáveis.
 #### Dano e Condições
 
 - Ocorrências independentes de dano instantâneo são resolvidas normalmente.
-- Efeitos equivalentes de dano periódico seguem as regras de não acúmulo.
+- Efeitos equivalentes de dano periódico seguem as regras de não acúmulo por ocorrência, considerando apenas aqueles com ativações válidas.
 - Efeitos periódicos distintos podem produzir dano independentemente.
 - Condições aplicadas por magias seguem as regras do Capítulo 6.
 - Condições com regras próprias de acúmulo preservam suas definições.
@@ -928,6 +928,10 @@ uma mesma região.
 - A sobreposição pode ser parcial ou completa.
 - Efeitos equivalentes não acumulam automaticamente.
 - Entre efeitos equivalentes aplicáveis ao mesmo acontecimento, prevalece o mais intenso.
+- A comparação entre efeitos ativados por gatilhos considera apenas aqueles com ativações válidas na mesma ocorrência.
+- Um efeito mais intenso sem ativação válida não impede a aplicação de um efeito equivalente menos intenso.
+- Efeitos ativados em ocorrências diferentes podem ser resolvidos independentemente.
+- Efeitos contínuos equivalentes seguem as regras gerais de intensidade e supressão.
 - Efeitos distintos podem coexistir.
 - Cada área mantém sua própria duração e requisitos de manutenção.
 - A supressão é determinada individualmente para cada criatura e efeito aplicável.
@@ -1256,6 +1260,9 @@ Salvo descrição contrária:
 - Sair e entrar novamente na área não reinicia o limite.
 - A frequência é controlada individualmente para cada criatura.
 - Efeitos contínuos não estão sujeitos a esse limite.
+- Efeitos equivalentes ativados por gatilhos são comparados por ocorrência.
+- Apenas efeitos com ativações válidas participam dessa comparação.
+- A comparação por ocorrência não modifica os limites de frequência individuais.
 - Sobreposição e interações elementais não reiniciam automaticamente o limite.
 - Regras específicas podem estabelecer frequências diferentes.
 
