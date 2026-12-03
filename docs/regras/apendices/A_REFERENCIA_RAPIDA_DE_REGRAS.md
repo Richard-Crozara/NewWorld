@@ -1407,6 +1407,22 @@ de substituição estão
 disponíveis no Capítulo 5,
 subseções 5.3.3 e 17.5.6.
 
+#### 20.8.2. Interrupção Durante a Substituição
+
+- O início de uma conjuração não encerra automaticamente as manifestações anteriores.
+- A substituição ocorre imediatamente antes de a nova manifestação entrar em vigor.
+- Uma conjuração interrompida ou cancelada antes da substituição não encerra automaticamente as manifestações anteriores.
+- As manifestações anteriores continuam sujeitas às suas regras de Concentração, Sustentação, duração e encerramento.
+- Manifestações encerradas por outras regras não são restauradas.
+- O encerramento da nova manifestação após a substituição não restaura as manifestações substituídas.
+- A preservação das manifestações anteriores não implica automaticamente a recuperação dos recursos utilizados na nova conjuração.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 17.5.6.3.
+
 ### 20.9. Responsabilidade pela Manutenção
 
 - O limite pertence à criatura responsável pela manutenção.
