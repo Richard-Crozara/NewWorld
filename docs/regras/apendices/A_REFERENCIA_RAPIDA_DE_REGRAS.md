@@ -1521,6 +1521,50 @@ aplicáveis e antes dos
 demais efeitos de início
 do turno.
 
+##### 23.3.1.1. Sustentação Fora de Combate
+
+Salvo descrição contrária:
+
+- Cada seis segundos correspondem a um intervalo de Sustentação.
+- O custo inicial é pago durante a conjuração.
+- O primeiro pagamento de Sustentação ocorre após seis segundos.
+- Os pagamentos posteriores ocorrem a cada novo intervalo.
+- Mana insuficiente encerra a manifestação.
+- Uma manifestação cuja duração tenha terminado não exige novo pagamento.
+- O Mestre pode calcular conjuntamente os custos de múltiplos intervalos, respeitando os requisitos de manutenção.
+
+##### 23.3.1.2. Transição entre Exploração e Combate
+
+O início ou encerramento
+de um combate:
+
+- Não reinicia a duração da manifestação.
+- Não recupera recursos anteriormente utilizados.
+- Não concede intervalos gratuitos de Sustentação.
+- Não provoca cobranças duplicadas pelo mesmo intervalo.
+- Não encerra automaticamente a manifestação.
+
+O Mestre deve considerar
+o tempo transcorrido
+e os pagamentos realizados
+durante a transição.
+
+A referência de seis
+segundos não determina
+automaticamente a ativação
+de outros efeitos periódicos
+ou a recuperação
+de recursos.
+
+Regras específicas
+podem estabelecer
+frequências diferentes.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.
+
 #### 23.3.2. Múltiplos Efeitos Sustentados
 
 A Sustentação não possui
