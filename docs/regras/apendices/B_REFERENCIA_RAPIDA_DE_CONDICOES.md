@@ -131,6 +131,53 @@ durante cada turno.
 - Efeitos distintos seguem seus próprios limites.
 - As regras de equivalência e acúmulo continuam aplicáveis.
 
+##### 3.3.1.1. Frequência Fora de Combate
+
+Salvo descrição contrária,
+cada intervalo de
+seis segundos corresponde
+a um período de
+frequência de ativação.
+
+| Gatilho | Momento da Ativação |
+|---|---|
+| Entrada | Quando a criatura entra na área. |
+| Criação | Quando a área é criada. |
+| Deslocamento da área | Conforme os requisitos do gatilho. |
+| Início do turno | Início do intervalo. |
+| Encerramento do turno | Final do intervalo. |
+| Gatilho específico | Conforme sua descrição. |
+
+- Cada criatura pode sofrer uma ativação do mesmo efeito por intervalo.
+- Múltiplos gatilhos compartilham o limite de frequência.
+- Ativações válidas suprimidas consomem sua disponibilidade.
+- Sair e entrar novamente não reinicia o limite.
+- Efeitos contínuos permanecem independentes dessa frequência.
+- As regras de equivalência e acúmulo continuam aplicáveis.
+
+##### 3.3.1.2. Transição entre Exploração e Combate
+
+A transição entre
+exploração e combate
+não reinicia automaticamente
+a duração ou os
+limites de frequência
+dos efeitos persistentes.
+
+Os intervalos de
+seis segundos não
+representam turnos
+completos de combate.
+
+O Mestre pode utilizar
+uma ordem de iniciativa
+quando necessário.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.
+
 #### 3.3.2. Efeitos Contínuos
 
 Efeitos contínuos permanecem
