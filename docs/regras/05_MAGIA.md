@@ -3095,6 +3095,214 @@ subseção 10.6.7.9.
 Regras específicas podem
 estabelecer exceções.
 
+###### 19.8.1.3.8. Saldo Temporal da Sustentação
+
+Cada manifestação sustentada
+possui um saldo
+temporal individual.
+
+Esse saldo representa
+o período de
+manutenção coberto pelos
+recursos anteriormente utilizados.
+
+O saldo temporal
+da Sustentação é
+independente da duração
+restante da manifestação.
+
+**Saldo Inicial**
+
+O custo inicial
+da conjuração cobre
+os primeiros seis
+segundos de manutenção,
+salvo regra específica.
+
+**Consumo do Saldo**
+
+O tempo transcorrido
+reduz o saldo
+temporal da Sustentação.
+
+A contabilização deve
+respeitar as regras
+de resolução temporal
+aplicáveis à manifestação.
+
+A entrada ou
+o encerramento de
+um combate não
+reinicia automaticamente esse
+saldo.
+
+**Renovação do Saldo**
+
+Cada pagamento de
+Sustentação acrescenta seis
+segundos ao saldo
+temporal existente, salvo
+regra específica.
+
+O pagamento não
+substitui automaticamente o
+saldo anterior por
+seis segundos completos.
+
+O tempo excedente
+anteriormente contabilizado deve
+ser considerado na
+renovação do saldo.
+
+**Saldo Temporariamente Negativo**
+
+Durante a resolução
+temporal em combate,
+o saldo pode
+assumir temporariamente um
+valor negativo.
+
+Esse valor representa
+tempo de manutenção
+ainda não regularizado
+em decorrência da
+aproximação temporal utilizada.
+
+Um saldo temporal
+negativo não representa
+uma dívida de
+Mana.
+
+Também não permite
+a realização de
+pagamentos parciais ou
+a utilização de
+Mana negativa.
+
+**Regularização do Saldo**
+
+A regularização deve
+respeitar os momentos
+de pagamento estabelecidos
+pelas regras de
+Sustentação.
+
+Durante o retorno
+à exploração, o
+saldo temporal deve
+ser regularizado antes
+que a manifestação
+continue ativa.
+
+Cada pagamento acrescenta
+seu respectivo período
+de manutenção ao
+saldo existente.
+
+O tempo excedente
+não é descartado
+durante a regularização.
+
+**Mana Insuficiente**
+
+Caso o responsável
+não possa realizar
+o pagamento exigido,
+a manifestação é
+encerrada conforme as
+regras de Sustentação.
+
+O saldo temporal
+negativo não permite
+que uma manifestação
+permaneça ativa indefinidamente
+sem os pagamentos
+exigidos.
+
+**Duração Máxima**
+
+Caso a manifestação
+atinja sua duração
+máxima no momento
+da resolução, seu
+encerramento precede uma
+nova cobrança de
+Sustentação.
+
+O saldo temporal
+positivo não prolonga
+a duração máxima
+da manifestação.
+
+**Exemplo de Regularização**
+
+Uma manifestação possui
+custo inicial de
+4 PM e
+Sustentação de 2 PM
+a cada seis
+segundos.
+
+Após quatro segundos
+de exploração, restam
+dois segundos de
+manutenção cobertos.
+
+Um combate parcialmente
+concluído contabiliza seis
+segundos.
+
+O saldo temporal
+passa a ser
+igual a menos
+quatro segundos.
+
+Durante o retorno
+à exploração, o
+responsável realiza um
+pagamento de 2 PM.
+
+Esse pagamento acrescenta
+seis segundos ao
+saldo existente.
+
+A manifestação permanece
+com dois segundos
+de manutenção cobertos.
+
+| Ocorrência | Saldo Temporal |
+|---|---|
+| Conjuração | 6 segundos |
+| Exploração durante 4 segundos | 2 segundos |
+| Combate de 6 segundos | -4 segundos |
+| Pagamento de Sustentação | 2 segundos |
+
+**Limitações**
+
+A contabilização do
+saldo temporal não
+modifica automaticamente os
+custos de Sustentação.
+
+Um mesmo período
+de manutenção não
+pode ser contabilizado
+ou cobrado mais
+de uma vez.
+
+Transições sucessivas não
+recuperam períodos anteriormente
+consumidos.
+
+O saldo temporal
+não constitui um
+recurso independente que
+possa ser transferido
+entre manifestações.
+
+Regras específicas podem
+estabelecer exceções.
+
 ##### 19.8.1.4. Mana Insuficiente
 
 O custo de Sustentação
