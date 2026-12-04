@@ -3071,6 +3071,417 @@ duplicado.
 
 ---
 
+## 19. Pontos de Vida Temporários
+
+Os Pontos de
+Vida Temporários representam
+uma reserva adicional
+de proteção concedida
+por habilidades, magias,
+itens ou outros
+efeitos específicos.
+
+Essa reserva é
+independente do Vigor
+atual e máximo
+da criatura.
+
+### 19.1. Aplicação
+
+A concessão de
+Pontos de Vida
+Temporários não representa
+uma forma de
+cura.
+
+Sua aplicação não
+aumenta o Vigor
+atual ou máximo
+da criatura.
+
+A quantidade concedida
+é determinada pela
+descrição da habilidade,
+magia ou efeito
+responsável.
+
+A reserva pode
+possuir um valor
+superior ao Vigor
+máximo da criatura,
+salvo regra específica.
+
+### 19.2. Absorção de Dano
+
+Os Pontos de
+Vida Temporários são
+consumidos antes do
+Vigor da criatura.
+
+A absorção ocorre
+após a resolução
+das defesas, reduções
+e demais modificadores
+aplicáveis ao dano.
+
+O dano final
+consome primeiramente a
+reserva de Pontos
+de Vida Temporários.
+
+Caso o dano
+final seja superior
+à reserva disponível,
+o valor excedente
+é aplicado ao
+Vigor da criatura.
+
+A reserva não
+pode assumir valores
+negativos.
+
+#### 19.2.1. Ordem de Resolução
+
+A aplicação do
+dano respeita a
+seguinte ordem:
+
+1. Determinação do dano original.
+2. Resolução das defesas e modificadores aplicáveis.
+3. Determinação do dano final.
+4. Absorção pelos Pontos de Vida Temporários.
+5. Aplicação do dano excedente ao Vigor.
+6. Resolução das consequências do dano.
+
+Essa sequência não
+substitui as regras
+específicas de cálculo
+e resolução do
+dano.
+
+#### 19.2.2. Exemplo de Absorção
+
+Uma criatura possui
+45 pontos de
+Vigor e 15
+Pontos de Vida
+Temporários.
+
+Ela sofre 20
+pontos de dano
+final.
+
+Os primeiros 15
+pontos de dano
+consomem integralmente sua
+reserva temporária.
+
+Os cinco pontos
+restantes são aplicados
+ao seu Vigor.
+
+| Recurso | Antes | Depois |
+|---|---|---|
+| Vigor | 45 | 40 |
+| Pontos de Vida Temporários | 15 | 0 |
+
+### 19.3. Acúmulo
+
+Uma criatura possui
+uma única reserva
+de Pontos de
+Vida Temporários, salvo
+regra específica.
+
+Concessões independentes de
+Pontos de Vida
+Temporários não são
+somadas automaticamente.
+
+Ao receber uma
+nova concessão enquanto
+possui uma reserva
+ativa, a criatura
+deve escolher entre:
+
+- Manter sua reserva atual.
+- Substituir integralmente sua reserva pela nova concessão.
+
+A comparação considera
+a quantidade restante
+da reserva atual,
+e não sua
+quantidade originalmente concedida.
+
+#### 19.3.1. Manutenção da Reserva
+
+Caso a criatura
+escolha manter sua
+reserva atual, a
+nova concessão é
+descartada.
+
+A reserva existente
+preserva sua quantidade,
+origem, duração e
+demais propriedades.
+
+A nova concessão
+não renova automaticamente
+a duração da
+reserva anterior.
+
+#### 19.3.2. Substituição da Reserva
+
+Caso a criatura
+escolha receber a
+nova concessão, sua
+reserva anterior é
+integralmente substituída.
+
+A nova reserva
+utiliza sua própria
+quantidade, origem, duração
+e propriedades.
+
+A quantidade restante
+da reserva anterior
+é descartada definitivamente.
+
+A reserva substituída
+não retorna quando
+a nova reserva
+for consumida ou
+encerrada.
+
+#### 19.3.3. Exemplo de Substituição
+
+Uma criatura possui
+20 Pontos de
+Vida Temporários provenientes
+de uma habilidade.
+
+Após absorver 15
+pontos de dano,
+restam cinco pontos
+em sua reserva.
+
+Uma segunda habilidade
+concede 12 Pontos
+de Vida Temporários.
+
+A criatura pode
+manter os cinco
+pontos restantes ou
+substituí-los pelos 12
+pontos da nova
+concessão.
+
+Os valores não
+são somados.
+
+### 19.4. Modificação da Reserva
+
+Uma habilidade pode
+estabelecer explicitamente um
+aumento na quantidade
+de Pontos de
+Vida Temporários concedidos
+por outro efeito.
+
+Nesse caso, o
+aumento integra a
+concessão modificada.
+
+Essa modificação não
+constitui necessariamente uma
+segunda reserva independente.
+
+Uma regra específica
+também pode permitir
+o aumento de
+uma reserva existente.
+
+A existência dessas
+exceções não permite
+o acúmulo automático
+de concessões independentes.
+
+### 19.5. Duração
+
+Os Pontos de
+Vida Temporários respeitam
+a duração estabelecida
+pela fonte responsável
+por sua concessão.
+
+Quando nenhuma duração
+específica for estabelecida,
+a reserva permanece
+até ser integralmente
+consumida ou até
+a conclusão do
+próximo Descanso Longo
+da criatura.
+
+O encerramento de
+um combate não
+remove automaticamente os
+Pontos de Vida
+Temporários.
+
+A realização de
+um Descanso Curto
+também não remove
+automaticamente a reserva.
+
+#### 19.5.1. Dependência da Fonte
+
+Uma reserva pode
+depender da manutenção
+de uma transformação,
+magia, habilidade ou
+outro efeito ativo.
+
+Quando essa dependência
+existir, o encerramento
+da fonte também
+encerra a reserva
+correspondente.
+
+Reservas independentes não
+são encerradas automaticamente
+pelo término da
+habilidade que concedeu
+uma reserva anteriormente
+substituída.
+
+#### 19.5.2. Controle Individual
+
+A reserva ativa
+deve preservar as
+informações necessárias para
+determinar sua origem,
+duração e requisitos
+de manutenção.
+
+A substituição de
+uma reserva também
+substitui suas respectivas
+informações de controle.
+
+### 19.6. Interação com a Cura
+
+A recuperação convencional
+de Vigor não
+recupera Pontos de
+Vida Temporários consumidos.
+
+Uma criatura pode
+recuperar seu Vigor
+normalmente enquanto possui
+uma reserva temporária.
+
+A cura não
+é convertida automaticamente
+em Pontos de
+Vida Temporários quando
+a criatura possui
+seu Vigor máximo.
+
+Regras específicas podem
+permitir a recuperação
+ou modificação de
+uma reserva temporária.
+
+### 19.7. Interação com a Concentração
+
+A absorção de
+dano por Pontos
+de Vida Temporários
+não constitui uma
+redução do dano
+final sofrido.
+
+Quando uma criatura
+que mantém Concentração
+sofre dano final
+superior a zero,
+deve realizar o
+teste correspondente, mesmo
+quando todo o
+dano for absorvido
+pela reserva temporária.
+
+A CD do
+teste considera o
+dano final antes
+de sua distribuição
+entre os Pontos
+de Vida Temporários
+e o Vigor.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 5.2.3.1.
+
+### 19.8. Interação com Morrendo
+
+A concessão de
+Pontos de Vida
+Temporários não recupera
+o Vigor de
+uma criatura na
+condição Morrendo.
+
+Essa concessão também
+não estabiliza automaticamente
+a criatura nem
+encerra a condição.
+
+As regras específicas
+da condição Morrendo
+permanecem aplicáveis.
+
+### 19.9. Encerramento da Reserva
+
+Uma reserva de
+Pontos de Vida
+Temporários é encerrada
+quando:
+
+- Sua quantidade é integralmente consumida.
+- Sua duração termina.
+- A fonte da qual depende é encerrada.
+- É substituída por uma nova reserva.
+- A criatura conclui um Descanso Longo, quando aplicável.
+- Uma regra específica determina seu encerramento.
+
+O encerramento da
+reserva não reduz
+automaticamente o Vigor
+da criatura.
+
+### 19.10. Regras Específicas
+
+Habilidades, magias, itens
+e outros efeitos
+podem estabelecer exceções
+às regras gerais
+de Pontos de
+Vida Temporários.
+
+Uma exceção modifica
+somente os aspectos
+explicitamente estabelecidos por
+sua descrição.
+
+As demais regras
+permanecem aplicáveis.
+
+---
+
 ## Navegação
 
 - [Índice Geral](../INDICE.md)
