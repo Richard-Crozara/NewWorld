@@ -263,6 +263,25 @@ subseção 2.1.2,
 e no Capítulo 6,
 subseção 10.6.7.9.
 
+##### 3.3.1.7. Saldo Temporal da Sustentação
+
+- Cada manifestação sustentada possui um saldo temporal individual.
+- O tempo transcorrido reduz o saldo existente.
+- Cada pagamento acrescenta seu respectivo período de manutenção ao saldo anterior.
+- Transições temporais não reiniciam o saldo.
+- O tempo excedente decorrente das aproximações temporais não é descartado.
+- O saldo pode assumir temporariamente um valor negativo durante a resolução em combate.
+- O saldo deve ser regularizado antes da continuidade da manifestação durante a exploração.
+- Mana negativa e pagamentos parciais não são permitidos.
+- A regularização não restabelece automaticamente a frequência de ativação.
+- O saldo temporal não prolonga a duração máxima da manifestação.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.8.
+
 #### 3.3.2. Efeitos Contínuos
 
 Efeitos contínuos permanecem
