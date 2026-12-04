@@ -227,7 +227,8 @@ subseção 10.6.7.8.
 - A disponibilidade do intervalo anterior é preservada durante o primeiro turno do combate.
 - Ativações válidas anteriormente suprimidas continuam consumindo sua disponibilidade.
 - A partir do turno seguinte da iniciativa, a frequência segue normalmente as regras de combate.
-- Durações restantes fracionárias são encerradas no primeiro limite de rodada que alcance ou ultrapasse seu término.
+- Manifestações anteriores ao combate com durações restantes fracionárias são encerradas no primeiro limite de rodada que alcance ou ultrapasse seu término.
+- Manifestações criadas durante o combate utilizam referências temporais individuais.
 - A Sustentação anteriormente paga permanece válida.
 - Saldo temporal positivo dispensa novos pagamentos no início do turno do responsável.
 - Saldo temporal igual ou inferior a zero exige regularização.
@@ -301,6 +302,27 @@ As regras completas
 estão disponíveis no
 Capítulo 5,
 subseção 19.8.1.3.9.
+
+##### 3.3.1.9. Referências Temporais Individuais
+
+- Manifestações criadas durante o combate utilizam seu ponto de criação na iniciativa como referência temporal.
+- Cada retorno ao ponto de referência contabiliza seis segundos.
+- O encerramento da rodada de criação não contabiliza automaticamente seis segundos.
+- A manifestação produz seus efeitos imediatamente, respeitando seus requisitos e gatilhos.
+- O tempo contabilizado reduz a duração restante e o saldo temporal da Sustentação, quando aplicável.
+- O encerramento por duração máxima precede novos pagamentos.
+- O encerramento antecipado do combate considera a atuação efetiva desde a última referência temporal.
+- Na ausência de atuação efetiva, nenhum período adicional é contabilizado.
+- Um mesmo período não pode ser contabilizado mais de uma vez.
+- A referência temporal individual não modifica automaticamente a frequência de ativação.
+- Manifestações anteriores ao combate seguem as regras de conversão temporal.
+- Durações determinadas por turnos específicos, condições ou gatilhos seguem suas respectivas regras.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.9.15.
 
 #### 3.3.2. Efeitos Contínuos
 
