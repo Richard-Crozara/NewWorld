@@ -632,6 +632,29 @@ de Vigor não significa
 que a criatura
 não sofreu dano.
 
+Os Pontos de
+Vida Temporários são
+consumidos antes do
+Vigor da criatura,
+após a determinação
+do dano final.
+
+Essa ordem de
+absorção não modifica
+o valor utilizado
+para determinar a
+CD do teste
+de Concentração.
+
+As regras completas
+de aplicação, absorção,
+acúmulo, substituição e
+duração dos Pontos
+de Vida Temporários
+estão disponíveis no
+Capítulo 7,
+seção 19.
+
 ##### 5.2.3.2. Redução e Absorção de Dano
 
 Reduções de dano,
