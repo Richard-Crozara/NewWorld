@@ -1433,6 +1433,26 @@ subseção 2.1.2,
 e no Capítulo 6,
 subseção 10.6.7.9.
 
+#### 20.5.7. Saldo Temporal da Sustentação
+
+- Cada manifestação sustentada possui seu próprio saldo temporal.
+- O saldo representa o período de manutenção anteriormente coberto.
+- O tempo transcorrido reduz o saldo existente.
+- Cada pagamento acrescenta seu respectivo período de manutenção ao saldo anterior.
+- Transições entre exploração e combate não reiniciam o saldo.
+- O tempo excedente das aproximações temporais não é descartado.
+- O saldo pode assumir temporariamente um valor negativo durante a resolução em combate.
+- Um saldo temporal negativo não representa uma dívida de Mana.
+- O saldo deve ser regularizado antes da continuidade da manifestação durante a exploração.
+- A regularização não restabelece automaticamente a frequência de ativação.
+- O saldo temporal não prolonga a duração máxima da manifestação.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.8.
+
 ### 20.6. Classificação dos Efeitos Mágicos
 
 | Classificação | Características |
@@ -1826,6 +1846,39 @@ As regras completas
 estão disponíveis no
 Capítulo 5,
 subseção 19.8.1.3.7.
+
+##### 23.3.1.3. Saldo Temporal da Sustentação
+
+| Operação | Resultado |
+|---|---|
+| Conjuração | Saldo inicial de seis segundos, salvo regra específica. |
+| Tempo transcorrido | Reduz o saldo existente. |
+| Pagamento de Sustentação | Acrescenta seis segundos ao saldo existente, salvo regra específica. |
+| Transição temporal | Preserva o saldo existente. |
+| Mana insuficiente | Encerra a manifestação quando o pagamento for exigido. |
+| Duração máxima atingida | Encerra a manifestação antes de uma nova cobrança. |
+
+- O pagamento não substitui automaticamente o saldo anterior por seis segundos completos.
+- O saldo temporal pode assumir temporariamente um valor negativo durante a resolução em combate.
+- Mana negativa e pagamentos parciais não são permitidos.
+- O saldo deve ser regularizado antes da continuidade da manifestação durante a exploração.
+- Um mesmo período de manutenção não pode ser cobrado mais de uma vez.
+- O saldo temporal não pode ser transferido entre manifestações.
+- Regras específicas podem estabelecer exceções.
+
+**Exemplo**
+
+| Ocorrência | Saldo |
+|---|---|
+| Conjuração | 6 segundos |
+| Exploração durante 4 segundos | 2 segundos |
+| Combate de 6 segundos | -4 segundos |
+| Pagamento de Sustentação | 2 segundos |
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.8.
 
 #### 23.3.2. Múltiplos Efeitos Sustentados
 
