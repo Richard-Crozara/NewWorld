@@ -1386,7 +1386,8 @@ subseção 10.6.7.8.
 
 - Cada rodada representa aproximadamente seis segundos.
 - Turnos individuais não representam seis segundos independentes.
-- Durações restantes fracionárias são encerradas no primeiro limite de rodada que alcance ou ultrapasse seu término.
+- Manifestações anteriores ao combate com durações restantes fracionárias são encerradas no primeiro limite de rodada que alcance ou ultrapasse seu término.
+- Manifestações criadas durante o combate utilizam referências temporais individuais.
 - A aproximação não modifica a duração original da manifestação.
 - Durações com regras específicas seguem seus respectivos requisitos.
 
@@ -1453,6 +1454,27 @@ As regras completas
 estão disponíveis no
 Capítulo 5,
 subseção 19.8.1.3.8.
+
+#### 20.5.8. Referências Temporais Individuais
+
+- Manifestações criadas durante o combate utilizam seu ponto de criação na iniciativa como referência temporal.
+- Cada retorno ao ponto de referência contabiliza seis segundos.
+- O encerramento da rodada de criação não contabiliza automaticamente seis segundos.
+- A manifestação começa a produzir seus efeitos imediatamente, respeitando seus requisitos e gatilhos.
+- O tempo contabilizado reduz a duração restante e o saldo temporal da Sustentação, quando aplicável.
+- O encerramento por duração máxima precede novos pagamentos.
+- O encerramento antecipado do combate contabiliza seis segundos caso exista atuação efetiva desde a última referência temporal.
+- Na ausência de atuação efetiva, nenhum período adicional é contabilizado.
+- Um mesmo período não pode ser contabilizado mais de uma vez.
+- Manifestações anteriores ao combate seguem as regras de conversão temporal.
+- Durações determinadas por turnos específicos, condições ou gatilhos seguem suas respectivas regras.
+- A referência temporal não modifica automaticamente a frequência de ativação.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.9.15.
 
 ### 20.6. Classificação dos Efeitos Mágicos
 
@@ -1913,6 +1935,25 @@ As regras completas
 estão disponíveis no
 Capítulo 5,
 subseção 19.8.1.3.9.
+
+##### 23.3.1.5. Manifestações Criadas Durante o Combate
+
+- O custo inicial estabelece normalmente o primeiro período de manutenção.
+- A manifestação utiliza seu ponto de criação na iniciativa como referência temporal.
+- Cada retorno ao ponto de referência reduz o saldo temporal em seis segundos.
+- O encerramento da rodada de criação não consome automaticamente o saldo.
+- Quando criada durante o turno do responsável, a primeira contabilização ocorre antes da verificação de Sustentação no início de seu próximo turno.
+- Manifestações criadas fora do turno do responsável utilizam o ponto de sua criação.
+- Os pagamentos continuam sendo verificados no início do turno do responsável.
+- O encerramento antecipado do combate respeita as regras de atuação efetiva e contabilização individual.
+- A duração máxima deve ser verificada antes de novos pagamentos.
+- Um mesmo período não pode ser contabilizado ou cobrado mais de uma vez.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.10.
 
 #### 23.3.2. Múltiplos Efeitos Sustentados
 
