@@ -1552,6 +1552,276 @@ podem estabelecer
 exceções à ordem
 geral de resolução.
 
+##### 10.6.7.8. Sincronização dos Intervalos Temporais
+
+A resolução temporal
+fora de combate
+utiliza uma referência
+de tempo compartilhada
+entre as manifestações
+envolvidas na situação.
+
+A frequência de
+ativação utiliza intervalos
+gerais compartilhados.
+
+A Sustentação e
+a duração das
+manifestações possuem
+contagens individuais.
+
+###### 10.6.7.8.1. Referência Temporal Compartilhada
+
+O Mestre estabelece
+uma referência temporal
+comum quando uma
+situação exige acompanhamento
+preciso do tempo.
+
+Os intervalos gerais
+possuem seis segundos
+de duração.
+
+Todas as manifestações
+envolvidas na situação
+utilizam essa mesma
+referência temporal.
+
+A criação de
+uma nova manifestação
+não reinicia a
+contagem dos intervalos
+gerais.
+
+###### 10.6.7.8.2. Frequência de Ativação Compartilhada
+
+Os intervalos gerais
+determinam os momentos
+de restabelecimento da
+frequência de ativação
+dos efeitos persistentes.
+
+Cada efeito continua
+possuindo sua própria
+disponibilidade de ativação
+para cada criatura.
+
+O compartilhamento dos
+intervalos não implica
+o compartilhamento da
+disponibilidade entre
+manifestações diferentes.
+
+As regras de
+frequência, sobreposição
+e comparação por
+ocorrência continuam
+aplicáveis.
+
+###### 10.6.7.8.3. Manifestações Criadas Durante um Intervalo
+
+Uma manifestação criada
+durante um intervalo
+geral já iniciado
+utiliza o tempo
+restante daquele intervalo.
+
+A manifestação pode
+produzir seus efeitos
+durante esse intervalo,
+desde que seus
+gatilhos e requisitos
+sejam atendidos.
+
+A criação da
+manifestação não constitui
+automaticamente um gatilho
+de início de
+intervalo.
+
+A frequência de
+ativação será restabelecida
+no próximo intervalo
+geral, conforme as
+regras aplicáveis.
+
+Não é necessário
+que a manifestação
+permaneça ativa durante
+seis segundos completos
+para que sua
+frequência seja restabelecida.
+
+###### 10.6.7.8.4. Sustentação Individual
+
+Cada manifestação sustentada
+possui seus próprios
+momentos de pagamento.
+
+Esses momentos são
+determinados a partir
+de sua conjuração,
+conforme as regras
+de Sustentação.
+
+O início ou
+encerramento de um
+intervalo geral não
+antecipa nem adia
+automaticamente os pagamentos
+de Sustentação.
+
+A criação de
+outras manifestações não
+modifica os momentos
+de pagamento das
+manifestações anteriores.
+
+As regras completas
+de Sustentação estão
+disponíveis no Capítulo 5,
+subseção 19.8.1.
+
+###### 10.6.7.8.5. Duração Individual
+
+Cada manifestação possui
+sua própria contagem
+de duração, conforme
+as regras estabelecidas
+em sua descrição.
+
+O início de
+um intervalo geral
+não reinicia, reduz
+ou prolonga automaticamente
+a duração de
+uma manifestação.
+
+Uma manifestação pode
+atingir sua duração
+máxima durante um
+intervalo geral.
+
+Seu encerramento não
+depende da conclusão
+daquele intervalo.
+
+###### 10.6.7.8.6. Ocorrências Entre Intervalos
+
+Pagamentos de Sustentação,
+encerramentos de manifestações
+e demais ocorrências
+podem ser resolvidos
+entre os limites
+dos intervalos gerais.
+
+Essas ocorrências são
+resolvidas no momento
+em que acontecem.
+
+A resolução de
+uma ocorrência entre
+intervalos não reinicia
+a frequência de
+ativação dos efeitos
+persistentes.
+
+Também não constitui
+automaticamente um gatilho
+de início ou
+encerramento de intervalo.
+
+###### 10.6.7.8.7. Ocorrências Simultâneas
+
+Quando pagamentos de
+Sustentação ou encerramentos
+por duração coincidirem
+com o limite
+de um intervalo
+geral, deve ser
+respeitada a ordem
+de resolução estabelecida
+na subseção 10.6.7.7.
+
+Apenas os pagamentos
+efetivamente exigidos naquele
+momento devem ser
+realizados.
+
+As manifestações que
+atingirem sua duração
+máxima são encerradas
+antes da cobrança
+de uma nova
+Sustentação, conforme a
+ordem de resolução
+dos intervalos.
+
+###### 10.6.7.8.8. Exemplo de Sincronização
+
+Duas criaturas conjuram
+manifestações sustentadas em
+momentos diferentes.
+
+A primeira manifestação
+é criada no
+início da referência
+temporal.
+
+A segunda manifestação
+é criada três
+segundos depois.
+
+Ambas possuem duração
+máxima de dezoito
+segundos e exigem
+Sustentação a cada
+seis segundos.
+
+| Tempo | Ocorrência |
+|---|---|
+| 0 segundos | Criação da primeira manifestação e início do intervalo geral. |
+| 3 segundos | Criação da segunda manifestação. |
+| 6 segundos | Pagamento da primeira manifestação e início de um novo intervalo geral. |
+| 9 segundos | Pagamento da segunda manifestação. |
+| 12 segundos | Pagamento da primeira manifestação e início de um novo intervalo geral. |
+| 15 segundos | Pagamento da segunda manifestação. |
+| 18 segundos | Encerramento da primeira manifestação e início de um novo intervalo geral. |
+| 21 segundos | Encerramento da segunda manifestação. |
+
+Nenhuma das manifestações
+realiza um novo
+pagamento de Sustentação
+no momento em
+que atinge sua
+duração máxima.
+
+###### 10.6.7.8.9. Limitações
+
+A sincronização dos
+intervalos não concede
+automaticamente ações, ações
+bônus, reações ou
+deslocamento.
+
+Também não concede
+recuperação automática de
+recursos ou utilizações
+de habilidades.
+
+Os efeitos contínuos
+permanecem sujeitos às
+suas próprias regras.
+
+A sincronização temporal
+não modifica os
+requisitos de ativação,
+Concentração ou Sustentação
+das manifestações.
+
+Regras específicas podem
+estabelecer exceções.
+
 #### 10.6.8. Efeitos Contínuos
 
 Efeitos contínuos permanecem
