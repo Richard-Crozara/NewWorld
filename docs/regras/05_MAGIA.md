@@ -3515,6 +3515,142 @@ aplicáveis.
 Regras específicas podem
 estabelecer exceções.
 
+###### 19.8.1.3.10. Manifestações Criadas Durante o Combate
+
+Uma manifestação criada
+durante o combate
+utiliza seu ponto
+de criação na
+ordem de iniciativa
+como referência temporal
+individual.
+
+O custo inicial
+estabelece normalmente seu
+primeiro período de
+manutenção.
+
+O encerramento da
+rodada de criação
+não consome automaticamente
+esse período.
+
+**Contabilização do Saldo**
+
+Cada retorno ao
+ponto de referência
+temporal contabiliza seis
+segundos de manutenção.
+
+O tempo contabilizado
+reduz o saldo
+temporal da Sustentação.
+
+Quando a manifestação
+for criada durante
+o turno do
+responsável pela manutenção,
+a contabilização ocorre
+antes da verificação
+de Sustentação no
+início de seu
+próximo turno.
+
+A contabilização respeita
+o encerramento por
+duração máxima antes
+da exigência de
+novos pagamentos.
+
+**Criação Fora do Próprio Turno**
+
+Uma manifestação criada
+fora do turno
+do responsável utiliza
+o ponto da
+iniciativa em que
+foi efetivamente criada.
+
+A contabilização temporal
+não modifica automaticamente
+o momento de
+pagamento da Sustentação.
+
+Os pagamentos continuam
+sendo verificados no
+início do turno
+do responsável pela
+manutenção, conforme as
+regras gerais.
+
+**Encerramento Antecipado do Combate**
+
+Caso o combate
+termine antes da
+próxima contabilização temporal,
+deve ser verificada
+a existência de
+atuação efetiva desde
+a última referência
+da manifestação.
+
+Caso exista atuação
+efetiva, será contabilizado
+um único período
+de seis segundos.
+
+Caso não exista
+atuação efetiva, nenhum
+período adicional será
+contabilizado.
+
+Um período anteriormente
+contabilizado não pode
+ser contabilizado novamente.
+
+A manifestação ainda
+ativa deve respeitar
+as regras de
+regularização da Sustentação
+durante o retorno
+à exploração.
+
+**Manifestações Anteriores ao Combate**
+
+Manifestações anteriormente existentes
+durante a exploração
+continuam utilizando as
+regras de conversão
+temporal.
+
+A entrada em
+combate não reinicia
+seus saldos temporais
+nem estabelece automaticamente
+um novo período
+de manutenção.
+
+**Limitações**
+
+A referência temporal
+individual não modifica
+a frequência de
+ativação da manifestação.
+
+Também não concede
+automaticamente ações, reações,
+deslocamento ou recuperação
+de recursos.
+
+As regras completas
+de contabilização temporal
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.9.15.
+
+Regras específicas podem
+estabelecer exceções.
+
 ##### 19.8.1.4. Mana Insuficiente
 
 O custo de Sustentação
