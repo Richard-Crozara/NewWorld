@@ -284,6 +284,61 @@ subseção 10.6.7.9.
 Regras específicas podem
 estabelecer exceções.
 
+#### 2.1.3. Referências Temporais Individuais
+
+Manifestações criadas durante
+o combate podem
+possuir referências temporais
+individuais para a
+contabilização de sua
+duração e manutenção.
+
+O ponto de
+criação na ordem
+de iniciativa estabelece
+a referência temporal
+da manifestação.
+
+Cada retorno ao
+ponto de referência
+contabiliza aproximadamente seis
+segundos.
+
+O encerramento da
+rodada de criação
+não contabiliza automaticamente
+seis segundos de
+existência da manifestação.
+
+Durante o encerramento
+antecipado do combate,
+a contabilização individual
+deve considerar a
+atuação efetiva ocorrida
+desde a última
+referência temporal.
+
+Um período anteriormente
+contabilizado não pode
+ser contabilizado novamente.
+
+A referência temporal
+individual não modifica
+a duração geral
+das rodadas nem
+a ordem de
+iniciativa.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.9.15.
+
+As regras de
+Sustentação estão disponíveis
+no Capítulo 5,
+subseção 19.8.1.3.10.
+
 ### 2.2. Ordem de Resolução do Turno
 
 Cada turno segue uma sequência geral
