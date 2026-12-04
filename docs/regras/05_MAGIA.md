@@ -2872,6 +2872,80 @@ intervalos estão disponíveis
 no Capítulo 6,
 subseção 10.6.7.7.
 
+###### 19.8.1.3.6. Sincronização dos Pagamentos
+
+A resolução temporal
+fora de combate
+utiliza uma referência
+de tempo compartilhada.
+
+Entretanto, os pagamentos
+de Sustentação possuem
+contagens individuais para
+cada manifestação.
+
+O primeiro pagamento
+ocorre seis segundos
+após a conjuração,
+salvo regra específica.
+
+Os pagamentos seguintes
+ocorrem a cada
+seis segundos enquanto
+a manifestação permanecer
+ativa e exigir
+Sustentação.
+
+Os intervalos gerais
+de frequência de
+ativação não modificam
+automaticamente os momentos
+de pagamento.
+
+Uma manifestação criada
+durante um intervalo
+geral não precisa
+realizar seu primeiro
+pagamento de Sustentação
+no encerramento daquele
+intervalo, caso ainda
+não tenham transcorrido
+seis segundos desde
+sua conjuração.
+
+Pagamentos podem ocorrer
+entre os limites
+dos intervalos gerais.
+
+Quando um pagamento
+coincidir com o
+limite de um
+intervalo geral, deve
+ser respeitada a
+ordem de resolução
+estabelecida no Capítulo 6,
+subseção 10.6.7.7.
+
+Quando o pagamento
+coincidir com o
+encerramento por duração
+máxima da manifestação,
+não será exigido
+um novo pagamento.
+
+A criação ou
+o encerramento de
+outras manifestações não
+reinicia nem modifica
+automaticamente a contagem
+dos pagamentos.
+
+As regras completas
+de sincronização temporal
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.8.
+
 ##### 19.8.1.4. Mana Insuficiente
 
 O custo de Sustentação
