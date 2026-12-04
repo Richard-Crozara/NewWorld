@@ -90,7 +90,7 @@ Durante seu turno, um personagem pode realizar:
 |---|---|
 | 1 | Encerramento dos efeitos que expiram no início do turno |
 | 2 | Recuperação dos recursos aplicáveis |
-| 3 | Pagamento de Sustentação e resolução dos demais efeitos de início do turno |
+| 3 | Verificação do saldo temporal, pagamentos de Sustentação exigidos e resolução dos demais efeitos de início do turno |
 | 4 | Atuação da criatura |
 | 5 | Resolução dos efeitos de final do turno |
 | 6 | Atualização das durações e encerramento dos efeitos expirados |
@@ -1375,8 +1375,9 @@ subseção 10.6.7.8.
 
 - O tempo transcorrido e a duração restante são preservados.
 - Pagamentos de Sustentação já exigidos são resolvidos antes do início do combate.
-- Um período de Sustentação ainda coberto dispensa o pagamento no primeiro turno do responsável.
-- A partir do segundo turno do responsável, os pagamentos seguem normalmente.
+- O saldo temporal da Sustentação é verificado no início de cada turno do responsável.
+- Saldo temporal positivo dispensa novos pagamentos.
+- Saldo temporal igual ou inferior a zero exige regularização.
 - A disponibilidade de ativação do intervalo anterior é preservada durante o primeiro turno do combate.
 - A partir do turno seguinte da iniciativa, a frequência segue normalmente as regras de combate.
 - O início da iniciativa não constitui automaticamente um gatilho de ativação.
@@ -1712,18 +1713,25 @@ encerra a magia.
 #### 23.3.1. Pagamento
 
 - O custo inicial é pago na conjuração.
-- O primeiro pagamento de Sustentação ocorre no início do próximo turno do conjurador.
-- Os pagamentos posteriores ocorrem no início de cada turno.
-- O custo deve ser pago integralmente.
+- O custo inicial estabelece o primeiro período de manutenção.
+- Durante o combate, o saldo temporal é verificado no início de cada turno do responsável.
+- Saldo temporal positivo dispensa novos pagamentos.
+- Saldo temporal igual ou inferior a zero exige regularização.
+- Cada pagamento acrescenta seu respectivo período de manutenção ao saldo existente.
+- A regularização deve restabelecer um saldo positivo.
+- Os custos exigidos devem ser pagos integralmente.
 - Não são permitidos pagamentos parciais ou Mana negativa.
-- Mana insuficiente encerra a magia.
+- A ausência da regularização exigida encerra a manifestação.
 - Atingir 0 PM após um pagamento válido não encerra automaticamente o efeito.
+- Manifestações cuja duração tenha terminado não exigem novos pagamentos.
 
-O pagamento ocorre após
-a recuperação dos recursos
-aplicáveis e antes dos
-demais efeitos de início
-do turno.
+A verificação e
+o pagamento ocorrem
+após a recuperação
+dos recursos aplicáveis
+e antes dos
+demais efeitos de
+início do turno.
 
 ##### 23.3.1.1. Sustentação Fora de Combate
 
@@ -1790,8 +1798,9 @@ Durante a entrada
 em combate:
 
 - Pagamentos já exigidos são resolvidos antes do início da iniciativa.
-- Caso exista um período de Sustentação ainda coberto, não será exigido pagamento no primeiro turno do responsável.
-- A partir do segundo turno do responsável, os pagamentos seguem normalmente.
+- O saldo temporal da Sustentação é verificado no início de cada turno do responsável.
+- Saldo temporal positivo dispensa novos pagamentos.
+- Saldo temporal igual ou inferior a zero exige regularização.
 
 Durante o retorno
 à exploração:
@@ -1879,6 +1888,31 @@ As regras completas
 estão disponíveis no
 Capítulo 5,
 subseção 19.8.1.3.8.
+
+##### 23.3.1.4. Sincronização dos Pagamentos em Combate
+
+| Saldo Temporal | Resultado |
+|---|---|
+| Superior a zero | Nenhum pagamento exigido. |
+| Igual a zero | Regularização exigida. |
+| Inferior a zero | Regularização exigida. |
+
+- A verificação ocorre no início do turno do responsável.
+- O encerramento por duração máxima precede a verificação.
+- A recuperação dos recursos aplicáveis precede o pagamento.
+- Cada pagamento acrescenta seu respectivo período ao saldo existente.
+- A regularização deve restabelecer um saldo positivo.
+- Pagamentos adicionais podem ser necessários para regularizar o saldo.
+- A ausência da regularização exigida encerra a manifestação.
+- As consequências anteriormente resolvidas não são desfeitas.
+- A regularização não reinicia a duração ou a frequência de ativação.
+- A mesma regra é aplicável ao primeiro turno e aos turnos posteriores.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.9.
 
 #### 23.3.2. Múltiplos Efeitos Sustentados
 
