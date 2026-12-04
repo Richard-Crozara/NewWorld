@@ -2080,6 +2080,150 @@ encerradas.
 Regras específicas podem
 estabelecer exceções.
 
+###### 10.6.7.9.8. Rodadas Parcialmente Concluídas
+
+O encerramento de
+um combate durante
+uma rodada parcialmente
+concluída deve respeitar
+as regras de
+contabilização temporal estabelecidas
+no Capítulo 7,
+subseção 2.1.2.
+
+Uma rodada parcialmente
+concluída com atuação
+efetiva contabiliza seis
+segundos de tempo
+narrativo.
+
+Uma rodada sem
+atuação efetiva não
+acrescenta automaticamente tempo
+ao encerramento do
+combate.
+
+###### 10.6.7.9.9. Preservação da Duração
+
+O tempo contabilizado
+durante o combate
+deve ser considerado
+na duração das
+manifestações determinada em
+unidades de tempo.
+
+A contabilização de
+uma rodada parcialmente
+concluída reduz a
+duração restante conforme
+o tempo aplicável
+à manifestação.
+
+Manifestações que atingirem
+sua duração máxima
+durante essa resolução
+são encerradas.
+
+Uma mesma rodada
+não pode reduzir
+a duração de
+uma manifestação mais
+de uma vez
+pela contabilização temporal.
+
+Manifestações com duração
+determinada por turnos
+específicos, condições ou
+gatilhos de encerramento
+seguem suas respectivas
+regras.
+
+###### 10.6.7.9.10. Sustentação no Encerramento do Combate
+
+O tempo contabilizado
+deve ser considerado
+na manutenção das
+manifestações sustentadas.
+
+Caso o período
+de Sustentação anteriormente
+coberto tenha sido
+consumido, deve ser
+resolvido o pagamento
+aplicável antes que
+a manifestação continue
+ativa durante a
+exploração.
+
+Manifestações que atingirem
+sua duração máxima
+são encerradas antes
+de uma nova
+cobrança.
+
+Pagamentos anteriormente realizados
+não podem ser
+cobrados novamente pelo
+mesmo período de
+manutenção.
+
+As regras de
+Sustentação estão disponíveis
+no Capítulo 5,
+subseção 19.8.1.
+
+###### 10.6.7.9.11. Frequência de Ativação
+
+A contabilização temporal
+de uma rodada
+parcialmente concluída não
+constitui automaticamente um
+novo gatilho de
+ativação.
+
+Não são resolvidos
+retroativamente os gatilhos
+dos turnos que
+não ocorreram.
+
+A disponibilidade de
+ativação do último
+turno permanece preservada
+durante o retorno
+à exploração, conforme
+as regras de
+conversão temporal.
+
+A contabilização não
+restabelece automaticamente a
+frequência de ativação
+dos efeitos persistentes.
+
+###### 10.6.7.9.12. Transições Sucessivas e Progresso Temporal
+
+Cada transição deve
+preservar o tempo
+anteriormente contabilizado.
+
+O início de
+um novo combate
+não recupera a
+duração consumida durante
+combates anteriores.
+
+A contabilização temporal
+deve considerar individualmente
+o progresso de
+cada manifestação.
+
+Transições sucessivas não
+podem renovar gratuitamente
+períodos de Sustentação
+já consumidos.
+
+Regras específicas podem
+estabelecer exceções.
+
 #### 10.6.8. Efeitos Contínuos
 
 Efeitos contínuos permanecem
