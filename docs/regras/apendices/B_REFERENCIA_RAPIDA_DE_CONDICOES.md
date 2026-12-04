@@ -242,6 +242,27 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.9.
 
+##### 3.3.1.6. Contabilização de Rodadas Parcialmente Concluídas
+
+- Uma rodada parcialmente concluída com atuação efetiva contabiliza seis segundos.
+- Uma rodada sem atuação efetiva não acrescenta automaticamente tempo ao encerramento do combate.
+- Uma mesma rodada não pode ser contabilizada mais de uma vez.
+- O tempo contabilizado deve ser considerado na duração e na Sustentação das manifestações, conforme suas respectivas regras.
+- Durações determinadas por turnos específicos seguem suas respectivas regras.
+- Manifestações que atingirem sua duração máxima são encerradas antes de uma nova cobrança de Sustentação.
+- A contabilização não constitui automaticamente um novo gatilho de ativação.
+- Turnos e gatilhos que não ocorreram não são resolvidos retroativamente.
+- A disponibilidade do último turno permanece preservada durante o retorno à exploração.
+- Transições sucessivas não recuperam períodos anteriormente consumidos.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 7,
+subseção 2.1.2,
+e no Capítulo 6,
+subseção 10.6.7.9.
+
 #### 3.3.2. Efeitos Contínuos
 
 Efeitos contínuos permanecem
