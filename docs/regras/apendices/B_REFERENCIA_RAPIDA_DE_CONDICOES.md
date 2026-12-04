@@ -202,6 +202,25 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.7.
 
+##### 3.3.1.4. Sincronização dos Intervalos Temporais
+
+- Os intervalos gerais de frequência de ativação são compartilhados e possuem seis segundos de duração.
+- Cada efeito mantém sua própria disponibilidade de ativação para cada criatura.
+- A criação de uma manifestação não reinicia os intervalos gerais.
+- Uma manifestação criada durante um intervalo pode utilizar a disponibilidade daquele intervalo, respeitando seus gatilhos.
+- A criação de uma manifestação não constitui automaticamente um gatilho de início de intervalo.
+- A Sustentação e a duração possuem contagens individuais por manifestação.
+- Pagamentos e encerramentos podem ocorrer entre os limites dos intervalos gerais.
+- Ocorrências entre intervalos não restabelecem automaticamente a frequência de ativação.
+- Ocorrências simultâneas aos limites dos intervalos respeitam a ordem de resolução estabelecida.
+- Os efeitos contínuos permanecem sujeitos às suas próprias regras.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.8.
+
 #### 3.3.2. Efeitos Contínuos
 
 Efeitos contínuos permanecem
