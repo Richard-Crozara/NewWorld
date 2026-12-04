@@ -1309,6 +1309,13 @@ a frequência volta
 a considerar os turnos
 conforme as regras gerais.
 
+A conversão entre
+as diferentes formas
+de resolução temporal
+segue as regras
+estabelecidas na subseção
+10.6.7.9.
+
 ##### 10.6.7.5. Controle do Tempo
 
 O Mestre é responsável
@@ -1818,6 +1825,257 @@ não modifica os
 requisitos de ativação,
 Concentração ou Sustentação
 das manifestações.
+
+Regras específicas podem
+estabelecer exceções.
+
+##### 10.6.7.9. Conversão Temporal entre Exploração e Combate
+
+A transição entre
+exploração e combate
+modifica a forma
+de resolução temporal,
+sem reiniciar automaticamente
+as manifestações existentes.
+
+A conversão deve
+preservar o progresso
+temporal e as
+consequências anteriormente
+resolvidas.
+
+###### 10.6.7.9.1. Entrada em Combate
+
+Antes do início
+da iniciativa, devem
+ser resolvidas as
+ocorrências temporais já
+exigidas durante a
+exploração.
+
+Devem ser preservados:
+
+- O tempo transcorrido.
+- A duração restante.
+- Os pagamentos de Sustentação realizados.
+- O período de Sustentação ainda coberto.
+- A disponibilidade de ativação de cada efeito para cada criatura.
+- Os requisitos de Concentração e manutenção.
+
+O início da
+iniciativa não constitui
+automaticamente um gatilho
+de ativação.
+
+Também não constitui
+automaticamente o encerramento
+de um intervalo
+geral de exploração.
+
+###### 10.6.7.9.2. Frequência de Ativação
+
+Durante o primeiro
+turno do combate,
+os efeitos persistentes
+anteriormente existentes preservam
+a disponibilidade de
+ativação do intervalo
+de exploração anterior.
+
+Uma disponibilidade anteriormente
+consumida permanece indisponível
+durante esse primeiro
+turno.
+
+Uma disponibilidade ainda
+não consumida pode
+ser utilizada mediante
+um gatilho válido.
+
+Ativações válidas anteriormente
+suprimidas continuam sendo
+consideradas consumidas.
+
+A partir do
+turno seguinte da
+ordem de iniciativa,
+a frequência de
+ativação segue normalmente
+as regras de
+combate.
+
+Manifestações criadas durante
+o combate seguem
+normalmente suas respectivas
+regras de ativação.
+
+###### 10.6.7.9.3. Sustentação
+
+Os pagamentos de
+Sustentação anteriormente realizados
+permanecem válidos.
+
+Caso exista um
+período de Sustentação
+ainda coberto, não
+será exigido um
+novo pagamento no
+primeiro turno do
+responsável pela manutenção.
+
+A partir do
+segundo turno do
+responsável, os pagamentos
+seguem normalmente as
+regras de combate.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.3.
+
+###### 10.6.7.9.4. Conversão da Duração
+
+O tempo transcorrido
+antes do combate
+deve ser preservado.
+
+Cada rodada representa
+aproximadamente seis segundos
+de tempo narrativo.
+
+Os turnos individuais
+não representam intervalos
+independentes de seis
+segundos.
+
+Manifestações cuja duração
+seja determinada em
+unidades de tempo
+utilizam os limites
+das rodadas como
+referência durante a
+conversão.
+
+Quando a duração
+restante não corresponder
+a uma quantidade
+inteira de rodadas,
+a manifestação será
+encerrada no primeiro
+limite de rodada
+que alcance ou
+ultrapasse seu término.
+
+| Duração Restante | Limite de Encerramento |
+|---|---|
+| 6 segundos | Final da primeira rodada. |
+| 9 segundos | Final da segunda rodada. |
+| 18 segundos | Final da terceira rodada. |
+| 30 segundos | Final da quinta rodada. |
+| 56 segundos | Final da décima rodada. |
+
+A aproximação utilizada
+na resolução não
+modifica a duração
+original da manifestação.
+
+O tempo restante
+original deve permanecer
+registrado para eventuais
+transições posteriores.
+
+Manifestações com duração
+determinada por turnos
+específicos, condições ou
+gatilhos de encerramento
+seguem suas respectivas
+regras.
+
+###### 10.6.7.9.5. Retorno à Exploração
+
+Quando o combate
+terminar, as manifestações
+ainda ativas retornam
+à resolução temporal
+fora de combate.
+
+A conversão preserva:
+
+- O tempo transcorrido.
+- A duração restante.
+- Os pagamentos de Sustentação realizados.
+- O período de Sustentação ainda coberto.
+- A disponibilidade de ativação do último turno.
+- Os requisitos de Concentração e manutenção.
+
+A disponibilidade de
+ativação do último
+turno deve ser
+preservada durante o
+primeiro intervalo de
+exploração após a
+transição.
+
+A partir do
+intervalo geral seguinte,
+a frequência volta
+a seguir normalmente
+as regras de
+exploração.
+
+O encerramento da
+iniciativa não constitui
+automaticamente um gatilho
+de ativação.
+
+###### 10.6.7.9.6. Transições Sucessivas
+
+A alternância entre
+exploração e combate
+não reinicia automaticamente
+as contagens temporais.
+
+As aproximações utilizadas
+durante a conversão
+não devem ser
+acumuladas como extensões
+permanentes da duração
+original.
+
+O Mestre deve
+preservar o progresso
+temporal, os pagamentos
+realizados e as
+disponibilidades anteriormente
+consumidas.
+
+Uma nova transição
+não concede automaticamente
+uma nova dispensa
+de pagamento ou
+uma nova disponibilidade
+de ativação.
+
+###### 10.6.7.9.7. Limitações
+
+A conversão temporal
+não concede automaticamente:
+
+- Ações.
+- Ações Bônus.
+- Reações.
+- Deslocamento adicional.
+- Recuperação de recursos.
+- Novas utilizações de habilidades.
+
+Os efeitos contínuos
+permanecem sujeitos às
+suas respectivas regras.
+
+A transição não
+restaura manifestações anteriormente
+encerradas.
 
 Regras específicas podem
 estabelecer exceções.
