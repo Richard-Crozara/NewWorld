@@ -310,30 +310,47 @@ gatilhos no início do turno.
 
 ##### Pagamento de Sustentação
 
-Primeiramente, são resolvidos
-os pagamentos de Sustentação
-dos efeitos que permanecem ativos.
+Primeiramente, são verificados
+os saldos temporais
+de Sustentação dos
+efeitos que permanecem
+ativos.
 
-A criatura deve pagar
-integralmente os custos
-dos efeitos que deseja manter,
-respeitando seus requisitos
-e limitações.
+Manifestações com saldo
+temporal positivo não
+exigem novos pagamentos.
 
-Efeitos cujos custos
-não forem pagos são
-encerrados imediatamente.
+Manifestações com saldo
+temporal igual ou
+inferior a zero
+exigem a regularização
+da Sustentação.
 
-O pagamento ocorre após
-a recuperação dos recursos
-aplicáveis e antes dos
-demais efeitos de início
-do turno.
+A criatura deve
+pagar integralmente os
+custos exigidos pelos
+efeitos que deseja
+manter, respeitando seus
+requisitos e limitações.
 
-As regras completas de
-Sustentação estão disponíveis
-no Capítulo 5 — Magia.
+Efeitos cuja regularização
+exigida não possa
+ou não seja
+realizada são encerrados
+imediatamente.
 
+A verificação e
+o pagamento ocorrem
+após a recuperação
+dos recursos aplicáveis
+e antes dos
+demais efeitos de
+início do turno.
+
+As regras completas
+de Sustentação estão
+disponíveis no Capítulo 5,
+subseção 19.8.1.
 ##### Demais Efeitos de Início do Turno
 
 Após resolver os pagamentos
