@@ -221,6 +221,27 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.8.
 
+##### 3.3.1.5. Conversão Temporal entre Exploração e Combate
+
+- A transição preserva o progresso temporal das manifestações.
+- A disponibilidade do intervalo anterior é preservada durante o primeiro turno do combate.
+- Ativações válidas anteriormente suprimidas continuam consumindo sua disponibilidade.
+- A partir do turno seguinte da iniciativa, a frequência segue normalmente as regras de combate.
+- Durações restantes fracionárias são encerradas no primeiro limite de rodada que alcance ou ultrapasse seu término.
+- A Sustentação anteriormente paga permanece válida.
+- Um período de Sustentação ainda coberto dispensa o pagamento no primeiro turno do responsável.
+- Durante o retorno à exploração, a disponibilidade do último turno é preservada durante o primeiro intervalo.
+- O início ou encerramento da iniciativa não constitui automaticamente um gatilho de ativação.
+- Transições sucessivas não renovam gratuitamente a frequência ou a Sustentação.
+- Aproximações temporais não prolongam permanentemente a duração original.
+- Os efeitos contínuos seguem suas respectivas regras.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.9.
+
 #### 3.3.2. Efeitos Contínuos
 
 Efeitos contínuos permanecem
