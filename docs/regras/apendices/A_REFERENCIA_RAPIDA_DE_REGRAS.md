@@ -1344,6 +1344,31 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.7.
 
+#### 20.5.4. Sincronização dos Intervalos Temporais
+
+| Mecanismo | Contagem |
+|---|---|
+| Referência temporal | Compartilhada. |
+| Frequência de ativação | Intervalos gerais de seis segundos. |
+| Sustentação | Individual por manifestação. |
+| Duração | Individual por manifestação. |
+
+- O Mestre estabelece uma referência temporal comum para a situação.
+- A criação de uma manifestação não reinicia os intervalos gerais.
+- Uma manifestação criada durante um intervalo utiliza a disponibilidade daquele intervalo, respeitando seus gatilhos.
+- A criação da manifestação não constitui automaticamente um gatilho de início de intervalo.
+- Cada efeito mantém sua própria disponibilidade de ativação para cada criatura.
+- A Sustentação e a duração não são reiniciadas pelos intervalos gerais.
+- Pagamentos de Sustentação e encerramentos podem ocorrer entre os limites dos intervalos gerais.
+- Ocorrências entre intervalos não restabelecem automaticamente a frequência de ativação.
+- Ocorrências coincidentes com os limites dos intervalos respeitam a ordem de resolução estabelecida.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.8.
+
 ### 20.6. Classificação dos Efeitos Mágicos
 
 | Classificação | Características |
@@ -1646,6 +1671,25 @@ A ordem completa
 de resolução está
 disponível na subseção
 20.5.3 deste apêndice.
+
+Os pagamentos de
+Sustentação possuem contagens
+individuais por manifestação.
+
+Os intervalos gerais
+de frequência de
+ativação não antecipam,
+adiam ou reiniciam
+automaticamente esses pagamentos.
+
+Pagamentos podem ocorrer
+entre os limites
+dos intervalos gerais.
+
+As regras de
+sincronização temporal estão
+disponíveis na subseção
+20.5.4 deste apêndice.
 
 ##### 23.3.1.2. Transição entre Exploração e Combate
 
