@@ -1960,13 +1960,20 @@ não representam intervalos
 independentes de seis
 segundos.
 
-Manifestações cuja duração
-seja determinada em
-unidades de tempo
-utilizam os limites
-das rodadas como
-referência durante a
-conversão.
+Manifestações anteriormente existentes
+durante a exploração,
+cuja duração seja
+determinada em unidades
+de tempo, utilizam
+os limites das
+rodadas como referência
+durante a conversão.
+
+Manifestações criadas durante
+o combate utilizam
+uma referência temporal
+individual, conforme estabelecido
+na subseção 10.6.7.9.15.
 
 Quando a duração
 restante não corresponder
@@ -2343,6 +2350,205 @@ As regras completas
 estão disponíveis no
 Capítulo 5,
 subseção 19.8.1.3.9.
+
+Regras específicas podem
+estabelecer exceções.
+
+###### 10.6.7.9.15. Manifestações Criadas Durante o Combate
+
+Manifestações criadas durante
+o combate possuem
+uma referência temporal
+individual quando sua
+duração ou manutenção
+depender de unidades
+de tempo.
+
+**Referência Temporal Individual**
+
+O ponto de
+criação da manifestação
+na ordem de
+iniciativa estabelece sua
+referência temporal.
+
+Cada retorno ao
+mesmo ponto da
+ordem de iniciativa
+representa aproximadamente seis
+segundos de existência
+da manifestação.
+
+O encerramento da
+rodada de criação
+não constitui automaticamente
+uma contabilização temporal
+da manifestação.
+
+A quantidade de
+participantes do combate
+não modifica a
+duração desse período.
+
+**Aplicação Inicial**
+
+A manifestação começa
+a produzir seus
+efeitos imediatamente após
+sua criação, respeitando
+seus requisitos e
+gatilhos de ativação.
+
+A ausência de
+uma primeira contabilização
+temporal não impede
+a aplicação de
+seus efeitos.
+
+**Contabilização da Duração**
+
+Cada período contabilizado
+reduz a duração
+restante da manifestação.
+
+Caso a duração
+restante seja igual
+ou inferior ao
+período contabilizado, a
+manifestação é encerrada.
+
+O encerramento por
+duração máxima precede
+novos pagamentos de
+Sustentação.
+
+**Contabilização da Sustentação**
+
+O mesmo período
+temporal utilizado para
+contabilizar a duração
+deve ser considerado
+no saldo temporal
+da Sustentação, quando
+aplicável.
+
+Quando a manifestação
+for criada durante
+o turno do
+responsável pela manutenção,
+a contabilização ocorre
+antes da verificação
+de Sustentação no
+início de seu
+próximo turno.
+
+Os pagamentos seguem
+as regras estabelecidas
+no Capítulo 5,
+subseção 19.8.1.3.9.
+
+**Encerramento Antecipado do Combate**
+
+Caso o combate
+termine antes do
+próximo retorno ao
+ponto de referência,
+deve ser verificada
+a existência de
+atuação efetiva desde
+a última referência
+temporal da manifestação.
+
+Para manifestações que
+ainda não tenham
+contabilizado seu primeiro
+período, essa verificação
+considera as ocorrências
+posteriores à sua
+criação.
+
+Caso exista atuação
+efetiva, será contabilizado
+um único período
+de seis segundos.
+
+Caso não exista
+atuação efetiva, nenhum
+período adicional será
+contabilizado.
+
+Essa contabilização substitui
+o período temporal
+ainda pendente.
+
+Um mesmo período
+não pode ser
+contabilizado mais de
+uma vez.
+
+A duração restante
+e o saldo
+temporal resultantes devem
+ser preservados durante
+o retorno à
+exploração.
+
+**Exemplo de Contabilização**
+
+Uma manifestação possui
+duração máxima de
+sessenta segundos.
+
+Ela é criada
+durante o terceiro
+turno da primeira
+rodada de combate.
+
+| Ocorrência | Duração Restante |
+|---|---|
+| Criação da manifestação | 60 segundos |
+| Final da primeira rodada | 60 segundos |
+| Retorno ao ponto de referência na segunda rodada | 54 segundos |
+| Retorno ao ponto de referência na terceira rodada | 48 segundos |
+| Retorno ao ponto de referência na quarta rodada | 42 segundos |
+
+Caso o combate
+termine antes do
+primeiro retorno ao
+ponto de referência,
+havendo atuação efetiva
+após a criação,
+a duração restante
+será de cinquenta
+e quatro segundos.
+
+**Limitações**
+
+A referência temporal
+individual não modifica
+automaticamente:
+
+- A frequência de ativação.
+- Os gatilhos de ativação.
+- A ordem de iniciativa.
+- A quantidade de ações disponíveis.
+- A recuperação de recursos.
+- Os requisitos de Concentração.
+- Os requisitos de Sustentação.
+
+Manifestações anteriormente existentes
+durante a exploração
+continuam utilizando as
+regras de conversão
+temporal estabelecidas nesta
+seção.
+
+Efeitos cuja duração
+seja determinada por
+turnos específicos, condições
+ou gatilhos de
+encerramento seguem suas
+respectivas regras.
 
 Regras específicas podem
 estabelecer exceções.
