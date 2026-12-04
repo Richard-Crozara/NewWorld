@@ -104,6 +104,38 @@ a duração de uma rodada.
 | 1 minuto | 10 rodadas |
 | 10 minutos | 100 rodadas |
 
+#### 2.1.1. Transição entre Exploração e Combate
+
+O início ou encerramento
+da iniciativa modifica a
+forma de resolução temporal
+da situação.
+
+A transição não reinicia
+automaticamente a duração,
+a Sustentação ou a
+frequência de ativação das
+manifestações existentes.
+
+Os turnos individuais não
+representam intervalos independentes
+de seis segundos.
+
+A conversão temporal utiliza
+as rodadas como referência,
+respeitando o progresso anteriormente
+registrado.
+
+As regras completas de
+conversão temporal estão disponíveis
+no Capítulo 6,
+subseção 10.6.7.9.
+
+As regras de Sustentação
+durante a transição estão
+disponíveis no Capítulo 5,
+subseção 19.8.1.3.3.
+
 ### 2.2. Ordem de Resolução do Turno
 
 Cada turno segue uma sequência geral
