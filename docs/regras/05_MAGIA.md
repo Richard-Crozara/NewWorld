@@ -2792,21 +2792,105 @@ Durante a transição:
 - A duração transcorrida é preservada.
 - Os recursos anteriormente utilizados não são recuperados.
 - Os pagamentos anteriormente realizados permanecem válidos.
-- Não são concedidos intervalos gratuitos de Sustentação.
+- Não são concedidos novos intervalos gratuitos de Sustentação pela transição.
 - Um mesmo intervalo não pode exigir pagamentos duplicados.
 - A manifestação não é encerrada exclusivamente pela transição.
 
-O Mestre deve considerar
-o tempo transcorrido
-e os pagamentos realizados
-para adequar a manutenção
-à nova forma de
-resolução temporal.
+A conversão temporal
+deve preservar o
+progresso da manutenção
+da manifestação.
 
-As regras de pagamento
-no início do turno
-continuam aplicáveis
-durante o combate.
+**Entrada em Combate**
+
+Antes do início
+do combate, devem
+ser resolvidos os
+pagamentos de Sustentação
+já exigidos durante
+a exploração.
+
+Caso a manifestação
+possua tempo de
+Sustentação ainda coberto
+pelo custo inicial
+ou pelo último
+pagamento realizado, não
+será exigido um
+novo pagamento no
+primeiro turno do
+responsável pela manutenção.
+
+A partir do
+segundo turno do
+responsável, os pagamentos
+seguem normalmente as
+regras de Sustentação
+em combate.
+
+Essa conversão admite
+uma aproximação temporal
+decorrente da resolução
+do combate em
+turnos e rodadas.
+
+A aproximação não
+constitui um novo
+pagamento nem concede
+um novo período
+integral de Sustentação.
+
+**Retorno à Exploração**
+
+Quando o combate
+terminar, as manifestações
+ainda ativas retornam
+às regras de
+Sustentação fora de
+combate.
+
+Devem ser preservados:
+
+- Os pagamentos realizados.
+- O tempo de manutenção transcorrido.
+- O período de Sustentação ainda coberto.
+- A duração restante da manifestação.
+- Os demais requisitos de manutenção.
+
+O encerramento do
+combate não concede
+automaticamente seis segundos
+adicionais de Sustentação.
+
+**Transições Sucessivas**
+
+Transições sucessivas entre
+exploração e combate
+não renovam automaticamente
+o período de
+Sustentação anteriormente pago.
+
+O Mestre deve
+preservar o registro
+dos pagamentos e
+do progresso temporal
+da manifestação.
+
+A dispensa do
+primeiro pagamento em
+combate não pode
+ser utilizada para
+renovar gratuitamente um
+período de manutenção
+já consumido.
+
+As regras de
+conversão temporal estão
+disponíveis no Capítulo 6,
+subseção 10.6.7.9.
+
+Regras específicas podem
+estabelecer exceções.
 
 ###### 19.8.1.3.4. Limites da Resolução Temporal
 
