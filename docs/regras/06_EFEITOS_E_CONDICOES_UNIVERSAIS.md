@@ -2224,6 +2224,67 @@ já consumidos.
 Regras específicas podem
 estabelecer exceções.
 
+###### 10.6.7.9.13. Saldo Temporal da Sustentação
+
+Cada manifestação sustentada
+possui um saldo
+temporal individual correspondente
+ao período de
+manutenção anteriormente coberto.
+
+O tempo contabilizado
+durante a exploração
+e o combate
+deve ser considerado
+nesse saldo.
+
+A transição entre
+as diferentes formas
+de resolução temporal
+não reinicia o
+saldo existente.
+
+Cada pagamento acrescenta
+seu respectivo período
+de manutenção ao
+saldo anterior.
+
+O tempo excedente
+decorrente das aproximações
+temporais do combate
+não é descartado.
+
+O saldo pode
+assumir temporariamente um
+valor negativo, respeitando
+os momentos de
+pagamento estabelecidos pelas
+regras de Sustentação.
+
+Durante o retorno
+à exploração, o
+saldo deve ser
+regularizado antes da
+continuidade da manifestação.
+
+A regularização não
+restabelece automaticamente a
+frequência de ativação
+dos efeitos persistentes.
+
+O saldo temporal
+da Sustentação não
+modifica a duração
+máxima da manifestação.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.8.
+
+Regras específicas podem
+estabelecer exceções.
+
 #### 10.6.8. Efeitos Contínuos
 
 Efeitos contínuos permanecem
