@@ -1369,6 +1369,47 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.8.
 
+#### 20.5.5. Conversão Temporal entre Exploração e Combate
+
+**Entrada em Combate**
+
+- O tempo transcorrido e a duração restante são preservados.
+- Pagamentos de Sustentação já exigidos são resolvidos antes do início do combate.
+- Um período de Sustentação ainda coberto dispensa o pagamento no primeiro turno do responsável.
+- A partir do segundo turno do responsável, os pagamentos seguem normalmente.
+- A disponibilidade de ativação do intervalo anterior é preservada durante o primeiro turno do combate.
+- A partir do turno seguinte da iniciativa, a frequência segue normalmente as regras de combate.
+- O início da iniciativa não constitui automaticamente um gatilho de ativação.
+
+**Conversão da Duração**
+
+- Cada rodada representa aproximadamente seis segundos.
+- Turnos individuais não representam seis segundos independentes.
+- Durações restantes fracionárias são encerradas no primeiro limite de rodada que alcance ou ultrapasse seu término.
+- A aproximação não modifica a duração original da manifestação.
+- Durações com regras específicas seguem seus respectivos requisitos.
+
+**Retorno à Exploração**
+
+- O progresso temporal e os pagamentos realizados são preservados.
+- O período de Sustentação ainda coberto é preservado.
+- A disponibilidade do último turno é preservada durante o primeiro intervalo de exploração.
+- A frequência retorna ao funcionamento normal no intervalo seguinte.
+- O encerramento da iniciativa não constitui automaticamente um gatilho de ativação.
+
+**Limitações**
+
+- Transições sucessivas não renovam gratuitamente a Sustentação.
+- A conversão não reinicia automaticamente a frequência de ativação.
+- Aproximações temporais não são acumuladas como extensões permanentes da duração.
+- Manifestações encerradas não são restauradas.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 10.6.7.9.
+
 ### 20.6. Classificação dos Efeitos Mágicos
 
 | Classificação | Características |
@@ -1698,30 +1739,42 @@ de um combate:
 
 - Não reinicia a duração da manifestação.
 - Não recupera recursos anteriormente utilizados.
-- Não concede intervalos gratuitos de Sustentação.
+- Não concede novos intervalos gratuitos de Sustentação.
 - Não provoca cobranças duplicadas pelo mesmo intervalo.
 - Não encerra automaticamente a manifestação.
 
-O Mestre deve considerar
-o tempo transcorrido
-e os pagamentos realizados
-durante a transição.
+Durante a entrada
+em combate:
 
-A referência de seis
-segundos não determina
-automaticamente a ativação
-de outros efeitos periódicos
-ou a recuperação
-de recursos.
+- Pagamentos já exigidos são resolvidos antes do início da iniciativa.
+- Caso exista um período de Sustentação ainda coberto, não será exigido pagamento no primeiro turno do responsável.
+- A partir do segundo turno do responsável, os pagamentos seguem normalmente.
 
-Regras específicas
-podem estabelecer
-frequências diferentes.
+Durante o retorno
+à exploração:
+
+- Os pagamentos realizados permanecem válidos.
+- O período de Sustentação ainda coberto é preservado.
+- O encerramento do combate não concede automaticamente seis segundos adicionais de manutenção.
+
+Transições sucessivas não
+renovam gratuitamente períodos
+de Sustentação anteriormente
+consumidos.
+
+Regras específicas podem
+estabelecer exceções.
 
 As regras completas
 estão disponíveis no
 Capítulo 5,
-subseção 19.8.1.3.
+subseção 19.8.1.3.3.
+
+As regras gerais
+de conversão temporal
+estão disponíveis na
+subseção 20.5.5 deste
+apêndice.
 
 #### 23.3.2. Múltiplos Efeitos Sustentados
 
