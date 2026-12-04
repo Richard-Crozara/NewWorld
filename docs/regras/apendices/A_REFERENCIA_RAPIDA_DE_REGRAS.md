@@ -1410,6 +1410,29 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.9.
 
+#### 20.5.6. Contabilização de Rodadas Parcialmente Concluídas
+
+- Cada rodada completa contabiliza seis segundos.
+- Uma rodada parcialmente concluída com atuação efetiva contabiliza seis segundos.
+- Ataques, magias, deslocamentos, habilidades, reações, efeitos periódicos e turnos efetivamente resolvidos constituem atuação efetiva.
+- Um turno resolvido conta mesmo quando a criatura estiver impedida de agir.
+- A iniciativa cancelada sem atuação efetiva não acrescenta automaticamente tempo.
+- Uma mesma rodada não pode ser contabilizada mais de uma vez.
+- O tempo contabilizado deve ser considerado nas durações determinadas em unidades de tempo e na Sustentação.
+- Durações determinadas por turnos específicos seguem suas respectivas regras.
+- Manifestações que atingirem sua duração máxima são encerradas antes de uma nova cobrança de Sustentação.
+- A contabilização não resolve retroativamente turnos ou gatilhos que não ocorreram.
+- A disponibilidade de ativação do último turno permanece preservada durante a transição.
+- Transições sucessivas não recuperam duração ou períodos de Sustentação anteriormente consumidos.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 7,
+subseção 2.1.2,
+e no Capítulo 6,
+subseção 10.6.7.9.
+
 ### 20.6. Classificação dos Efeitos Mágicos
 
 | Classificação | Características |
@@ -1775,6 +1798,34 @@ de conversão temporal
 estão disponíveis na
 subseção 20.5.5 deste
 apêndice.
+
+A contabilização de
+rodadas parcialmente concluídas
+também deve ser
+considerada na Sustentação.
+
+Caso o período
+anteriormente coberto tenha
+sido consumido, o
+pagamento aplicável deve
+ser resolvido antes
+da continuidade da
+manifestação durante a
+exploração.
+
+O encerramento por
+duração máxima precede
+uma nova cobrança.
+
+Pagamentos anteriormente realizados
+não são cobrados
+novamente pelo mesmo
+período de manutenção.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.7.
 
 #### 23.3.2. Múltiplos Efeitos Sustentados
 
