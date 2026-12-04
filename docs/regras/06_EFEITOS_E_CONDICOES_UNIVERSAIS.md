@@ -1915,24 +1915,35 @@ Os pagamentos de
 Sustentação anteriormente realizados
 permanecem válidos.
 
-Caso exista um
-período de Sustentação
-ainda coberto, não
-será exigido um
-novo pagamento no
-primeiro turno do
-responsável pela manutenção.
+Durante o combate,
+o saldo temporal
+de cada manifestação
+é verificado no
+início do turno
+do responsável pela
+manutenção.
 
-A partir do
-segundo turno do
-responsável, os pagamentos
-seguem normalmente as
-regras de combate.
+Caso exista saldo
+temporal positivo, nenhum
+novo pagamento será
+exigido naquele turno.
+
+Caso o saldo
+seja igual ou
+inferior a zero,
+deverá ser resolvida
+a regularização exigida.
+
+Essa regra é
+aplicável tanto ao
+primeiro turno do
+responsável quanto aos
+turnos posteriores.
 
 As regras completas
 estão disponíveis no
 Capítulo 5,
-subseção 19.8.1.3.3.
+subseção 19.8.1.3.9.
 
 ###### 10.6.7.9.4. Conversão da Duração
 
@@ -2281,6 +2292,57 @@ As regras completas
 estão disponíveis no
 Capítulo 5,
 subseção 19.8.1.3.8.
+
+Regras específicas podem
+estabelecer exceções.
+
+###### 10.6.7.9.14. Sincronização dos Pagamentos em Combate
+
+A verificação do
+saldo temporal da
+Sustentação ocorre no
+início do turno
+do responsável pela
+manutenção.
+
+Um saldo temporal
+positivo dispensa novos
+pagamentos naquele momento.
+
+Um saldo temporal
+igual ou inferior
+a zero exige
+regularização.
+
+A regularização deve
+restabelecer um saldo
+temporal positivo mediante
+os pagamentos necessários.
+
+Caso a regularização
+exigida não seja
+realizada, a manifestação
+é encerrada imediatamente.
+
+A verificação ocorre
+antes dos demais
+efeitos de início
+do turno.
+
+Manifestações encerradas por
+duração máxima não
+exigem novos pagamentos.
+
+A regularização não
+reinicia a duração
+nem restabelece automaticamente
+a frequência de
+ativação dos efeitos.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.9.
 
 Regras específicas podem
 estabelecer exceções.
