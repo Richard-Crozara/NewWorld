@@ -3030,6 +3030,71 @@ estão disponíveis no
 Capítulo 6,
 subseção 10.6.7.8.
 
+###### 19.8.1.3.7. Sustentação em Rodadas Parcialmente Concluídas
+
+O encerramento de
+um combate durante
+uma rodada parcialmente
+concluída deve considerar
+o tempo contabilizado
+conforme as regras
+do Capítulo 7,
+subseção 2.1.2.
+
+O período de
+Sustentação anteriormente coberto
+deve considerar o
+progresso temporal da
+manifestação.
+
+Caso esse período
+tenha sido consumido,
+o pagamento aplicável
+deve ser resolvido
+antes que a
+manifestação continue ativa
+durante a exploração.
+
+Caso o responsável
+não possa realizar
+o pagamento exigido,
+a manifestação é
+encerrada conforme as
+regras de Sustentação.
+
+Uma manifestação que
+atinja sua duração
+máxima é encerrada
+antes de uma
+nova cobrança.
+
+Pagamentos realizados durante
+o combate permanecem
+válidos.
+
+Um mesmo período
+de manutenção não
+pode ser cobrado
+mais de uma
+vez.
+
+O encerramento do
+combate não concede
+automaticamente um novo
+período de Sustentação.
+
+Transições sucessivas não
+renovam gratuitamente períodos
+anteriormente consumidos.
+
+As regras de
+conversão temporal estão
+disponíveis no Capítulo 6,
+subseção 10.6.7.9.
+
+Regras específicas podem
+estabelecer exceções.
+
 ##### 19.8.1.4. Mana Insuficiente
 
 O custo de Sustentação
