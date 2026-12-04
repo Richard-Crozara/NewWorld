@@ -83,6 +83,36 @@ Ela precisa acumular 3 sucessos antes de alcançar 3 fracassos.
 
 A vida do personagem pende perigosamente na balança entre a sobrevivência e a derrota iminente.
 
+### 1.1. Pontos de Vida Temporários
+
+A concessão de
+Pontos de Vida
+Temporários não recupera
+o Vigor de
+uma criatura na
+condição Morrendo.
+
+A existência de
+uma reserva temporária
+não representa uma
+forma de estabilização
+ou reanimação.
+
+Receber Pontos de
+Vida Temporários não
+encerra automaticamente a
+condição Morrendo.
+
+As regras específicas
+dessa condição permanecem
+aplicáveis.
+
+As regras completas
+de Pontos de
+Vida Temporários estão
+disponíveis no Capítulo 7,
+seção 19.
+
 ---
 
 ## 2. Empurrar
@@ -3756,6 +3786,20 @@ Perturbações ambientais
 excepcionais também podem
 exigir testes, conforme
 determinação do Mestre.
+
+As regras gerais
+de aplicação e
+absorção de dano
+pelos Pontos de
+Vida Temporários estão
+disponíveis no Capítulo 7,
+seção 19.
+
+A existência de
+uma reserva temporária
+não modifica automaticamente
+os requisitos do
+teste de Concentração.
 
 ### 22.2. Encerramento da Concentração
 
