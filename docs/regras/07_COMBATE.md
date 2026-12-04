@@ -136,6 +136,154 @@ durante a transição estão
 disponíveis no Capítulo 5,
 subseção 19.8.1.3.3.
 
+#### 2.1.2. Contabilização Temporal das Rodadas
+
+Cada rodada completa
+contabiliza seis segundos
+de tempo narrativo.
+
+A quantidade de
+participantes não modifica
+o tempo contabilizado
+por rodada.
+
+O encerramento de
+um combate durante
+uma rodada parcialmente
+concluída segue as
+regras de contabilização
+estabelecidas nesta subseção.
+
+##### 2.1.2.1. Rodadas Parcialmente Concluídas
+
+Quando um combate
+terminar durante uma
+rodada em que
+tenha ocorrido atuação
+efetiva, serão contabilizados
+seis segundos referentes
+àquela rodada.
+
+Não é necessário
+que todos os
+participantes tenham realizado
+seus respectivos turnos.
+
+A contabilização representa
+uma aproximação temporal
+da resolução do
+combate.
+
+##### 2.1.2.2. Atuação Efetiva
+
+São consideradas formas
+de atuação efetiva:
+
+- Realização de ataques.
+- Conjuração de magias.
+- Realização de deslocamentos.
+- Utilização de habilidades.
+- Utilização de reações.
+- Resolução de efeitos periódicos.
+- Resolução efetiva de um turno.
+
+Um turno efetivamente
+resolvido é considerado
+mesmo quando a
+criatura estiver impedida
+de agir.
+
+O Mestre determina
+se outras ocorrências
+representam atuação efetiva
+durante a rodada.
+
+##### 2.1.2.3. Iniciativa sem Atuação
+
+A realização da
+rolagem de iniciativa
+não constitui, por
+si só, atuação
+efetiva.
+
+A organização dos
+participantes e o
+cancelamento da iniciativa
+antes de qualquer
+atuação efetiva não
+acrescentam automaticamente seis
+segundos ao tempo
+transcorrido.
+
+##### 2.1.2.4. Contabilização Única
+
+Uma mesma rodada
+não pode ser
+contabilizada mais de
+uma vez.
+
+Caso o combate
+termine imediatamente após
+a conclusão de
+uma rodada, nenhum
+intervalo adicional será
+contabilizado.
+
+Uma rodada seguinte
+sem atuação efetiva
+não acrescenta tempo
+ao encerramento do
+combate.
+
+##### 2.1.2.5. Limites da Contabilização
+
+A contabilização temporal
+de uma rodada
+parcialmente concluída não
+equivale à resolução
+dos turnos restantes.
+
+Não são resolvidos
+retroativamente os turnos
+dos participantes que
+ainda não agiram.
+
+A contabilização não
+concede automaticamente:
+
+- Ações.
+- Ações Bônus.
+- Reações.
+- Deslocamento.
+- Recuperação de recursos.
+- Novas utilizações de habilidades.
+- Gatilhos de início ou encerramento de turno.
+
+As durações determinadas
+por turnos específicos
+continuam sujeitas às
+suas respectivas regras.
+
+##### 2.1.2.6. Exemplos de Contabilização
+
+| Situação | Tempo Contabilizado |
+|---|---|
+| Iniciativa cancelada sem atuação efetiva | 0 segundos |
+| Primeira rodada parcialmente concluída com atuação efetiva | 6 segundos |
+| Uma rodada completa | 6 segundos |
+| Duas rodadas completas | 12 segundos |
+| Duas rodadas completas e uma parcial com atuação efetiva | 18 segundos |
+| Três rodadas completas e uma rodada seguinte sem atuação efetiva | 18 segundos |
+
+As regras de
+conversão temporal das
+manifestações estão disponíveis
+no Capítulo 6,
+subseção 10.6.7.9.
+
+Regras específicas podem
+estabelecer exceções.
+
 ### 2.2. Ordem de Resolução do Turno
 
 Cada turno segue uma sequência geral
