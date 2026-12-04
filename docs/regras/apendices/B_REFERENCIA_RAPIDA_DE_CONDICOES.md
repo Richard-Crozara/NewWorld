@@ -229,7 +229,8 @@ subseção 10.6.7.8.
 - A partir do turno seguinte da iniciativa, a frequência segue normalmente as regras de combate.
 - Durações restantes fracionárias são encerradas no primeiro limite de rodada que alcance ou ultrapasse seu término.
 - A Sustentação anteriormente paga permanece válida.
-- Um período de Sustentação ainda coberto dispensa o pagamento no primeiro turno do responsável.
+- Saldo temporal positivo dispensa novos pagamentos no início do turno do responsável.
+- Saldo temporal igual ou inferior a zero exige regularização.
 - Durante o retorno à exploração, a disponibilidade do último turno é preservada durante o primeiro intervalo.
 - O início ou encerramento da iniciativa não constitui automaticamente um gatilho de ativação.
 - Transições sucessivas não renovam gratuitamente a frequência ou a Sustentação.
@@ -281,6 +282,25 @@ As regras completas
 estão disponíveis no
 Capítulo 5,
 subseção 19.8.1.3.8.
+
+##### 3.3.1.8. Sincronização dos Pagamentos em Combate
+
+- O saldo temporal é verificado no início do turno do responsável pela manutenção.
+- Saldo temporal positivo dispensa novos pagamentos.
+- Saldo temporal igual ou inferior a zero exige regularização.
+- A regularização deve restabelecer um saldo positivo.
+- Cada pagamento acrescenta seu respectivo período ao saldo existente.
+- A ausência da regularização exigida encerra a manifestação.
+- Manifestações cuja duração tenha terminado não exigem novos pagamentos.
+- A verificação antecede os demais efeitos de início do turno.
+- A regularização não reinicia a duração ou a frequência de ativação.
+- As consequências anteriormente resolvidas não são desfeitas.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 5,
+subseção 19.8.1.3.9.
 
 #### 3.3.2. Efeitos Contínuos
 
