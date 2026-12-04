@@ -2635,44 +2635,44 @@ a característica Sustentação,
 seu custo inicial é pago
 normalmente ao ser conjurada.
 
-O custo inicial mantém
-a magia até o início
-do próximo turno do conjurador,
-desde que seus demais
-requisitos sejam atendidos.
+O custo inicial estabelece
+o primeiro período de
+manutenção da manifestação,
+salvo regra específica.
 
-O primeiro pagamento
-de Sustentação ocorre
-no início do próximo
-turno do conjurador.
+Esse período corresponde
+a seis segundos de
+saldo temporal de Sustentação.
+
+Durante o combate,
+a necessidade de pagamento
+é verificada no início
+de cada turno do
+responsável pela manutenção.
+
+O pagamento somente será
+exigido quando o saldo
+temporal for igual ou
+inferior a zero.
+
+Caso exista saldo temporal
+positivo, a manifestação
+permanece coberta pelos
+recursos anteriormente utilizados.
 
 Os pagamentos posteriores
-ocorrem no início de
-cada um de seus turnos,
-enquanto a magia permanecer ativa.
+respeitam essa mesma
+regra enquanto a
+manifestação permanecer ativa.
 
 O custo de Sustentação
 não é cobrado adicionalmente
 no momento da conjuração,
 salvo indicação contrária.
 
-###### Exemplo
-
-Uma magia possui:
-
-- Custo inicial: 6 PM.
-- Sustentação: 2 PM por turno.
-
-Considerando um conjurador
-com 20 PM disponíveis:
-
-| Momento | Custo | Mana Restante |
-|---|---|---|
-| Conjuração | 6 PM | 14 PM |
-| Início do próximo turno | 2 PM | 12 PM |
-| Início do terceiro turno | 2 PM | 10 PM |
-| Início do quarto turno | 2 PM | 8 PM |
-| Início do quinto turno | 2 PM | 6 PM |
+As regras de saldo
+temporal estão disponíveis
+na subseção 19.8.1.3.8.
 
 ##### 19.8.1.3. Momento do Pagamento
 
@@ -2684,7 +2684,7 @@ No início do turno:
 
 1. São encerrados os efeitos cuja duração termina naquele momento.
 2. São recuperados os recursos aplicáveis.
-3. São pagos os custos de Sustentação dos efeitos ainda ativos.
+3. São verificados os saldos temporais e resolvidos os pagamentos de Sustentação exigidos pelos efeitos ainda ativos.
 4. São resolvidos os demais efeitos de início do turno.
 
 O pagamento da Sustentação
@@ -3299,6 +3299,218 @@ não constitui um
 recurso independente que
 possa ser transferido
 entre manifestações.
+
+Regras específicas podem
+estabelecer exceções.
+
+###### 19.8.1.3.9. Sincronização dos Pagamentos em Combate
+
+Durante o combate,
+a verificação da
+Sustentação ocorre no
+início do turno
+do responsável pela
+manutenção da manifestação.
+
+A verificação ocorre
+após o encerramento
+dos efeitos cuja
+duração terminou e
+a recuperação dos
+recursos aplicáveis.
+
+A resolução antecede
+os demais efeitos
+de início do
+turno.
+
+**Verificação do Saldo**
+
+Cada manifestação sustentada
+deve ter seu
+saldo temporal verificado
+individualmente.
+
+| Saldo Temporal | Resultado |
+|---|---|
+| Superior a zero | Nenhum pagamento exigido. |
+| Igual a zero | Pagamento exigido. |
+| Inferior a zero | Pagamento exigido. |
+
+Um saldo temporal
+positivo representa um
+período de manutenção
+anteriormente coberto.
+
+O início do
+turno não exige
+automaticamente um novo
+pagamento quando ainda
+existe saldo positivo.
+
+**Regularização do Saldo**
+
+Quando o saldo
+temporal for igual
+ou inferior a
+zero, devem ser
+resolvidos os pagamentos
+necessários para restabelecer
+um saldo positivo.
+
+Cada pagamento acrescenta
+seu respectivo período
+de manutenção ao
+saldo existente.
+
+Salvo regra específica,
+cada pagamento acrescenta
+seis segundos.
+
+Caso um único
+pagamento não seja
+suficiente para restabelecer
+um saldo positivo,
+serão necessários pagamentos
+adicionais.
+
+O responsável deve
+possuir os recursos
+necessários para realizar
+integralmente a regularização
+exigida.
+
+Não são permitidos
+pagamentos parciais ou
+valores negativos de
+Mana.
+
+**Múltiplas Manifestações**
+
+Cada manifestação possui
+seu próprio saldo
+temporal e seus
+respectivos custos de
+manutenção.
+
+Quando múltiplas manifestações
+exigirem pagamentos simultaneamente,
+o responsável poderá
+escolher quais deseja
+manter, respeitando seus
+recursos disponíveis.
+
+Manifestações com saldo
+positivo não exigem
+novos pagamentos naquele
+momento.
+
+**Encerramento da Manifestação**
+
+Caso o responsável
+não possa ou
+não deseje realizar
+a regularização exigida,
+a manifestação será
+encerrada imediatamente.
+
+O encerramento não
+anula retroativamente as
+consequências anteriormente resolvidas.
+
+Uma manifestação cuja
+duração máxima tenha
+terminado não exige
+novos pagamentos.
+
+**Transições Temporais**
+
+As manifestações anteriormente
+existentes durante a
+exploração preservam seus
+saldos temporais ao
+entrarem em combate.
+
+A verificação realizada
+no primeiro turno
+do responsável segue
+as mesmas regras
+aplicáveis aos turnos
+posteriores.
+
+A existência de
+saldo positivo dispensa
+o pagamento naquele
+turno.
+
+O retorno à
+exploração respeita as
+regras de regularização
+estabelecidas nas subseções
+19.8.1.3.7 e 19.8.1.3.8.
+
+**Exemplo de Sincronização**
+
+Uma manifestação possui
+custo inicial de
+4 PM e
+Sustentação de 2 PM
+por período de
+seis segundos.
+
+Após quatro segundos
+de exploração, seu
+saldo temporal corresponde
+a dois segundos.
+
+Durante o primeiro
+turno do responsável,
+nenhum pagamento é
+exigido.
+
+Após a contabilização
+da primeira rodada,
+o saldo temporal
+corresponde a menos
+quatro segundos.
+
+No início do
+turno seguinte, o
+responsável paga 2 PM,
+acrescentando seis segundos
+ao saldo existente.
+
+| Ocorrência | Saldo Temporal | Pagamento |
+|---|---|---|
+| Conjuração | 6 segundos | 4 PM |
+| Exploração durante 4 segundos | 2 segundos | Nenhum |
+| Primeiro turno | 2 segundos | Nenhum |
+| Final da primeira rodada | -4 segundos | Nenhum |
+| Início do segundo turno | 2 segundos | 2 PM |
+| Final da segunda rodada | -4 segundos | Nenhum |
+| Início do terceiro turno | 2 segundos | 2 PM |
+
+**Limitações**
+
+O saldo temporal
+negativo não permite
+adiar voluntariamente pagamentos
+obrigatórios.
+
+A regularização não
+restabelece automaticamente a
+frequência de ativação
+dos efeitos persistentes.
+
+A existência de
+saldo positivo não
+elimina os demais
+requisitos de manutenção.
+
+As regras de
+Concentração, duração, condições
+e encerramento permanecem
+aplicáveis.
 
 Regras específicas podem
 estabelecer exceções.
