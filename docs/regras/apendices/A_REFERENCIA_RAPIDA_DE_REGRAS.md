@@ -2359,9 +2359,17 @@ estabelecer exceções.
 
 #### 28.9.2. Retorno à Exploração
 
-- O progresso temporal respeita a contabilização das rodadas completas e parcialmente concluídas.
+- Cada Teste de Sobrevivência resolvido estabelece uma nova referência temporal individual, caso a criatura permaneça instável.
+- A contabilização considera somente períodos ainda não contabilizados.
+- Um período parcial com atuação efetiva posterior à última referência temporal contabiliza seis segundos.
+- Sem atuação efetiva posterior à referência, nenhum período adicional é contabilizado.
+- A resolução do próprio teste não constitui atuação efetiva posterior à referência.
+- A resolução efetiva do restante de um turno pode constituir atuação efetiva, mesmo quando a criatura estiver impedida de agir.
 - Testes exigíveis ainda não resolvidos devem ser realizados antes da continuação da exploração.
+- A contabilização de um mesmo período não concede testes adicionais.
+- Após a resolução de um teste exigível, uma nova contagem de seis segundos é iniciada caso a criatura permaneça instável.
 - Caso não exista um teste exigível, a criatura deve completar o período restante.
+- O progresso temporal anterior ainda não utilizado deve ser preservado.
 - Períodos temporais e testes não podem ser contabilizados novamente.
 
 #### 28.9.3. Perda da Estabilização
