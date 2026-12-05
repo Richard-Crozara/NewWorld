@@ -715,15 +715,47 @@ Após a resolução do primeiro teste em combate, os testes posteriores seguem a
 
 A diferença temporal decorrente da conversão não concede testes adicionais nem provoca atrasos cumulativos durante o combate.
 
+Cada Teste de Sobrevivência resolvido estabelece uma nova referência temporal individual para a contabilização do período seguinte, desde que a criatura permaneça Morrendo e não esteja estabilizada.
+
+Durante o combate, essa referência corresponde ao ponto da ordem de iniciativa em que o teste foi resolvido.
+
+A resolução do próprio Teste de Sobrevivência não constitui atuação efetiva posterior à sua nova referência temporal.
+
+A contabilização individual não modifica a frequência convencional dos Testes de Sobrevivência durante o combate.
+
 ##### 1.11.2.4. Retorno à Exploração
 
-Quando o combate termina, o progresso temporal deve ser preservado conforme as regras de contabilização das rodadas completas e parcialmente concluídas.
+Quando o combate termina, o progresso temporal dos Testes de Sobrevivência deve ser preservado conforme as regras de contabilização temporal individual.
+
+A contabilização deve considerar somente os períodos ainda não contabilizados e a atuação efetiva ocorrida após a última referência temporal individual.
+
+**Contabilização de Períodos Parciais**
+
+Caso tenha ocorrido atuação efetiva após a última referência temporal individual, o período parcial ainda não contabilizado corresponde a seis segundos, conforme as regras gerais de contabilização temporal.
+
+Caso não tenha ocorrido atuação efetiva após essa referência, nenhum período adicional será contabilizado.
+
+A resolução do último Teste de Sobrevivência não é suficiente, por si só, para contabilizar um novo período.
+
+A resolução efetiva do restante de um turno após o teste pode constituir atuação efetiva, mesmo quando a criatura estiver impedida de agir.
+
+**Resolução de Testes Exigíveis**
 
 Caso exista um Teste de Sobrevivência exigível que ainda não tenha sido resolvido, ele deverá ser realizado antes da continuação da exploração.
 
+A contabilização do período parcial não concede um teste adicional quando já existir um teste exigível correspondente ao mesmo período.
+
+Caso a criatura permaneça instável após a resolução do teste exigível, uma nova contagem de seis segundos será iniciada.
+
+**Preservação do Progresso**
+
 Caso não exista um teste exigível, a criatura deverá completar o período restante até seu próximo teste.
 
+O progresso temporal acumulado antes da entrada em combate deve ser preservado quando ainda não tiver sido utilizado para tornar um teste exigível.
+
 A contabilização temporal não pode repetir períodos já considerados nem testes anteriormente resolvidos.
+
+A estabilização, recuperação de Vigor ou morte encerra a contagem temporal e elimina eventuais testes pendentes.
 
 ##### 1.11.2.5. Transições Sucessivas
 
