@@ -444,10 +444,9 @@ seção 19.
 
 ### 1.8. Morte
 
-Uma criatura morre
-ao acumular três
-fracassos em seus
-Testes de Sobrevivência.
+Uma criatura morre ao acumular três fracassos em seus Testes de Sobrevivência.
+
+A morte também pode ocorrer instantaneamente por dano massivo, independentemente da quantidade de sucessos ou fracassos acumulados e do estado de estabilização da criatura, conforme as regras da subseção 1.12.
 
 Fracassos provenientes de
 rolagens e ocorrências
