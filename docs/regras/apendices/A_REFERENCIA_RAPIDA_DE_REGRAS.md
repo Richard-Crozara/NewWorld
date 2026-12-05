@@ -1479,6 +1479,12 @@ subseção 19.8.1.3.8.
 
 - Manifestações criadas durante o combate utilizam seu ponto de criação na iniciativa como referência temporal.
 - Cada retorno ao ponto de referência contabiliza seis segundos.
+- A referência temporal permanece vinculada ao ponto original da ordem de iniciativa.
+- Alterações de iniciativa, entrada, morte ou remoção de criaturas não modificam automaticamente essa referência.
+- O ponto de referência permanece válido enquanto existir uma manifestação ativa que dependa dele.
+- Valores numéricos iguais de iniciativa não tornam automaticamente equivalentes os pontos de referência.
+- Um ponto de referência temporal não constitui um turno de criatura.
+- Sua resolução não concede ações, reações, deslocamento, recuperação de recursos ou ativações vinculadas a turnos.
 - O encerramento da rodada de criação não contabiliza automaticamente seis segundos.
 - A manifestação começa a produzir seus efeitos imediatamente, respeitando seus requisitos e gatilhos.
 - O tempo contabilizado reduz a duração restante e o saldo temporal da Sustentação, quando aplicável.
@@ -1961,6 +1967,9 @@ subseção 19.8.1.3.9.
 - O custo inicial estabelece normalmente o primeiro período de manutenção.
 - A manifestação utiliza seu ponto de criação na iniciativa como referência temporal.
 - Cada retorno ao ponto de referência reduz o saldo temporal em seis segundos.
+- Alterações de iniciativa, entrada, morte ou remoção de criaturas não modificam automaticamente a referência temporal.
+- O saldo temporal anteriormente contabilizado é preservado.
+- A resolução do ponto de referência não constitui um turno adicional nem exige automaticamente um novo pagamento.
 - O encerramento da rodada de criação não consome automaticamente o saldo.
 - Quando criada durante o turno do responsável, a primeira contabilização ocorre antes da verificação de Sustentação no início de seu próximo turno.
 - Manifestações criadas fora do turno do responsável utilizam o ponto de sua criação.
