@@ -2833,23 +2833,15 @@ pagamentos de Sustentação
 já exigidos durante
 a exploração.
 
-Caso a manifestação
-possua tempo de
-Sustentação ainda coberto
-pelo custo inicial
-ou pelo último
-pagamento realizado, não
-será exigido um
-novo pagamento no
-primeiro turno do
-responsável pela manutenção.
+No início de cada turno do responsável pela manutenção, incluindo seu primeiro turno após a entrada em combate, deve ser verificado o saldo temporal de cada manifestação sustentada.
 
-A partir do
-segundo turno do
-responsável, os pagamentos
-seguem normalmente as
-regras de Sustentação
-em combate.
+Caso o saldo temporal seja positivo, nenhum novo pagamento será exigido naquele turno.
+
+Caso o saldo temporal seja igual ou inferior a zero, deverão ser resolvidos os pagamentos necessários para restabelecer um saldo positivo.
+
+A entrada em combate não modifica as regras de verificação e regularização do saldo temporal.
+
+As regras completas de sincronização dos pagamentos estão disponíveis na subseção 19.8.1.3.9.
 
 Essa conversão admite
 uma aproximação temporal
