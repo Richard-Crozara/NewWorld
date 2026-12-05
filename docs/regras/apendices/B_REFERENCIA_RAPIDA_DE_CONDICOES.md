@@ -1098,9 +1098,9 @@ de Vigor:
 
 ### 18.7. Morte
 
-Ao acumular três
-fracassos, a criatura
-morre imediatamente.
+Ao acumular três fracassos, a criatura morre imediatamente.
+
+A morte instantânea por dano massivo também pode ocorrer independentemente dos sucessos, fracassos e do estado de estabilização da criatura, conforme as regras da subseção 18.10.
 
 A cura convencional,
 a estabilização médica
