@@ -1166,9 +1166,25 @@ estabelecer exceções.
 
 #### 18.9.2. Retorno à Exploração
 
+Cada Teste de Sobrevivência resolvido estabelece uma nova referência temporal individual, desde que a criatura permaneça instável.
+
+Um período parcial ainda não contabilizado corresponde a seis segundos quando houver atuação efetiva posterior à última referência temporal individual.
+
+Caso não tenha ocorrido atuação efetiva posterior à referência, nenhum período adicional será contabilizado.
+
+A resolução do próprio teste não constitui atuação efetiva posterior à referência.
+
+A resolução efetiva do restante de um turno pode constituir atuação efetiva, mesmo quando a criatura estiver impedida de agir.
+
 Testes exigíveis ainda não resolvidos devem ser realizados antes da continuação da exploração.
 
-O progresso temporal restante deve ser preservado conforme as regras gerais de contabilização temporal.
+A contabilização de um mesmo período não concede testes adicionais.
+
+Após a resolução de um teste exigível, uma nova contagem de seis segundos é iniciada caso a criatura permaneça instável.
+
+Caso não exista um teste exigível, a criatura deverá completar o período restante até seu próximo teste.
+
+O progresso temporal anterior ainda não utilizado deve ser preservado.
 
 Períodos temporais e testes anteriormente resolvidos não podem ser contabilizados novamente.
 
