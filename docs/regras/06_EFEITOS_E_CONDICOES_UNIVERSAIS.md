@@ -528,20 +528,47 @@ na subseção 1.5.
 
 #### 1.10.1. Condições de Repouso
 
-A recuperação natural
-exige condições adequadas
-de repouso.
+A recuperação natural exige condições adequadas de repouso.
 
-O Mestre determina
-se as circunstâncias
-permitem a recuperação
-natural da criatura.
+O Mestre determina se as circunstâncias permitem a recuperação natural da criatura.
 
-A simples passagem
-do tempo não
-garante a recuperação
-quando essas condições
-não forem atendidas.
+A simples passagem do tempo não garante a recuperação quando essas condições não forem atendidas.
+
+##### 1.10.1.1. Interrupção do Repouso
+
+Caso as condições adequadas de repouso sejam interrompidas, o progresso da recuperação natural é temporariamente suspenso.
+
+O tempo transcorrido durante condições inadequadas de repouso não é contabilizado para a recuperação natural.
+
+O progresso anteriormente acumulado é preservado enquanto a criatura permanecer estabilizada.
+
+##### 1.10.1.2. Retomada do Repouso
+
+Quando as condições adequadas de repouso forem restabelecidas, a recuperação natural continua a partir do progresso anteriormente acumulado.
+
+A interrupção do repouso não exige uma nova rolagem para determinar o período necessário de recuperação.
+
+A perda da estabilização descarta o progresso acumulado, conforme as regras da subseção 1.10.2.
+
+##### 1.10.1.3. Transporte de Criaturas Estabilizadas
+
+O transporte de uma criatura estabilizada não interrompe automaticamente sua recuperação natural.
+
+O Mestre determina se as condições de transporte permitem a continuidade do repouso, considerando as circunstâncias e o meio utilizado.
+
+O transporte em condições inadequadas suspende o progresso da recuperação natural, sem descartá-lo enquanto a criatura permanecer estabilizada.
+
+##### 1.10.1.4. Exemplo de Recuperação Interrompida
+
+Uma criatura estabilizada necessita de três horas de repouso adequado para recuperar naturalmente 1 ponto de Vigor.
+
+Após duas horas de repouso, as condições adequadas são interrompidas durante trinta minutos.
+
+A criatura permanece estabilizada durante toda a interrupção.
+
+Quando as condições adequadas são restabelecidas, a criatura necessita de apenas mais uma hora de repouso para concluir sua recuperação natural.
+
+Embora tenham transcorrido três horas e trinta minutos, somente três horas foram contabilizadas como repouso adequado.
 
 #### 1.10.2. Perda da Estabilização
 
