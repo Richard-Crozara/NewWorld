@@ -2397,6 +2397,104 @@ As regras completas estão disponíveis no Capítulo 7, seção 21.
 
 ---
 
+## 29. Dano Não Letal
+
+### 29.1. Declaração
+
+- Deve ocorrer antes da rolagem de ataque ou da resolução de um ataque que não exija essa rolagem.
+- Não pode ser modificada retroativamente.
+- Não constitui um tipo independente de dano.
+- Não impõe automaticamente penalidades, Desvantagem ou redução de dano.
+- Respeita as regras convencionais de ataques e dano.
+
+### 29.2. Compatibilidade
+
+| Tipo de Ataque | Permissão Padrão |
+|---|---|
+| Ataque desarmado | Permitido |
+| Arma corpo a corpo contundente | Permitido |
+| Arma corpo a corpo cortante | Permitido mediante uso controlado |
+| Arma corpo a corpo perfurante | Permitido mediante uso controlado |
+| Arma de fogo | Não permitido por padrão |
+| Arco e besta | Não permitido por padrão |
+| Explosões | Não permitido por padrão |
+| Magias ofensivas | Conforme sua natureza |
+| Dano periódico | Não permitido por padrão |
+| Habilidades especificamente não letais | Permitido |
+
+O Mestre determina a compatibilidade de ataques cuja natureza não permita classificação imediata.
+
+As propriedades ofensivas de uma arma somente permanecem aplicáveis quando forem compatíveis com sua forma de utilização.
+
+### 29.3. Resolução
+
+| Situação | Consequência |
+|---|---|
+| Alvo permanece com Vigor positivo | Dano resolvido normalmente |
+| Vigor positivo reduzido a 0 | Morrendo com estabilização imediata |
+| Alvo já possui 0 de Vigor | Regras gerais de Morrendo |
+| Dano excedente igual ou superior ao Vigor máximo | Morte instantânea |
+
+A morte instantânea possui prioridade sobre o nocaute.
+
+### 29.4. Nocaute
+
+- Não constitui uma condição universal independente.
+- O alvo permanece com 0 de Vigor.
+- Fica Inconsciente e Caído.
+- É imediatamente estabilizado.
+- Não realiza Testes de Sobrevivência enquanto estabilizado.
+- Inicia seu período de recuperação natural.
+- Pode perder a estabilização ao sofrer dano final positivo.
+
+As regras completas estão disponíveis no Capítulo 7, seção 21.
+
+---
+
+## 30. Captura e Rendição
+
+### 30.1. Distinção
+
+| Situação | Descrição |
+|---|---|
+| Nocauteada | Inconsciente e estabilizada |
+| Capturada | Submetida a um meio adequado de contenção |
+| Rendida | Interrompeu voluntariamente sua resistência |
+| Restringida | Submetida à condição Restringido |
+
+Essas situações podem coexistir.
+
+### 30.2. Captura
+
+- Exige um meio adequado de contenção.
+- A contenção física convencional durante o combate exige uma Ação.
+- A utilização da Ação não garante automaticamente o sucesso.
+- A viabilidade depende da criatura, dos equipamentos e das circunstâncias.
+- A captura não aplica automaticamente a condição Restringido.
+- Os efeitos dependem do meio utilizado.
+- A recuperação da consciência não remove automaticamente a contenção.
+
+### 30.3. Fuga
+
+- Respeita as regras do meio de contenção utilizado.
+- Não possui uma Classe de Dificuldade universal.
+- Custos, testes e requisitos dependem do meio utilizado.
+
+### 30.4. Rendição
+
+- Representa uma decisão narrativa.
+- Não exige que a criatura atinja 0 de Vigor.
+- Não reduz automaticamente o Vigor.
+- Não aplica automaticamente condições universais.
+- Não remove automaticamente armas ou equipamentos.
+- Não impede mecanicamente que a criatura volte a agir.
+
+A captura e a rendição não constituem condições universais independentes.
+
+As regras completas estão disponíveis no Capítulo 7, seção 22.
+
+---
+
 ## Observações de Documentação
 
 - Este apêndice possui finalidade de consulta rápida.
