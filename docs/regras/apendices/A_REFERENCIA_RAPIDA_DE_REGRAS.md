@@ -2221,11 +2221,9 @@ estabelecer exceções.
 
 ### 28.2. Testes de Sobrevivência
 
-O teste utiliza
-1d20 puro e
-ocorre no início
-do turno da
-criatura não estabilizada.
+O teste utiliza 1d20 puro e ocorre no início do turno da criatura não estabilizada durante o combate, respeitando as regras de sincronização temporal.
+
+Fora de combate, os testes seguem a contabilização temporal individual da criatura.
 
 | Resultado Natural | Consequência |
 |---|---|
@@ -2325,12 +2323,38 @@ estabelecer exceções.
 ### 28.9. Testes Fora de Combate
 
 - Um Teste de Sobrevivência a cada seis segundos contabilizados.
-- O primeiro período começa na entrada em Morrendo.
+- Cada criatura possui uma referência temporal individual.
+- O primeiro período começa na entrada em Morrendo fora de combate.
 - Outras criaturas podem intervir antes do próximo teste.
-- A entrada ou saída de combate não concede testes adicionais.
+- A estabilização, recuperação de Vigor ou morte encerra a contagem temporal e elimina testes pendentes.
+
+#### 28.9.1. Entrada em Combate
+
 - Sucessos, fracassos e progresso temporal são preservados.
-- A resolução respeita as regras de conversão temporal.
-- A estabilização, recuperação ou morte interrompe os testes.
+- Testes já exigíveis são resolvidos antes do início da iniciativa.
+- O primeiro turno não concede automaticamente um teste adicional.
+- Testes exigíveis durante o combate são resolvidos no início do turno da criatura.
+- Criaturas que entram em Morrendo durante o combate realizam seu primeiro teste no início de seu próximo turno.
+- Após o primeiro teste em combate, os testes posteriores seguem a frequência convencional de um teste por turno da criatura.
+
+#### 28.9.2. Retorno à Exploração
+
+- O progresso temporal respeita a contabilização das rodadas completas e parcialmente concluídas.
+- Testes exigíveis ainda não resolvidos devem ser realizados antes da continuação da exploração.
+- Caso não exista um teste exigível, a criatura deve completar o período restante.
+- Períodos temporais e testes não podem ser contabilizados novamente.
+
+#### 28.9.3. Perda da Estabilização
+
+- Fora de combate, inicia uma nova contagem de seis segundos.
+- Durante o combate, o próximo teste ocorre no início do próximo turno da criatura.
+- Os fracassos provocados pelo dano são aplicados imediatamente.
+
+#### 28.9.4. Transições Sucessivas
+
+Transições sucessivas não reiniciam indevidamente o progresso temporal, não eliminam testes exigíveis, não repetem testes resolvidos e não reiniciam sucessos ou fracassos acumulados.
+
+As regras completas estão disponíveis no Capítulo 6, subseção 1.11.
 
 ### 28.10. Morte Instantânea por Dano Massivo
 
