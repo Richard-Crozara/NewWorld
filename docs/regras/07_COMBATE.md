@@ -406,6 +406,7 @@ As regras completas
 de Sustentação estão
 disponíveis no Capítulo 5,
 subseção 19.8.1.
+
 ##### Demais Efeitos de Início do Turno
 
 Após resolver os pagamentos
@@ -426,6 +427,50 @@ estabelecidas na seção 2.4.
 Regras específicas podem
 estabelecer exceções à
 ordem geral de resolução.
+
+##### Testes de Sobrevivência
+
+Criaturas na condição
+Morrendo que não
+estejam estabilizadas realizam
+seus Testes de
+Sobrevivência durante a
+resolução dos efeitos
+de início do
+turno.
+
+A condição Incapacitado
+não impede a
+realização desses testes.
+
+Os Testes de
+Sobrevivência respeitam as
+regras gerais de
+resolução dos efeitos
+simultâneos.
+
+Caso a criatura
+recupere Vigor durante
+essa etapa, poderá
+realizar as atividades
+permitidas durante a
+etapa de atuação.
+
+As demais condições
+e limitações da
+criatura permanecem aplicáveis.
+
+Caso a criatura
+morra durante essa
+etapa, não poderá
+realizar as atividades
+posteriores de seu
+turno.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+seção 1.
 
 #### 4. Atuação da Criatura
 
@@ -3440,9 +3485,32 @@ não estabiliza automaticamente
 a criatura nem
 encerra a condição.
 
-As regras específicas
-da condição Morrendo
-permanecem aplicáveis.
+Uma criatura na
+condição Morrendo que
+sofra dano final
+superior a zero
+recebe os fracassos
+correspondentes, mesmo quando
+todo o dano
+for absorvido pelos
+Pontos de Vida
+Temporários.
+
+A quantidade de
+fracassos é determinada
+pelas regras da
+condição Morrendo.
+
+A absorção pela
+reserva temporária não
+constitui uma redução
+do dano final
+para essa finalidade.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+seção 1.
 
 ### 19.9. Encerramento da Reserva
 
