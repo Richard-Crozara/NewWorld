@@ -2244,6 +2244,8 @@ Fora de combate, os testes seguem a contabilização temporal individual da cria
     1d20 + MOD INT + BP, quando aplicável
 
 - Exige uma Ação.
+- O alvo deve estar Morrendo e não estar estabilizado.
+- Criaturas já estabilizadas não podem receber novas tentativas de estabilização convencional.
 - Alcance de até 1,5 metro.
 - Exige condições físicas para realizar a intervenção.
 - O sucesso estabiliza a criatura.
@@ -2311,7 +2313,9 @@ estabelecer exceções.
 ### 28.8. Recuperação Natural
 
 - Uma criatura estabilizada recupera naturalmente 1 ponto de Vigor após 1d4 horas de repouso adequado.
-- A rolagem é realizada uma única vez no momento da estabilização.
+- A rolagem é realizada uma única vez na transição do estado instável para o estado estabilizado.
+- Cuidados médicos adicionais não renovam a estabilização nem alteram o resultado da rolagem.
+- Uma criatura já estabilizada não pode realizar uma nova rolagem de recuperação natural, salvo mediante regra específica.
 - O Mestre determina se as condições permitem a recuperação.
 - A perda da estabilização descarta o progresso acumulado.
 - Uma nova estabilização exige uma nova rolagem.
