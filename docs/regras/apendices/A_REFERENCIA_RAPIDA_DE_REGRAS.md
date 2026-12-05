@@ -2298,6 +2298,7 @@ Longo.
 ### 28.7. Morte
 
 - Três fracassos acumulados provocam a morte.
+- A morte instantânea por dano massivo independe dos sucessos, fracassos e do estado de estabilização da criatura, conforme as regras da subseção 28.10.
 - A cura convencional não recupera criaturas mortas.
 - A estabilização médica não recupera criaturas mortas.
 - Efeitos de ressurreição exigem autorização explícita.
