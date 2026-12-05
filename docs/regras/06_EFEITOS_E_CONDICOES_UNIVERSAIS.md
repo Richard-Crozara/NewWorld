@@ -212,11 +212,11 @@ Os fracassos provocados pelo dano responsável pela perda da estabilização sã
 
 ### 1.4. Estabilização por Medicina
 
-Uma criatura pode
-utilizar uma Ação
-para tentar estabilizar
-outra criatura na
-condição Morrendo.
+Uma criatura pode utilizar uma Ação para tentar estabilizar outra criatura na condição Morrendo, desde que o alvo ainda não esteja estabilizado.
+
+Uma criatura já estabilizada não pode receber uma nova tentativa de estabilização convencional por Medicina.
+
+Cuidados médicos adicionais podem ser realizados narrativamente, mas não renovam a estabilização nem modificam o período de recuperação natural, salvo quando uma regra específica estabelecer essa possibilidade.
 
 O responsável pela
 tentativa deve estar
@@ -504,10 +504,11 @@ para essa recuperação
 uma rolagem de
 1d4 horas.
 
-A rolagem é
-realizada uma única
-vez no momento
-da estabilização.
+A rolagem é realizada uma única vez no momento da transição do estado instável para o estado estabilizado.
+
+Enquanto a criatura permanecer estabilizada, o resultado dessa rolagem não pode ser substituído por uma nova tentativa de estabilização.
+
+Uma nova rolagem somente será realizada caso a criatura perca sua estabilização e seja posteriormente estabilizada novamente, salvo quando uma regra específica estabelecer outra possibilidade.
 
 | Resultado | Tempo de Recuperação |
 |---|---|
