@@ -343,6 +343,51 @@ Sustentação estão disponíveis
 no Capítulo 5,
 subseção 19.8.1.3.10.
 
+##### 2.1.3.1. Independência das Referências Temporais
+
+A referência temporal individual está vinculada ao ponto da ordem de iniciativa em que a manifestação foi criada, e não à criatura cujo turno estava ocorrendo naquele momento.
+
+A alteração da iniciativa, morte ou remoção de uma criatura não modifica nem elimina automaticamente as referências temporais estabelecidas naquele ponto.
+
+A entrada de novas criaturas no combate também não modifica as referências temporais anteriormente estabelecidas.
+
+##### 2.1.3.2. Preservação dos Pontos de Referência
+
+Um ponto de referência temporal permanece válido enquanto existir uma manifestação ativa que dependa dele, mesmo quando nenhuma criatura possuir um turno naquela posição da iniciativa.
+
+Criaturas com valores numéricos iguais de iniciativa não possuem necessariamente o mesmo ponto de referência temporal, devendo ser respeitada a ordem efetiva dos turnos.
+
+Cada retorno ao ponto de referência contabiliza um único período de seis segundos.
+
+Alterações na ordem de iniciativa não podem provocar contabilizações adicionais, eliminar períodos exigíveis ou reiniciar o progresso temporal da manifestação.
+
+##### 2.1.3.3. Limitações dos Pontos de Referência
+
+Um ponto de referência temporal não constitui um turno de criatura.
+
+Sua resolução não concede automaticamente:
+
+- Ações.
+- Ações Bônus.
+- Reações.
+- Deslocamento.
+- Recuperação de recursos.
+- Ativações vinculadas ao início ou final de turnos.
+
+A referência temporal não modifica automaticamente os requisitos de Concentração, Sustentação ou encerramento da manifestação.
+
+##### 2.1.3.4. Exemplo de Preservação
+
+Uma manifestação é criada durante o turno de uma criatura com iniciativa 15.
+
+Posteriormente, essa criatura tem sua iniciativa alterada para 3.
+
+A manifestação mantém sua referência temporal no ponto original da ordem de iniciativa.
+
+Ao retornar a esse ponto, será contabilizado o período correspondente de seis segundos, independentemente da nova posição da criatura.
+
+Caso a criatura seja removida do combate, o ponto de referência continuará válido enquanto a manifestação permanecer ativa.
+
 ### 2.2. Ordem de Resolução do Turno
 
 Cada turno segue uma sequência geral
