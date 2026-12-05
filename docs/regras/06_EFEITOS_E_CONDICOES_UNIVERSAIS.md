@@ -45,10 +45,26 @@ Sempre que um efeito utilizar um destes termos, ele segue exatamente as regras d
 
 Quando o Vigor
 de uma criatura
-atinge 0, ela
-entra na condição
-Morrendo, salvo regra
-específica.
+atinge 0, deve
+ser verificada a
+possibilidade de morte
+instantânea por dano
+massivo.
+
+Caso não ocorra
+morte instantânea, a
+aplicação da condição
+Morrendo respeita as
+regras estabelecidas na
+subseção 1.14.
+
+Personagens jogadores e
+NPCs aliados entram
+na condição Morrendo
+por padrão.
+
+Regras específicas podem
+estabelecer exceções.
 
 A condição permanece
 até que a
@@ -471,6 +487,459 @@ sua descrição.
 
 As demais regras
 permanecem aplicáveis.
+
+### 1.10. Recuperação Natural
+
+Uma criatura estabilizada
+pode recuperar naturalmente
+1 ponto de
+Vigor após permanecer
+em condições adequadas
+de repouso.
+
+O período necessário
+para essa recuperação
+é determinado por
+uma rolagem de
+1d4 horas.
+
+A rolagem é
+realizada uma única
+vez no momento
+da estabilização.
+
+| Resultado | Tempo de Recuperação |
+|---|---|
+| 1 | 1 hora |
+| 2 | 2 horas |
+| 3 | 3 horas |
+| 4 | 4 horas |
+
+Ao concluir o
+período necessário, a
+criatura recupera 1
+ponto de Vigor.
+
+A recuperação respeita
+as regras estabelecidas
+na subseção 1.5.
+
+#### 1.10.1. Condições de Repouso
+
+A recuperação natural
+exige condições adequadas
+de repouso.
+
+O Mestre determina
+se as circunstâncias
+permitem a recuperação
+natural da criatura.
+
+A simples passagem
+do tempo não
+garante a recuperação
+quando essas condições
+não forem atendidas.
+
+#### 1.10.2. Perda da Estabilização
+
+Caso a criatura
+perca sua estabilização,
+o progresso acumulado
+da recuperação natural
+é descartado.
+
+Uma nova estabilização
+exige uma nova
+rolagem de 1d4
+horas.
+
+O período anteriormente
+determinado não é
+reaproveitado.
+
+#### 1.10.3. Recuperação por Outras Fontes
+
+A criatura pode
+recuperar Vigor por
+outras fontes antes
+da conclusão de
+seu período de
+recuperação natural.
+
+Nesse caso, o
+período de recuperação
+natural é encerrado.
+
+A recuperação natural
+não concede um
+ponto adicional de
+Vigor posteriormente.
+
+#### 1.10.4. Interação com Descansos
+
+A recuperação natural
+não representa automaticamente
+a conclusão de
+um Descanso Curto
+ou Descanso Longo.
+
+Sua conclusão não
+recupera automaticamente:
+
+- Mana.
+- Utilizações de habilidades.
+- Reações.
+- Outros recursos.
+- Níveis de Exaustão.
+
+Também não reinicia
+o contador de
+ocorrências de Vigor
+igual a 0.
+
+As regras específicas
+de descanso permanecem
+aplicáveis.
+
+### 1.11. Testes de Sobrevivência Fora de Combate
+
+Uma criatura na
+condição Morrendo que
+não esteja estabilizada
+continua realizando Testes
+de Sobrevivência fora
+do combate.
+
+Cada período de
+seis segundos contabilizado
+exige um Teste
+de Sobrevivência.
+
+O primeiro período
+é iniciado quando
+a criatura entra
+na condição Morrendo
+fora do combate.
+
+Os testes utilizam
+as mesmas regras
+estabelecidas na subseção
+1.2.
+
+#### 1.11.1. Intervenção de Outras Criaturas
+
+Outras criaturas podem
+realizar intervenções antes
+da resolução do
+próximo Teste de
+Sobrevivência.
+
+O Mestre determina
+o tempo necessário
+para realizar essas
+intervenções, respeitando suas
+respectivas regras.
+
+A ausência de
+uma ordem de
+iniciativa não permite
+realizar uma quantidade
+ilimitada de intervenções
+durante um mesmo
+período temporal.
+
+#### 1.11.2. Transição entre Exploração e Combate
+
+A entrada ou
+saída de combate
+não concede automaticamente
+um Teste de
+Sobrevivência adicional.
+
+Os sucessos e
+fracassos anteriormente acumulados
+são preservados.
+
+A transição também
+não reinicia automaticamente
+o progresso temporal
+da criatura.
+
+A resolução dos
+testes deve respeitar
+as regras gerais
+de conversão temporal,
+evitando contabilizações duplicadas.
+
+Durante o combate,
+os testes continuam
+sendo realizados no
+início do turno
+da criatura.
+
+#### 1.11.3. Encerramento dos Testes
+
+Os Testes de
+Sobrevivência são interrompidos
+quando a criatura:
+
+- É estabilizada.
+- Recupera pelo menos 1 ponto de Vigor.
+- Morre.
+
+A recuperação natural
+somente pode ocorrer
+após a estabilização.
+
+### 1.12. Morte Instantânea por Dano Massivo
+
+Uma criatura pode
+morrer instantaneamente quando
+sofre uma ocorrência
+de dano suficientemente
+elevada.
+
+A verificação considera
+o dano excedente
+após a absorção
+pelos Pontos de
+Vida Temporários e
+a redução do
+Vigor atual a
+0.
+
+Caso o dano
+excedente seja igual
+ou superior ao
+Vigor máximo da
+criatura, ela morre
+instantaneamente.
+
+Essa morte não
+exige o acúmulo
+de três fracassos
+nos Testes de
+Sobrevivência.
+
+#### 1.12.1. Ordem de Resolução
+
+A verificação respeita
+a seguinte sequência:
+
+1. Determinação do dano final.
+2. Absorção pelos Pontos de Vida Temporários.
+3. Aplicação do dano restante ao Vigor.
+4. Determinação do dano excedente.
+5. Verificação de morte instantânea.
+6. Resolução da condição Morrendo, quando aplicável.
+
+A morte instantânea
+possui prioridade sobre
+a entrada na
+condição Morrendo e
+a aplicação de
+fracassos nos Testes
+de Sobrevivência.
+
+#### 1.12.2. Cálculo do Dano Excedente
+
+O dano excedente
+corresponde à quantidade
+de dano que
+permanece após consumir
+a reserva temporária
+disponível e reduzir
+o Vigor atual
+a 0.
+
+Dano Excedente:
+
+    Máximo entre 0 e:
+    Dano Final - Dano Absorvido - Vigor Anterior
+
+Condição de Morte Instantânea:
+
+    Dano Excedente >= Vigor Máximo
+
+O Vigor anterior
+corresponde ao valor
+existente imediatamente antes
+da aplicação da
+ocorrência de dano.
+
+#### 1.12.3. Criaturas com Vigor Igual a 0
+
+A morte instantânea
+também pode ocorrer
+em criaturas que
+já possuam 0
+de Vigor.
+
+Nesse caso, o
+dano excedente corresponde
+ao dano restante
+após a absorção
+pelos Pontos de
+Vida Temporários.
+
+Caso o excedente
+seja igual ou
+superior ao Vigor
+máximo, a criatura
+morre instantaneamente.
+
+Caso contrário, são
+aplicadas as regras
+normais de dano
+enquanto Morrendo.
+
+#### 1.12.4. Ocorrências Independentes
+
+A morte instantânea
+é verificada individualmente
+para cada ocorrência
+de dano.
+
+Danos provenientes de
+ocorrências independentes não
+são acumulados para
+alcançar o limite
+de morte instantânea.
+
+Danos de diferentes
+tipos pertencentes à
+mesma ocorrência seguem
+as regras gerais
+de cálculo do
+dano final.
+
+#### 1.12.5. Exemplos
+
+Uma criatura possui
+60 pontos de
+Vigor máximo e
+10 pontos de
+Vigor atual.
+
+Ela não possui
+Pontos de Vida
+Temporários.
+
+| Dano Final | Dano Excedente | Resultado |
+|---|---|---|
+| 10 | 0 | Morrendo |
+| 40 | 30 | Morrendo |
+| 69 | 59 | Morrendo |
+| 70 | 60 | Morte instantânea |
+
+Caso essa criatura
+possua 15 Pontos
+de Vida Temporários
+e receba 80
+pontos de dano
+final, o dano
+excedente será de
+55 pontos.
+
+Nesse caso, não
+ocorre morte instantânea
+por dano massivo.
+
+A aplicação de
+Morrendo respeita as
+demais regras desta
+seção.
+
+### 1.13. Dano Inicial da Condição Morrendo
+
+A ocorrência de
+dano responsável por
+reduzir o Vigor
+da criatura a
+0 não provoca
+automaticamente fracassos nos
+Testes de Sobrevivência.
+
+Essa regra também
+se aplica quando
+a ocorrência inicial
+for proveniente de
+um Acerto Crítico.
+
+A criatura inicia
+a condição Morrendo
+com zero sucessos
+e zero fracassos.
+
+Ocorrências posteriores de
+dano seguem as
+regras estabelecidas na
+subseção 1.6.
+
+A morte instantânea
+por dano massivo
+continua sendo verificada
+normalmente.
+
+### 1.14. Aplicação a Personagens e Criaturas
+
+A aplicação da
+condição Morrendo considera
+a categoria da
+criatura e sua
+relevância para o
+combate ou narrativa.
+
+| Categoria | Comportamento Padrão |
+|---|---|
+| Personagens jogadores | Entram em Morrendo |
+| NPCs aliados | Entram em Morrendo |
+| NPCs narrativamente importantes | Conforme determinação do Mestre |
+| Chefes | Conforme determinação do Mestre |
+| Inimigos comuns | Morrem ao atingir 0 de Vigor |
+| Criaturas com regras específicas | Conforme suas respectivas regras |
+
+#### 1.14.1. Determinação do Mestre
+
+O Mestre pode
+determinar que uma
+criatura utilize as
+regras de Morrendo
+quando sua sobrevivência
+for relevante para
+o combate ou
+para a narrativa.
+
+Essa determinação não
+modifica automaticamente as
+demais regras da
+condição.
+
+A aplicação de
+Morrendo a inimigos
+comuns não estabelece
+automaticamente uma mecânica
+de dano não
+letal.
+
+#### 1.14.2. Prioridade da Morte Instantânea
+
+As regras de
+morte instantânea por
+dano massivo permanecem
+aplicáveis às criaturas
+que normalmente entrariam
+na condição Morrendo.
+
+A determinação de
+que uma criatura
+utiliza Morrendo não
+concede imunidade automática
+à morte instantânea.
+
+Regras específicas podem
+estabelecer exceções.
 
 ---
 
