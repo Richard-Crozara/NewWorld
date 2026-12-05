@@ -989,12 +989,9 @@ de três turnos.
 
 ### 18.1. Testes de Sobrevivência
 
-A criatura não
-estabilizada realiza um
-Teste de Sobrevivência
-no início de
-cada um de
-seus turnos.
+A criatura não estabilizada realiza Testes de Sobrevivência no início de seus turnos durante o combate, respeitando as regras de sincronização temporal.
+
+Fora de combate, os testes seguem a contabilização temporal individual da criatura.
 
 O teste utiliza
 1d20 puro.
@@ -1137,12 +1134,41 @@ estabelecer exceções.
 ### 18.9. Testes Fora de Combate
 
 - Um Teste de Sobrevivência a cada seis segundos contabilizados.
-- O primeiro período começa na entrada em Morrendo.
+- Cada criatura possui uma referência temporal individual.
+- O primeiro período começa na entrada em Morrendo fora de combate.
 - Outras criaturas podem intervir antes do próximo teste.
-- A entrada ou saída de combate não concede testes adicionais.
+- A estabilização, recuperação de Vigor ou morte encerra a contagem temporal e elimina testes pendentes.
+
+#### 18.9.1. Entrada em Combate
+
 - Sucessos, fracassos e progresso temporal são preservados.
-- A resolução respeita as regras de conversão temporal.
-- A estabilização, recuperação ou morte interrompe os testes.
+- Testes já exigíveis são resolvidos antes do início da iniciativa.
+- A entrada em combate não concede automaticamente um teste no primeiro turno.
+- Testes exigíveis durante o combate são resolvidos no início do turno da criatura.
+- Criaturas que entram em Morrendo durante o combate realizam seu primeiro teste no início de seu próximo turno.
+- Após o primeiro teste em combate, os testes posteriores seguem a frequência convencional de um teste por turno da criatura.
+
+#### 18.9.2. Retorno à Exploração
+
+Testes exigíveis ainda não resolvidos devem ser realizados antes da continuação da exploração.
+
+O progresso temporal restante deve ser preservado conforme as regras gerais de contabilização temporal.
+
+Períodos temporais e testes anteriormente resolvidos não podem ser contabilizados novamente.
+
+#### 18.9.3. Perda da Estabilização
+
+Fora de combate, a perda da estabilização inicia uma nova contagem de seis segundos.
+
+Durante o combate, o próximo Teste de Sobrevivência ocorre no início do próximo turno da criatura.
+
+Os fracassos provocados pelo dano responsável pela perda da estabilização são aplicados imediatamente.
+
+#### 18.9.4. Transições Sucessivas
+
+Transições sucessivas não reiniciam indevidamente o progresso temporal, não eliminam testes exigíveis, não repetem testes resolvidos e não reiniciam sucessos ou fracassos acumulados.
+
+As regras completas estão disponíveis no Capítulo 6, subseção 1.11.
 
 ### 18.10. Morte Instantânea
 
