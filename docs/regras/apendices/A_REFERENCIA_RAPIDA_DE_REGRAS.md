@@ -2317,6 +2317,12 @@ estabelecer exceções.
 - Cuidados médicos adicionais não renovam a estabilização nem alteram o resultado da rolagem.
 - Uma criatura já estabilizada não pode realizar uma nova rolagem de recuperação natural, salvo mediante regra específica.
 - O Mestre determina se as condições permitem a recuperação.
+- A interrupção das condições adequadas de repouso suspende o progresso acumulado.
+- O tempo transcorrido em condições inadequadas não é contabilizado.
+- O progresso é preservado enquanto a criatura permanecer estabilizada.
+- O retorno às condições adequadas permite retomar o progresso anteriormente acumulado.
+- A interrupção do repouso não exige uma nova rolagem de recuperação natural.
+- O transporte não interrompe automaticamente a recuperação natural, dependendo das condições determinadas pelo Mestre.
 - A perda da estabilização descarta o progresso acumulado.
 - Uma nova estabilização exige uma nova rolagem.
 - Recuperar Vigor por outra fonte encerra o período de recuperação natural.
