@@ -104,14 +104,9 @@ de dano.
 
 ### 1.2. Testes de Sobrevivência
 
-Enquanto estiver Morrendo
-e não estiver
-estabilizada, a criatura
-realiza um Teste
-de Sobrevivência no
-início de cada
-um de seus
-turnos.
+Enquanto estiver Morrendo e não estiver estabilizada, a criatura realiza Testes de Sobrevivência no início de seus turnos durante o combate, respeitando as regras de sincronização temporal estabelecidas na subseção 1.11.
+
+Fora de combate, os testes são realizados conforme a contabilização temporal individual da criatura.
 
 O teste utiliza
 uma rolagem de
@@ -206,6 +201,14 @@ A criatura permanece
 com as condições
 decorrentes de possuir
 0 de Vigor.
+
+A perda da estabilização estabelece uma nova referência temporal para os Testes de Sobrevivência.
+
+Fora de combate, uma nova contagem de seis segundos é iniciada no momento da perda da estabilização.
+
+Durante o combate, o próximo Teste de Sobrevivência ocorre no início do próximo turno da criatura.
+
+Os fracassos provocados pelo dano responsável pela perda da estabilização são aplicados imediatamente e não são removidos pelo início da nova contagem temporal.
 
 ### 1.4. Estabilização por Medicina
 
@@ -649,32 +652,75 @@ período temporal.
 
 #### 1.11.2. Transição entre Exploração e Combate
 
-A entrada ou
-saída de combate
-não concede automaticamente
-um Teste de
-Sobrevivência adicional.
+A entrada ou saída de combate não concede automaticamente Testes de Sobrevivência adicionais.
 
-Os sucessos e
-fracassos anteriormente acumulados
-são preservados.
+Os sucessos, fracassos e o progresso temporal anteriormente acumulados são preservados durante as transições.
 
-A transição também
-não reinicia automaticamente
-o progresso temporal
-da criatura.
+Cada criatura possui uma referência temporal individual para seus Testes de Sobrevivência.
 
-A resolução dos
-testes deve respeitar
-as regras gerais
-de conversão temporal,
-evitando contabilizações duplicadas.
+##### 1.11.2.1. Entrada em Combate
 
-Durante o combate,
-os testes continuam
-sendo realizados no
-início do turno
-da criatura.
+Antes do início da iniciativa, devem ser resolvidos os Testes de Sobrevivência que já sejam exigíveis.
+
+Caso a criatura ainda não tenha completado o período necessário para seu próximo teste, o progresso temporal acumulado é preservado.
+
+A criatura não realiza automaticamente um Teste de Sobrevivência em seu primeiro turno apenas por ter entrado em combate.
+
+Quando o período necessário for contabilizado, o teste torna-se exigível e será resolvido durante os efeitos de início do próximo turno da criatura.
+
+##### 1.11.2.2. Entrada em Morrendo Durante o Combate
+
+Uma criatura que entre na condição Morrendo durante o combate realiza seu primeiro Teste de Sobrevivência no início de seu próximo turno, desde que permaneça instável.
+
+Os testes posteriores são realizados no início de seus respectivos turnos, enquanto a criatura permanecer Morrendo e não estiver estabilizada.
+
+##### 1.11.2.3. Contabilização Temporal
+
+O progresso temporal preservado durante a entrada em combate deve respeitar as regras gerais de contabilização das rodadas.
+
+Cada período temporal contabilizado deve ser considerado apenas uma vez.
+
+A contabilização de seis segundos torna exigível o próximo Teste de Sobrevivência.
+
+Durante o combate, a resolução do teste exigível ocorre no início do turno da criatura.
+
+Após a resolução do primeiro teste em combate, os testes posteriores seguem a frequência convencional de um teste no início de cada turno da criatura, enquanto permanecer instável.
+
+A diferença temporal decorrente da conversão não concede testes adicionais nem provoca atrasos cumulativos durante o combate.
+
+##### 1.11.2.4. Retorno à Exploração
+
+Quando o combate termina, o progresso temporal deve ser preservado conforme as regras de contabilização das rodadas completas e parcialmente concluídas.
+
+Caso exista um Teste de Sobrevivência exigível que ainda não tenha sido resolvido, ele deverá ser realizado antes da continuação da exploração.
+
+Caso não exista um teste exigível, a criatura deverá completar o período restante até seu próximo teste.
+
+A contabilização temporal não pode repetir períodos já considerados nem testes anteriormente resolvidos.
+
+##### 1.11.2.5. Transições Sucessivas
+
+Transições sucessivas entre exploração e combate não permitem:
+
+- Reiniciar indevidamente o progresso temporal.
+- Eliminar Testes de Sobrevivência exigíveis.
+- Repetir testes anteriormente resolvidos.
+- Reiniciar sucessos ou fracassos acumulados.
+- Adiar indefinidamente a resolução dos testes.
+
+As regras de conversão temporal devem ser aplicadas de maneira contínua, independentemente da quantidade de transições realizadas.
+
+##### 1.11.2.6. Exemplo de Conversão Temporal
+
+Uma criatura entra na condição Morrendo durante a exploração.
+
+Após três segundos, um combate é iniciado.
+
+A criatura preserva os três segundos anteriormente contabilizados e não realiza automaticamente um Teste de Sobrevivência em seu primeiro turno.
+
+Quando a contabilização temporal atingir o período necessário, o teste torna-se exigível e será resolvido no início de seu próximo turno.
+
+Caso o combate termine antes da resolução de um teste exigível, esse teste deverá ser realizado antes da continuação da exploração.
 
 #### 1.11.3. Encerramento dos Testes
 
@@ -689,6 +735,10 @@ quando a criatura:
 A recuperação natural
 somente pode ocorrer
 após a estabilização.
+
+O encerramento dos Testes de Sobrevivência também encerra sua contagem temporal e elimina eventuais testes pendentes.
+
+Caso a criatura perca posteriormente sua estabilização, uma nova contagem será iniciada conforme as regras da subseção 1.3.1.
 
 ### 1.12. Morte Instantânea por Dano Massivo
 
