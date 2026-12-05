@@ -923,6 +923,10 @@ automaticamente uma mecânica
 de dano não
 letal.
 
+Uma criatura que tenha seu Vigor positivo reduzido a 0 por uma ocorrência válida de dano não letal entra na condição Morrendo e é imediatamente estabilizada, mesmo quando normalmente morreria ao atingir 0 de Vigor.
+
+A morte instantânea por dano massivo continua possuindo prioridade sobre essa resolução.
+
 #### 1.14.2. Prioridade da Morte Instantânea
 
 As regras de
@@ -940,6 +944,34 @@ concede imunidade automática
 
 Regras específicas podem
 estabelecer exceções.
+
+### 1.15. Nocaute por Dano Não Letal
+
+Uma criatura pode ser nocauteada quando uma ocorrência válida de dano não letal reduz seu Vigor positivo a 0 sem provocar morte instantânea.
+
+A criatura entra na condição Morrendo e é imediatamente estabilizada.
+
+As regras gerais de estabilização permanecem aplicáveis.
+
+A criatura não realiza Testes de Sobrevivência enquanto permanecer estabilizada e inicia seu período de recuperação natural.
+
+O nocaute não constitui uma condição universal independente.
+
+#### 1.15.1. Dano Posterior ao Nocaute
+
+Uma criatura nocauteada que sofra dano final positivo perde sua estabilização e recebe os fracassos correspondentes nos Testes de Sobrevivência.
+
+A declaração de dano não letal em uma ocorrência posterior não impede essa consequência.
+
+A morte instantânea por dano massivo continua sendo verificada normalmente.
+
+#### 1.15.2. Recuperação
+
+A recuperação de Vigor encerra a condição Morrendo e a Inconsciência decorrente dela, conforme as regras gerais.
+
+A recuperação não remove automaticamente condições ou efeitos provenientes de fontes independentes, incluindo meios de contenção aplicados à criatura.
+
+As regras completas de dano não letal, captura e rendição estão disponíveis no Capítulo 7, seções 21 e 22.
 
 ---
 
