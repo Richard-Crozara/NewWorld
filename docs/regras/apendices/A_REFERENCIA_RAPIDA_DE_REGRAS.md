@@ -2093,6 +2093,101 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 
 ---
 
+## 27. Pontos de Vida Temporários
+
+Os Pontos de
+Vida Temporários representam
+uma reserva adicional
+de proteção independente
+do Vigor atual
+e máximo.
+
+### 27.1. Aplicação e Absorção
+
+- Não representam cura.
+- Não aumentam o Vigor atual ou máximo.
+- São consumidos antes do Vigor.
+- A absorção ocorre após a determinação do dano final.
+- O dano excedente é aplicado ao Vigor.
+- A reserva não pode assumir valores negativos.
+
+### 27.2. Acúmulo e Substituição
+
+- Cada criatura possui uma única reserva por padrão.
+- Concessões independentes não são somadas automaticamente.
+- A criatura escolhe entre manter sua reserva atual ou receber a nova concessão.
+- A substituição descarta integralmente a reserva anterior.
+- Reservas descartadas não retornam posteriormente.
+- Manter a reserva atual não renova automaticamente sua duração.
+- Modificações explicitamente autorizadas podem aumentar uma concessão ou reserva existente.
+
+### 27.3. Duração e Encerramento
+
+- A duração específica da fonte deve ser respeitada.
+- Na ausência de duração específica, a reserva permanece até ser consumida ou até a conclusão do próximo Descanso Longo.
+- O encerramento do combate não remove automaticamente a reserva.
+- O Descanso Curto não remove automaticamente a reserva.
+- O encerramento da fonte remove a reserva quando existir dependência.
+- Reservas provenientes de fontes independentes preservam suas próprias regras de encerramento.
+
+### 27.4. Interações
+
+| Mecânica | Resultado |
+|---|---|
+| Cura convencional | Não recupera Pontos de Vida Temporários. |
+| Vigor máximo | Não é aumentado pela reserva. |
+| Concentração | Considera o dano final antes da absorção. |
+| Morrendo | A concessão não estabiliza nem recupera Vigor. |
+| Substituição | Descarta a reserva anterior. |
+| Encerramento da reserva | Não reduz automaticamente o Vigor. |
+
+### 27.5. Fórmulas de Absorção
+
+Dano absorvido:
+
+    Absorção = mínimo entre Dano Final e PV Temporários
+
+Reserva restante:
+
+    PV Temporários Restantes = PV Temporários - Absorção
+
+Dano aplicado ao Vigor:
+
+    Dano ao Vigor = Dano Final - Absorção
+
+### 27.6. Exemplo
+
+Uma criatura possui
+45 pontos de
+Vigor e 15
+Pontos de Vida
+Temporários.
+
+Ela sofre 20
+pontos de dano
+final.
+
+| Recurso | Antes | Depois |
+|---|---|---|
+| Vigor | 45 | 40 |
+| Pontos de Vida Temporários | 15 | 0 |
+
+Caso esteja mantendo
+Concentração, o teste
+considera os 20
+pontos de dano
+final.
+
+As regras completas
+estão disponíveis no
+Capítulo 7,
+seção 19.
+
+Regras específicas podem
+estabelecer exceções.
+
+---
+
 ## Observações de Documentação
 
 - Este apêndice possui finalidade de consulta rápida.
