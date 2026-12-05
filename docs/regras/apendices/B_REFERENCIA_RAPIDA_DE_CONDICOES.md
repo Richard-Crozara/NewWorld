@@ -956,10 +956,22 @@ Capítulo 6.
 
 ## 18. Morrendo
 
-A condição é
-aplicada quando o
-Vigor da criatura
-atinge 0.
+A condição pode
+ser aplicada quando
+o Vigor da
+criatura atinge 0,
+desde que não
+ocorra morte instantânea.
+
+Personagens jogadores e
+NPCs aliados utilizam
+a condição Morrendo
+por padrão.
+
+As demais criaturas
+respeitam as regras
+estabelecidas na subseção
+18.12.
 
 Enquanto Morrendo:
 
@@ -1109,7 +1121,89 @@ seção 1.
 Regras específicas podem
 estabelecer exceções.
 
----
+### 18.8. Recuperação Natural
+
+- Exige que a criatura esteja estabilizada.
+- Recupera naturalmente 1 ponto de Vigor após 1d4 horas de repouso adequado.
+- A rolagem ocorre uma única vez no momento da estabilização.
+- O Mestre determina se as condições permitem a recuperação.
+- A perda da estabilização descarta o progresso acumulado.
+- Uma nova estabilização exige uma nova rolagem.
+- Recuperar Vigor por outra fonte encerra o período de recuperação natural.
+- Não representa automaticamente um Descanso Curto ou Longo.
+- Não recupera automaticamente outros recursos.
+- Não reinicia o contador de ocorrências de Vigor 0.
+
+### 18.9. Testes Fora de Combate
+
+- Um Teste de Sobrevivência a cada seis segundos contabilizados.
+- O primeiro período começa na entrada em Morrendo.
+- Outras criaturas podem intervir antes do próximo teste.
+- A entrada ou saída de combate não concede testes adicionais.
+- Sucessos, fracassos e progresso temporal são preservados.
+- A resolução respeita as regras de conversão temporal.
+- A estabilização, recuperação ou morte interrompe os testes.
+
+### 18.10. Morte Instantânea
+
+Uma criatura morre
+instantaneamente quando o
+dano excedente de
+uma ocorrência é
+igual ou superior
+ao seu Vigor
+máximo.
+
+O excedente considera
+o dano restante
+após a absorção
+pelos Pontos de
+Vida Temporários e
+a redução do
+Vigor atual a
+0.
+
+- A morte instantânea possui prioridade sobre Morrendo.
+- Cada ocorrência de dano é verificada independentemente.
+- A regra também se aplica a criaturas com 0 de Vigor.
+- Não exige o acúmulo de três fracassos.
+
+### 18.11. Dano Inicial
+
+- A ocorrência responsável pela entrada em Morrendo não provoca automaticamente fracassos.
+- Essa regra também se aplica a Acertos Críticos.
+- A criatura inicia a condição com zero sucessos e zero fracassos.
+- Ocorrências posteriores seguem as regras normais.
+- A morte instantânea continua sendo verificada.
+
+### 18.12. Aplicação a Criaturas
+
+| Categoria | Comportamento Padrão |
+|---|---|
+| Personagens jogadores | Morrendo |
+| NPCs aliados | Morrendo |
+| NPCs importantes | Determinação do Mestre |
+| Chefes | Determinação do Mestre |
+| Inimigos comuns | Morte ao atingir 0 de Vigor |
+| Criaturas com regras específicas | Conforme sua descrição |
+
+O Mestre pode
+determinar a aplicação
+de Morrendo a
+outras criaturas.
+
+A aplicação de
+Morrendo não concede
+imunidade automática à
+morte instantânea.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+seção 1.
+
+Regras específicas podem
+estabelecer exceções.
 
 ---
 
