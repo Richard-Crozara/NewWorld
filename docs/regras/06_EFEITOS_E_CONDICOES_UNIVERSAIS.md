@@ -66,11 +66,9 @@ por padrão.
 Regras específicas podem
 estabelecer exceções.
 
-A condição permanece
-até que a
-criatura seja estabilizada,
-recupere Vigor ou
-morra.
+A condição Morrendo permanece até que a criatura recupere pelo menos 1 ponto de Vigor ou morra.
+
+A estabilização interrompe os Testes de Sobrevivência, mas não encerra a condição Morrendo nem suas consequências.
 
 Não existe um
 limite fixo de
