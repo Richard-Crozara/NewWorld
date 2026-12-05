@@ -3598,6 +3598,22 @@ do responsável pela
 manutenção, conforme as
 regras gerais.
 
+**Independência da Referência Temporal**
+
+A referência temporal da manifestação permanece vinculada ao ponto original de sua criação na ordem de iniciativa.
+
+Alterações de iniciativa, entrada, morte ou remoção de criaturas não modificam automaticamente essa referência nem reiniciam o saldo temporal da Sustentação.
+
+A contabilização temporal continua ocorrendo nos retornos ao ponto de referência, mesmo quando nenhuma criatura possuir um turno naquela posição.
+
+Os pagamentos de Sustentação continuam sendo verificados no início do turno do responsável pela manutenção, conforme as regras gerais.
+
+A resolução de um ponto de referência temporal não constitui um turno adicional nem exige automaticamente um novo pagamento de Sustentação.
+
+A preservação da referência temporal não impede o encerramento da manifestação por outras regras aplicáveis.
+
+As regras completas de preservação das referências temporais estão disponíveis no Capítulo 7, subseção 2.1.3.
+
 **Encerramento Antecipado do Combate**
 
 Caso o combate
