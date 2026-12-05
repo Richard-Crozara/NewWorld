@@ -2158,6 +2158,7 @@ e máximo.
 | Morrendo | A concessão não estabiliza nem recupera Vigor. A absorção não impede fracassos provocados por dano final positivo. |
 | Substituição | Descarta a reserva anterior. |
 | Encerramento da reserva | Não reduz automaticamente o Vigor. |
+| Morte instantânea | A absorção reduz o dano excedente utilizado para determinar a morte instantânea. |
 
 ### 27.5. Fórmulas de Absorção
 
@@ -2306,6 +2307,80 @@ seção 1.
 
 Regras específicas podem
 estabelecer exceções.
+
+### 28.8. Recuperação Natural
+
+- Uma criatura estabilizada recupera naturalmente 1 ponto de Vigor após 1d4 horas de repouso adequado.
+- A rolagem é realizada uma única vez no momento da estabilização.
+- O Mestre determina se as condições permitem a recuperação.
+- A perda da estabilização descarta o progresso acumulado.
+- Uma nova estabilização exige uma nova rolagem.
+- Recuperar Vigor por outra fonte encerra o período de recuperação natural.
+- A recuperação natural não equivale à conclusão de um descanso.
+- Não recupera automaticamente outros recursos.
+- Não reinicia o contador de ocorrências de Vigor 0.
+
+### 28.9. Testes Fora de Combate
+
+- Um Teste de Sobrevivência a cada seis segundos contabilizados.
+- O primeiro período começa na entrada em Morrendo.
+- Outras criaturas podem intervir antes do próximo teste.
+- A entrada ou saída de combate não concede testes adicionais.
+- Sucessos, fracassos e progresso temporal são preservados.
+- A resolução respeita as regras de conversão temporal.
+- A estabilização, recuperação ou morte interrompe os testes.
+
+### 28.10. Morte Instantânea por Dano Massivo
+
+Dano Excedente:
+
+    Máximo entre 0 e:
+    Dano Final - Dano Absorvido - Vigor Anterior
+
+Morte Instantânea:
+
+    Dano Excedente >= Vigor Máximo
+
+- A absorção pelos Pontos de Vida Temporários reduz o dano excedente.
+- A morte instantânea possui prioridade sobre Morrendo.
+- Cada ocorrência independente de dano é verificada separadamente.
+- A regra também se aplica a criaturas com 0 de Vigor.
+- A morte instantânea não exige três fracassos.
+
+### 28.11. Dano Inicial de Morrendo
+
+- A ocorrência responsável por reduzir o Vigor a 0 não provoca automaticamente fracassos.
+- Essa regra também se aplica a Acertos Críticos.
+- A criatura inicia Morrendo com zero sucessos e zero fracassos.
+- Ocorrências posteriores seguem as regras normais.
+- A morte instantânea continua sendo verificada.
+
+### 28.12. Aplicação a Criaturas
+
+| Categoria | Comportamento Padrão |
+|---|---|
+| Personagens jogadores | Morrendo |
+| NPCs aliados | Morrendo |
+| NPCs importantes | Determinação do Mestre |
+| Chefes | Determinação do Mestre |
+| Inimigos comuns | Morte ao atingir 0 de Vigor |
+| Criaturas com regras específicas | Conforme sua descrição |
+
+O Mestre pode
+determinar a aplicação
+de Morrendo a
+outras criaturas.
+
+Essa determinação não
+concede imunidade automática
+à morte instantânea.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+seção 1.
+
+---
 
 ## Observações de Documentação
 
