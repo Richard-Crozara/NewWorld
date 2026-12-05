@@ -960,6 +960,19 @@ Capítulo 6.
 - Pode ser estabilizado por cura, Medicina ou testes de morte.
 - Acumular 3 fracassos resulta na morte.
 
+### Interação com Pontos de Vida Temporários
+
+- Receber Pontos de Vida Temporários não recupera Vigor.
+- A concessão não estabiliza automaticamente a criatura.
+- A existência de uma reserva temporária não encerra a condição Morrendo.
+- As regras específicas de Morrendo permanecem aplicáveis.
+
+As regras completas
+de Pontos de
+Vida Temporários estão
+disponíveis no Capítulo 7,
+seção 19.
+
 ---
 
 ## 19. Paralisado
