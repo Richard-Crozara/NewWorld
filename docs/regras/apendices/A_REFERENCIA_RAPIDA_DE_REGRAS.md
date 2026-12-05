@@ -32,6 +32,8 @@ Este apêndice reúne as principais mecânicas do sistema para consulta rápida 
 - [24. Descanso Curto](#24-descanso-curto)
 - [25. Descanso Longo](#25-descanso-longo)
 - [26. Resumo das Fórmulas](#26-resumo-das-fórmulas)
+- [27. Pontos de Vida Temporários](#27-pontos-de-vida-temporários)
+- [28. Morrendo e Testes de Sobrevivência](#28-morrendo-e-testes-de-sobrevivência)
 
 ---
 
@@ -109,6 +111,22 @@ efeitos de início do turno.
 
 Criaturas impedidas de agir continuam
 possuindo seus turnos.
+
+Criaturas na condição
+Morrendo que não
+estejam estabilizadas realizam
+seus Testes de
+Sobrevivência durante a
+resolução dos demais
+efeitos de início
+do turno.
+
+A recuperação de
+Vigor nessa etapa
+permite a atuação
+posterior da criatura,
+respeitando suas demais
+condições e limitações.
 
 Efeitos simultâneos sem ordem específica
 são resolvidos na sequência determinada
@@ -2137,7 +2155,7 @@ e máximo.
 | Cura convencional | Não recupera Pontos de Vida Temporários. |
 | Vigor máximo | Não é aumentado pela reserva. |
 | Concentração | Considera o dano final antes da absorção. |
-| Morrendo | A concessão não estabiliza nem recupera Vigor. |
+| Morrendo | A concessão não estabiliza nem recupera Vigor. A absorção não impede fracassos provocados por dano final positivo. |
 | Substituição | Descarta a reserva anterior. |
 | Encerramento da reserva | Não reduz automaticamente o Vigor. |
 
@@ -2187,6 +2205,107 @@ Regras específicas podem
 estabelecer exceções.
 
 ---
+
+## 28. Morrendo e Testes de Sobrevivência
+
+### 28.1. Aplicação
+
+- A condição é aplicada quando o Vigor atinge 0.
+- A criatura fica Inconsciente e Caída.
+- As consequências de Inconsciente permanecem aplicáveis.
+- Não existe limite fixo de três turnos.
+- Não concede automaticamente Vulnerabilidade a tipos de dano.
+
+### 28.2. Testes de Sobrevivência
+
+O teste utiliza
+1d20 puro e
+ocorre no início
+do turno da
+criatura não estabilizada.
+
+| Resultado Natural | Consequência |
+|---|---|
+| 1 | Dois fracassos |
+| 2 a 9 | Um fracasso |
+| 10 a 19 | Um sucesso |
+| 20 | Recupera 1 ponto de Vigor |
+
+- Três sucessos estabilizam a criatura.
+- Três fracassos provocam sua morte.
+- Os resultados não precisam ser consecutivos.
+- Não são acrescentados modificadores de atributos ou Bônus de Proficiência.
+
+### 28.3. Estabilização por Medicina
+
+**Teste:**
+
+    1d20 + MOD INT + BP, quando aplicável
+
+- Exige uma Ação.
+- Alcance de até 1,5 metro.
+- Exige condições físicas para realizar a intervenção.
+- O sucesso estabiliza a criatura.
+- O fracasso não acrescenta automaticamente fracassos à criatura atendida.
+- Não recupera Vigor.
+
+| Ocorrência de Vigor 0 | CD |
+|---|---|
+| Primeira | 15 |
+| Segunda | 20 |
+| Terceira ou posterior | 25 |
+
+O contador de
+ocorrências é reiniciado
+após a conclusão
+de um Descanso
+Longo.
+
+### 28.4. Criatura Estabilizada
+
+- Permanece com 0 de Vigor.
+- Permanece Inconsciente.
+- Deixa de realizar Testes de Sobrevivência.
+- Seus sucessos e fracassos são zerados.
+- Perde a estabilização ao sofrer dano final positivo.
+- Recebe imediatamente os fracassos correspondentes ao dano recebido.
+
+### 28.5. Dano Enquanto Morrendo
+
+| Ocorrência | Consequência |
+|---|---|
+| Dano final igual a 0 | Nenhum fracasso |
+| Dano final superior a 0 | Um fracasso |
+| Dano final positivo proveniente de Acerto Crítico | Dois fracassos |
+
+- Cada ocorrência independente é resolvida separadamente.
+- Os dois fracassos do Acerto Crítico substituem o fracasso normal.
+- A absorção por Pontos de Vida Temporários não impede esses fracassos.
+- Três fracassos acumulados provocam a morte.
+
+### 28.6. Recuperação
+
+- Recuperar pelo menos 1 ponto de Vigor encerra Morrendo.
+- A Inconsciência decorrente de Morrendo é encerrada.
+- A criatura permanece Caída até restaurar sua postura.
+- Condições provenientes de fontes independentes permanecem aplicáveis.
+- Os sucessos e fracassos são zerados.
+- O contador de ocorrências de Vigor 0 não é reiniciado pela cura.
+
+### 28.7. Morte
+
+- Três fracassos acumulados provocam a morte.
+- A cura convencional não recupera criaturas mortas.
+- A estabilização médica não recupera criaturas mortas.
+- Efeitos de ressurreição exigem autorização explícita.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+seção 1.
+
+Regras específicas podem
+estabelecer exceções.
 
 ## Observações de Documentação
 
