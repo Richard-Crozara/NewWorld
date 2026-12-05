@@ -434,14 +434,11 @@ ordem geral de resolução.
 
 ##### Testes de Sobrevivência
 
-Criaturas na condição
-Morrendo que não
-estejam estabilizadas realizam
-seus Testes de
-Sobrevivência durante a
-resolução dos efeitos
-de início do
-turno.
+Criaturas na condição Morrendo que não estejam estabilizadas realizam seus Testes de Sobrevivência exigíveis durante a resolução dos efeitos de início do turno.
+
+A exigibilidade dos testes deve respeitar as regras de sincronização temporal estabelecidas no Capítulo 6, subseção 1.11.2.
+
+A entrada em combate não exige automaticamente a realização de um Teste de Sobrevivência no primeiro turno da criatura.
 
 A condição Incapacitado
 não impede a
