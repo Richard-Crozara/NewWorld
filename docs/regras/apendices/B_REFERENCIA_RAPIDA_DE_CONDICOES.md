@@ -956,22 +956,160 @@ Capítulo 6.
 
 ## 18. Morrendo
 
-- O personagem permanece caído por até 3 turnos.
-- Pode ser estabilizado por cura, Medicina ou testes de morte.
-- Acumular 3 fracassos resulta na morte.
+A condição é
+aplicada quando o
+Vigor da criatura
+atinge 0.
 
-### Interação com Pontos de Vida Temporários
+Enquanto Morrendo:
 
-- Receber Pontos de Vida Temporários não recupera Vigor.
-- A concessão não estabiliza automaticamente a criatura.
-- A existência de uma reserva temporária não encerra a condição Morrendo.
-- As regras específicas de Morrendo permanecem aplicáveis.
+- Fica Inconsciente.
+- Fica Caído.
+- Fica Incapacitado em decorrência de Inconsciente.
+- Possui deslocamento igual a 0.
+- Perde a Concentração.
+- Respeita as regras de Sustentação aplicáveis à incapacidade.
+- Não recebe automaticamente Vulnerabilidade a tipos de dano.
+
+A condição não
+possui limite fixo
+de três turnos.
+
+### 18.1. Testes de Sobrevivência
+
+A criatura não
+estabilizada realiza um
+Teste de Sobrevivência
+no início de
+cada um de
+seus turnos.
+
+O teste utiliza
+1d20 puro.
+
+| Resultado Natural | Consequência |
+|---|---|
+| 1 | Dois fracassos |
+| 2 a 9 | Um fracasso |
+| 10 a 19 | Um sucesso |
+| 20 | Recupera 1 ponto de Vigor |
+
+- Três sucessos estabilizam a criatura.
+- Três fracassos provocam sua morte.
+- Os resultados não precisam ser consecutivos.
+
+### 18.2. Estabilização
+
+Uma criatura estabilizada:
+
+- Permanece com 0 de Vigor.
+- Permanece Inconsciente.
+- Deixa de realizar Testes de Sobrevivência.
+- Tem seus sucessos e fracassos zerados.
+
+A estabilização não
+representa recuperação de
+Vigor.
+
+### 18.3. Estabilização por Medicina
+
+- Exige uma Ação.
+- Alcance de até 1,5 metro.
+- Exige condições físicas para realizar a intervenção.
+- Utiliza um teste de Medicina baseado em Inteligência.
+- Acrescenta o Bônus de Proficiência quando aplicável.
+
+| Ocorrência de Vigor 0 | CD |
+|---|---|
+| Primeira | 15 |
+| Segunda | 20 |
+| Terceira ou posterior | 25 |
+
+O contador de
+ocorrências é reiniciado
+após a conclusão
+de um Descanso
+Longo.
+
+O sucesso estabiliza
+a criatura sem
+recuperar Vigor.
+
+O fracasso não
+acrescenta automaticamente fracassos
+à criatura atendida.
+
+### 18.4. Dano Recebido
+
+| Ocorrência | Consequência |
+|---|---|
+| Dano final igual a 0 | Nenhum fracasso |
+| Dano final superior a 0 | Um fracasso |
+| Dano final positivo proveniente de Acerto Crítico | Dois fracassos |
+
+Cada ocorrência independente
+de dano é
+resolvida separadamente.
+
+Uma criatura estabilizada
+que sofra dano
+final positivo perde
+a estabilização e
+recebe imediatamente os
+fracassos correspondentes.
+
+### 18.5. Pontos de Vida Temporários
+
+- Não recuperam Vigor.
+- Não estabilizam automaticamente a criatura.
+- Não encerram a condição Morrendo.
+- A absorção não impede fracassos provocados por dano final positivo.
+
+Os fracassos consideram
+o dano final
+antes de sua
+distribuição entre a
+reserva temporária e
+o Vigor.
+
+### 18.6. Recuperação
+
+Ao recuperar pelo
+menos 1 ponto
+de Vigor:
+
+- Encerra a condição Morrendo.
+- Encerra a Inconsciência decorrente de Morrendo.
+- Zera os sucessos e fracassos.
+- Permanece Caído até restaurar sua postura.
+- Preserva condições provenientes de fontes independentes.
+- Preserva o contador de ocorrências de Vigor 0.
+
+### 18.7. Morte
+
+Ao acumular três
+fracassos, a criatura
+morre imediatamente.
+
+A cura convencional,
+a estabilização médica
+e os Pontos
+de Vida Temporários
+não recuperam criaturas
+mortas.
+
+Efeitos de ressurreição
+exigem autorização explícita.
 
 As regras completas
-de Pontos de
-Vida Temporários estão
-disponíveis no Capítulo 7,
-seção 19.
+estão disponíveis no
+Capítulo 6,
+seção 1.
+
+Regras específicas podem
+estabelecer exceções.
+
+---
 
 ---
 
