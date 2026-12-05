@@ -43,47 +43,330 @@ Sempre que um efeito utilizar um destes termos, ele segue exatamente as regras d
 
 ## 1. Morrendo
 
-Quando o Vigor de um personagem atinge 0, sua resistência à beira da inconsciência se manifesta.
+Quando o Vigor
+de uma criatura
+atinge 0, ela
+entra na condição
+Morrendo, salvo regra
+específica.
 
-Nos próximos 3 turnos, o personagem está caído e vulnerável, à mercê de qualquer ataque inimigo que possa finalizá-lo.
+A condição permanece
+até que a
+criatura seja estabilizada,
+recupere Vigor ou
+morra.
 
-### 1.1. Recuperação
+Não existe um
+limite fixo de
+três turnos para
+a resolução dessa
+condição.
 
-Para recuperar um aliado no estado Morrendo, um companheiro pode:
+### 1.1. Aplicação da Condição
 
-- Aplicar técnicas de cura.
-- Utilizar poções restauradoras.
-- Lançar magias curativas.
+Ao entrar na
+condição Morrendo, a
+criatura fica Inconsciente
+e Caída.
 
-Se nenhuma dessas opções estiver disponível, uma tentativa de reanimação pode ser feita.
+As consequências decorrentes
+da condição Inconsciente
+permanecem aplicáveis, incluindo:
 
-### 1.2. Reanimação
+- Incapacitado.
+- Deslocamento igual a 0.
+- Encerramento da Concentração.
+- Impedimento de realizar pagamentos voluntários de Sustentação.
 
-Aqueles com conhecimentos médicos ou habilidades de cura devem rolar 1d20, adicionando seu modificador de Inteligência.
+A Sustentação segue
+suas próprias regras
+de manutenção e
+encerramento.
 
-**Teste de reanimação:**
+A condição Morrendo
+não concede automaticamente
+Vulnerabilidade a tipos
+de dano.
 
-1d20 + modificador de Inteligência
+### 1.2. Testes de Sobrevivência
 
-| Ocorrência | Classe de Dificuldade (CD) |
+Enquanto estiver Morrendo
+e não estiver
+estabilizada, a criatura
+realiza um Teste
+de Sobrevivência no
+início de cada
+um de seus
+turnos.
+
+O teste utiliza
+uma rolagem de
+1d20 puro.
+
+Não são acrescentados
+modificadores de atributos
+ou Bônus de
+Proficiência.
+
+| Resultado Natural | Consequência |
 |---|---|
-| Primeira vez que atinge 0 de Vigor | 15 |
-| Segunda vez que atinge 0 de Vigor | 20 |
+| 1 | Dois fracassos |
+| 2 a 9 | Um fracasso |
+| 10 a 19 | Um sucesso |
+| 20 | Recupera 1 ponto de Vigor |
 
-### 1.3. Testes de Sobrevivência
+Os sucessos e
+fracassos são acumulados
+independentemente.
 
-Se todos os esforços anteriores falharem, a vítima do estado Morrendo rolará 1d20 puro a cada turno.
+Não precisam ocorrer
+de maneira consecutiva.
 
-Ela precisa acumular 3 sucessos antes de alcançar 3 fracassos.
+Ao acumular três
+sucessos, a criatura
+é estabilizada.
 
-| Resultado | Consequência |
+Ao acumular três
+fracassos, a criatura
+morre.
+
+#### 1.2.1. Resultado Natural 20
+
+Um resultado natural
+20 recupera imediatamente
+1 ponto de
+Vigor da criatura.
+
+Essa recuperação encerra
+a condição Morrendo,
+conforme as regras
+de recuperação.
+
+O resultado não
+representa apenas um
+sucesso adicional no
+Teste de Sobrevivência.
+
+### 1.3. Estabilização
+
+Uma criatura pode
+ser estabilizada mediante:
+
+- Acúmulo de três sucessos nos Testes de Sobrevivência.
+- Teste de Medicina bem-sucedido realizado por outra criatura.
+- Habilidade, magia ou efeito que explicitamente permita estabilização.
+
+Uma criatura estabilizada
+permanece com 0
+de Vigor e
+Inconsciente.
+
+Ela deixa de
+realizar Testes de
+Sobrevivência enquanto permanecer
+estabilizada.
+
+Seus sucessos e
+fracassos acumulados são
+zerados.
+
+A estabilização não
+representa recuperação de
+Vigor.
+
+#### 1.3.1. Perda da Estabilização
+
+Caso uma criatura
+estabilizada sofra dano
+final superior a
+zero, ela perde
+a estabilização e
+volta a realizar
+Testes de Sobrevivência.
+
+Os fracassos correspondentes
+ao dano recebido
+são aplicados imediatamente.
+
+A criatura permanece
+com as condições
+decorrentes de possuir
+0 de Vigor.
+
+### 1.4. Estabilização por Medicina
+
+Uma criatura pode
+utilizar uma Ação
+para tentar estabilizar
+outra criatura na
+condição Morrendo.
+
+O responsável pela
+tentativa deve estar
+a até 1,5
+metro do alvo
+e possuir condições
+físicas para realizar
+a intervenção.
+
+A tentativa utiliza
+um teste de
+Medicina baseado em
+Inteligência.
+
+**Teste de Medicina:**
+
+1d20 + modificador de Inteligência + Bônus de Proficiência, quando aplicável.
+
+O Bônus de
+Proficiência é acrescentado
+somente quando a
+criatura possui proficiência
+em Medicina.
+
+Especializações e demais
+modificadores aplicáveis seguem
+as regras gerais
+de testes de
+perícia.
+
+#### 1.4.1. Classe de Dificuldade
+
+A Classe de
+Dificuldade depende da
+quantidade de vezes
+que a criatura
+atingiu 0 de
+Vigor desde seu
+último Descanso Longo
+concluído.
+
+| Ocorrência | CD |
 |---|---|
-| Rolagem acima de 10 | Sucesso |
-| Rolagem abaixo de 10 | Fracasso |
+| Primeira | 15 |
+| Segunda | 20 |
+| Terceira ou posterior | 25 |
 
-A vida do personagem pende perigosamente na balança entre a sobrevivência e a derrota iminente.
+A CD máxima
+estabelecida por essa
+progressão é 25.
 
-### 1.1. Pontos de Vida Temporários
+A conclusão de
+um Descanso Longo
+reinicia o contador
+de ocorrências.
+
+#### 1.4.2. Resultado da Tentativa
+
+Caso o teste
+seja bem-sucedido, a
+criatura é estabilizada.
+
+Caso o teste
+fracasse, a criatura
+permanece em sua
+situação anterior.
+
+O fracasso no
+teste de Medicina
+não acrescenta automaticamente
+fracassos aos Testes
+de Sobrevivência da
+criatura atendida.
+
+A estabilização por
+Medicina não recupera
+Vigor.
+
+### 1.5. Recuperação
+
+Uma criatura na
+condição Morrendo pode
+recuperar Vigor mediante:
+
+- Técnicas de cura.
+- Poções restauradoras.
+- Magias curativas.
+- Resultado natural 20 em um Teste de Sobrevivência.
+- Outros efeitos que permitam recuperação de Vigor.
+
+Ao recuperar pelo
+menos 1 ponto
+de Vigor, a
+criatura encerra a
+condição Morrendo e
+a Inconsciência decorrente
+dela.
+
+Os sucessos e
+fracassos acumulados são
+zerados.
+
+A recuperação não
+reinicia o contador
+de ocorrências utilizado
+para determinar a
+CD de estabilização.
+
+#### 1.5.1. Permanência de Outras Condições
+
+A recuperação de
+Vigor não remove
+automaticamente condições provenientes
+de fontes independentes.
+
+Caso outra fonte
+continue impondo a
+condição Inconsciente, ela
+permanece aplicável.
+
+A criatura também
+permanece Caída até
+que sua postura
+seja restaurada conforme
+as regras gerais.
+
+### 1.6. Dano Recebido Enquanto Morrendo
+
+Uma criatura na
+condição Morrendo recebe
+fracassos adicionais quando
+sofre dano final
+superior a zero.
+
+| Ocorrência | Consequência |
+|---|---|
+| Dano final igual a 0 | Nenhum fracasso |
+| Dano final superior a 0 | Um fracasso |
+| Dano final positivo proveniente de Acerto Crítico | Dois fracassos |
+
+Os dois fracassos
+provenientes de um
+Acerto Crítico substituem
+o fracasso normalmente
+provocado pela ocorrência.
+
+Não são acrescentados
+ao fracasso normal.
+
+Cada ocorrência independente
+de dano deve
+ser resolvida separadamente.
+
+A quantidade de
+dados ou tipos
+de dano pertencentes
+à mesma ocorrência
+não multiplica automaticamente
+a quantidade de
+fracassos.
+
+Caso a criatura
+alcance três fracassos,
+sua morte ocorre
+imediatamente.
+
+### 1.7. Pontos de Vida Temporários
 
 A concessão de
 Pontos de Vida
@@ -92,26 +375,102 @@ o Vigor de
 uma criatura na
 condição Morrendo.
 
-A existência de
-uma reserva temporária
-não representa uma
-forma de estabilização
-ou reanimação.
+Essa concessão não
+estabiliza automaticamente a
+criatura nem encerra
+a condição.
 
-Receber Pontos de
-Vida Temporários não
-encerra automaticamente a
-condição Morrendo.
+A absorção de
+dano pelos Pontos
+de Vida Temporários
+não impede os
+fracassos provocados por
+dano final positivo.
 
-As regras específicas
-dessa condição permanecem
-aplicáveis.
+Para determinar esses
+fracassos, considera-se o
+dano final antes
+de sua distribuição
+entre os Pontos
+de Vida Temporários
+e o Vigor.
 
-As regras completas
+#### 1.7.1. Exemplo de Absorção
+
+Uma criatura possui
+0 de Vigor
+e 10 Pontos
+de Vida Temporários.
+
+Ela sofre seis
+pontos de dano
+final provenientes de
+um ataque não
+crítico.
+
+Sua reserva temporária
+é reduzida para
+quatro pontos.
+
+Apesar de todo
+o dano ter
+sido absorvido, a
+criatura recebe um
+fracasso em seus
+Testes de Sobrevivência.
+
+As regras gerais
 de Pontos de
 Vida Temporários estão
 disponíveis no Capítulo 7,
 seção 19.
+
+### 1.8. Morte
+
+Uma criatura morre
+ao acumular três
+fracassos em seus
+Testes de Sobrevivência.
+
+Fracassos provenientes de
+rolagens e ocorrências
+de dano são
+considerados conjuntamente.
+
+A morte encerra
+a resolução dos
+Testes de Sobrevivência.
+
+Uma criatura morta
+não pode ser
+recuperada mediante cura
+convencional, estabilização médica
+ou concessão de
+Pontos de Vida
+Temporários.
+
+Efeitos capazes de
+restaurar uma criatura
+morta à vida
+devem possuir autorização
+explícita em suas
+respectivas regras.
+
+### 1.9. Regras Específicas
+
+Habilidades, magias, itens
+e outras mecânicas
+podem estabelecer exceções
+às regras gerais
+da condição Morrendo.
+
+Uma exceção modifica
+somente os aspectos
+explicitamente estabelecidos por
+sua descrição.
+
+As demais regras
+permanecem aplicáveis.
 
 ---
 
