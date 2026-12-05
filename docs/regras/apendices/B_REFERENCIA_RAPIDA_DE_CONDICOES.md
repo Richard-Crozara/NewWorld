@@ -1023,6 +1023,8 @@ Vigor.
 ### 18.3. Estabilização por Medicina
 
 - Exige uma Ação.
+- O alvo deve estar Morrendo e não estar estabilizado.
+- Criaturas já estabilizadas não podem receber novas tentativas de estabilização convencional.
 - Alcance de até 1,5 metro.
 - Exige condições físicas para realizar a intervenção.
 - Utiliza um teste de Medicina baseado em Inteligência.
@@ -1122,7 +1124,9 @@ estabelecer exceções.
 
 - Exige que a criatura esteja estabilizada.
 - Recupera naturalmente 1 ponto de Vigor após 1d4 horas de repouso adequado.
-- A rolagem ocorre uma única vez no momento da estabilização.
+- A rolagem ocorre uma única vez na transição do estado instável para o estado estabilizado.
+- Cuidados médicos adicionais não renovam a estabilização nem alteram o resultado da rolagem.
+- Uma criatura já estabilizada não pode realizar uma nova rolagem de recuperação natural, salvo mediante regra específica.
 - O Mestre determina se as condições permitem a recuperação.
 - A perda da estabilização descarta o progresso acumulado.
 - Uma nova estabilização exige uma nova rolagem.
