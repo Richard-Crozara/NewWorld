@@ -28,6 +28,8 @@ Durante um combate, os participantes agem em uma ordem definida pela iniciativa,
 - [18. Resumo Rápido](#18-resumo-rápido)
 - [19. Pontos de Vida Temporários](#19-pontos-de-vida-temporários)
 - [20. Morte Instantânea por Dano Massivo](#20-morte-instantânea-por-dano-massivo)
+- [21. Dano Não Letal](#21-dano-não-letal)
+- [22. Captura e Rendição](#22-captura-e-rendição)
 
 ---
 
@@ -3662,6 +3664,249 @@ estão disponíveis no
 Capítulo 6,
 subseção 1.12.
 
+---
+
+## 21. Dano Não Letal
+
+Uma criatura pode realizar ataques com a intenção de incapacitar um alvo sem provocar sua morte.
+
+O dano não letal representa uma intenção durante a realização do ataque, não constituindo um tipo independente de dano.
+
+### 21.1. Declaração
+
+A intenção de causar dano não letal deve ser declarada antes da realização da rolagem de ataque.
+
+Caso o ataque não exija uma rolagem de ataque, a declaração deve ocorrer antes de sua resolução.
+
+A intenção não pode ser modificada retroativamente após conhecer o resultado do ataque ou do dano causado.
+
+A declaração de dano não letal não impõe automaticamente penalidades, Desvantagem ou redução de dano.
+
+### 21.2. Compatibilidade dos Ataques
+
+A possibilidade de realizar um ataque não letal depende de sua natureza e da capacidade de controlar suas consequências.
+
+| Tipo de Ataque | Permissão Padrão |
+|---|---|
+| Ataque desarmado | Permitido |
+| Arma corpo a corpo contundente | Permitido |
+| Arma corpo a corpo cortante | Permitido mediante uso controlado |
+| Arma corpo a corpo perfurante | Permitido mediante uso controlado |
+| Arma de fogo | Não permitido por padrão |
+| Arco e besta | Não permitido por padrão |
+| Explosões | Não permitido por padrão |
+| Magias ofensivas | Conforme sua natureza |
+| Dano periódico | Não permitido por padrão |
+| Habilidades especificamente não letais | Permitido |
+
+O Mestre determina a compatibilidade de ataques cuja natureza não permita uma classificação imediata.
+
+#### 21.2.1. Uso Controlado de Armas
+
+Uma arma pode ser utilizada de maneira diferente de sua aplicação ofensiva convencional para realizar um ataque não letal.
+
+Uma espada, por exemplo, pode ser utilizada para atingir uma criatura com sua parte não cortante.
+
+As propriedades ofensivas da arma somente permanecem aplicáveis quando forem compatíveis com a forma de ataque utilizada.
+
+A declaração de dano não letal, por si só, não modifica o tipo de dano da ocorrência.
+
+Caso a forma de utilização da arma seja modificada, o Mestre determina quais características permanecem aplicáveis.
+
+#### 21.2.2. Magias e Habilidades
+
+Magias e habilidades podem ser utilizadas de maneira não letal quando sua natureza permitir o controle adequado de suas consequências.
+
+A possibilidade de controlar uma manifestação não concede automaticamente a capacidade de tornar qualquer magia não letal.
+
+Magias, habilidades, armas, munições e equipamentos especificamente destinados à incapacitação podem estabelecer suas próprias regras.
+
+### 21.3. Resolução do Dano
+
+O dano não letal utiliza as regras convencionais de resolução de ataques e dano.
+
+Permanecem aplicáveis:
+
+- Classe de Armadura.
+- Esquiva.
+- Bloqueio.
+- Acertos Críticos.
+- Reduções de dano.
+- Resistências.
+- Vulnerabilidades.
+- Imunidades.
+- Pontos de Vida Temporários.
+
+A declaração de dano não letal modifica as consequências da ocorrência responsável por reduzir o Vigor positivo do alvo a 0.
+
+#### 21.3.1. Alvo com Vigor Positivo
+
+Caso o alvo permaneça com Vigor superior a 0 após a resolução do dano, nenhuma consequência adicional é aplicada exclusivamente pela declaração de dano não letal.
+
+#### 21.3.2. Nocaute
+
+Caso um ataque não letal reduza o Vigor positivo do alvo a 0 sem provocar morte instantânea, o alvo entra na condição Morrendo e é imediatamente estabilizado.
+
+O alvo:
+
+- Permanece com 0 de Vigor.
+- Fica Inconsciente e Caído.
+- É considerado estabilizado.
+- Possui zero sucessos e zero fracassos acumulados.
+- Não realiza Testes de Sobrevivência enquanto permanecer estabilizado.
+- Inicia seu período de recuperação natural.
+
+Essa resolução também se aplica às criaturas que normalmente morreriam ao atingir 0 de Vigor.
+
+O nocaute não constitui uma condição universal independente.
+
+Suas consequências são determinadas pelas regras de Morrendo, estabilização e recuperação natural.
+
+#### 21.3.3. Recuperação do Nocaute
+
+Uma criatura nocauteada pode recuperar Vigor pelas mesmas fontes disponíveis às demais criaturas estabilizadas.
+
+A recuperação natural exige 1d4 horas em condições adequadas de repouso.
+
+A recuperação de Vigor respeita as regras estabelecidas no Capítulo 6, seção 1.
+
+### 21.4. Interação com Morte Instantânea
+
+A declaração de dano não letal não impede automaticamente a morte instantânea por dano massivo.
+
+Caso o dano excedente seja igual ou superior ao Vigor máximo do alvo, a morte instantânea ocorre normalmente.
+
+A verificação de morte instantânea possui prioridade sobre a resolução do nocaute.
+
+Regras específicas podem estabelecer exceções.
+
+#### 21.4.1. Exemplo
+
+Uma criatura possui 40 pontos de Vigor máximo, 8 pontos de Vigor atual e não possui Pontos de Vida Temporários.
+
+| Dano Não Letal | Dano Excedente | Resultado |
+|---|---|---|
+| 5 | 0 | Permanece com 3 de Vigor |
+| 8 | 0 | Nocaute |
+| 20 | 12 | Nocaute |
+| 47 | 39 | Nocaute |
+| 48 | 40 | Morte instantânea |
+| 60 | 52 | Morte instantânea |
+
+Cada linha representa uma ocorrência independente de dano.
+
+### 21.5. Criaturas com Vigor Igual a 0
+
+A declaração de dano não letal não concede proteção adicional a uma criatura que já possua 0 de Vigor.
+
+Ocorrências de dano contra criaturas na condição Morrendo seguem as regras gerais de aplicação de fracassos nos Testes de Sobrevivência.
+
+Uma criatura estabilizada que sofra dano final positivo perde sua estabilização e recebe os fracassos correspondentes.
+
+A morte instantânea por dano massivo continua sendo verificada normalmente.
+
+Um ataque não letal não constitui uma forma de estabilização de criaturas que já possuam 0 de Vigor.
+
+### 21.6. Regras Específicas
+
+Magias, habilidades, armas, munições, equipamentos e outros efeitos podem estabelecer exceções às regras gerais de dano não letal.
+
+Uma exceção modifica somente os aspectos explicitamente estabelecidos por sua descrição.
+
+As demais regras permanecem aplicáveis.
+
+---
+
+## 22. Captura e Rendição
+
+A incapacitação de uma criatura não representa automaticamente sua captura.
+
+O nocaute, a contenção e a rendição possuem consequências distintas.
+
+### 22.1. Distinção entre Estados
+
+| Situação | Descrição |
+|---|---|
+| Nocauteada | Criatura Inconsciente e estabilizada em decorrência de dano não letal |
+| Capturada | Criatura submetida a um meio adequado de contenção |
+| Rendida | Criatura que interrompeu voluntariamente sua resistência |
+| Restringida | Criatura submetida aos efeitos da condição Restringido |
+
+Essas situações podem coexistir quando suas respectivas condições forem atendidas.
+
+A captura e a rendição não constituem condições universais independentes.
+
+### 22.2. Captura de Criaturas
+
+A captura exige a aplicação de um meio adequado de contenção.
+
+Podem ser utilizados:
+
+- Cordas.
+- Algemas.
+- Equipamentos de contenção.
+- Magias.
+- Habilidades.
+- Outros meios adequados.
+
+O Mestre determina a viabilidade da contenção considerando o tamanho, a anatomia, as capacidades da criatura e os recursos disponíveis.
+
+#### 22.2.1. Contenção Física em Combate
+
+A aplicação de uma contenção física convencional durante o combate exige uma Ação.
+
+A utilização da Ação não garante automaticamente o sucesso da contenção.
+
+Os requisitos, testes e limitações dependem do meio utilizado e das circunstâncias da tentativa.
+
+Magias, habilidades e equipamentos específicos podem estabelecer outros custos e formas de aplicação.
+
+#### 22.2.2. Efeitos da Contenção
+
+As consequências mecânicas da contenção são determinadas pelas regras do meio utilizado.
+
+A captura não aplica automaticamente todas as consequências da condição Restringido.
+
+Caso o meio de contenção aplique essa condição, suas regras gerais permanecem aplicáveis.
+
+#### 22.2.3. Recuperação da Consciência
+
+Uma criatura capturada que recupere a consciência não é automaticamente libertada de sua contenção.
+
+Os efeitos de contenção permanecem enquanto suas respectivas condições de manutenção forem atendidas.
+
+A recuperação de Vigor não remove automaticamente cordas, algemas, magias ou outros meios de contenção.
+
+#### 22.2.4. Fuga da Contenção
+
+Uma criatura pode tentar escapar conforme as regras do meio de contenção utilizado.
+
+Os testes, Classes de Dificuldade, custos e demais requisitos dependem das características desse meio.
+
+Não existe uma Classe de Dificuldade universal aplicável a todos os meios de contenção.
+
+### 22.3. Rendição Voluntária
+
+Uma criatura pode interromper voluntariamente sua resistência sem precisar atingir 0 de Vigor.
+
+A rendição representa uma decisão narrativa da criatura.
+
+A rendição não:
+
+- Reduz automaticamente o Vigor.
+- Aplica automaticamente Inconsciente.
+- Aplica automaticamente Incapacitado.
+- Aplica automaticamente Restringido.
+- Remove automaticamente armas ou equipamentos.
+- Impede mecanicamente que a criatura volte a agir.
+
+Caso seja necessário impedir que uma criatura rendida volte a atacar ou tente fugir, devem ser utilizados meios adequados de contenção.
+
+### 22.4. Regras Específicas
+
+Magias, habilidades, equipamentos e outros efeitos podem estabelecer formas específicas de incapacitação, captura, contenção ou rendição.
+
+Essas regras prevalecem sobre as regras gerais somente nos aspectos explicitamente modificados por suas descrições.
 
 ## Navegação
 
