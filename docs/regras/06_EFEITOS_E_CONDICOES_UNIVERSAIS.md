@@ -3355,6 +3355,22 @@ participantes do combate
 não modifica a
 duração desse período.
 
+**Independência da Referência Temporal**
+
+A referência temporal individual permanece vinculada ao ponto original da ordem de iniciativa, independentemente da criatura cujo turno estava ocorrendo no momento da criação.
+
+Alterações de iniciativa, entrada, morte ou remoção de criaturas não modificam automaticamente essa referência.
+
+O ponto de referência permanece válido enquanto a manifestação estiver ativa, mesmo quando nenhuma criatura possuir um turno naquela posição.
+
+A preservação da referência temporal não impede o encerramento da manifestação por outras regras aplicáveis.
+
+As alterações na ordem de iniciativa não reiniciam a duração restante, o saldo temporal da Sustentação ou o progresso temporal anteriormente contabilizado.
+
+Cada período temporal deve ser contabilizado uma única vez.
+
+As regras completas de independência e preservação das referências temporais estão disponíveis no Capítulo 7, subseção 2.1.3.
+
 **Aplicação Inicial**
 
 A manifestação começa
