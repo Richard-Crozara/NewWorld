@@ -34,6 +34,8 @@ Este apêndice reúne as principais mecânicas do sistema para consulta rápida 
 - [26. Resumo das Fórmulas](#26-resumo-das-fórmulas)
 - [27. Pontos de Vida Temporários](#27-pontos-de-vida-temporários)
 - [28. Morrendo e Testes de Sobrevivência](#28-morrendo-e-testes-de-sobrevivência)
+- [29. Dano Não Letal](#29-dano-não-letal)
+- [30. Captura e Rendição](#30-captura-e-rendição)
 
 ---
 
@@ -2379,6 +2381,19 @@ As regras completas
 estão disponíveis no
 Capítulo 6,
 seção 1.
+
+### 28.13. Nocaute por Dano Não Letal
+
+- Uma ocorrência válida de dano não letal que reduza o Vigor positivo a 0 provoca Morrendo com estabilização imediata.
+- A regra também se aplica às criaturas que normalmente morreriam ao atingir 0 de Vigor.
+- A morte instantânea possui prioridade.
+- A criatura permanece Inconsciente e Caída.
+- A criatura não realiza Testes de Sobrevivência enquanto estabilizada.
+- A recuperação natural exige 1d4 horas de repouso adequado.
+- Dano posterior segue as regras gerais de Morrendo.
+- A declaração não letal não estabiliza criaturas que já possuam 0 de Vigor.
+
+As regras completas estão disponíveis no Capítulo 7, seção 21.
 
 ---
 
