@@ -26,6 +26,8 @@ Durante um combate, os participantes agem em uma ordem definida pela iniciativa,
 - [16. Magias](#16-magias)
 - [17. Rolagens e Fórmulas](#17-rolagens-e-fórmulas)
 - [18. Resumo Rápido](#18-resumo-rápido)
+- [19. Pontos de Vida Temporários](#19-pontos-de-vida-temporários)
+- [20. Morte Instantânea por Dano Massivo](#20-morte-instantânea-por-dano-massivo)
 
 ---
 
@@ -3195,14 +3197,29 @@ seguinte ordem:
 2. Resolução das defesas e modificadores aplicáveis.
 3. Determinação do dano final.
 4. Absorção pelos Pontos de Vida Temporários.
-5. Aplicação do dano excedente ao Vigor.
-6. Resolução das consequências do dano.
+5. Aplicação do dano restante ao Vigor.
+6. Verificação de morte instantânea por dano massivo, quando aplicável.
+7. Resolução das demais consequências do dano.
 
 Essa sequência não
 substitui as regras
 específicas de cálculo
 e resolução do
 dano.
+
+A morte instantânea
+por dano massivo
+considera o excedente
+após a absorção
+pelos Pontos de
+Vida Temporários e
+a redução do
+Vigor a 0.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 1.12.
 
 #### 19.2.2. Exemplo de Absorção
 
@@ -3548,7 +3565,103 @@ sua descrição.
 As demais regras
 permanecem aplicáveis.
 
+### 19.11. Interação com Morte Instantânea
+
+Os Pontos de
+Vida Temporários são
+considerados na determinação
+do dano excedente
+utilizado para verificar
+a morte instantânea
+por dano massivo.
+
+A quantidade de
+dano absorvida pela
+reserva temporária não
+integra o dano
+excedente.
+
+Essa regra é
+diferente da determinação
+dos fracassos provocados
+por dano enquanto
+Morrendo.
+
+Os fracassos consideram
+o dano final
+antes da absorção
+pelos Pontos de
+Vida Temporários.
+
+A morte instantânea
+considera o dano
+excedente após essa
+absorção e a
+aplicação do dano
+ao Vigor.
+
+| Mecânica | Valor Considerado |
+|---|---|
+| Teste de Concentração | Dano final antes da absorção |
+| Fracassos enquanto Morrendo | Dano final antes da absorção |
+| Morte instantânea | Dano excedente após absorção e aplicação ao Vigor |
+
+As regras completas
+de morte instantânea
+estão disponíveis no
+Capítulo 6,
+subseção 1.12.
+
 ---
+
+## 20. Morte Instantânea por Dano Massivo
+
+Uma criatura pode
+morrer instantaneamente quando
+o dano excedente
+de uma ocorrência
+for igual ou
+superior ao seu
+Vigor máximo.
+
+O dano excedente
+é determinado após
+a absorção pelos
+Pontos de Vida
+Temporários e a
+redução do Vigor
+atual a 0.
+
+A morte instantânea
+possui prioridade sobre
+a aplicação da
+condição Morrendo.
+
+### 20.1. Fórmula
+
+Dano Excedente:
+
+    Máximo entre 0 e:
+    Dano Final - Dano Absorvido - Vigor Anterior
+
+Morte Instantânea:
+
+    Dano Excedente >= Vigor Máximo
+
+### 20.2. Aplicação
+
+- Cada ocorrência de dano é verificada independentemente.
+- Pontos de Vida Temporários reduzem o dano excedente.
+- A regra também se aplica a criaturas com 0 de Vigor.
+- A morte instantânea não exige Testes de Sobrevivência.
+- A ocorrência inicial que provoca Morrendo não concede automaticamente fracassos.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas
+estão disponíveis no
+Capítulo 6,
+subseção 1.12.
+
 
 ## Navegação
 
