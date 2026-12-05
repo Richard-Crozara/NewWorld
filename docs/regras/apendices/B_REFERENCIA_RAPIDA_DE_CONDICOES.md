@@ -1205,6 +1205,28 @@ seção 1.
 Regras específicas podem
 estabelecer exceções.
 
+### 18.13. Nocaute por Dano Não Letal
+
+Uma ocorrência válida de dano não letal que reduza o Vigor positivo de uma criatura a 0 provoca Morrendo com estabilização imediata, desde que não ocorra morte instantânea.
+
+Essa regra também se aplica às criaturas que normalmente morreriam ao atingir 0 de Vigor.
+
+Uma criatura nocauteada:
+
+- Permanece com 0 de Vigor.
+- Fica Inconsciente e Caída.
+- É considerada estabilizada.
+- Não realiza Testes de Sobrevivência enquanto permanecer estabilizada.
+- Inicia seu período de recuperação natural.
+
+O nocaute não constitui uma condição universal independente.
+
+Ocorrências posteriores de dano seguem as regras gerais de Morrendo, mesmo quando declaradas não letais.
+
+A recuperação de Vigor não remove automaticamente meios de contenção ou condições provenientes de fontes independentes.
+
+As regras completas estão disponíveis no Capítulo 7, seção 21.
+
 ---
 
 ## 19. Paralisado
