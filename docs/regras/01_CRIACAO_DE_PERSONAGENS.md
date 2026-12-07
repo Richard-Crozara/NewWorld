@@ -326,6 +326,68 @@ A quantidade de fontes que concedem uma mesma proficiência não modifica o valo
 
 A Especialização modifica o valor aplicado conforme suas próprias regras, não constituindo um acúmulo de proficiências.
 
+##### Proficiências Obrigatórias
+
+Proficiências obrigatórias são aquelas concedidas diretamente por uma característica, sem permitir que o jogador escolha entre diferentes opções.
+
+Quando duas ou mais características concederem obrigatoriamente a mesma proficiência, o personagem permanecerá proficiente, mas as concessões duplicadas não fornecerão benefícios adicionais.
+
+A duplicação de uma proficiência obrigatória não concede automaticamente o direito de substituí-la por outra proficiência.
+
+##### Proficiências à Escolha
+
+Quando uma característica permitir que o jogador escolha uma ou mais proficiências, deverão ser selecionadas opções nas quais o personagem ainda não seja proficiente.
+
+As escolhas deverão respeitar a quantidade e a lista de opções disponibilizadas pela característica responsável pela concessão.
+
+Uma proficiência já adquirida não poderá ser selecionada novamente e não consumirá uma das escolhas disponíveis.
+
+A existência de uma proficiência duplicada não permite selecionar opções que estejam fora da lista autorizada.
+
+##### Ausência de Opções Disponíveis
+
+Caso a quantidade de proficiências disponíveis seja inferior à quantidade de escolhas concedidas, o jogador poderá selecionar todas as opções válidas restantes.
+
+As escolhas excedentes serão perdidas, não podendo ser armazenadas, transferidas ou convertidas automaticamente em outros benefícios.
+
+##### Ordem de Seleção durante a Criação
+
+Durante a criação do personagem, todas as proficiências obrigatórias concedidas pela raça, classe e antecedente deverão ser identificadas antes da seleção das proficiências à escolha.
+
+As proficiências já adquiridas deverão ser consideradas indisponíveis durante as escolhas posteriores.
+
+A ordem de apresentação das etapas de criação do personagem não altera essas regras.
+
+##### Exemplos de Aplicação
+
+**Exemplo 1 — Proficiências Obrigatórias Duplicadas**
+
+Uma raça concede obrigatoriamente proficiência em Percepção, e o antecedente escolhido também concede obrigatoriamente essa mesma proficiência.
+
+O personagem permanece proficiente em Percepção, sem receber uma proficiência adicional ou Especialização.
+
+**Exemplo 2 — Proficiências à Escolha**
+
+Um antecedente concede proficiência em Furtividade e Prestidigitação.
+
+A classe escolhida permite selecionar quatro perícias entre uma lista que inclui Furtividade e Prestidigitação.
+
+Como o personagem já possui essas duas proficiências, deverá selecionar outras quatro perícias disponíveis na lista da classe, caso existam opções suficientes.
+
+**Exemplo 3 — Ausência de Opções**
+
+Uma característica permite escolher três proficiências entre cinco opções disponíveis.
+
+Entretanto, o personagem já possui quatro dessas proficiências.
+
+Nesse caso, poderá selecionar apenas a proficiência restante, perdendo as outras duas escolhas.
+
+##### Regras Específicas
+
+Características e habilidades específicas podem estabelecer exceções às regras de concessão e seleção de proficiências.
+
+A duplicação de uma proficiência não concede Especialização, salvo quando uma regra específica determinar expressamente esse benefício.
+
 #### Especialização
 
 Quando uma característica ou habilidade conceder Especialização, o Bônus de Proficiência será duplicado nos testes correspondentes.
