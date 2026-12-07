@@ -515,7 +515,135 @@ Ao subir de nível, um personagem pode receber novos benefícios, como:
 
 A progressão de cada classe está detalhada em seu respectivo capítulo.
 
-O momento em que um personagem sobe de nível é definido pelo Mestre, podendo ocorrer por experiência, marcos da campanha ou outros métodos escolhidos para a mesa.
+### Métodos de Progressão
+
+O método de progressão dos personagens será definido pelo Mestre conforme as características e necessidades da campanha.
+
+O New World possui quatro métodos convencionais de progressão:
+
+- Pontos de Experiência;
+- Marcos Narrativos;
+- Progressão Híbrida;
+- Progressão Personalizada.
+
+O método escolhido deverá ser comunicado aos jogadores.
+
+#### Pontos de Experiência
+
+Os Pontos de Experiência (XP) representam o aprendizado e o desenvolvimento adquiridos pelo personagem ao longo de suas aventuras.
+
+O Mestre pode conceder experiência por diferentes acontecimentos, incluindo:
+
+- Derrota de inimigos;
+- Conclusão de missões;
+- Superação de desafios;
+- Resolução de enigmas;
+- Descobertas importantes;
+- Desenvolvimento narrativo;
+- Conquista de objetivos individuais ou coletivos.
+
+A quantidade de experiência concedida será determinada pelo Mestre, considerando as características e a relevância de cada acontecimento.
+
+A experiência adquirida é acumulativa e não é consumida quando o personagem sobe de nível.
+
+O nível do personagem é determinado pela quantidade total de experiência acumulada, conforme a tabela de progressão.
+
+##### Tabela de Progressão de Experiência
+
+| Nível do Personagem | Experiência Acumulada Necessária |
+|---:|---:|
+| 1 | 0 |
+| 2 | 300 |
+| 3 | 900 |
+| 4 | 2.700 |
+| 5 | 6.500 |
+| 6 | 14.000 |
+| 7 | 23.000 |
+| 8 | 34.000 |
+| 9 | 48.000 |
+| 10 | 64.000 |
+| 11 | 85.000 |
+| 12 | 100.000 |
+| 13 | 120.000 |
+| 14 | 140.000 |
+| 15 | 165.000 |
+| 16 | 195.000 |
+| 17 | 225.000 |
+| 18 | 265.000 |
+| 19 | 305.000 |
+| 20 | 355.000 |
+
+Os valores apresentados representam a quantidade total de experiência necessária para alcançar cada nível, e não a quantidade adicional necessária para avançar a partir do nível anterior.
+
+##### Exemplo de Progressão por Experiência
+
+Um personagem de nível 8 possui 40.000 Pontos de Experiência acumulados.
+
+Após concluir uma missão, recebe 8.000 Pontos de Experiência.
+
+Sua experiência acumulada passa a ser:
+
+40.000 + 8.000 = 48.000 XP
+
+Como atingiu a quantidade necessária para alcançar o nível 9, o personagem torna-se elegível para a progressão correspondente.
+
+Os 48.000 Pontos de Experiência permanecem registrados em sua ficha.
+
+#### Marcos Narrativos
+
+Nesse método, os personagens evoluem ao alcançar acontecimentos importantes determinados pelo Mestre.
+
+Esses acontecimentos podem incluir:
+
+- Conclusão de missões importantes;
+- Encerramento de arcos narrativos;
+- Derrota de antagonistas relevantes;
+- Superação de grandes desafios;
+- Conquista de objetivos importantes para a campanha.
+
+A evolução por Marcos Narrativos não exige o acúmulo de Pontos de Experiência.
+
+O Mestre determina quando os acontecimentos justificam a progressão de nível dos personagens.
+
+#### Progressão Híbrida
+
+A Progressão Híbrida combina os métodos de Pontos de Experiência e Marcos Narrativos.
+
+Os personagens acumulam experiência normalmente durante suas aventuras, podendo evoluir ao atingir os valores estabelecidos na tabela de progressão.
+
+Entretanto, o Mestre também pode conceder experiência adicional ou determinar diretamente uma progressão de nível em razão de acontecimentos importantes da campanha.
+
+Quando uma progressão de nível for concedida diretamente pelo Mestre, a experiência acumulada do personagem deverá ser ajustada, quando necessário, para alcançar o valor mínimo correspondente ao novo nível.
+
+Esse ajuste não deverá reduzir a experiência que o personagem já possui.
+
+A experiência continuará sendo acumulada normalmente após a progressão.
+
+##### Exemplo de Progressão Híbrida
+
+Um personagem de nível 8 possui 40.000 Pontos de Experiência acumulados.
+
+Após concluir um arco narrativo importante, o Mestre determina sua progressão para o nível 9.
+
+Como o nível 9 exige 48.000 Pontos de Experiência, a experiência acumulada do personagem é ajustada para esse valor.
+
+A partir desse momento, o personagem continua acumulando experiência normalmente, tendo como próximo objetivo os 64.000 Pontos de Experiência necessários para alcançar o nível 10.
+
+#### Progressão Personalizada
+
+O Mestre pode estabelecer métodos personalizados de progressão conforme as características e necessidades da campanha.
+
+Esses métodos podem incluir:
+
+- Tabelas alternativas de experiência;
+- Progressão baseada na quantidade de sessões;
+- Conclusão de objetivos específicos;
+- Critérios individuais ou coletivos;
+- Combinações entre diferentes métodos de progressão.
+
+Os critérios utilizados deverão ser comunicados aos jogadores.
+
+A utilização de um método personalizado não modifica automaticamente os benefícios concedidos pela progressão de cada classe.
 
 ### Evolução Narrativa
 
