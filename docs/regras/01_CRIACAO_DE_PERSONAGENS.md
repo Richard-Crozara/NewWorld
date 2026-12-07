@@ -146,7 +146,29 @@ Nesses casos, o modificador do atributo continua sendo calculado utilizando a f�
 
 ### Bônus de Proficiência
 
+### Bônus de Proficiência
+
 O Bônus de Proficiência representa o treinamento e a experiência adquiridos pelo personagem ao longo de sua progressão.
+
+#### Progressão do Bônus de Proficiência
+
+O valor do Bônus de Proficiência é determinado pelo nível total do personagem, independentemente de sua classe, raça ou antecedente.
+
+Todas as classes utilizam a mesma progressão universal.
+
+| Nível do Personagem | Bônus de Proficiência |
+|---|---:|
+| 1–4 | +2 |
+| 5–8 | +3 |
+| 9–12 | +4 |
+| 13–16 | +5 |
+| 17–20 | +6 |
+
+O Bônus de Proficiência é atualizado automaticamente quando o personagem atinge um nível correspondente a um novo valor da tabela.
+
+Essa atualização modifica todos os cálculos que utilizam o Bônus de Proficiência do personagem, respeitando as regras de aplicação de cada cálculo.
+
+#### Aplicação do Bônus de Proficiência
 
 Sua aplicação depende do tipo de rolagem realizada.
 
@@ -160,6 +182,14 @@ Sua aplicação depende do tipo de rolagem realizada.
 | Iniciativa | Não se aplica, salvo regra específica |
 | CD de habilidade | Aplicado automaticamente quando previsto na fórmula |
 | Teste simples de atributo | Não se aplica, salvo regra específica |
+
+#### Acúmulo de Proficiências
+
+O Bônus de Proficiência não é acumulado quando o personagem possui a mesma proficiência concedida por múltiplas fontes.
+
+A quantidade de fontes que concedem uma mesma proficiência não modifica o valor do bônus aplicado.
+
+A Especialização modifica o valor aplicado conforme suas próprias regras, não constituindo um acúmulo de proficiências.
 
 #### Especialização
 
