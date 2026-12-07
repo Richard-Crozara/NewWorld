@@ -363,6 +363,20 @@ Armas com Acuidade podem utilizar Destreza no lugar de Força.
 
 As regras completas estão disponíveis no Capítulo 1, na subseção Bônus de Proficiência.
 
+### Concessão e Seleção de Proficiências
+
+- Proficiências duplicadas não acumulam o Bônus de Proficiência.
+- Proficiências obrigatórias duplicadas não concedem substituições automáticas.
+- Proficiências à escolha devem ser selecionadas entre as opções autorizadas que o personagem ainda não possui.
+- Proficiências já adquiridas não consomem escolhas disponíveis.
+- As escolhas não podem ultrapassar os limites da lista autorizada.
+- Na ausência de opções válidas suficientes, as escolhas excedentes são perdidas.
+- Durante a criação, as proficiências obrigatórias são identificadas antes das proficiências à escolha.
+- Proficiências duplicadas não concedem Especialização automaticamente.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas estão disponíveis no Capítulo 1, na subseção Acúmulo de Proficiências.
+
 ### Aplicação da Proficiência
 
 O Bônus de Proficiência é aplicado apenas quando o personagem possui proficiência com a arma utilizada.
