@@ -344,6 +344,25 @@ Armas com Acuidade podem utilizar Destreza no lugar de Força.
 
 `1d20 + Destreza + Bônus de Proficiência (quando proficiente)`
 
+### Progressão do Bônus de Proficiência
+
+| Nível do Personagem | Bônus de Proficiência |
+|---|---:|
+| 1–4 | +2 |
+| 5–8 | +3 |
+| 9–12 | +4 |
+| 13–16 | +5 |
+| 17–20 | +6 |
+
+- Determinado pelo nível total do personagem.
+- Progressão universal para todas as classes.
+- Atualizado automaticamente conforme a progressão do personagem.
+- Proficiências concedidas por múltiplas fontes não acumulam o bônus.
+- A Especialização duplica o bônus nos testes correspondentes.
+- Regras específicas podem estabelecer exceções.
+
+As regras completas estão disponíveis no Capítulo 1, na subseção Bônus de Proficiência.
+
 ### Aplicação da Proficiência
 
 O Bônus de Proficiência é aplicado apenas quando o personagem possui proficiência com a arma utilizada.
