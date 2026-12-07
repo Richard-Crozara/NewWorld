@@ -43,64 +43,34 @@ Sempre que um efeito utilizar um destes termos, ele segue exatamente as regras d
 
 ## 1. Morrendo
 
-Quando o Vigor
-de uma criatura
-atinge 0, deve
-ser verificada a
-possibilidade de morte
-instantânea por dano
-massivo.
+Quando o Vigor de uma criatura atinge 0, deve ser verificada a possibilidade de morte instantânea por dano massivo.
 
-Caso não ocorra
-morte instantânea, a
-aplicação da condição
-Morrendo respeita as
-regras estabelecidas na
-subseção 1.14.
+Caso não ocorra morte instantânea, a aplicação da condição Morrendo respeita as regras estabelecidas na subseção 1.14.
 
-Personagens jogadores e
-NPCs aliados entram
-na condição Morrendo
-por padrão.
+Personagens jogadores e NPCs aliados entram na condição Morrendo por padrão.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 A condição Morrendo permanece até que a criatura recupere pelo menos 1 ponto de Vigor ou morra.
 
 A estabilização interrompe os Testes de Sobrevivência, mas não encerra a condição Morrendo nem suas consequências.
 
-Não existe um
-limite fixo de
-três turnos para
-a resolução dessa
-condição.
+Não existe um limite fixo de três turnos para a resolução dessa condição.
 
 ### 1.1. Aplicação da Condição
 
-Ao entrar na
-condição Morrendo, a
-criatura fica Inconsciente
-e Caída.
+Ao entrar na condição Morrendo, a criatura fica Inconsciente e Caída.
 
-As consequências decorrentes
-da condição Inconsciente
-permanecem aplicáveis, incluindo:
+As consequências decorrentes da condição Inconsciente permanecem aplicáveis, incluindo:
 
 - Incapacitado.
 - Deslocamento igual a 0.
 - Encerramento da Concentração.
 - Impedimento de realizar pagamentos voluntários de Sustentação.
 
-A Sustentação segue
-suas próprias regras
-de manutenção e
-encerramento.
+A Sustentação segue suas próprias regras de manutenção e encerramento.
 
-A condição Morrendo
-não concede automaticamente
-Vulnerabilidade a tipos
-de dano.
+A condição Morrendo não concede automaticamente Vulnerabilidade a tipos de dano.
 
 ### 1.2. Testes de Sobrevivência
 
@@ -108,14 +78,9 @@ Enquanto estiver Morrendo e não estiver estabilizada, a criatura realiza Testes
 
 Fora de combate, os testes são realizados conforme a contabilização temporal individual da criatura.
 
-O teste utiliza
-uma rolagem de
-1d20 puro.
+O teste utiliza uma rolagem de 1d20 puro.
 
-Não são acrescentados
-modificadores de atributos
-ou Bônus de
-Proficiência.
+Não são acrescentados modificadores de atributos ou Bônus de Proficiência.
 
 | Resultado Natural | Consequência |
 |---|---|
@@ -124,83 +89,45 @@ Proficiência.
 | 10 a 19 | Um sucesso |
 | 20 | Recupera 1 ponto de Vigor |
 
-Os sucessos e
-fracassos são acumulados
-independentemente.
+Os sucessos e fracassos são acumulados independentemente.
 
-Não precisam ocorrer
-de maneira consecutiva.
+Não precisam ocorrer de maneira consecutiva.
 
-Ao acumular três
-sucessos, a criatura
-é estabilizada.
+Ao acumular três sucessos, a criatura é estabilizada.
 
-Ao acumular três
-fracassos, a criatura
-morre.
+Ao acumular três fracassos, a criatura morre.
 
 #### 1.2.1. Resultado Natural 20
 
-Um resultado natural
-20 recupera imediatamente
-1 ponto de
-Vigor da criatura.
+Um resultado natural 20 recupera imediatamente 1 ponto de Vigor da criatura.
 
-Essa recuperação encerra
-a condição Morrendo,
-conforme as regras
-de recuperação.
+Essa recuperação encerra a condição Morrendo, conforme as regras de recuperação.
 
-O resultado não
-representa apenas um
-sucesso adicional no
-Teste de Sobrevivência.
+O resultado não representa apenas um sucesso adicional no Teste de Sobrevivência.
 
 ### 1.3. Estabilização
 
-Uma criatura pode
-ser estabilizada mediante:
+Uma criatura pode ser estabilizada mediante:
 
 - Acúmulo de três sucessos nos Testes de Sobrevivência.
 - Teste de Medicina bem-sucedido realizado por outra criatura.
 - Habilidade, magia ou efeito que explicitamente permita estabilização.
 
-Uma criatura estabilizada
-permanece com 0
-de Vigor e
-Inconsciente.
+Uma criatura estabilizada permanece com 0 de Vigor e Inconsciente.
 
-Ela deixa de
-realizar Testes de
-Sobrevivência enquanto permanecer
-estabilizada.
+Ela deixa de realizar Testes de Sobrevivência enquanto permanecer estabilizada.
 
-Seus sucessos e
-fracassos acumulados são
-zerados.
+Seus sucessos e fracassos acumulados são zerados.
 
-A estabilização não
-representa recuperação de
-Vigor.
+A estabilização não representa recuperação de Vigor.
 
 #### 1.3.1. Perda da Estabilização
 
-Caso uma criatura
-estabilizada sofra dano
-final superior a
-zero, ela perde
-a estabilização e
-volta a realizar
-Testes de Sobrevivência.
+Caso uma criatura estabilizada sofra dano final superior a zero, ela perde a estabilização e volta a realizar Testes de Sobrevivência.
 
-Os fracassos correspondentes
-ao dano recebido
-são aplicados imediatamente.
+Os fracassos correspondentes ao dano recebido são aplicados imediatamente.
 
-A criatura permanece
-com as condições
-decorrentes de possuir
-0 de Vigor.
+A criatura permanece com as condições decorrentes de possuir 0 de Vigor.
 
 A perda da estabilização estabelece uma nova referência temporal para os Testes de Sobrevivência.
 
@@ -218,45 +145,21 @@ Uma criatura já estabilizada não pode receber uma nova tentativa de estabiliza
 
 Cuidados médicos adicionais podem ser realizados narrativamente, mas não renovam a estabilização nem modificam o período de recuperação natural, salvo quando uma regra específica estabelecer essa possibilidade.
 
-O responsável pela
-tentativa deve estar
-a até 1,5
-metro do alvo
-e possuir condições
-físicas para realizar
-a intervenção.
+O responsável pela tentativa deve estar a até 1,5 metro do alvo e possuir condições físicas para realizar a intervenção.
 
-A tentativa utiliza
-um teste de
-Medicina baseado em
-Inteligência.
+A tentativa utiliza um teste de Medicina baseado em Inteligência.
 
 **Teste de Medicina:**
 
 1d20 + modificador de Inteligência + Bônus de Proficiência, quando aplicável.
 
-O Bônus de
-Proficiência é acrescentado
-somente quando a
-criatura possui proficiência
-em Medicina.
+O Bônus de Proficiência é acrescentado somente quando a criatura possui proficiência em Medicina.
 
-Especializações e demais
-modificadores aplicáveis seguem
-as regras gerais
-de testes de
-perícia.
+Especializações e demais modificadores aplicáveis seguem as regras gerais de testes de perícia.
 
 #### 1.4.1. Classe de Dificuldade
 
-A Classe de
-Dificuldade depende da
-quantidade de vezes
-que a criatura
-atingiu 0 de
-Vigor desde seu
-último Descanso Longo
-concluído.
+A Classe de Dificuldade depende da quantidade de vezes que a criatura atingiu 0 de Vigor desde seu último Descanso Longo concluído.
 
 | Ocorrência | CD |
 |---|---|
@@ -264,42 +167,23 @@ concluído.
 | Segunda | 20 |
 | Terceira ou posterior | 25 |
 
-A CD máxima
-estabelecida por essa
-progressão é 25.
+A CD máxima estabelecida por essa progressão é 25.
 
-A conclusão de
-um Descanso Longo
-reinicia o contador
-de ocorrências.
+A conclusão de um Descanso Longo reinicia o contador de ocorrências.
 
 #### 1.4.2. Resultado da Tentativa
 
-Caso o teste
-seja bem-sucedido, a
-criatura é estabilizada.
+Caso o teste seja bem-sucedido, a criatura é estabilizada.
 
-Caso o teste
-fracasse, a criatura
-permanece em sua
-situação anterior.
+Caso o teste fracasse, a criatura permanece em sua situação anterior.
 
-O fracasso no
-teste de Medicina
-não acrescenta automaticamente
-fracassos aos Testes
-de Sobrevivência da
-criatura atendida.
+O fracasso no teste de Medicina não acrescenta automaticamente fracassos aos Testes de Sobrevivência da criatura atendida.
 
-A estabilização por
-Medicina não recupera
-Vigor.
+A estabilização por Medicina não recupera Vigor.
 
 ### 1.5. Recuperação
 
-Uma criatura na
-condição Morrendo pode
-recuperar Vigor mediante:
+Uma criatura na condição Morrendo pode recuperar Vigor mediante:
 
 - Técnicas de cura.
 - Poções restauradoras.
@@ -307,49 +191,23 @@ recuperar Vigor mediante:
 - Resultado natural 20 em um Teste de Sobrevivência.
 - Outros efeitos que permitam recuperação de Vigor.
 
-Ao recuperar pelo
-menos 1 ponto
-de Vigor, a
-criatura encerra a
-condição Morrendo e
-a Inconsciência decorrente
-dela.
+Ao recuperar pelo menos 1 ponto de Vigor, a criatura encerra a condição Morrendo e a Inconsciência decorrente dela.
 
-Os sucessos e
-fracassos acumulados são
-zerados.
+Os sucessos e fracassos acumulados são zerados.
 
-A recuperação não
-reinicia o contador
-de ocorrências utilizado
-para determinar a
-CD de estabilização.
+A recuperação não reinicia o contador de ocorrências utilizado para determinar a CD de estabilização.
 
 #### 1.5.1. Permanência de Outras Condições
 
-A recuperação de
-Vigor não remove
-automaticamente condições provenientes
-de fontes independentes.
+A recuperação de Vigor não remove automaticamente condições provenientes de fontes independentes.
 
-Caso outra fonte
-continue impondo a
-condição Inconsciente, ela
-permanece aplicável.
+Caso outra fonte continue impondo a condição Inconsciente, ela permanece aplicável.
 
-A criatura também
-permanece Caída até
-que sua postura
-seja restaurada conforme
-as regras gerais.
+A criatura também permanece Caída até que sua postura seja restaurada conforme as regras gerais.
 
 ### 1.6. Dano Recebido Enquanto Morrendo
 
-Uma criatura na
-condição Morrendo recebe
-fracassos adicionais quando
-sofre dano final
-superior a zero.
+Uma criatura na condição Morrendo recebe fracassos adicionais quando sofre dano final superior a zero.
 
 | Ocorrência | Consequência |
 |---|---|
@@ -357,90 +215,37 @@ superior a zero.
 | Dano final superior a 0 | Um fracasso |
 | Dano final positivo proveniente de Acerto Crítico | Dois fracassos |
 
-Os dois fracassos
-provenientes de um
-Acerto Crítico substituem
-o fracasso normalmente
-provocado pela ocorrência.
+Os dois fracassos provenientes de um Acerto Crítico substituem o fracasso normalmente provocado pela ocorrência.
 
-Não são acrescentados
-ao fracasso normal.
+Não são acrescentados ao fracasso normal.
 
-Cada ocorrência independente
-de dano deve
-ser resolvida separadamente.
+Cada ocorrência independente de dano deve ser resolvida separadamente.
 
-A quantidade de
-dados ou tipos
-de dano pertencentes
-à mesma ocorrência
-não multiplica automaticamente
-a quantidade de
-fracassos.
+A quantidade de dados ou tipos de dano pertencentes à mesma ocorrência não multiplica automaticamente a quantidade de fracassos.
 
-Caso a criatura
-alcance três fracassos,
-sua morte ocorre
-imediatamente.
+Caso a criatura alcance três fracassos, sua morte ocorre imediatamente.
 
 ### 1.7. Pontos de Vida Temporários
 
-A concessão de
-Pontos de Vida
-Temporários não recupera
-o Vigor de
-uma criatura na
-condição Morrendo.
+A concessão de Pontos de Vida Temporários não recupera o Vigor de uma criatura na condição Morrendo.
 
-Essa concessão não
-estabiliza automaticamente a
-criatura nem encerra
-a condição.
+Essa concessão não estabiliza automaticamente a criatura nem encerra a condição.
 
-A absorção de
-dano pelos Pontos
-de Vida Temporários
-não impede os
-fracassos provocados por
-dano final positivo.
+A absorção de dano pelos Pontos de Vida Temporários não impede os fracassos provocados por dano final positivo.
 
-Para determinar esses
-fracassos, considera-se o
-dano final antes
-de sua distribuição
-entre os Pontos
-de Vida Temporários
-e o Vigor.
+Para determinar esses fracassos, considera-se o dano final antes de sua distribuição entre os Pontos de Vida Temporários e o Vigor.
 
 #### 1.7.1. Exemplo de Absorção
 
-Uma criatura possui
-0 de Vigor
-e 10 Pontos
-de Vida Temporários.
+Uma criatura possui 0 de Vigor e 10 Pontos de Vida Temporários.
 
-Ela sofre seis
-pontos de dano
-final provenientes de
-um ataque não
-crítico.
+Ela sofre seis pontos de dano final provenientes de um ataque não crítico.
 
-Sua reserva temporária
-é reduzida para
-quatro pontos.
+Sua reserva temporária é reduzida para quatro pontos.
 
-Apesar de todo
-o dano ter
-sido absorvido, a
-criatura recebe um
-fracasso em seus
-Testes de Sobrevivência.
+Apesar de todo o dano ter sido absorvido, a criatura recebe um fracasso em seus Testes de Sobrevivência.
 
-As regras gerais
-de Pontos de
-Vida Temporários estão
-disponíveis no Capítulo 7,
-seção 19.
+As regras gerais de Pontos de Vida Temporários estão disponíveis no Capítulo 7, seção 19.
 
 ### 1.8. Morte
 
@@ -448,60 +253,27 @@ Uma criatura morre ao acumular três fracassos em seus Testes de Sobrevivência.
 
 A morte também pode ocorrer instantaneamente por dano massivo, independentemente da quantidade de sucessos ou fracassos acumulados e do estado de estabilização da criatura, conforme as regras da subseção 1.12.
 
-Fracassos provenientes de
-rolagens e ocorrências
-de dano são
-considerados conjuntamente.
+Fracassos provenientes de rolagens e ocorrências de dano são considerados conjuntamente.
 
-A morte encerra
-a resolução dos
-Testes de Sobrevivência.
+A morte encerra a resolução dos Testes de Sobrevivência.
 
-Uma criatura morta
-não pode ser
-recuperada mediante cura
-convencional, estabilização médica
-ou concessão de
-Pontos de Vida
-Temporários.
+Uma criatura morta não pode ser recuperada mediante cura convencional, estabilização médica ou concessão de Pontos de Vida Temporários.
 
-Efeitos capazes de
-restaurar uma criatura
-morta à vida
-devem possuir autorização
-explícita em suas
-respectivas regras.
+Efeitos capazes de restaurar uma criatura morta à vida devem possuir autorização explícita em suas respectivas regras.
 
 ### 1.9. Regras Específicas
 
-Habilidades, magias, itens
-e outras mecânicas
-podem estabelecer exceções
-às regras gerais
-da condição Morrendo.
+Habilidades, magias, itens e outras mecânicas podem estabelecer exceções às regras gerais da condição Morrendo.
 
-Uma exceção modifica
-somente os aspectos
-explicitamente estabelecidos por
-sua descrição.
+Uma exceção modifica somente os aspectos explicitamente estabelecidos por sua descrição.
 
-As demais regras
-permanecem aplicáveis.
+As demais regras permanecem aplicáveis.
 
 ### 1.10. Recuperação Natural
 
-Uma criatura estabilizada
-pode recuperar naturalmente
-1 ponto de
-Vigor após permanecer
-em condições adequadas
-de repouso.
+Uma criatura estabilizada pode recuperar naturalmente 1 ponto de Vigor após permanecer em condições adequadas de repouso.
 
-O período necessário
-para essa recuperação
-é determinado por
-uma rolagem de
-1d4 horas.
+O período necessário para essa recuperação é determinado por uma rolagem de 1d4 horas.
 
 A rolagem é realizada uma única vez no momento da transição do estado instável para o estado estabilizado.
 
@@ -516,14 +288,9 @@ Uma nova rolagem somente será realizada caso a criatura perca sua estabilizaç�
 | 3 | 3 horas |
 | 4 | 4 horas |
 
-Ao concluir o
-período necessário, a
-criatura recupera 1
-ponto de Vigor.
+Ao concluir o período necessário, a criatura recupera 1 ponto de Vigor.
 
-A recuperação respeita
-as regras estabelecidas
-na subseção 1.5.
+A recuperação respeita as regras estabelecidas na subseção 1.5.
 
 #### 1.10.1. Condições de Repouso
 
@@ -571,49 +338,25 @@ Embora tenham transcorrido três horas e trinta minutos, somente três horas for
 
 #### 1.10.2. Perda da Estabilização
 
-Caso a criatura
-perca sua estabilização,
-o progresso acumulado
-da recuperação natural
-é descartado.
+Caso a criatura perca sua estabilização, o progresso acumulado da recuperação natural é descartado.
 
-Uma nova estabilização
-exige uma nova
-rolagem de 1d4
-horas.
+Uma nova estabilização exige uma nova rolagem de 1d4 horas.
 
-O período anteriormente
-determinado não é
-reaproveitado.
+O período anteriormente determinado não é reaproveitado.
 
 #### 1.10.3. Recuperação por Outras Fontes
 
-A criatura pode
-recuperar Vigor por
-outras fontes antes
-da conclusão de
-seu período de
-recuperação natural.
+A criatura pode recuperar Vigor por outras fontes antes da conclusão de seu período de recuperação natural.
 
-Nesse caso, o
-período de recuperação
-natural é encerrado.
+Nesse caso, o período de recuperação natural é encerrado.
 
-A recuperação natural
-não concede um
-ponto adicional de
-Vigor posteriormente.
+A recuperação natural não concede um ponto adicional de Vigor posteriormente.
 
 #### 1.10.4. Interação com Descansos
 
-A recuperação natural
-não representa automaticamente
-a conclusão de
-um Descanso Curto
-ou Descanso Longo.
+A recuperação natural não representa automaticamente a conclusão de um Descanso Curto ou Descanso Longo.
 
-Sua conclusão não
-recupera automaticamente:
+Sua conclusão não recupera automaticamente:
 
 - Mana.
 - Utilizações de habilidades.
@@ -621,61 +364,27 @@ recupera automaticamente:
 - Outros recursos.
 - Níveis de Exaustão.
 
-Também não reinicia
-o contador de
-ocorrências de Vigor
-igual a 0.
+Também não reinicia o contador de ocorrências de Vigor igual a 0.
 
-As regras específicas
-de descanso permanecem
-aplicáveis.
+As regras específicas de descanso permanecem aplicáveis.
 
 ### 1.11. Testes de Sobrevivência Fora de Combate
 
-Uma criatura na
-condição Morrendo que
-não esteja estabilizada
-continua realizando Testes
-de Sobrevivência fora
-do combate.
+Uma criatura na condição Morrendo que não esteja estabilizada continua realizando Testes de Sobrevivência fora do combate.
 
-Cada período de
-seis segundos contabilizado
-exige um Teste
-de Sobrevivência.
+Cada período de seis segundos contabilizado exige um Teste de Sobrevivência.
 
-O primeiro período
-é iniciado quando
-a criatura entra
-na condição Morrendo
-fora do combate.
+O primeiro período é iniciado quando a criatura entra na condição Morrendo fora do combate.
 
-Os testes utilizam
-as mesmas regras
-estabelecidas na subseção
-1.2.
+Os testes utilizam as mesmas regras estabelecidas na subseção 1.2.
 
 #### 1.11.1. Intervenção de Outras Criaturas
 
-Outras criaturas podem
-realizar intervenções antes
-da resolução do
-próximo Teste de
-Sobrevivência.
+Outras criaturas podem realizar intervenções antes da resolução do próximo Teste de Sobrevivência.
 
-O Mestre determina
-o tempo necessário
-para realizar essas
-intervenções, respeitando suas
-respectivas regras.
+O Mestre determina o tempo necessário para realizar essas intervenções, respeitando suas respectivas regras.
 
-A ausência de
-uma ordem de
-iniciativa não permite
-realizar uma quantidade
-ilimitada de intervenções
-durante um mesmo
-período temporal.
+A ausência de uma ordem de iniciativa não permite realizar uma quantidade ilimitada de intervenções durante um mesmo período temporal.
 
 #### 1.11.2. Transição entre Exploração e Combate
 
@@ -783,17 +492,13 @@ Caso o combate termine antes da resolução de um teste exigível, esse teste de
 
 #### 1.11.3. Encerramento dos Testes
 
-Os Testes de
-Sobrevivência são interrompidos
-quando a criatura:
+Os Testes de Sobrevivência são interrompidos quando a criatura:
 
 - É estabilizada.
 - Recupera pelo menos 1 ponto de Vigor.
 - Morre.
 
-A recuperação natural
-somente pode ocorrer
-após a estabilização.
+A recuperação natural somente pode ocorrer após a estabilização.
 
 O encerramento dos Testes de Sobrevivência também encerra sua contagem temporal e elimina eventuais testes pendentes.
 
@@ -801,38 +506,17 @@ Caso a criatura perca posteriormente sua estabilização, uma nova contagem ser�
 
 ### 1.12. Morte Instantânea por Dano Massivo
 
-Uma criatura pode
-morrer instantaneamente quando
-sofre uma ocorrência
-de dano suficientemente
-elevada.
+Uma criatura pode morrer instantaneamente quando sofre uma ocorrência de dano suficientemente elevada.
 
-A verificação considera
-o dano excedente
-após a absorção
-pelos Pontos de
-Vida Temporários e
-a redução do
-Vigor atual a
-0.
+A verificação considera o dano excedente após a absorção pelos Pontos de Vida Temporários e a redução do Vigor atual a 0.
 
-Caso o dano
-excedente seja igual
-ou superior ao
-Vigor máximo da
-criatura, ela morre
-instantaneamente.
+Caso o dano excedente seja igual ou superior ao Vigor máximo da criatura, ela morre instantaneamente.
 
-Essa morte não
-exige o acúmulo
-de três fracassos
-nos Testes de
-Sobrevivência.
+Essa morte não exige o acúmulo de três fracassos nos Testes de Sobrevivência.
 
 #### 1.12.1. Ordem de Resolução
 
-A verificação respeita
-a seguinte sequência:
+A verificação respeita a seguinte sequência:
 
 1. Determinação do dano final.
 2. Absorção pelos Pontos de Vida Temporários.
@@ -841,24 +525,11 @@ a seguinte sequência:
 5. Verificação de morte instantânea.
 6. Resolução da condição Morrendo, quando aplicável.
 
-A morte instantânea
-possui prioridade sobre
-a entrada na
-condição Morrendo e
-a aplicação de
-fracassos nos Testes
-de Sobrevivência.
+A morte instantânea possui prioridade sobre a entrada na condição Morrendo e a aplicação de fracassos nos Testes de Sobrevivência.
 
 #### 1.12.2. Cálculo do Dano Excedente
 
-O dano excedente
-corresponde à quantidade
-de dano que
-permanece após consumir
-a reserva temporária
-disponível e reduzir
-o Vigor atual
-a 0.
+O dano excedente corresponde à quantidade de dano que permanece após consumir a reserva temporária disponível e reduzir o Vigor atual a 0.
 
 Dano Excedente:
 
@@ -869,69 +540,31 @@ Condição de Morte Instantânea:
 
     Dano Excedente >= Vigor Máximo
 
-O Vigor anterior
-corresponde ao valor
-existente imediatamente antes
-da aplicação da
-ocorrência de dano.
+O Vigor anterior corresponde ao valor existente imediatamente antes da aplicação da ocorrência de dano.
 
 #### 1.12.3. Criaturas com Vigor Igual a 0
 
-A morte instantânea
-também pode ocorrer
-em criaturas que
-já possuam 0
-de Vigor.
+A morte instantânea também pode ocorrer em criaturas que já possuam 0 de Vigor.
 
-Nesse caso, o
-dano excedente corresponde
-ao dano restante
-após a absorção
-pelos Pontos de
-Vida Temporários.
+Nesse caso, o dano excedente corresponde ao dano restante após a absorção pelos Pontos de Vida Temporários.
 
-Caso o excedente
-seja igual ou
-superior ao Vigor
-máximo, a criatura
-morre instantaneamente.
+Caso o excedente seja igual ou superior ao Vigor máximo, a criatura morre instantaneamente.
 
-Caso contrário, são
-aplicadas as regras
-normais de dano
-enquanto Morrendo.
+Caso contrário, são aplicadas as regras normais de dano enquanto Morrendo.
 
 #### 1.12.4. Ocorrências Independentes
 
-A morte instantânea
-é verificada individualmente
-para cada ocorrência
-de dano.
+A morte instantânea é verificada individualmente para cada ocorrência de dano.
 
-Danos provenientes de
-ocorrências independentes não
-são acumulados para
-alcançar o limite
-de morte instantânea.
+Danos provenientes de ocorrências independentes não são acumulados para alcançar o limite de morte instantânea.
 
-Danos de diferentes
-tipos pertencentes à
-mesma ocorrência seguem
-as regras gerais
-de cálculo do
-dano final.
+Danos de diferentes tipos pertencentes à mesma ocorrência seguem as regras gerais de cálculo do dano final.
 
 #### 1.12.5. Exemplos
 
-Uma criatura possui
-60 pontos de
-Vigor máximo e
-10 pontos de
-Vigor atual.
+Uma criatura possui 60 pontos de Vigor máximo e 10 pontos de Vigor atual.
 
-Ela não possui
-Pontos de Vida
-Temporários.
+Ela não possui Pontos de Vida Temporários.
 
 | Dano Final | Dano Excedente | Resultado |
 |---|---|---|
@@ -940,63 +573,27 @@ Temporários.
 | 69 | 59 | Morrendo |
 | 70 | 60 | Morte instantânea |
 
-Caso essa criatura
-possua 15 Pontos
-de Vida Temporários
-e receba 80
-pontos de dano
-final, o dano
-excedente será de
-55 pontos.
+Caso essa criatura possua 15 Pontos de Vida Temporários e receba 80 pontos de dano final, o dano excedente será de 55 pontos.
 
-Nesse caso, não
-ocorre morte instantânea
-por dano massivo.
+Nesse caso, não ocorre morte instantânea por dano massivo.
 
-A aplicação de
-Morrendo respeita as
-demais regras desta
-seção.
+A aplicação de Morrendo respeita as demais regras desta seção.
 
 ### 1.13. Dano Inicial da Condição Morrendo
 
-A ocorrência de
-dano responsável por
-reduzir o Vigor
-da criatura a
-0 não provoca
-automaticamente fracassos nos
-Testes de Sobrevivência.
+A ocorrência de dano responsável por reduzir o Vigor da criatura a 0 não provoca automaticamente fracassos nos Testes de Sobrevivência.
 
-Essa regra também
-se aplica quando
-a ocorrência inicial
-for proveniente de
-um Acerto Crítico.
+Essa regra também se aplica quando a ocorrência inicial for proveniente de um Acerto Crítico.
 
-A criatura inicia
-a condição Morrendo
-com zero sucessos
-e zero fracassos.
+A criatura inicia a condição Morrendo com zero sucessos e zero fracassos.
 
-Ocorrências posteriores de
-dano seguem as
-regras estabelecidas na
-subseção 1.6.
+Ocorrências posteriores de dano seguem as regras estabelecidas na subseção 1.6.
 
-A morte instantânea
-por dano massivo
-continua sendo verificada
-normalmente.
+A morte instantânea por dano massivo continua sendo verificada normalmente.
 
 ### 1.14. Aplicação a Personagens e Criaturas
 
-A aplicação da
-condição Morrendo considera
-a categoria da
-criatura e sua
-relevância para o
-combate ou narrativa.
+A aplicação da condição Morrendo considera a categoria da criatura e sua relevância para o combate ou narrativa.
 
 | Categoria | Comportamento Padrão |
 |---|---|
@@ -1009,26 +606,11 @@ combate ou narrativa.
 
 #### 1.14.1. Determinação do Mestre
 
-O Mestre pode
-determinar que uma
-criatura utilize as
-regras de Morrendo
-quando sua sobrevivência
-for relevante para
-o combate ou
-para a narrativa.
+O Mestre pode determinar que uma criatura utilize as regras de Morrendo quando sua sobrevivência for relevante para o combate ou para a narrativa.
 
-Essa determinação não
-modifica automaticamente as
-demais regras da
-condição.
+Essa determinação não modifica automaticamente as demais regras da condição.
 
-A aplicação de
-Morrendo a inimigos
-comuns não estabelece
-automaticamente uma mecânica
-de dano não
-letal.
+A aplicação de Morrendo a inimigos comuns não estabelece automaticamente uma mecânica de dano não letal.
 
 Uma criatura que tenha seu Vigor positivo reduzido a 0 por uma ocorrência válida de dano não letal entra na condição Morrendo e é imediatamente estabilizada, mesmo quando normalmente morreria ao atingir 0 de Vigor.
 
@@ -1036,21 +618,11 @@ A morte instantânea por dano massivo continua possuindo prioridade sobre essa r
 
 #### 1.14.2. Prioridade da Morte Instantânea
 
-As regras de
-morte instantânea por
-dano massivo permanecem
-aplicáveis às criaturas
-que normalmente entrariam
-na condição Morrendo.
+As regras de morte instantânea por dano massivo permanecem aplicáveis às criaturas que normalmente entrariam na condição Morrendo.
 
-A determinação de
-que uma criatura
-utiliza Morrendo não
-concede imunidade automática
-à morte instantânea.
+A determinação de que uma criatura utiliza Morrendo não concede imunidade automática à morte instantânea.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ### 1.15. Nocaute por Dano Não Letal
 
@@ -1111,51 +683,31 @@ Enquanto Caído:
 - Ataques à distância possuem Desvantagem.
 - Levantar-se exige metade do deslocamento máximo atual.
 
-A criatura deve possuir deslocamento
-restante suficiente para pagar
-o custo de levantar-se.
+A criatura deve possuir deslocamento restante suficiente para pagar o custo de levantar-se.
 
-Uma criatura com deslocamento
-igual a 0 não pode levantar-se
-normalmente.
+Uma criatura com deslocamento igual a 0 não pode levantar-se normalmente.
 
-Habilidades e condições específicas
-podem modificar o custo de
-levantar-se ou permitir ignorar
-determinados impedimentos.
+Habilidades e condições específicas podem modificar o custo de levantar-se ou permitir ignorar determinados impedimentos.
 
-As regras de cálculo de deslocamento
-estão disponíveis no Capítulo 7.
+As regras de cálculo de deslocamento estão disponíveis no Capítulo 7.
 
 ### 4.1. Permanência da Condição Caído
 
-A condição Caído representa
-a postura física da criatura.
+A condição Caído representa a postura física da criatura.
 
-Uma vez aplicada, sua permanência
-não depende necessariamente
-da continuidade do efeito
-responsável por provocá-la.
+Uma vez aplicada, sua permanência não depende necessariamente da continuidade do efeito responsável por provocá-la.
 
-O encerramento desse efeito
-não restaura automaticamente
-a postura anterior da criatura.
+O encerramento desse efeito não restaura automaticamente a postura anterior da criatura.
 
-A condição Caído pode ser
-encerrada quando a criatura:
+A condição Caído pode ser encerrada quando a criatura:
 
 - Levanta-se conforme as regras de deslocamento.
 - Recebe um efeito específico que remove a condição.
 - Recebe um efeito específico que restaura sua postura.
 
-Enquanto outra condição continuar
-impondo a postura Caído,
-sua remoção convencional
-não permite que a criatura
-permaneça de pé.
+Enquanto outra condição continuar impondo a postura Caído, sua remoção convencional não permite que a criatura permaneça de pé.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ---
 
@@ -1173,10 +725,7 @@ Enquanto Restringido:
 
 ## 6. Deslocamento Forçado
 
-Movimento provocado por um efeito
-externo que desloca a criatura
-sem que ela realize sua própria
-movimentação.
+Movimento provocado por um efeito externo que desloca a criatura sem que ela realize sua própria movimentação.
 
 Deslocamento forçado:
 
@@ -1184,43 +733,27 @@ Deslocamento forçado:
 - Não provoca Ataques de Oportunidade.
 - Não ativa efeitos baseados em movimento voluntário.
 
-Uma criatura com deslocamento
-igual a 0 ainda pode ser afetada
-por deslocamento forçado, salvo
-quando uma regra específica
-impedir esse movimento.
+Uma criatura com deslocamento igual a 0 ainda pode ser afetada por deslocamento forçado, salvo quando uma regra específica impedir esse movimento.
 
-Uma habilidade concedida por
-outra criatura pode permitir
-movimento voluntário.
+Uma habilidade concedida por outra criatura pode permitir movimento voluntário.
 
-A origem externa da habilidade
-não caracteriza automaticamente
-seu movimento como forçado.
+A origem externa da habilidade não caracteriza automaticamente seu movimento como forçado.
 
-As regras de movimento voluntário,
-deslocamento forçado e teletransporte
-estão disponíveis no Capítulo 7.
+As regras de movimento voluntário, deslocamento forçado e teletransporte estão disponíveis no Capítulo 7.
 
 ---
 
 ## 7. Marcado
 
-Um alvo Marcado fica sob pressão direta
-de um efeito, criatura ou habilidade.
+Um alvo Marcado fica sob pressão direta de um efeito, criatura ou habilidade.
 
-Cada marcação estabelece um vínculo
-entre sua fonte e a criatura marcada.
+Cada marcação estabelece um vínculo entre sua fonte e a criatura marcada.
 
-Os benefícios, penalidades, gatilhos,
-frequências e limitações da marcação
-são determinados pela habilidade ou
-efeito responsável por sua aplicação.
+Os benefícios, penalidades, gatilhos, frequências e limitações da marcação são determinados pela habilidade ou efeito responsável por sua aplicação.
 
 ### 7.1. Benefícios da Marcação
 
-A condição Marcado não concede
-automaticamente:
+A condição Marcado não concede automaticamente:
 
 - Bônus nas jogadas de ataque.
 - Dano adicional.
@@ -1228,30 +761,19 @@ automaticamente:
 - Penalidades na Classe de Armadura.
 - Ataques adicionais.
 
-Esses efeitos somente são aplicados
-quando estiverem previstos na descrição
-da habilidade responsável pela marcação.
+Esses efeitos somente são aplicados quando estiverem previstos na descrição da habilidade responsável pela marcação.
 
-Por padrão, os benefícios da marcação
-pertencem à criatura responsável por
-aplicá-la.
+Por padrão, os benefícios da marcação pertencem à criatura responsável por aplicá-la.
 
-Outras criaturas somente recebem esses
-benefícios quando a habilidade estabelecer
-expressamente essa possibilidade.
+Outras criaturas somente recebem esses benefícios quando a habilidade estabelecer expressamente essa possibilidade.
 
 ### 7.2. Localização do Alvo
 
-Salvo descrição contrária, o marcador
-conhece a localização aproximada
-da criatura marcada.
+Salvo descrição contrária, o marcador conhece a localização aproximada da criatura marcada.
 
-Conhecer a localização aproximada
-de uma criatura não equivale a
-enxergá-la ou conhecer sua posição exata.
+Conhecer a localização aproximada de uma criatura não equivale a enxergá-la ou conhecer sua posição exata.
 
-Esse conhecimento não permite
-automaticamente:
+Esse conhecimento não permite automaticamente:
 
 - Enxergar através de obstáculos.
 - Ignorar Cobertura Total.
@@ -1259,19 +781,13 @@ automaticamente:
 - Remover a condição Invisível.
 - Ignorar penalidades relacionadas à incapacidade de enxergar o alvo.
 
-Habilidades podem estabelecer limites
-de distância, requisitos de percepção
-ou maior precisão na localização
-da criatura marcada.
+Habilidades podem estabelecer limites de distância, requisitos de percepção ou maior precisão na localização da criatura marcada.
 
 ### 7.3. Frequência dos Benefícios
 
-Cada marcação respeita os gatilhos
-e frequências estabelecidos pela
-habilidade responsável.
+Cada marcação respeita os gatilhos e frequências estabelecidos pela habilidade responsável.
 
-Não existe uma limitação universal
-ao primeiro ataque do turno.
+Não existe uma limitação universal ao primeiro ataque do turno.
 
 | Expressão | Funcionamento |
 |---|---|
@@ -1282,41 +798,23 @@ ao primeiro ataque do turno.
 | Uma vez por turno | Uma ativação por turno elegível |
 | Uma vez por rodada | Uma ativação por rodada |
 
-Quando uma habilidade vincular seus
-benefícios aos ataques do marcador
-e mencionar genericamente uma frequência
-de uma vez por turno, considera-se
-o turno do próprio marcador.
+Quando uma habilidade vincular seus benefícios aos ataques do marcador e mencionar genericamente uma frequência de uma vez por turno, considera-se o turno do próprio marcador.
 
-A ativação durante os turnos de outras
-criaturas deve estar prevista nas
-regras da habilidade.
+A ativação durante os turnos de outras criaturas deve estar prevista nas regras da habilidade.
 
-Habilidades reativas respeitam seus
-próprios gatilhos, custos, frequências
-e requisitos de ativação.
+Habilidades reativas respeitam seus próprios gatilhos, custos, frequências e requisitos de ativação.
 
 ### 7.4. Consumo dos Benefícios
 
-Quando uma marcação conceder um
-benefício ao primeiro ataque do turno,
-esse benefício será consumido pela
-primeira jogada de ataque elegível,
-mesmo que o ataque erre.
+Quando uma marcação conceder um benefício ao primeiro ataque do turno, esse benefício será consumido pela primeira jogada de ataque elegível, mesmo que o ataque erre.
 
-Quando o benefício estiver vinculado
-ao primeiro acerto do turno, somente
-um ataque bem-sucedido poderá consumi-lo.
+Quando o benefício estiver vinculado ao primeiro acerto do turno, somente um ataque bem-sucedido poderá consumi-lo.
 
-As demais frequências e requisitos
-de consumo devem seguir a descrição
-da habilidade responsável.
+As demais frequências e requisitos de consumo devem seguir a descrição da habilidade responsável.
 
 ### 7.5. Múltiplas Marcações
 
-Uma criatura pode receber múltiplas
-marcações provenientes de fontes
-diferentes.
+Uma criatura pode receber múltiplas marcações provenientes de fontes diferentes.
 
 Cada marcação mantém individualmente:
 
@@ -1328,84 +826,49 @@ Cada marcação mantém individualmente:
 - Sua duração.
 - Seus requisitos de encerramento.
 
-Marcações com efeitos distintos podem
-coexistir, respeitando as regras gerais
-de acúmulo de condições e modificadores.
+Marcações com efeitos distintos podem coexistir, respeitando as regras gerais de acúmulo de condições e modificadores.
 
-Efeitos equivalentes não se acumulam
-automaticamente sobre o mesmo teste,
-ataque ou outro efeito.
+Efeitos equivalentes não se acumulam automaticamente sobre o mesmo teste, ataque ou outro efeito.
 
-Restrições vinculadas a fontes diferentes
-permanecem aplicáveis individualmente.
+Restrições vinculadas a fontes diferentes permanecem aplicáveis individualmente.
 
 Por exemplo:
 
-Uma criatura recebe duas marcações
-que impõem uma penalidade de -1
-em ataques contra criaturas diferentes
-dos respectivos marcadores.
+Uma criatura recebe duas marcações que impõem uma penalidade de -1 em ataques contra criaturas diferentes dos respectivos marcadores.
 
-Caso ataque uma terceira criatura,
-a penalidade equivalente será aplicada
-uma única vez, resultando em -1,
-e não em -2.
+Caso ataque uma terceira criatura, a penalidade equivalente será aplicada uma única vez, resultando em -1, e não em -2.
 
-Cada marcador mantém seus próprios
-gatilhos e benefícios, respeitando
-as limitações de suas habilidades.
+Cada marcador mantém seus próprios gatilhos e benefícios, respeitando as limitações de suas habilidades.
 
 ### 7.6. Duração e Encerramento
 
-Cada marcação possui sua própria
-duração e seus próprios requisitos
-de encerramento.
+Cada marcação possui sua própria duração e seus próprios requisitos de encerramento.
 
-O encerramento de uma marcação não
-remove automaticamente outras
-marcações ainda válidas.
+O encerramento de uma marcação não remove automaticamente outras marcações ainda válidas.
 
-Quando uma habilidade limitar a
-quantidade de marcações simultâneas,
-essa limitação deve ser respeitada.
+Quando uma habilidade limitar a quantidade de marcações simultâneas, essa limitação deve ser respeitada.
 
-A condição Incapacitado não encerra
-automaticamente uma marcação.
+A condição Incapacitado não encerra automaticamente uma marcação.
 
-Marcações também não exigem
-Concentração automaticamente.
+Marcações também não exigem Concentração automaticamente.
 
-Essas limitações somente são aplicadas
-quando estiverem previstas nas regras
-da habilidade ou efeito responsável.
+Essas limitações somente são aplicadas quando estiverem previstas nas regras da habilidade ou efeito responsável.
 
-A remoção de marcações segue as
-regras gerais de remoção de condições
-estabelecidas na seção 29.
+A remoção de marcações segue as regras gerais de remoção de condições estabelecidas na seção 29.
 
 ### 7.7. Regras Específicas
 
-Sempre que uma habilidade estabelecer
-regras específicas de marcação,
-seus benefícios, penalidades, gatilhos,
-frequências, durações e limitações
-prevalecem sobre as regras gerais
-desta seção.
+Sempre que uma habilidade estabelecer regras específicas de marcação, seus benefícios, penalidades, gatilhos, frequências, durações e limitações prevalecem sobre as regras gerais desta seção.
 
 ---
 
 ## 8. Cobertura
 
-Cobertura representa obstáculos físicos entre
-a origem de um ataque ou efeito e seu alvo.
+Cobertura representa obstáculos físicos entre a origem de um ataque ou efeito e seu alvo.
 
-O nível de Cobertura depende da posição relativa
-entre o atacante, o alvo e os obstáculos
-presentes no ambiente.
+O nível de Cobertura depende da posição relativa entre o atacante, o alvo e os obstáculos presentes no ambiente.
 
-Uma criatura pode possuir Cobertura contra
-determinados ataques e não possuir Cobertura
-contra outros.
+Uma criatura pode possuir Cobertura contra determinados ataques e não possuir Cobertura contra outros.
 
 ### 8.1. Níveis de Cobertura
 
@@ -1419,8 +882,7 @@ Existem três níveis de Cobertura:
 
 #### Cobertura Leve
 
-Ocorre quando um obstáculo protege
-aproximadamente metade do corpo da criatura.
+Ocorre quando um obstáculo protege aproximadamente metade do corpo da criatura.
 
 Exemplos:
 
@@ -1430,9 +892,7 @@ Exemplos:
 
 #### Cobertura Média
 
-Ocorre quando um obstáculo protege
-a maior parte do corpo da criatura,
-deixando apenas uma pequena parte exposta.
+Ocorre quando um obstáculo protege a maior parte do corpo da criatura, deixando apenas uma pequena parte exposta.
 
 Exemplos:
 
@@ -1442,9 +902,7 @@ Exemplos:
 
 #### Cobertura Total
 
-Ocorre quando um obstáculo protege completamente
-a criatura contra a trajetória direta do ataque
-ou efeito.
+Ocorre quando um obstáculo protege completamente a criatura contra a trajetória direta do ataque ou efeito.
 
 Exemplos:
 
@@ -1452,25 +910,19 @@ Exemplos:
 - Portas fechadas.
 - Obstáculos completamente sólidos.
 
-O Mestre determina o nível de Cobertura
-conforme as circunstâncias.
+O Mestre determina o nível de Cobertura conforme as circunstâncias.
 
 ### 8.2. Nomenclatura
 
 Meia Cobertura corresponde à Cobertura Leve.
 
-Cobertura Parcial é uma expressão genérica
-que pode representar Cobertura Leve ou Média.
+Cobertura Parcial é uma expressão genérica que pode representar Cobertura Leve ou Média.
 
-Quando uma habilidade conceder Cobertura Parcial
-com um bônus explicitamente definido, deve-se
-respeitar o valor indicado pela habilidade.
+Quando uma habilidade conceder Cobertura Parcial com um bônus explicitamente definido, deve-se respeitar o valor indicado pela habilidade.
 
 ### 8.3. Interação com Ataques
 
-Os bônus de Cobertura são aplicáveis às jogadas
-de ataque cuja trajetória seja efetivamente
-obstruída pelo obstáculo.
+Os bônus de Cobertura são aplicáveis às jogadas de ataque cuja trajetória seja efetivamente obstruída pelo obstáculo.
 
 Isso inclui:
 
@@ -1479,40 +931,28 @@ Isso inclui:
 - Ataques com armas de fogo.
 - Ataques mágicos.
 
-Cobertura Total impede que uma criatura seja
-diretamente alvejada através do obstáculo,
-salvo quando uma regra específica permitir.
+Cobertura Total impede que uma criatura seja diretamente alvejada através do obstáculo, salvo quando uma regra específica permitir.
 
-Um acerto crítico não permite ignorar
-automaticamente a Cobertura Total.
+Um acerto crítico não permite ignorar automaticamente a Cobertura Total.
 
 ### 8.4. Testes de Resistência
 
-Cobertura também pode conceder bônus aos Testes
-de Resistência de Destreza quando o obstáculo
-oferecer proteção efetiva contra o efeito.
+Cobertura também pode conceder bônus aos Testes de Resistência de Destreza quando o obstáculo oferecer proteção efetiva contra o efeito.
 
 | Tipo de Cobertura | Bônus no Teste de Resistência de Destreza |
 |---|---|
 | Leve | +2 |
 | Média | +5 |
 
-Esses bônus não são aplicados automaticamente
-aos Testes de Resistência dos demais atributos.
+Esses bônus não são aplicados automaticamente aos Testes de Resistência dos demais atributos.
 
-A aplicação depende da natureza do efeito
-e da proteção oferecida pelo obstáculo.
+A aplicação depende da natureza do efeito e da proteção oferecida pelo obstáculo.
 
 ### 8.5. Magias e Efeitos em Área
 
-Cobertura Total impede que uma criatura seja
-diretamente alvejada através do obstáculo,
-mas não garante proteção contra todos
-os efeitos em área.
+Cobertura Total impede que uma criatura seja diretamente alvejada através do obstáculo, mas não garante proteção contra todos os efeitos em área.
 
-Um efeito poderá alcançar uma criatura
-protegida caso sua natureza ou descrição
-permita contornar ou atravessar obstáculos.
+Um efeito poderá alcançar uma criatura protegida caso sua natureza ou descrição permita contornar ou atravessar obstáculos.
 
 Por exemplo:
 
@@ -1521,57 +961,39 @@ Por exemplo:
 - Uma névoa capaz de contornar obstáculos
   poderá alcançar essa mesma criatura.
 
-Caso o efeito alcance a criatura, os bônus
-de Cobertura nos Testes de Resistência
-de Destreza somente serão aplicados quando
-o obstáculo ainda oferecer proteção efetiva.
+Caso o efeito alcance a criatura, os bônus de Cobertura nos Testes de Resistência de Destreza somente serão aplicados quando o obstáculo ainda oferecer proteção efetiva.
 
-Quando a descrição do efeito não estabelecer
-sua interação com obstáculos, cabe ao Mestre
-determinar sua propagação.
+Quando a descrição do efeito não estabelecer sua interação com obstáculos, cabe ao Mestre determinar sua propagação.
 
 ### 8.6. Acúmulo de Cobertura
 
-Bônus provenientes de diferentes fontes
-de Cobertura não são somados.
+Bônus provenientes de diferentes fontes de Cobertura não são somados.
 
-Considera-se o nível de proteção efetivamente
-oferecido pelo conjunto dos obstáculos.
+Considera-se o nível de proteção efetivamente oferecido pelo conjunto dos obstáculos.
 
-Cobertura pode ser combinada com armaduras,
-escudos e outros bônus de Classe de Armadura,
-desde que suas respectivas regras permitam.
+Cobertura pode ser combinada com armaduras, escudos e outros bônus de Classe de Armadura, desde que suas respectivas regras permitam.
 
 ### 8.7. Interação com Outras Defesas
 
-Cobertura é independente das mecânicas
-de Esquiva, Bloqueio, Resistência,
-Vantagem e Desvantagem.
+Cobertura é independente das mecânicas de Esquiva, Bloqueio, Resistência, Vantagem e Desvantagem.
 
-Essas mecânicas continuam seguindo suas
-respectivas regras.
+Essas mecânicas continuam seguindo suas respectivas regras.
 
 Quebra de Guarda não ignora Cobertura.
 
 ### 8.8. Regras Específicas
 
-Habilidades, magias, equipamentos, artefatos
-e outros efeitos podem permitir ignorar
-ou reduzir determinados níveis de Cobertura.
+Habilidades, magias, equipamentos, artefatos e outros efeitos podem permitir ignorar ou reduzir determinados níveis de Cobertura.
 
-Nesses casos, a regra específica prevalece
-sobre a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 
 ## 9. Quebra de Guarda
 
-Quebra de Guarda é uma propriedade de ataques
-ou efeitos capazes de atravessar determinadas
-proteções defensivas do alvo.
+Quebra de Guarda é uma propriedade de ataques ou efeitos capazes de atravessar determinadas proteções defensivas do alvo.
 
-Essa propriedade não garante um acerto automático
-e não elimina todas as formas de defesa.
+Essa propriedade não garante um acerto automático e não elimina todas as formas de defesa.
 
 ### 9.1. Proteções Ignoradas
 
@@ -1602,20 +1024,13 @@ Quebra de Guarda não ignora:
 - Imunidades.
 - Testes de Resistência.
 
-Vulnerabilidades aplicáveis ao dano também
-permanecem válidas.
+Vulnerabilidades aplicáveis ao dano também permanecem válidas.
 
 ### 9.3. Interação com a Classe de Armadura
 
-Quando um ataque possuir Quebra de Guarda,
-os bônus temporários de proteção na CA do alvo
-não serão considerados para a resolução
-daquele ataque.
+Quando um ataque possuir Quebra de Guarda, os bônus temporários de proteção na CA do alvo não serão considerados para a resolução daquele ataque.
 
-O resultado da jogada de ataque ainda deverá
-igualar ou superar a CA aplicável do alvo,
-respeitando as regras de acerto crítico
-e falha crítica.
+O resultado da jogada de ataque ainda deverá igualar ou superar a CA aplicável do alvo, respeitando as regras de acerto crítico e falha crítica.
 
 Por exemplo:
 
@@ -1626,43 +1041,29 @@ Um personagem possui:
 - Bônus temporário de proteção: +3.
 - CA total: 22.
 
-Contra um ataque com Quebra de Guarda,
-sua CA efetiva será 19.
+Contra um ataque com Quebra de Guarda, sua CA efetiva será 19.
 
 ### 9.4. Interação com Reações
 
-O defensor deve ser informado de que um ataque
-possui Quebra de Guarda antes de decidir utilizar
-suas Reações contra ele.
+O defensor deve ser informado de que um ataque possui Quebra de Guarda antes de decidir utilizar suas Reações contra ele.
 
-O Bloqueio não pode reduzir o dano de um ataque
-com Quebra de Guarda.
+O Bloqueio não pode reduzir o dano de um ataque com Quebra de Guarda.
 
-A Esquiva permanece disponível e segue suas
-regras convencionais.
+A Esquiva permanece disponível e segue suas regras convencionais.
 
-Outras habilidades reativas permanecem sujeitas
-aos seus respectivos requisitos, gatilhos,
-custos e limitações.
+Outras habilidades reativas permanecem sujeitas aos seus respectivos requisitos, gatilhos, custos e limitações.
 
-Proteções concedidas por essas habilidades
-seguem as regras de Quebra de Guarda.
+Proteções concedidas por essas habilidades seguem as regras de Quebra de Guarda.
 
 ### 9.5. Interação com o Dano
 
-Resistências e reduções de dano ignoradas
-pela Quebra de Guarda não participam
-do cálculo do dano correspondente.
+Resistências e reduções de dano ignoradas pela Quebra de Guarda não participam do cálculo do dano correspondente.
 
-As demais reduções, Resistências, Vulnerabilidades
-e Imunidades aplicáveis seguem a ordem
-convencional de resolução de dano.
+As demais reduções, Resistências, Vulnerabilidades e Imunidades aplicáveis seguem a ordem convencional de resolução de dano.
 
 ### 9.6. Duração e Limitações
 
-Quebra de Guarda ignora as proteções aplicáveis
-exclusivamente durante a resolução do ataque
-ou efeito que possui essa propriedade.
+Quebra de Guarda ignora as proteções aplicáveis exclusivamente durante a resolução do ataque ou efeito que possui essa propriedade.
 
 Por si só, Quebra de Guarda não:
 
@@ -1675,35 +1076,23 @@ Por si só, Quebra de Guarda não:
 
 ### 9.7. Regras Específicas
 
-Habilidades, magias, equipamentos, artefatos
-e outros efeitos podem estabelecer exceções
-às regras gerais de Quebra de Guarda.
+Habilidades, magias, equipamentos, artefatos e outros efeitos podem estabelecer exceções às regras gerais de Quebra de Guarda.
 
-Nesses casos, a regra específica prevalece
-sobre a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 
 ## 10. Área Persistente
 
-Efeito que permanece ativo
-no campo de batalha por
-múltiplos turnos.
+Efeito que permanece ativo no campo de batalha por múltiplos turnos.
 
-Áreas persistentes podem
-produzir efeitos sobre
-criaturas, objetos ou
-regiões do ambiente,
-conforme suas descrições.
+Áreas persistentes podem produzir efeitos sobre criaturas, objetos ou regiões do ambiente, conforme suas descrições.
 
-Exigem Concentração,
-salvo descrição contrária.
+Exigem Concentração, salvo descrição contrária.
 
 ### 10.1. Sobreposição de Áreas
 
-Áreas persistentes podem
-ocupar simultaneamente
-uma mesma região.
+Áreas persistentes podem ocupar simultaneamente uma mesma região.
 
 A sobreposição pode ocorrer:
 
@@ -1714,60 +1103,34 @@ A sobreposição pode ocorrer:
 - Parcialmente.
 - Completamente.
 
-A presença de uma área
-persistente não impede
-automaticamente a criação
-de outra área no mesmo espaço.
+A presença de uma área persistente não impede automaticamente a criação de outra área no mesmo espaço.
 
-A sobreposição espacial
-não representa, por si só,
-o acúmulo dos efeitos
-produzidos pelas áreas.
+A sobreposição espacial não representa, por si só, o acúmulo dos efeitos produzidos pelas áreas.
 
 ### 10.2. Acúmulo de Efeitos
 
-Os efeitos produzidos por
-áreas persistentes seguem
-as regras gerais de
-acúmulo do sistema.
+Os efeitos produzidos por áreas persistentes seguem as regras gerais de acúmulo do sistema.
 
-Efeitos equivalentes não
-se acumulam automaticamente.
+Efeitos equivalentes não se acumulam automaticamente.
 
-Entre efeitos equivalentes
-aplicáveis ao mesmo acontecimento,
-prevalece o mais intenso.
+Entre efeitos equivalentes aplicáveis ao mesmo acontecimento, prevalece o mais intenso.
 
-Efeitos equivalentes de
-mesma intensidade são
-aplicados uma única vez.
+Efeitos equivalentes de mesma intensidade são aplicados uma única vez.
 
-Efeitos distintos podem
-coexistir e produzir suas
-consequências independentemente,
-respeitando seus respectivos
-requisitos e limitações.
+Efeitos distintos podem coexistir e produzir suas consequências independentemente, respeitando seus respectivos requisitos e limitações.
 
-A identidade do conjurador,
-o nome da magia ou seu
-elemento não determinam
-isoladamente a equivalência
-entre os efeitos.
+A identidade do conjurador, o nome da magia ou seu elemento não determinam isoladamente a equivalência entre os efeitos.
 
 #### Exemplo
 
-Duas áreas persistentes
-produzem efeitos equivalentes
-de dano de fogo e possuem
-o mesmo gatilho de ativação.
+Duas áreas persistentes produzem efeitos equivalentes de dano de fogo e possuem o mesmo gatilho de ativação.
 
 | Área | Dano |
 |---|---|
 | Área A | 1d6 |
 | Área B | 2d6 |
 
-Considerando uma criatura
-afetada por essas áreas:
+Considerando uma criatura afetada por essas áreas:
 
 | Localização | Dano Aplicável |
 |---|---|
@@ -1776,15 +1139,11 @@ afetada por essas áreas:
 | Dentro de ambas | 2d6 |
 | Fora de ambas | Nenhum |
 
-A sobreposição não produz
-automaticamente um total
-de 3d6 de dano.
+A sobreposição não produz automaticamente um total de 3d6 de dano.
 
 ### 10.3. Independência das Áreas
 
-Cada área persistente
-mantém suas próprias
-características, incluindo:
+Cada área persistente mantém suas próprias características, incluindo:
 
 - Fonte.
 - Posição.
@@ -1795,102 +1154,45 @@ características, incluindo:
 - Requisitos de manutenção.
 - Condições de encerramento.
 
-A sobreposição não encerra,
-reinicia ou prolonga
-automaticamente as áreas
-envolvidas.
+A sobreposição não encerra, reinicia ou prolonga automaticamente as áreas envolvidas.
 
-O encerramento de uma área
-não encerra automaticamente
-outras áreas sobrepostas.
+O encerramento de uma área não encerra automaticamente outras áreas sobrepostas.
 
 ### 10.4. Supressão Localizada
 
-A supressão de efeitos
-equivalentes ocorre de
-acordo com os efeitos
-aplicáveis a cada criatura.
+A supressão de efeitos equivalentes ocorre de acordo com os efeitos aplicáveis a cada criatura.
 
-Uma área parcialmente
-sobreposta não tem todos
-os seus efeitos automaticamente
-suprimidos.
+Uma área parcialmente sobreposta não tem todos os seus efeitos automaticamente suprimidos.
 
-Nas regiões em que não
-houver outro efeito
-equivalente mais intenso
-aplicável, a área continua
-produzindo seus efeitos
-normalmente.
+Nas regiões em que não houver outro efeito equivalente mais intenso aplicável, a área continua produzindo seus efeitos normalmente.
 
-Uma mesma área pode
-produzir seus efeitos
-sobre uma criatura enquanto
-seus efeitos equivalentes
-permanecem suprimidos
-sobre outra.
+Uma mesma área pode produzir seus efeitos sobre uma criatura enquanto seus efeitos equivalentes permanecem suprimidos sobre outra.
 
-Quando um efeito mais
-intenso deixar de ser
-aplicável, outro efeito
-equivalente ainda válido
-poderá voltar a produzir
-suas consequências.
+Quando um efeito mais intenso deixar de ser aplicável, outro efeito equivalente ainda válido poderá voltar a produzir suas consequências.
 
-A supressão não interrompe
-a contagem da duração
-nem elimina os requisitos
-de manutenção da área.
+A supressão não interrompe a contagem da duração nem elimina os requisitos de manutenção da área.
 
 ### 10.5. Concentração e Sustentação
 
-Áreas persistentes exigem
-Concentração, salvo descrição
-contrária.
+Áreas persistentes exigem Concentração, salvo descrição contrária.
 
-Quando uma área também
-possuir Sustentação, seus
-custos devem ser pagos
-normalmente.
+Quando uma área também possuir Sustentação, seus custos devem ser pagos normalmente.
 
-A sobreposição não permite
-ignorar os limites de
-Concentração ou os demais
-requisitos de manutenção.
+A sobreposição não permite ignorar os limites de Concentração ou os demais requisitos de manutenção.
 
-Uma área cujos efeitos
-estejam parcial ou
-completamente suprimidos
-continua sujeita aos seus
-requisitos de manutenção.
+Uma área cujos efeitos estejam parcial ou completamente suprimidos continua sujeita aos seus requisitos de manutenção.
 
-A perda de um requisito
-obrigatório encerra a
-respectiva área, conforme
-suas regras.
+A perda de um requisito obrigatório encerra a respectiva área, conforme suas regras.
 
-As regras completas de
-Concentração e Sustentação
-estão disponíveis no
-Capítulo 5 — Magia.
+As regras completas de Concentração e Sustentação estão disponíveis no Capítulo 5 — Magia.
 
 ### 10.6. Gatilhos de Ativação
 
-Áreas persistentes podem
-produzir efeitos contínuos
-ou efeitos ativados através
-de gatilhos específicos.
+Áreas persistentes podem produzir efeitos contínuos ou efeitos ativados através de gatilhos específicos.
 
-Cada área deve informar
-em sua descrição as
-circunstâncias necessárias
-para a ativação de
-seus efeitos.
+Cada área deve informar em sua descrição as circunstâncias necessárias para a ativação de seus efeitos.
 
-A existência de uma
-área persistente não
-determina automaticamente
-todos os seus gatilhos.
+A existência de uma área persistente não determina automaticamente todos os seus gatilhos.
 
 #### 10.6.1. Tipos de Gatilhos
 
@@ -1903,22 +1205,13 @@ todos os seus gatilhos.
 | Deslocamento da Área | Quando uma área móvel alcança uma criatura. |
 | Ativação Específica | Quando uma circunstância prevista na descrição ocorre. |
 
-Uma área pode possuir
-um ou mais gatilhos
-de ativação.
+Uma área pode possuir um ou mais gatilhos de ativação.
 
-A existência de múltiplos
-gatilhos não permite
-ignorar as limitações
-de frequência estabelecidas
-nesta seção.
+A existência de múltiplos gatilhos não permite ignorar as limitações de frequência estabelecidas nesta seção.
 
 #### 10.6.2. Entrada Voluntária e Forçada
 
-O gatilho de entrada
-pode ser ativado através
-de movimentação voluntária
-ou deslocamento forçado.
+O gatilho de entrada pode ser ativado através de movimentação voluntária ou deslocamento forçado.
 
 São exemplos:
 
@@ -1929,146 +1222,57 @@ São exemplos:
 - Ser arremessado para dentro da área.
 - Teletransportar-se para dentro da área.
 
-O deslocamento forçado
-não impede automaticamente
-a ativação dos efeitos
-de uma área persistente.
+O deslocamento forçado não impede automaticamente a ativação dos efeitos de uma área persistente.
 
-Uma criatura que se
-teletransporta de um
-ponto externo para
-outro ponto externo
-não ativa os gatilhos
-das áreas localizadas
-entre esses pontos.
+Uma criatura que se teletransporta de um ponto externo para outro ponto externo não ativa os gatilhos das áreas localizadas entre esses pontos.
 
-O teletransporte não
-representa movimentação
-através do espaço
-intermediário.
+O teletransporte não representa movimentação através do espaço intermediário.
 
 #### 10.6.3. Criação da Área
 
-Criar uma área persistente
-sobre uma criatura não
-representa automaticamente
-uma entrada.
+Criar uma área persistente sobre uma criatura não representa automaticamente uma entrada.
 
-A ativação imediata
-de seus efeitos depende
-da existência de um
-gatilho de criação
-ou de outra regra
-específica.
+A ativação imediata de seus efeitos depende da existência de um gatilho de criação ou de outra regra específica.
 
-Uma magia pode produzir
-efeitos instantâneos
-durante sua conjuração
-e estabelecer uma
-área persistente.
+Uma magia pode produzir efeitos instantâneos durante sua conjuração e estabelecer uma área persistente.
 
-Cada efeito deve seguir
-as regras correspondentes
-à sua natureza.
+Cada efeito deve seguir as regras correspondentes à sua natureza.
 
 #### 10.6.4. Deslocamento da Área
 
-Uma área persistente
-pode possuir a capacidade
-de alterar sua posição,
-conforme sua descrição.
+Uma área persistente pode possuir a capacidade de alterar sua posição, conforme sua descrição.
 
-Quando uma área móvel
-alcança uma criatura,
-a ativação de seus
-efeitos depende da
-existência de um gatilho
-de deslocamento da área
-ou de outra regra
-específica.
+Quando uma área móvel alcança uma criatura, a ativação de seus efeitos depende da existência de um gatilho de deslocamento da área ou de outra regra específica.
 
-O deslocamento da área
-não representa automaticamente
-uma entrada realizada
-pela criatura.
+O deslocamento da área não representa automaticamente uma entrada realizada pela criatura.
 
 #### 10.6.5. Frequência de Ativação
 
-Salvo descrição contrária,
-uma mesma criatura pode
-sofrer apenas uma ativação
-de um mesmo efeito
-persistente durante
-cada turno.
+Salvo descrição contrária, uma mesma criatura pode sofrer apenas uma ativação de um mesmo efeito persistente durante cada turno.
 
-Essa limitação considera
-o turno atualmente
-em andamento,
-independentemente de
-qual criatura esteja
-realizando suas ações.
+Essa limitação considera o turno atualmente em andamento, independentemente de qual criatura esteja realizando suas ações.
 
-O limite não corresponde
-a uma ativação por rodada
-nem a uma ativação
-por turno da criatura
-afetada.
+O limite não corresponde a uma ativação por rodada nem a uma ativação por turno da criatura afetada.
 
-Uma criatura pode sofrer
-novas ativações do mesmo
-efeito durante turnos
-diferentes de uma
-mesma rodada.
+Uma criatura pode sofrer novas ativações do mesmo efeito durante turnos diferentes de uma mesma rodada.
 
 #### 10.6.6. Múltiplos Gatilhos
 
-Quando um mesmo efeito
-persistente possui
-múltiplos gatilhos,
-todos compartilham
-o limite geral de
-frequência daquele efeito.
+Quando um mesmo efeito persistente possui múltiplos gatilhos, todos compartilham o limite geral de frequência daquele efeito.
 
-A primeira ativação
-válida durante o turno
-consome sua disponibilidade
-para aquela criatura,
-mesmo quando suas
-consequências são
-suprimidas por outro
-efeito equivalente.
+A primeira ativação válida durante o turno consome sua disponibilidade para aquela criatura, mesmo quando suas consequências são suprimidas por outro efeito equivalente.
 
-Ativações posteriores
-do mesmo efeito durante
-o mesmo turno não
-produzem novas ocorrências.
+Ativações posteriores do mesmo efeito durante o mesmo turno não produzem novas ocorrências.
 
 Por exemplo:
 
-Uma área causa dano
-quando uma criatura
-entra nela ou inicia
-seu turno em seu interior.
+Uma área causa dano quando uma criatura entra nela ou inicia seu turno em seu interior.
 
-Caso a criatura sofra
-o dano no início
-de seu turno, sair
-e entrar novamente
-na área durante esse
-mesmo turno não
-provoca uma nova
-ocorrência de dano.
+Caso a criatura sofra o dano no início de seu turno, sair e entrar novamente na área durante esse mesmo turno não provoca uma nova ocorrência de dano.
 
 ##### 10.6.6.1. Consumo da Frequência de Ativação
 
-Uma ativação válida
-consome a disponibilidade
-de frequência do efeito,
-independentemente de
-suas consequências
-serem aplicadas ou
-suprimidas por outro
-efeito equivalente.
+Uma ativação válida consome a disponibilidade de frequência do efeito, independentemente de suas consequências serem aplicadas ou suprimidas por outro efeito equivalente.
 
 | Situação | Consome a Disponibilidade |
 |---|---|
@@ -2076,163 +1280,67 @@ efeito equivalente.
 | Ativação válida suprimida por efeito equivalente | Sim |
 | Requisitos de ativação não atendidos | Não |
 
-A supressão das
-consequências de uma
-ativação não devolve
-a disponibilidade
-consumida.
+A supressão das consequências de uma ativação não devolve a disponibilidade consumida.
 
-O encerramento ou
-afastamento do efeito
-predominante não
-restabelece automaticamente
-a disponibilidade
-do efeito suprimido.
+O encerramento ou afastamento do efeito predominante não restabelece automaticamente a disponibilidade do efeito suprimido.
 
-A disponibilidade
-é restabelecida conforme
-as regras de frequência
-do próprio efeito.
+A disponibilidade é restabelecida conforme as regras de frequência do próprio efeito.
 
 ##### 10.6.6.2. Exemplo de Ativação Suprimida
 
-Duas áreas equivalentes
-de Fogo possuem
-gatilhos de entrada
-e frequência de uma
-ativação por turno.
+Duas áreas equivalentes de Fogo possuem gatilhos de entrada e frequência de uma ativação por turno.
 
-A primeira área causa
-2d6 de dano.
+A primeira área causa 2d6 de dano.
 
-A segunda área causa
-4d6 de dano.
+A segunda área causa 4d6 de dano.
 
-Quando uma criatura
-entra simultaneamente
-nas duas áreas,
-ambos os efeitos
-possuem ativações válidas.
+Quando uma criatura entra simultaneamente nas duas áreas, ambos os efeitos possuem ativações válidas.
 
-Apenas o efeito
-mais intenso produz
-suas consequências,
-causando 4d6 de dano.
+Apenas o efeito mais intenso produz suas consequências, causando 4d6 de dano.
 
-Entretanto, ambos
-consomem suas respectivas
-disponibilidades de
-ativação para aquela
-criatura.
+Entretanto, ambos consomem suas respectivas disponibilidades de ativação para aquela criatura.
 
-Caso a criatura saia
-das duas áreas e
-entre novamente apenas
-na primeira durante
-o mesmo turno,
-não sofre uma nova
-ocorrência de dano.
+Caso a criatura saia das duas áreas e entre novamente apenas na primeira durante o mesmo turno, não sofre uma nova ocorrência de dano.
 
-Durante um novo turno,
-os efeitos podem
-ser ativados novamente,
-desde que seus requisitos
-sejam atendidos.
+Durante um novo turno, os efeitos podem ser ativados novamente, desde que seus requisitos sejam atendidos.
 
-Regras específicas
-podem estabelecer
-exceções.
+Regras específicas podem estabelecer exceções.
 
 #### 10.6.7. Controle Individual
 
-A frequência de ativação
-deve ser controlada
-individualmente para
-cada criatura afetada.
+A frequência de ativação deve ser controlada individualmente para cada criatura afetada.
 
-A ativação de um efeito
-sobre determinada criatura
-não impede sua ativação
-sobre outras criaturas
-durante o mesmo turno.
+A ativação de um efeito sobre determinada criatura não impede sua ativação sobre outras criaturas durante o mesmo turno.
 
-O início de um novo
-turno permite novas
-ativações, desde que
-os gatilhos e demais
-requisitos sejam atendidos.
+O início de um novo turno permite novas ativações, desde que os gatilhos e demais requisitos sejam atendidos.
 
-A saída e a reentrada
-de uma criatura na área
-não reiniciam o limite
-de ativação durante
-o mesmo turno.
+A saída e a reentrada de uma criatura na área não reiniciam o limite de ativação durante o mesmo turno.
 
 ##### 10.6.7.1. Frequência Fora de Combate
 
-Fora de combate,
-a resolução dos efeitos
-persistentes utiliza
-o tempo transcorrido
-como referência.
+Fora de combate, a resolução dos efeitos persistentes utiliza o tempo transcorrido como referência.
 
-Salvo descrição contrária,
-cada intervalo de
-seis segundos corresponde
-a um período de
-frequência de ativação.
+Salvo descrição contrária, cada intervalo de seis segundos corresponde a um período de frequência de ativação.
 
-Durante um mesmo
-intervalo, cada criatura
-pode sofrer apenas
-uma ativação de
-um mesmo efeito
-persistente.
+Durante um mesmo intervalo, cada criatura pode sofrer apenas uma ativação de um mesmo efeito persistente.
 
-O início de um
-novo intervalo restabelece
-a disponibilidade
-de ativação.
+O início de um novo intervalo restabelece a disponibilidade de ativação.
 
-A frequência continua
-sendo controlada
-individualmente para
-cada criatura afetada.
+A frequência continua sendo controlada individualmente para cada criatura afetada.
 
-A saída e a reentrada
-de uma criatura na área
-não reiniciam sua
-disponibilidade durante
-o mesmo intervalo.
+A saída e a reentrada de uma criatura na área não reiniciam sua disponibilidade durante o mesmo intervalo.
 
-Ativações válidas
-suprimidas por efeitos
-equivalentes também
-consomem sua disponibilidade
-de frequência.
+Ativações válidas suprimidas por efeitos equivalentes também consomem sua disponibilidade de frequência.
 
 ##### 10.6.7.2. Resolução dos Gatilhos
 
-Fora de combate,
-os gatilhos dependentes
-do início ou encerramento
-do turno utilizam
-os limites correspondentes
-dos intervalos de
-seis segundos.
+Fora de combate, os gatilhos dependentes do início ou encerramento do turno utilizam os limites correspondentes dos intervalos de seis segundos.
 
-Gatilhos de início
-do turno são resolvidos
-no início do intervalo.
+Gatilhos de início do turno são resolvidos no início do intervalo.
 
-Gatilhos de encerramento
-do turno são resolvidos
-ao final do intervalo.
+Gatilhos de encerramento do turno são resolvidos ao final do intervalo.
 
-Os demais gatilhos
-continuam dependendo
-de suas respectivas
-condições de ativação.
+Os demais gatilhos continuam dependendo de suas respectivas condições de ativação.
 
 | Gatilho | Resolução Fora de Combate |
 |---|---|
@@ -2243,48 +1351,23 @@ condições de ativação.
 | Encerramento do turno | Ao final do intervalo. |
 | Gatilho específico | Conforme sua descrição. |
 
-A existência de
-um novo intervalo
-não provoca automaticamente
-a ativação de gatilhos
-de entrada, criação
-ou deslocamento.
+A existência de um novo intervalo não provoca automaticamente a ativação de gatilhos de entrada, criação ou deslocamento.
 
-A frequência de
-ativação não substitui
-os requisitos dos
-respectivos gatilhos.
+A frequência de ativação não substitui os requisitos dos respectivos gatilhos.
 
 ##### 10.6.7.3. Efeitos Contínuos e Sobreposição
 
-Efeitos contínuos
-permanecem aplicáveis
-enquanto suas condições
-forem atendidas.
+Efeitos contínuos permanecem aplicáveis enquanto suas condições forem atendidas.
 
-Esses efeitos não
-dependem dos intervalos
-de frequência de
-ativação.
+Esses efeitos não dependem dos intervalos de frequência de ativação.
 
-As regras de equivalência,
-intensidade, acúmulo,
-supressão e comparação
-por ocorrência continuam
-aplicáveis fora de combate.
+As regras de equivalência, intensidade, acúmulo, supressão e comparação por ocorrência continuam aplicáveis fora de combate.
 
-A sobreposição de
-áreas e as interações
-elementais não reiniciam
-automaticamente os
-limites de frequência.
+A sobreposição de áreas e as interações elementais não reiniciam automaticamente os limites de frequência.
 
 ##### 10.6.7.4. Transição entre Exploração e Combate
 
-O início ou encerramento
-de um combate não
-reinicia automaticamente
-os efeitos persistentes.
+O início ou encerramento de um combate não reinicia automaticamente os efeitos persistentes.
 
 Durante a transição:
 
@@ -2294,40 +1377,19 @@ Durante a transição:
 - Os limites de frequência não são reiniciados exclusivamente pela transição.
 - Os efeitos não são encerrados exclusivamente pela transição.
 
-O Mestre deve considerar
-o tempo transcorrido
-e as ativações realizadas
-para adequar os efeitos
-à nova forma de
-resolução temporal.
+O Mestre deve considerar o tempo transcorrido e as ativações realizadas para adequar os efeitos à nova forma de resolução temporal.
 
-Durante o combate,
-a frequência volta
-a considerar os turnos
-conforme as regras gerais.
+Durante o combate, a frequência volta a considerar os turnos conforme as regras gerais.
 
-A conversão entre
-as diferentes formas
-de resolução temporal
-segue as regras
-estabelecidas na subseção
-10.6.7.9.
+A conversão entre as diferentes formas de resolução temporal segue as regras estabelecidas na subseção 10.6.7.9.
 
 ##### 10.6.7.5. Controle do Tempo
 
-O Mestre é responsável
-por determinar o tempo
-transcorrido fora de combate.
+O Mestre é responsável por determinar o tempo transcorrido fora de combate.
 
-Quando nenhuma ocorrência
-intermediária modificar
-a resolução dos efeitos,
-múltiplos intervalos
-podem ser considerados
-conjuntamente.
+Quando nenhuma ocorrência intermediária modificar a resolução dos efeitos, múltiplos intervalos podem ser considerados conjuntamente.
 
-Essa resolução não
-permite ignorar:
+Essa resolução não permite ignorar:
 
 - Os requisitos dos gatilhos.
 - Os limites de frequência.
@@ -2336,24 +1398,13 @@ permite ignorar:
 - As consequências das ativações anteriores.
 - As regras de acúmulo e supressão.
 
-Quando uma situação
-exigir maior precisão
-temporal, o Mestre
-pode estabelecer uma
-ordem de iniciativa,
-mesmo fora de um
-combate convencional.
+Quando uma situação exigir maior precisão temporal, o Mestre pode estabelecer uma ordem de iniciativa, mesmo fora de um combate convencional.
 
 ##### 10.6.7.6. Limites da Resolução Temporal
 
-Os intervalos de
-seis segundos utilizados
-fora de combate não
-representam turnos
-completos de combate.
+Os intervalos de seis segundos utilizados fora de combate não representam turnos completos de combate.
 
-Esses intervalos não
-concedem automaticamente:
+Esses intervalos não concedem automaticamente:
 
 - Ações.
 - Ações Bônus.
@@ -2362,28 +1413,15 @@ concedem automaticamente:
 - Recuperação de recursos.
 - Novas utilizações de habilidades.
 
-Essas mecânicas seguem
-suas respectivas regras.
+Essas mecânicas seguem suas respectivas regras.
 
-Regras específicas
-podem estabelecer
-outros intervalos,
-gatilhos ou limites
-de frequência.
+Regras específicas podem estabelecer outros intervalos, gatilhos ou limites de frequência.
 
 ##### 10.6.7.7. Ordem de Resolução dos Intervalos
 
-O encerramento de
-um intervalo e o
-início do intervalo
-seguinte são considerados
-etapas distintas de
-resolução, mesmo quando
-ocorrem no mesmo
-instante narrativo.
+O encerramento de um intervalo e o início do intervalo seguinte são considerados etapas distintas de resolução, mesmo quando ocorrem no mesmo instante narrativo.
 
-A resolução segue
-a seguinte ordem:
+A resolução segue a seguinte ordem:
 
 | Etapa | Resolução |
 |---|---|
@@ -2393,394 +1431,159 @@ a seguinte ordem:
 | 4 | Restabelecimento da disponibilidade de ativação. |
 | 5 | Gatilhos de início do novo intervalo. |
 
-Cada etapa deve
-ser concluída antes
-da resolução da
-etapa seguinte.
+Cada etapa deve ser concluída antes da resolução da etapa seguinte.
 
 ###### 10.6.7.7.1. Encerramento do Intervalo Anterior
 
-Os gatilhos de
-encerramento utilizam
-a disponibilidade de
-ativação do intervalo
-que está terminando.
+Os gatilhos de encerramento utilizam a disponibilidade de ativação do intervalo que está terminando.
 
-Efeitos cuja disponibilidade
-já tenha sido consumida
-não produzem novas
-ativações durante
-essa etapa.
+Efeitos cuja disponibilidade já tenha sido consumida não produzem novas ativações durante essa etapa.
 
-Uma manifestação ainda
-ativa pode produzir
-suas consequências de
-encerramento antes
-de atingir o término
-de sua duração.
+Uma manifestação ainda ativa pode produzir suas consequências de encerramento antes de atingir o término de sua duração.
 
-As consequências dessa
-etapa podem interferir
-na manutenção das
-manifestações e na
-resolução das etapas
-seguintes.
+As consequências dessa etapa podem interferir na manutenção das manifestações e na resolução das etapas seguintes.
 
 ###### 10.6.7.7.2. Verificação da Duração
 
-Após a resolução
-dos gatilhos de
-encerramento, são
-encerrados os efeitos
-cuja duração termina
-naquele momento.
+Após a resolução dos gatilhos de encerramento, são encerrados os efeitos cuja duração termina naquele momento.
 
-Esses efeitos não
-participam das etapas
-seguintes.
+Esses efeitos não participam das etapas seguintes.
 
-Uma manifestação encerrada
-não exige um novo
-pagamento de Sustentação
-nem produz novos
-gatilhos de início
-do intervalo.
+Uma manifestação encerrada não exige um novo pagamento de Sustentação nem produz novos gatilhos de início do intervalo.
 
 ###### 10.6.7.7.3. Pagamento da Sustentação
 
-Os custos de
-Sustentação aplicáveis
-são pagos após
-a verificação da
-duração dos efeitos.
+Os custos de Sustentação aplicáveis são pagos após a verificação da duração dos efeitos.
 
-Manifestações cujo pagamento
-não possa ser realizado
-são encerradas antes
-do início do
-novo intervalo.
+Manifestações cujo pagamento não possa ser realizado são encerradas antes do início do novo intervalo.
 
-O encerramento por
-Mana insuficiente não
-anula retroativamente
-as consequências produzidas
-durante o intervalo
-anterior.
+O encerramento por Mana insuficiente não anula retroativamente as consequências produzidas durante o intervalo anterior.
 
-As regras completas
-de Sustentação estão
-disponíveis no Capítulo 5.
+As regras completas de Sustentação estão disponíveis no Capítulo 5.
 
 ###### 10.6.7.7.4. Restabelecimento da Frequência
 
-Após a resolução
-dos pagamentos de
-Sustentação, os efeitos
-ainda ativos recuperam
-suas disponibilidades
-de ativação conforme
-suas respectivas regras
-de frequência.
+Após a resolução dos pagamentos de Sustentação, os efeitos ainda ativos recuperam suas disponibilidades de ativação conforme suas respectivas regras de frequência.
 
-A disponibilidade do
-novo intervalo não
-pode ser utilizada
-para resolver gatilhos
-pertencentes ao intervalo
-anterior.
+A disponibilidade do novo intervalo não pode ser utilizada para resolver gatilhos pertencentes ao intervalo anterior.
 
 ###### 10.6.7.7.5. Início do Novo Intervalo
 
-Após o restabelecimento
-das disponibilidades,
-são resolvidos os
-gatilhos de início
-do novo intervalo.
+Após o restabelecimento das disponibilidades, são resolvidos os gatilhos de início do novo intervalo.
 
-Apenas efeitos ainda
-ativos e que atendam
-aos seus requisitos
-podem produzir novas
-ativações.
+Apenas efeitos ainda ativos e que atendam aos seus requisitos podem produzir novas ativações.
 
-As regras de
-equivalência, intensidade,
-acúmulo, supressão
-e consumo da
-frequência continuam
-aplicáveis.
+As regras de equivalência, intensidade, acúmulo, supressão e consumo da frequência continuam aplicáveis.
 
 ###### 10.6.7.7.6. Ativações Consecutivas
 
-Gatilhos de encerramento
-e de início
-podem produzir ativações
-consecutivas no mesmo
-instante narrativo.
+Gatilhos de encerramento e de início podem produzir ativações consecutivas no mesmo instante narrativo.
 
-Essas ativações são
-consideradas ocorrências
-distintas, pois pertencem
-a intervalos diferentes.
+Essas ativações são consideradas ocorrências distintas, pois pertencem a intervalos diferentes.
 
-Cada ativação utiliza
-a disponibilidade de
-seu respectivo intervalo.
+Cada ativação utiliza a disponibilidade de seu respectivo intervalo.
 
-A frequência geral
-não estabelece um
-tempo mínimo obrigatório
-entre duas ativações
-pertencentes a intervalos
-diferentes.
+A frequência geral não estabelece um tempo mínimo obrigatório entre duas ativações pertencentes a intervalos diferentes.
 
-Regras específicas
-podem estabelecer
-limitações adicionais.
+Regras específicas podem estabelecer limitações adicionais.
 
 ###### 10.6.7.7.7. Limitações
 
-A ordem de resolução
-dos intervalos não
-concede automaticamente
-ações, reações ou
-recuperação de recursos.
+A ordem de resolução dos intervalos não concede automaticamente ações, reações ou recuperação de recursos.
 
-Efeitos contínuos continuam
-aplicáveis enquanto
-suas respectivas condições
-forem atendidas.
+Efeitos contínuos continuam aplicáveis enquanto suas respectivas condições forem atendidas.
 
-Regras específicas
-podem estabelecer
-exceções à ordem
-geral de resolução.
+Regras específicas podem estabelecer exceções à ordem geral de resolução.
 
 ##### 10.6.7.8. Sincronização dos Intervalos Temporais
 
-A resolução temporal
-fora de combate
-utiliza uma referência
-de tempo compartilhada
-entre as manifestações
-envolvidas na situação.
+A resolução temporal fora de combate utiliza uma referência de tempo compartilhada entre as manifestações envolvidas na situação.
 
-A frequência de
-ativação utiliza intervalos
-gerais compartilhados.
+A frequência de ativação utiliza intervalos gerais compartilhados.
 
-A Sustentação e
-a duração das
-manifestações possuem
-contagens individuais.
+A Sustentação e a duração das manifestações possuem contagens individuais.
 
 ###### 10.6.7.8.1. Referência Temporal Compartilhada
 
-O Mestre estabelece
-uma referência temporal
-comum quando uma
-situação exige acompanhamento
-preciso do tempo.
+O Mestre estabelece uma referência temporal comum quando uma situação exige acompanhamento preciso do tempo.
 
-Os intervalos gerais
-possuem seis segundos
-de duração.
+Os intervalos gerais possuem seis segundos de duração.
 
-Todas as manifestações
-envolvidas na situação
-utilizam essa mesma
-referência temporal.
+Todas as manifestações envolvidas na situação utilizam essa mesma referência temporal.
 
-A criação de
-uma nova manifestação
-não reinicia a
-contagem dos intervalos
-gerais.
+A criação de uma nova manifestação não reinicia a contagem dos intervalos gerais.
 
 ###### 10.6.7.8.2. Frequência de Ativação Compartilhada
 
-Os intervalos gerais
-determinam os momentos
-de restabelecimento da
-frequência de ativação
-dos efeitos persistentes.
+Os intervalos gerais determinam os momentos de restabelecimento da frequência de ativação dos efeitos persistentes.
 
-Cada efeito continua
-possuindo sua própria
-disponibilidade de ativação
-para cada criatura.
+Cada efeito continua possuindo sua própria disponibilidade de ativação para cada criatura.
 
-O compartilhamento dos
-intervalos não implica
-o compartilhamento da
-disponibilidade entre
-manifestações diferentes.
+O compartilhamento dos intervalos não implica o compartilhamento da disponibilidade entre manifestações diferentes.
 
-As regras de
-frequência, sobreposição
-e comparação por
-ocorrência continuam
-aplicáveis.
+As regras de frequência, sobreposição e comparação por ocorrência continuam aplicáveis.
 
 ###### 10.6.7.8.3. Manifestações Criadas Durante um Intervalo
 
-Uma manifestação criada
-durante um intervalo
-geral já iniciado
-utiliza o tempo
-restante daquele intervalo.
+Uma manifestação criada durante um intervalo geral já iniciado utiliza o tempo restante daquele intervalo.
 
-A manifestação pode
-produzir seus efeitos
-durante esse intervalo,
-desde que seus
-gatilhos e requisitos
-sejam atendidos.
+A manifestação pode produzir seus efeitos durante esse intervalo, desde que seus gatilhos e requisitos sejam atendidos.
 
-A criação da
-manifestação não constitui
-automaticamente um gatilho
-de início de
-intervalo.
+A criação da manifestação não constitui automaticamente um gatilho de início de intervalo.
 
-A frequência de
-ativação será restabelecida
-no próximo intervalo
-geral, conforme as
-regras aplicáveis.
+A frequência de ativação será restabelecida no próximo intervalo geral, conforme as regras aplicáveis.
 
-Não é necessário
-que a manifestação
-permaneça ativa durante
-seis segundos completos
-para que sua
-frequência seja restabelecida.
+Não é necessário que a manifestação permaneça ativa durante seis segundos completos para que sua frequência seja restabelecida.
 
 ###### 10.6.7.8.4. Sustentação Individual
 
-Cada manifestação sustentada
-possui seus próprios
-momentos de pagamento.
+Cada manifestação sustentada possui seus próprios momentos de pagamento.
 
-Esses momentos são
-determinados a partir
-de sua conjuração,
-conforme as regras
-de Sustentação.
+Esses momentos são determinados a partir de sua conjuração, conforme as regras de Sustentação.
 
-O início ou
-encerramento de um
-intervalo geral não
-antecipa nem adia
-automaticamente os pagamentos
-de Sustentação.
+O início ou encerramento de um intervalo geral não antecipa nem adia automaticamente os pagamentos de Sustentação.
 
-A criação de
-outras manifestações não
-modifica os momentos
-de pagamento das
-manifestações anteriores.
+A criação de outras manifestações não modifica os momentos de pagamento das manifestações anteriores.
 
-As regras completas
-de Sustentação estão
-disponíveis no Capítulo 5,
-subseção 19.8.1.
+As regras completas de Sustentação estão disponíveis no Capítulo 5, subseção 19.8.1.
 
 ###### 10.6.7.8.5. Duração Individual
 
-Cada manifestação possui
-sua própria contagem
-de duração, conforme
-as regras estabelecidas
-em sua descrição.
+Cada manifestação possui sua própria contagem de duração, conforme as regras estabelecidas em sua descrição.
 
-O início de
-um intervalo geral
-não reinicia, reduz
-ou prolonga automaticamente
-a duração de
-uma manifestação.
+O início de um intervalo geral não reinicia, reduz ou prolonga automaticamente a duração de uma manifestação.
 
-Uma manifestação pode
-atingir sua duração
-máxima durante um
-intervalo geral.
+Uma manifestação pode atingir sua duração máxima durante um intervalo geral.
 
-Seu encerramento não
-depende da conclusão
-daquele intervalo.
+Seu encerramento não depende da conclusão daquele intervalo.
 
 ###### 10.6.7.8.6. Ocorrências Entre Intervalos
 
-Pagamentos de Sustentação,
-encerramentos de manifestações
-e demais ocorrências
-podem ser resolvidos
-entre os limites
-dos intervalos gerais.
+Pagamentos de Sustentação, encerramentos de manifestações e demais ocorrências podem ser resolvidos entre os limites dos intervalos gerais.
 
-Essas ocorrências são
-resolvidas no momento
-em que acontecem.
+Essas ocorrências são resolvidas no momento em que acontecem.
 
-A resolução de
-uma ocorrência entre
-intervalos não reinicia
-a frequência de
-ativação dos efeitos
-persistentes.
+A resolução de uma ocorrência entre intervalos não reinicia a frequência de ativação dos efeitos persistentes.
 
-Também não constitui
-automaticamente um gatilho
-de início ou
-encerramento de intervalo.
+Também não constitui automaticamente um gatilho de início ou encerramento de intervalo.
 
 ###### 10.6.7.8.7. Ocorrências Simultâneas
 
-Quando pagamentos de
-Sustentação ou encerramentos
-por duração coincidirem
-com o limite
-de um intervalo
-geral, deve ser
-respeitada a ordem
-de resolução estabelecida
-na subseção 10.6.7.7.
+Quando pagamentos de Sustentação ou encerramentos por duração coincidirem com o limite de um intervalo geral, deve ser respeitada a ordem de resolução estabelecida na subseção 10.6.7.7.
 
-Apenas os pagamentos
-efetivamente exigidos naquele
-momento devem ser
-realizados.
+Apenas os pagamentos efetivamente exigidos naquele momento devem ser realizados.
 
-As manifestações que
-atingirem sua duração
-máxima são encerradas
-antes da cobrança
-de uma nova
-Sustentação, conforme a
-ordem de resolução
-dos intervalos.
+As manifestações que atingirem sua duração máxima são encerradas antes da cobrança de uma nova Sustentação, conforme a ordem de resolução dos intervalos.
 
 ###### 10.6.7.8.8. Exemplo de Sincronização
 
-Duas criaturas conjuram
-manifestações sustentadas em
-momentos diferentes.
+Duas criaturas conjuram manifestações sustentadas em momentos diferentes.
 
-A primeira manifestação
-é criada no
-início da referência
-temporal.
+A primeira manifestação é criada no início da referência temporal.
 
-A segunda manifestação
-é criada três
-segundos depois.
+A segunda manifestação é criada três segundos depois.
 
-Ambas possuem duração
-máxima de dezoito
-segundos e exigem
-Sustentação a cada
-seis segundos.
+Ambas possuem duração máxima de dezoito segundos e exigem Sustentação a cada seis segundos.
 
 | Tempo | Ocorrência |
 |---|---|
@@ -2793,62 +1596,29 @@ seis segundos.
 | 18 segundos | Encerramento da primeira manifestação e início de um novo intervalo geral. |
 | 21 segundos | Encerramento da segunda manifestação. |
 
-Nenhuma das manifestações
-realiza um novo
-pagamento de Sustentação
-no momento em
-que atinge sua
-duração máxima.
+Nenhuma das manifestações realiza um novo pagamento de Sustentação no momento em que atinge sua duração máxima.
 
 ###### 10.6.7.8.9. Limitações
 
-A sincronização dos
-intervalos não concede
-automaticamente ações, ações
-bônus, reações ou
-deslocamento.
+A sincronização dos intervalos não concede automaticamente ações, ações bônus, reações ou deslocamento.
 
-Também não concede
-recuperação automática de
-recursos ou utilizações
-de habilidades.
+Também não concede recuperação automática de recursos ou utilizações de habilidades.
 
-Os efeitos contínuos
-permanecem sujeitos às
-suas próprias regras.
+Os efeitos contínuos permanecem sujeitos às suas próprias regras.
 
-A sincronização temporal
-não modifica os
-requisitos de ativação,
-Concentração ou Sustentação
-das manifestações.
+A sincronização temporal não modifica os requisitos de ativação, Concentração ou Sustentação das manifestações.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ##### 10.6.7.9. Conversão Temporal entre Exploração e Combate
 
-A transição entre
-exploração e combate
-modifica a forma
-de resolução temporal,
-sem reiniciar automaticamente
-as manifestações existentes.
+A transição entre exploração e combate modifica a forma de resolução temporal, sem reiniciar automaticamente as manifestações existentes.
 
-A conversão deve
-preservar o progresso
-temporal e as
-consequências anteriormente
-resolvidas.
+A conversão deve preservar o progresso temporal e as consequências anteriormente resolvidas.
 
 ###### 10.6.7.9.1. Entrada em Combate
 
-Antes do início
-da iniciativa, devem
-ser resolvidas as
-ocorrências temporais já
-exigidas durante a
-exploração.
+Antes do início da iniciativa, devem ser resolvidas as ocorrências temporais já exigidas durante a exploração.
 
 Devem ser preservados:
 
@@ -2859,128 +1629,51 @@ Devem ser preservados:
 - A disponibilidade de ativação de cada efeito para cada criatura.
 - Os requisitos de Concentração e manutenção.
 
-O início da
-iniciativa não constitui
-automaticamente um gatilho
-de ativação.
+O início da iniciativa não constitui automaticamente um gatilho de ativação.
 
-Também não constitui
-automaticamente o encerramento
-de um intervalo
-geral de exploração.
+Também não constitui automaticamente o encerramento de um intervalo geral de exploração.
 
 ###### 10.6.7.9.2. Frequência de Ativação
 
-Durante o primeiro
-turno do combate,
-os efeitos persistentes
-anteriormente existentes preservam
-a disponibilidade de
-ativação do intervalo
-de exploração anterior.
+Durante o primeiro turno do combate, os efeitos persistentes anteriormente existentes preservam a disponibilidade de ativação do intervalo de exploração anterior.
 
-Uma disponibilidade anteriormente
-consumida permanece indisponível
-durante esse primeiro
-turno.
+Uma disponibilidade anteriormente consumida permanece indisponível durante esse primeiro turno.
 
-Uma disponibilidade ainda
-não consumida pode
-ser utilizada mediante
-um gatilho válido.
+Uma disponibilidade ainda não consumida pode ser utilizada mediante um gatilho válido.
 
-Ativações válidas anteriormente
-suprimidas continuam sendo
-consideradas consumidas.
+Ativações válidas anteriormente suprimidas continuam sendo consideradas consumidas.
 
-A partir do
-turno seguinte da
-ordem de iniciativa,
-a frequência de
-ativação segue normalmente
-as regras de
-combate.
+A partir do turno seguinte da ordem de iniciativa, a frequência de ativação segue normalmente as regras de combate.
 
-Manifestações criadas durante
-o combate seguem
-normalmente suas respectivas
-regras de ativação.
+Manifestações criadas durante o combate seguem normalmente suas respectivas regras de ativação.
 
 ###### 10.6.7.9.3. Sustentação
 
-Os pagamentos de
-Sustentação anteriormente realizados
-permanecem válidos.
+Os pagamentos de Sustentação anteriormente realizados permanecem válidos.
 
-Durante o combate,
-o saldo temporal
-de cada manifestação
-é verificado no
-início do turno
-do responsável pela
-manutenção.
+Durante o combate, o saldo temporal de cada manifestação é verificado no início do turno do responsável pela manutenção.
 
-Caso exista saldo
-temporal positivo, nenhum
-novo pagamento será
-exigido naquele turno.
+Caso exista saldo temporal positivo, nenhum novo pagamento será exigido naquele turno.
 
-Caso o saldo
-seja igual ou
-inferior a zero,
-deverá ser resolvida
-a regularização exigida.
+Caso o saldo seja igual ou inferior a zero, deverá ser resolvida a regularização exigida.
 
-Essa regra é
-aplicável tanto ao
-primeiro turno do
-responsável quanto aos
-turnos posteriores.
+Essa regra é aplicável tanto ao primeiro turno do responsável quanto aos turnos posteriores.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.9.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.9.
 
 ###### 10.6.7.9.4. Conversão da Duração
 
-O tempo transcorrido
-antes do combate
-deve ser preservado.
+O tempo transcorrido antes do combate deve ser preservado.
 
-Cada rodada representa
-aproximadamente seis segundos
-de tempo narrativo.
+Cada rodada representa aproximadamente seis segundos de tempo narrativo.
 
-Os turnos individuais
-não representam intervalos
-independentes de seis
-segundos.
+Os turnos individuais não representam intervalos independentes de seis segundos.
 
-Manifestações anteriormente existentes
-durante a exploração,
-cuja duração seja
-determinada em unidades
-de tempo, utilizam
-os limites das
-rodadas como referência
-durante a conversão.
+Manifestações anteriormente existentes durante a exploração, cuja duração seja determinada em unidades de tempo, utilizam os limites das rodadas como referência durante a conversão.
 
-Manifestações criadas durante
-o combate utilizam
-uma referência temporal
-individual, conforme estabelecido
-na subseção 10.6.7.9.15.
+Manifestações criadas durante o combate utilizam uma referência temporal individual, conforme estabelecido na subseção 10.6.7.9.15.
 
-Quando a duração
-restante não corresponder
-a uma quantidade
-inteira de rodadas,
-a manifestação será
-encerrada no primeiro
-limite de rodada
-que alcance ou
-ultrapasse seu término.
+Quando a duração restante não corresponder a uma quantidade inteira de rodadas, a manifestação será encerrada no primeiro limite de rodada que alcance ou ultrapasse seu término.
 
 | Duração Restante | Limite de Encerramento |
 |---|---|
@@ -2990,30 +1683,15 @@ ultrapasse seu término.
 | 30 segundos | Final da quinta rodada. |
 | 56 segundos | Final da décima rodada. |
 
-A aproximação utilizada
-na resolução não
-modifica a duração
-original da manifestação.
+A aproximação utilizada na resolução não modifica a duração original da manifestação.
 
-O tempo restante
-original deve permanecer
-registrado para eventuais
-transições posteriores.
+O tempo restante original deve permanecer registrado para eventuais transições posteriores.
 
-Manifestações com duração
-determinada por turnos
-específicos, condições ou
-gatilhos de encerramento
-seguem suas respectivas
-regras.
+Manifestações com duração determinada por turnos específicos, condições ou gatilhos de encerramento seguem suas respectivas regras.
 
 ###### 10.6.7.9.5. Retorno à Exploração
 
-Quando o combate
-terminar, as manifestações
-ainda ativas retornam
-à resolução temporal
-fora de combate.
+Quando o combate terminar, as manifestações ainda ativas retornam à resolução temporal fora de combate.
 
 A conversão preserva:
 
@@ -3024,58 +1702,25 @@ A conversão preserva:
 - A disponibilidade de ativação do último turno.
 - Os requisitos de Concentração e manutenção.
 
-A disponibilidade de
-ativação do último
-turno deve ser
-preservada durante o
-primeiro intervalo de
-exploração após a
-transição.
+A disponibilidade de ativação do último turno deve ser preservada durante o primeiro intervalo de exploração após a transição.
 
-A partir do
-intervalo geral seguinte,
-a frequência volta
-a seguir normalmente
-as regras de
-exploração.
+A partir do intervalo geral seguinte, a frequência volta a seguir normalmente as regras de exploração.
 
-O encerramento da
-iniciativa não constitui
-automaticamente um gatilho
-de ativação.
+O encerramento da iniciativa não constitui automaticamente um gatilho de ativação.
 
 ###### 10.6.7.9.6. Transições Sucessivas
 
-A alternância entre
-exploração e combate
-não reinicia automaticamente
-as contagens temporais.
+A alternância entre exploração e combate não reinicia automaticamente as contagens temporais.
 
-As aproximações utilizadas
-durante a conversão
-não devem ser
-acumuladas como extensões
-permanentes da duração
-original.
+As aproximações utilizadas durante a conversão não devem ser acumuladas como extensões permanentes da duração original.
 
-O Mestre deve
-preservar o progresso
-temporal, os pagamentos
-realizados e as
-disponibilidades anteriormente
-consumidas.
+O Mestre deve preservar o progresso temporal, os pagamentos realizados e as disponibilidades anteriormente consumidas.
 
-Uma nova transição
-não concede automaticamente
-uma nova dispensa
-de pagamento ou
-uma nova disponibilidade
-de ativação.
+Uma nova transição não concede automaticamente uma nova dispensa de pagamento ou uma nova disponibilidade de ativação.
 
 ###### 10.6.7.9.7. Limitações
 
-A conversão temporal
-não concede automaticamente:
+A conversão temporal não concede automaticamente:
 
 - Ações.
 - Ações Bônus.
@@ -3084,308 +1729,125 @@ não concede automaticamente:
 - Recuperação de recursos.
 - Novas utilizações de habilidades.
 
-Os efeitos contínuos
-permanecem sujeitos às
-suas respectivas regras.
+Os efeitos contínuos permanecem sujeitos às suas respectivas regras.
 
-A transição não
-restaura manifestações anteriormente
-encerradas.
+A transição não restaura manifestações anteriormente encerradas.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ###### 10.6.7.9.8. Rodadas Parcialmente Concluídas
 
-O encerramento de
-um combate durante
-uma rodada parcialmente
-concluída deve respeitar
-as regras de
-contabilização temporal estabelecidas
-no Capítulo 7,
-subseção 2.1.2.
+O encerramento de um combate durante uma rodada parcialmente concluída deve respeitar as regras de contabilização temporal estabelecidas no Capítulo 7, subseção 2.1.2.
 
-Uma rodada parcialmente
-concluída com atuação
-efetiva contabiliza seis
-segundos de tempo
-narrativo.
+Uma rodada parcialmente concluída com atuação efetiva contabiliza seis segundos de tempo narrativo.
 
-Uma rodada sem
-atuação efetiva não
-acrescenta automaticamente tempo
-ao encerramento do
-combate.
+Uma rodada sem atuação efetiva não acrescenta automaticamente tempo ao encerramento do combate.
 
 ###### 10.6.7.9.9. Preservação da Duração
 
-O tempo contabilizado
-durante o combate
-deve ser considerado
-na duração das
-manifestações determinada em
-unidades de tempo.
+O tempo contabilizado durante o combate deve ser considerado na duração das manifestações determinada em unidades de tempo.
 
-A contabilização de
-uma rodada parcialmente
-concluída reduz a
-duração restante conforme
-o tempo aplicável
-à manifestação.
+A contabilização de uma rodada parcialmente concluída reduz a duração restante conforme o tempo aplicável à manifestação.
 
-Manifestações que atingirem
-sua duração máxima
-durante essa resolução
-são encerradas.
+Manifestações que atingirem sua duração máxima durante essa resolução são encerradas.
 
-Uma mesma rodada
-não pode reduzir
-a duração de
-uma manifestação mais
-de uma vez
-pela contabilização temporal.
+Uma mesma rodada não pode reduzir a duração de uma manifestação mais de uma vez pela contabilização temporal.
 
-Manifestações com duração
-determinada por turnos
-específicos, condições ou
-gatilhos de encerramento
-seguem suas respectivas
-regras.
+Manifestações com duração determinada por turnos específicos, condições ou gatilhos de encerramento seguem suas respectivas regras.
 
 ###### 10.6.7.9.10. Sustentação no Encerramento do Combate
 
-O tempo contabilizado
-deve ser considerado
-na manutenção das
-manifestações sustentadas.
+O tempo contabilizado deve ser considerado na manutenção das manifestações sustentadas.
 
-Caso o período
-de Sustentação anteriormente
-coberto tenha sido
-consumido, deve ser
-resolvido o pagamento
-aplicável antes que
-a manifestação continue
-ativa durante a
-exploração.
+Caso o período de Sustentação anteriormente coberto tenha sido consumido, deve ser resolvido o pagamento aplicável antes que a manifestação continue ativa durante a exploração.
 
-Manifestações que atingirem
-sua duração máxima
-são encerradas antes
-de uma nova
-cobrança.
+Manifestações que atingirem sua duração máxima são encerradas antes de uma nova cobrança.
 
-Pagamentos anteriormente realizados
-não podem ser
-cobrados novamente pelo
-mesmo período de
-manutenção.
+Pagamentos anteriormente realizados não podem ser cobrados novamente pelo mesmo período de manutenção.
 
-As regras de
-Sustentação estão disponíveis
-no Capítulo 5,
-subseção 19.8.1.
+As regras de Sustentação estão disponíveis no Capítulo 5, subseção 19.8.1.
 
 ###### 10.6.7.9.11. Frequência de Ativação
 
-A contabilização temporal
-de uma rodada
-parcialmente concluída não
-constitui automaticamente um
-novo gatilho de
-ativação.
+A contabilização temporal de uma rodada parcialmente concluída não constitui automaticamente um novo gatilho de ativação.
 
-Não são resolvidos
-retroativamente os gatilhos
-dos turnos que
-não ocorreram.
+Não são resolvidos retroativamente os gatilhos dos turnos que não ocorreram.
 
-A disponibilidade de
-ativação do último
-turno permanece preservada
-durante o retorno
-à exploração, conforme
-as regras de
-conversão temporal.
+A disponibilidade de ativação do último turno permanece preservada durante o retorno à exploração, conforme as regras de conversão temporal.
 
-A contabilização não
-restabelece automaticamente a
-frequência de ativação
-dos efeitos persistentes.
+A contabilização não restabelece automaticamente a frequência de ativação dos efeitos persistentes.
 
 ###### 10.6.7.9.12. Transições Sucessivas e Progresso Temporal
 
-Cada transição deve
-preservar o tempo
-anteriormente contabilizado.
+Cada transição deve preservar o tempo anteriormente contabilizado.
 
-O início de
-um novo combate
-não recupera a
-duração consumida durante
-combates anteriores.
+O início de um novo combate não recupera a duração consumida durante combates anteriores.
 
-A contabilização temporal
-deve considerar individualmente
-o progresso de
-cada manifestação.
+A contabilização temporal deve considerar individualmente o progresso de cada manifestação.
 
-Transições sucessivas não
-podem renovar gratuitamente
-períodos de Sustentação
-já consumidos.
+Transições sucessivas não podem renovar gratuitamente períodos de Sustentação já consumidos.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ###### 10.6.7.9.13. Saldo Temporal da Sustentação
 
-Cada manifestação sustentada
-possui um saldo
-temporal individual correspondente
-ao período de
-manutenção anteriormente coberto.
+Cada manifestação sustentada possui um saldo temporal individual correspondente ao período de manutenção anteriormente coberto.
 
-O tempo contabilizado
-durante a exploração
-e o combate
-deve ser considerado
-nesse saldo.
+O tempo contabilizado durante a exploração e o combate deve ser considerado nesse saldo.
 
-A transição entre
-as diferentes formas
-de resolução temporal
-não reinicia o
-saldo existente.
+A transição entre as diferentes formas de resolução temporal não reinicia o saldo existente.
 
-Cada pagamento acrescenta
-seu respectivo período
-de manutenção ao
-saldo anterior.
+Cada pagamento acrescenta seu respectivo período de manutenção ao saldo anterior.
 
-O tempo excedente
-decorrente das aproximações
-temporais do combate
-não é descartado.
+O tempo excedente decorrente das aproximações temporais do combate não é descartado.
 
-O saldo pode
-assumir temporariamente um
-valor negativo, respeitando
-os momentos de
-pagamento estabelecidos pelas
-regras de Sustentação.
+O saldo pode assumir temporariamente um valor negativo, respeitando os momentos de pagamento estabelecidos pelas regras de Sustentação.
 
-Durante o retorno
-à exploração, o
-saldo deve ser
-regularizado antes da
-continuidade da manifestação.
+Durante o retorno à exploração, o saldo deve ser regularizado antes da continuidade da manifestação.
 
-A regularização não
-restabelece automaticamente a
-frequência de ativação
-dos efeitos persistentes.
+A regularização não restabelece automaticamente a frequência de ativação dos efeitos persistentes.
 
-O saldo temporal
-da Sustentação não
-modifica a duração
-máxima da manifestação.
+O saldo temporal da Sustentação não modifica a duração máxima da manifestação.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.8.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.8.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ###### 10.6.7.9.14. Sincronização dos Pagamentos em Combate
 
-A verificação do
-saldo temporal da
-Sustentação ocorre no
-início do turno
-do responsável pela
-manutenção.
+A verificação do saldo temporal da Sustentação ocorre no início do turno do responsável pela manutenção.
 
-Um saldo temporal
-positivo dispensa novos
-pagamentos naquele momento.
+Um saldo temporal positivo dispensa novos pagamentos naquele momento.
 
-Um saldo temporal
-igual ou inferior
-a zero exige
-regularização.
+Um saldo temporal igual ou inferior a zero exige regularização.
 
-A regularização deve
-restabelecer um saldo
-temporal positivo mediante
-os pagamentos necessários.
+A regularização deve restabelecer um saldo temporal positivo mediante os pagamentos necessários.
 
-Caso a regularização
-exigida não seja
-realizada, a manifestação
-é encerrada imediatamente.
+Caso a regularização exigida não seja realizada, a manifestação é encerrada imediatamente.
 
-A verificação ocorre
-antes dos demais
-efeitos de início
-do turno.
+A verificação ocorre antes dos demais efeitos de início do turno.
 
-Manifestações encerradas por
-duração máxima não
-exigem novos pagamentos.
+Manifestações encerradas por duração máxima não exigem novos pagamentos.
 
-A regularização não
-reinicia a duração
-nem restabelece automaticamente
-a frequência de
-ativação dos efeitos.
+A regularização não reinicia a duração nem restabelece automaticamente a frequência de ativação dos efeitos.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.9.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.9.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ###### 10.6.7.9.15. Manifestações Criadas Durante o Combate
 
-Manifestações criadas durante
-o combate possuem
-uma referência temporal
-individual quando sua
-duração ou manutenção
-depender de unidades
-de tempo.
+Manifestações criadas durante o combate possuem uma referência temporal individual quando sua duração ou manutenção depender de unidades de tempo.
 
 **Referência Temporal Individual**
 
-O ponto de
-criação da manifestação
-na ordem de
-iniciativa estabelece sua
-referência temporal.
+O ponto de criação da manifestação na ordem de iniciativa estabelece sua referência temporal.
 
-Cada retorno ao
-mesmo ponto da
-ordem de iniciativa
-representa aproximadamente seis
-segundos de existência
-da manifestação.
+Cada retorno ao mesmo ponto da ordem de iniciativa representa aproximadamente seis segundos de existência da manifestação.
 
-O encerramento da
-rodada de criação
-não constitui automaticamente
-uma contabilização temporal
-da manifestação.
+O encerramento da rodada de criação não constitui automaticamente uma contabilização temporal da manifestação.
 
-A quantidade de
-participantes do combate
-não modifica a
-duração desse período.
+A quantidade de participantes do combate não modifica a duração desse período.
 
 **Independência da Referência Temporal**
 
@@ -3405,117 +1867,47 @@ As regras completas de independência e preservação das referências temporais
 
 **Aplicação Inicial**
 
-A manifestação começa
-a produzir seus
-efeitos imediatamente após
-sua criação, respeitando
-seus requisitos e
-gatilhos de ativação.
+A manifestação começa a produzir seus efeitos imediatamente após sua criação, respeitando seus requisitos e gatilhos de ativação.
 
-A ausência de
-uma primeira contabilização
-temporal não impede
-a aplicação de
-seus efeitos.
+A ausência de uma primeira contabilização temporal não impede a aplicação de seus efeitos.
 
 **Contabilização da Duração**
 
-Cada período contabilizado
-reduz a duração
-restante da manifestação.
+Cada período contabilizado reduz a duração restante da manifestação.
 
-Caso a duração
-restante seja igual
-ou inferior ao
-período contabilizado, a
-manifestação é encerrada.
+Caso a duração restante seja igual ou inferior ao período contabilizado, a manifestação é encerrada.
 
-O encerramento por
-duração máxima precede
-novos pagamentos de
-Sustentação.
+O encerramento por duração máxima precede novos pagamentos de Sustentação.
 
 **Contabilização da Sustentação**
 
-O mesmo período
-temporal utilizado para
-contabilizar a duração
-deve ser considerado
-no saldo temporal
-da Sustentação, quando
-aplicável.
+O mesmo período temporal utilizado para contabilizar a duração deve ser considerado no saldo temporal da Sustentação, quando aplicável.
 
-Quando a manifestação
-for criada durante
-o turno do
-responsável pela manutenção,
-a contabilização ocorre
-antes da verificação
-de Sustentação no
-início de seu
-próximo turno.
+Quando a manifestação for criada durante o turno do responsável pela manutenção, a contabilização ocorre antes da verificação de Sustentação no início de seu próximo turno.
 
-Os pagamentos seguem
-as regras estabelecidas
-no Capítulo 5,
-subseção 19.8.1.3.9.
+Os pagamentos seguem as regras estabelecidas no Capítulo 5, subseção 19.8.1.3.9.
 
 **Encerramento Antecipado do Combate**
 
-Caso o combate
-termine antes do
-próximo retorno ao
-ponto de referência,
-deve ser verificada
-a existência de
-atuação efetiva desde
-a última referência
-temporal da manifestação.
+Caso o combate termine antes do próximo retorno ao ponto de referência, deve ser verificada a existência de atuação efetiva desde a última referência temporal da manifestação.
 
-Para manifestações que
-ainda não tenham
-contabilizado seu primeiro
-período, essa verificação
-considera as ocorrências
-posteriores à sua
-criação.
+Para manifestações que ainda não tenham contabilizado seu primeiro período, essa verificação considera as ocorrências posteriores à sua criação.
 
-Caso exista atuação
-efetiva, será contabilizado
-um único período
-de seis segundos.
+Caso exista atuação efetiva, será contabilizado um único período de seis segundos.
 
-Caso não exista
-atuação efetiva, nenhum
-período adicional será
-contabilizado.
+Caso não exista atuação efetiva, nenhum período adicional será contabilizado.
 
-Essa contabilização substitui
-o período temporal
-ainda pendente.
+Essa contabilização substitui o período temporal ainda pendente.
 
-Um mesmo período
-não pode ser
-contabilizado mais de
-uma vez.
+Um mesmo período não pode ser contabilizado mais de uma vez.
 
-A duração restante
-e o saldo
-temporal resultantes devem
-ser preservados durante
-o retorno à
-exploração.
+A duração restante e o saldo temporal resultantes devem ser preservados durante o retorno à exploração.
 
 **Exemplo de Contabilização**
 
-Uma manifestação possui
-duração máxima de
-sessenta segundos.
+Uma manifestação possui duração máxima de sessenta segundos.
 
-Ela é criada
-durante o terceiro
-turno da primeira
-rodada de combate.
+Ela é criada durante o terceiro turno da primeira rodada de combate.
 
 | Ocorrência | Duração Restante |
 |---|---|
@@ -3525,21 +1917,11 @@ rodada de combate.
 | Retorno ao ponto de referência na terceira rodada | 48 segundos |
 | Retorno ao ponto de referência na quarta rodada | 42 segundos |
 
-Caso o combate
-termine antes do
-primeiro retorno ao
-ponto de referência,
-havendo atuação efetiva
-após a criação,
-a duração restante
-será de cinquenta
-e quatro segundos.
+Caso o combate termine antes do primeiro retorno ao ponto de referência, havendo atuação efetiva após a criação, a duração restante será de cinquenta e quatro segundos.
 
 **Limitações**
 
-A referência temporal
-individual não modifica
-automaticamente:
+A referência temporal individual não modifica automaticamente:
 
 - A frequência de ativação.
 - Os gatilhos de ativação.
@@ -3549,30 +1931,15 @@ automaticamente:
 - Os requisitos de Concentração.
 - Os requisitos de Sustentação.
 
-Manifestações anteriormente existentes
-durante a exploração
-continuam utilizando as
-regras de conversão
-temporal estabelecidas nesta
-seção.
+Manifestações anteriormente existentes durante a exploração continuam utilizando as regras de conversão temporal estabelecidas nesta seção.
 
-Efeitos cuja duração
-seja determinada por
-turnos específicos, condições
-ou gatilhos de
-encerramento seguem suas
-respectivas regras.
+Efeitos cuja duração seja determinada por turnos específicos, condições ou gatilhos de encerramento seguem suas respectivas regras.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 #### 10.6.8. Efeitos Contínuos
 
-Efeitos contínuos permanecem
-aplicáveis enquanto
-a criatura atender
-às condições necessárias
-para sua manifestação.
+Efeitos contínuos permanecem aplicáveis enquanto a criatura atender às condições necessárias para sua manifestação.
 
 São exemplos:
 
@@ -3582,259 +1949,110 @@ São exemplos:
 - Dificuldades de movimentação.
 - Bônus defensivos.
 
-Esses efeitos não
-representam ocorrências
-individuais de ativação.
+Esses efeitos não representam ocorrências individuais de ativação.
 
-Portanto, não estão
-sujeitos ao limite
-geral de uma ativação
-por turno.
+Portanto, não estão sujeitos ao limite geral de uma ativação por turno.
 
-Sua aplicação, manutenção
-e encerramento seguem
-as regras específicas
-do efeito e as regras
-gerais de acúmulo
-e supressão.
+Sua aplicação, manutenção e encerramento seguem as regras específicas do efeito e as regras gerais de acúmulo e supressão.
 
 #### 10.6.9. Sobreposição de Áreas
 
-Áreas persistentes
-mantêm suas respectivas
-regras de ativação
-e frequência.
+Áreas persistentes mantêm suas respectivas regras de ativação e frequência.
 
-A existência de
-múltiplas áreas não
-permite ignorar as
-regras de equivalência,
-intensidade, acúmulo
-e supressão.
+A existência de múltiplas áreas não permite ignorar as regras de equivalência, intensidade, acúmulo e supressão.
 
-Efeitos equivalentes
-não são acumulados
-automaticamente durante
-uma mesma ocorrência.
+Efeitos equivalentes não são acumulados automaticamente durante uma mesma ocorrência.
 
-Efeitos distintos podem
-produzir consequências
-independentes, respeitando
-seus próprios gatilhos
-e limites de frequência.
+Efeitos distintos podem produzir consequências independentes, respeitando seus próprios gatilhos e limites de frequência.
 
-A sobreposição não
-reinicia automaticamente
-os limites de ativação.
+A sobreposição não reinicia automaticamente os limites de ativação.
 
 ##### 10.6.9.1. Comparação por Ocorrência
 
-Efeitos persistentes
-ativados por gatilhos
-devem ser comparados
-individualmente para
-cada ocorrência.
+Efeitos persistentes ativados por gatilhos devem ser comparados individualmente para cada ocorrência.
 
-A comparação considera
-apenas os efeitos que
-possuem uma ativação
-válida naquele momento.
+A comparação considera apenas os efeitos que possuem uma ativação válida naquele momento.
 
-Para possuir uma
-ativação válida,
-o efeito deve atender:
+Para possuir uma ativação válida, o efeito deve atender:
 
 - Aos requisitos de seu gatilho.
 - Aos seus limites de frequência.
 - Às suas condições de aplicação.
 - Às suas demais regras específicas.
 
-A existência de um
-efeito equivalente mais
-intenso não impede
-a ativação de outro
-efeito menos intenso
-quando o primeiro
-não possui uma
-ativação válida.
+A existência de um efeito equivalente mais intenso não impede a ativação de outro efeito menos intenso quando o primeiro não possui uma ativação válida.
 
-Quando múltiplos efeitos
-equivalentes possuem
-uma ativação válida
-durante uma mesma
-ocorrência, prevalece
-o mais intenso.
+Quando múltiplos efeitos equivalentes possuem uma ativação válida durante uma mesma ocorrência, prevalece o mais intenso.
 
-Quando possuem a
-mesma intensidade,
-apenas um deles
-produz suas consequências.
+Quando possuem a mesma intensidade, apenas um deles produz suas consequências.
 
-Efeitos distintos podem
-ser resolvidos
-independentemente.
+Efeitos distintos podem ser resolvidos independentemente.
 
 ##### 10.6.9.2. Gatilhos Diferentes
 
-Áreas persistentes
-equivalentes podem
-possuir gatilhos
-de ativação diferentes.
+Áreas persistentes equivalentes podem possuir gatilhos de ativação diferentes.
 
-A ativação de uma
-área não exige
-automaticamente a
-ativação das demais.
+A ativação de uma área não exige automaticamente a ativação das demais.
 
 Por exemplo:
 
-Uma área de Fogo
-causa 2d6 de dano
-quando uma criatura
-entra em seu interior.
+Uma área de Fogo causa 2d6 de dano quando uma criatura entra em seu interior.
 
-Outra área equivalente
-causa 4d6 de dano
-quando uma criatura
-inicia seu turno
-em seu interior.
+Outra área equivalente causa 4d6 de dano quando uma criatura inicia seu turno em seu interior.
 
-Caso uma criatura
-entre simultaneamente
-nas duas áreas,
-sofre apenas os
-2d6 de dano
-da primeira área.
+Caso uma criatura entre simultaneamente nas duas áreas, sofre apenas os 2d6 de dano da primeira área.
 
-Ao iniciar seu turno
-dentro das áreas,
-sofre os 4d6 de
-dano da segunda área,
-desde que seus
-requisitos sejam atendidos.
+Ao iniciar seu turno dentro das áreas, sofre os 4d6 de dano da segunda área, desde que seus requisitos sejam atendidos.
 
-Caso ambas possuam
-uma ativação válida
-durante uma mesma
-ocorrência, prevalece
-o efeito mais intenso.
+Caso ambas possuam uma ativação válida durante uma mesma ocorrência, prevalece o efeito mais intenso.
 
 ##### 10.6.9.3. Frequência de Ativação
 
-A comparação por
-ocorrência não modifica
-os limites de frequência
-dos efeitos persistentes.
+A comparação por ocorrência não modifica os limites de frequência dos efeitos persistentes.
 
-Cada efeito continua
-sujeito às suas
-próprias limitações
-de ativação.
+Cada efeito continua sujeito às suas próprias limitações de ativação.
 
-A existência de
-gatilhos diferentes
-não permite que
-um mesmo efeito
-ignore seu limite
-de frequência.
+A existência de gatilhos diferentes não permite que um mesmo efeito ignore seu limite de frequência.
 
-A sobreposição não
-reinicia os limites
-de ativação.
+A sobreposição não reinicia os limites de ativação.
 
-Ocorrências de dano
-suprimidas não são
-armazenadas para
-aplicação posterior.
+Ocorrências de dano suprimidas não são armazenadas para aplicação posterior.
 
-Ativações válidas
-suprimidas durante
-a comparação por
-ocorrência consomem
-suas respectivas
-disponibilidades de
-frequência.
+Ativações válidas suprimidas durante a comparação por ocorrência consomem suas respectivas disponibilidades de frequência.
 
-A supressão não
-permite uma nova
-ativação durante
-o mesmo período
-de frequência quando
-o limite já tiver
-sido atingido.
+A supressão não permite uma nova ativação durante o mesmo período de frequência quando o limite já tiver sido atingido.
 
-As regras completas
-de consumo da frequência
-estão disponíveis na
-subseção 10.6.6.1.
+As regras completas de consumo da frequência estão disponíveis na subseção 10.6.6.1.
 
 ##### 10.6.9.4. Efeitos Contínuos
 
-As regras de comparação
-por ocorrência são
-aplicáveis aos efeitos
-ativados por gatilhos.
+As regras de comparação por ocorrência são aplicáveis aos efeitos ativados por gatilhos.
 
-Efeitos contínuos
-equivalentes continuam
-seguindo as regras
-gerais de intensidade
-e supressão.
+Efeitos contínuos equivalentes continuam seguindo as regras gerais de intensidade e supressão.
 
-Enquanto múltiplos
-efeitos contínuos
-equivalentes forem
-aplicáveis à mesma
-criatura, prevalece
-o mais intenso.
+Enquanto múltiplos efeitos contínuos equivalentes forem aplicáveis à mesma criatura, prevalece o mais intenso.
 
-Um efeito contínuo
-suprimido pode voltar
-a produzir suas
-consequências quando
-o efeito predominante
-deixar de ser aplicável,
-desde que permaneça ativo.
+Um efeito contínuo suprimido pode voltar a produzir suas consequências quando o efeito predominante deixar de ser aplicável, desde que permaneça ativo.
 
 ##### 10.6.9.5. Regras Específicas
 
-Regras específicas
-podem estabelecer
-outras formas de
-acúmulo, ativação
-ou supressão.
+Regras específicas podem estabelecer outras formas de acúmulo, ativação ou supressão.
 
-Essas regras prevalecem
-sobre as definições
-gerais desta subseção.
+Essas regras prevalecem sobre as definições gerais desta subseção.
 
 #### 10.6.10. Interações Elementais
 
-A frequência de ativação
-das áreas persistentes
-não impede a ocorrência
-de interações elementais.
+A frequência de ativação das áreas persistentes não impede a ocorrência de interações elementais.
 
-Essas interações seguem
-suas próprias regras
-de resolução.
+Essas interações seguem suas próprias regras de resolução.
 
-Uma interação elemental
-não reinicia automaticamente
-o limite de ativação
-dos efeitos persistentes
-envolvidos.
+Uma interação elemental não reinicia automaticamente o limite de ativação dos efeitos persistentes envolvidos.
 
-As limitações referentes
-às reações em cadeia
-continuam aplicáveis.
+As limitações referentes às reações em cadeia continuam aplicáveis.
 
 #### 10.6.11. Regras Específicas
 
-Uma área persistente
-pode estabelecer uma
-frequência de ativação
-diferente da regra geral.
+Uma área persistente pode estabelecer uma frequência de ativação diferente da regra geral.
 
 São exemplos:
 
@@ -3844,39 +2062,21 @@ São exemplos:
 - Uma vez por turno do conjurador.
 - Sempre que determinado gatilho ocorrer.
 
-Regras específicas
-prevalecem sobre as
-limitações gerais
-estabelecidas nesta seção.
+Regras específicas prevalecem sobre as limitações gerais estabelecidas nesta seção.
 
 ### 10.7. Interações Elementais
 
-Áreas persistentes de
-natureza elemental podem
-interagir quando seus
-efeitos entram em contato.
+Áreas persistentes de natureza elemental podem interagir quando seus efeitos entram em contato.
 
-Essas interações podem
-produzir consequências
-diferentes daquelas que
-cada área produziria
-isoladamente.
+Essas interações podem produzir consequências diferentes daquelas que cada área produziria isoladamente.
 
-A ocorrência de uma
-interação depende das
-características dos
-efeitos envolvidos.
+A ocorrência de uma interação depende das características dos efeitos envolvidos.
 
-A sobreposição de elementos
-diferentes não garante
-automaticamente uma reação
-específica.
+A sobreposição de elementos diferentes não garante automaticamente uma reação específica.
 
 #### 10.7.1. Tipos de Interação
 
-As interações elementais
-podem apresentar diferentes
-formas de manifestação.
+As interações elementais podem apresentar diferentes formas de manifestação.
 
 | Interação | Descrição |
 |---|---|
@@ -3887,16 +2087,11 @@ formas de manifestação.
 | Alteração Ambiental | Modificação das características do ambiente. |
 | Coexistência | Permanência dos efeitos sem uma reação relevante. |
 
-Uma interação pode envolver
-mais de uma dessas formas,
-conforme sua natureza.
+Uma interação pode envolver mais de uma dessas formas, conforme sua natureza.
 
 #### 10.7.2. Critérios de Interação
 
-Para determinar a ocorrência
-e as consequências de uma
-interação elemental, devem
-ser considerados:
+Para determinar a ocorrência e as consequências de uma interação elemental, devem ser considerados:
 
 - Os elementos envolvidos.
 - Os círculos das magias.
@@ -3907,40 +2102,21 @@ ser considerados:
 - As características do ambiente.
 - As regras específicas aplicáveis.
 
-O círculo de uma magia
-representa um fator relevante,
-mas não determina isoladamente
-o resultado da interação.
+O círculo de uma magia representa um fator relevante, mas não determina isoladamente o resultado da interação.
 
-Em situações não previstas
-por regras específicas,
-o Mestre determina a
-ocorrência e as consequências
-da interação.
+Em situações não previstas por regras específicas, o Mestre determina a ocorrência e as consequências da interação.
 
 #### 10.7.3. Região da Interação
 
-Por padrão, uma interação
-elemental ocorre na região
-em que os efeitos envolvidos
-entram em contato.
+Por padrão, uma interação elemental ocorre na região em que os efeitos envolvidos entram em contato.
 
-Suas consequências podem
-se propagar além dessa
-região quando sua natureza
-ou uma regra específica
-permitir.
+Suas consequências podem se propagar além dessa região quando sua natureza ou uma regra específica permitir.
 
-Uma interação localizada
-não encerra automaticamente
-toda a extensão das áreas
-envolvidas.
+Uma interação localizada não encerra automaticamente toda a extensão das áreas envolvidas.
 
 #### 10.7.4. Limitações
 
-A ocorrência de uma
-interação elemental não
-concede automaticamente:
+A ocorrência de uma interação elemental não concede automaticamente:
 
 - Dano adicional.
 - Ampliação de alcance.
@@ -3951,24 +2127,13 @@ concede automaticamente:
 - Redução dos custos de Mana.
 - Reações elementais sucessivas e ilimitadas.
 
-Essas consequências podem
-ocorrer quando justificadas
-pelas características da
-interação, pelas regras
-específicas ou pela
-avaliação do Mestre.
+Essas consequências podem ocorrer quando justificadas pelas características da interação, pelas regras específicas ou pela avaliação do Mestre.
 
-As interações elementais
-devem respeitar os limites
-de poder e as regras
-gerais do sistema.
+As interações elementais devem respeitar os limites de poder e as regras gerais do sistema.
 
 #### 10.7.5. Catálogo Inicial de Interações
 
-As combinações abaixo
-representam possibilidades
-de interação entre
-manifestações elementais.
+As combinações abaixo representam possibilidades de interação entre manifestações elementais.
 
 | Elementos | Possível Interação |
 |---|---|
@@ -3990,36 +2155,19 @@ manifestações elementais.
 | Umbra e Etéreo | Possibilidade de libertação espiritual. |
 | Raio e Gelo | Ruptura criogênica e dispersão de estilhaços eletrificados. |
 
-As combinações apresentadas
-não estabelecem consequências
-mecânicas obrigatórias.
+As combinações apresentadas não estabelecem consequências mecânicas obrigatórias.
 
-A ocorrência de uma reação
-depende das manifestações
-envolvidas e das condições
-necessárias para sua realização.
+A ocorrência de uma reação depende das manifestações envolvidas e das condições necessárias para sua realização.
 
-Combinações não apresentadas
-neste catálogo não estão
-automaticamente proibidas.
+Combinações não apresentadas neste catálogo não estão automaticamente proibidas.
 
-O Mestre pode avaliar
-outras interações conforme
-a natureza dos efeitos
-e as circunstâncias.
+O Mestre pode avaliar outras interações conforme a natureza dos efeitos e as circunstâncias.
 
-Valores de dano, duração,
-condições, alcance e demais
-consequências dependem
-das regras específicas
-ou da avaliação do Mestre.
+Valores de dano, duração, condições, alcance e demais consequências dependem das regras específicas ou da avaliação do Mestre.
 
 #### 10.7.6. Interações com o Ambiente
 
-Manifestações elementais
-podem interagir com
-elementos naturalmente
-presentes no ambiente.
+Manifestações elementais podem interagir com elementos naturalmente presentes no ambiente.
 
 Exemplos:
 
@@ -4034,32 +2182,17 @@ Exemplos:
 | Luz | Ambiente escuro | Iluminação. |
 | Água | Solo apropriado | Formação de lama. |
 
-A existência de uma
-manifestação elemental
-não garante automaticamente
-que o ambiente possua
-as condições necessárias
-para determinada reação.
+A existência de uma manifestação elemental não garante automaticamente que o ambiente possua as condições necessárias para determinada reação.
 
-As consequências devem
-respeitar as características
-dos materiais, dos efeitos
-e do ambiente.
+As consequências devem respeitar as características dos materiais, dos efeitos e do ambiente.
 
 #### 10.7.7. Dano das Interações
 
-Interações elementais
-não possuem um multiplicador
-universal de dano.
+Interações elementais não possuem um multiplicador universal de dano.
 
-Uma interação pode
-produzir dano adicional
-quando suas regras
-específicas ou características
-permitirem.
+Uma interação pode produzir dano adicional quando suas regras específicas ou características permitirem.
 
-O dano de uma interação
-não recebe automaticamente:
+O dano de uma interação não recebe automaticamente:
 
 - Multiplicadores de dano crítico.
 - Bônus de Proficiência.
@@ -4067,78 +2200,35 @@ não recebe automaticamente:
 - Duplicação do dano original.
 - Vulnerabilidade automática.
 
-Resistências, Vulnerabilidades,
-Imunidades e reduções
-de dano continuam
-aplicáveis normalmente.
+Resistências, Vulnerabilidades, Imunidades e reduções de dano continuam aplicáveis normalmente.
 
-A propagação de um efeito
-não representa necessariamente
-um aumento do dano
-sofrido pelo alvo original.
+A propagação de um efeito não representa necessariamente um aumento do dano sofrido pelo alvo original.
 
 #### 10.7.8. Reações em Cadeia
 
-Uma interação elemental
-pode provocar outras
-interações através de
-suas consequências.
+Uma interação elemental pode provocar outras interações através de suas consequências.
 
-Essas ocorrências são
-denominadas reações em
-cadeia.
+Essas ocorrências são denominadas reações em cadeia.
 
-Uma mesma ocorrência
-elemental não pode
-atingir repetidamente
-uma mesma criatura
-através da mesma reação
-em cadeia.
+Uma mesma ocorrência elemental não pode atingir repetidamente uma mesma criatura através da mesma reação em cadeia.
 
-A propagação pode continuar
-enquanto existirem condições
-válidas para sua realização.
+A propagação pode continuar enquanto existirem condições válidas para sua realização.
 
-Entretanto, a reação
-não pode reiniciar
-indefinidamente a
-ocorrência original.
+Entretanto, a reação não pode reiniciar indefinidamente a ocorrência original.
 
-Uma nova manifestação
-elemental independente
-pode provocar uma
-nova reação.
+Uma nova manifestação elemental independente pode provocar uma nova reação.
 
-As regras de alcance,
-propagação, Cobertura
-e acúmulo continuam
-aplicáveis.
+As regras de alcance, propagação, Cobertura e acúmulo continuam aplicáveis.
 
 #### 10.7.9. Interações Espirituais
 
-Manifestações de Umbra
-e Etéreo podem interagir
-através de suas capacidades
-relacionadas aos mortos,
-espíritos e almas.
+Manifestações de Umbra e Etéreo podem interagir através de suas capacidades relacionadas aos mortos, espíritos e almas.
 
-Umbra pode manifestar
-efeitos de controle,
-aprisionamento e
-subjugação espiritual.
+Umbra pode manifestar efeitos de controle, aprisionamento e subjugação espiritual.
 
-Determinadas manifestações
-de Etéreo podem permitir
-a interação com essas
-entidades, incluindo
-a possibilidade de
-libertá-las.
+Determinadas manifestações de Etéreo podem permitir a interação com essas entidades, incluindo a possibilidade de libertá-las.
 
-Possuir afinidade com
-Etéreo não concede
-automaticamente a
-capacidade de libertar
-almas aprisionadas.
+Possuir afinidade com Etéreo não concede automaticamente a capacidade de libertar almas aprisionadas.
 
 A resolução depende:
 
@@ -4148,71 +2238,35 @@ A resolução depende:
 - Das regras específicas.
 - Da avaliação do Mestre.
 
-A interação espiritual
-não representa uma
-superioridade universal
-de Etéreo sobre Umbra.
+A interação espiritual não representa uma superioridade universal de Etéreo sobre Umbra.
 
 #### 10.7.10. Reações Naturais e Manipuladas
 
-Interações elementais
-podem ocorrer naturalmente
-ou através de manipulação
-deliberada.
+Interações elementais podem ocorrer naturalmente ou através de manipulação deliberada.
 
-Reações naturais não
-exigem custos adicionais
-de Mana por padrão.
+Reações naturais não exigem custos adicionais de Mana por padrão.
 
-Reações manipuladas
-podem exigir recursos,
-ações, testes ou outros
-requisitos.
+Reações manipuladas podem exigir recursos, ações, testes ou outros requisitos.
 
-As regras de afinidade,
-intensidade e custos
-das interações estão
-disponíveis no Capítulo 5.
+As regras de afinidade, intensidade e custos das interações estão disponíveis no Capítulo 5.
 
-Essas regras também
-se aplicam às interações
-que não envolvam
-áreas persistentes.
+Essas regras também se aplicam às interações que não envolvam áreas persistentes.
 
 ### 10.8. Propagação e Cobertura
 
-Cada área persistente
-mantém suas próprias
-regras de propagação,
-alcance e interação
-com obstáculos.
+Cada área persistente mantém suas próprias regras de propagação, alcance e interação com obstáculos.
 
-A sobreposição não permite
-automaticamente que uma
-área atravesse obstáculos
-que normalmente impediriam
-seus efeitos.
+A sobreposição não permite automaticamente que uma área atravesse obstáculos que normalmente impediriam seus efeitos.
 
-Uma área capaz de contornar
-ou atravessar obstáculos
-não concede automaticamente
-essa capacidade às demais
-áreas sobrepostas.
+Uma área capaz de contornar ou atravessar obstáculos não concede automaticamente essa capacidade às demais áreas sobrepostas.
 
-As regras de Cobertura
-continuam aplicáveis.
+As regras de Cobertura continuam aplicáveis.
 
 ### 10.9. Regras Específicas
 
-Magias, habilidades e
-outros efeitos podem
-estabelecer regras próprias
-de sobreposição, propagação,
-acúmulo, manutenção e
-interações elementais.
+Magias, habilidades e outros efeitos podem estabelecer regras próprias de sobreposição, propagação, acúmulo, manutenção e interações elementais.
 
-Regras específicas prevalecem
-sobre as regras gerais.
+Regras específicas prevalecem sobre as regras gerais.
 
 ---
 
@@ -4277,18 +2331,13 @@ Enquanto estiver Paralisado:
 - Ataques corpo a corpo contra ele possuem Vantagem.
 - Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
 
-O Acerto Crítico automático não garante que
-o ataque acerte.
+O Acerto Crítico automático não garante que o ataque acerte.
 
-A jogada de ataque deve ser resolvida normalmente,
-respeitando as regras de alcance, Classe de Armadura,
-Vantagem, Desvantagem e Falha Crítica.
+A jogada de ataque deve ser resolvida normalmente, respeitando as regras de alcance, Classe de Armadura, Vantagem, Desvantagem e Falha Crítica.
 
-Essa regra não se aplica a efeitos que exigem
-apenas Testes de Resistência.
+Essa regra não se aplica a efeitos que exigem apenas Testes de Resistência.
 
-O dano crítico segue as regras estabelecidas
-no Capítulo 7 — Combate.
+O dano crítico segue as regras estabelecidas no Capítulo 7 — Combate.
 
 ---
 
@@ -4318,86 +2367,51 @@ Enquanto estiver Inconsciente:
 - Ataques corpo a corpo contra ela possuem Vantagem.
 - Qualquer jogada de ataque bem-sucedida realizada por uma criatura a até 1,5 metro do alvo causa um Acerto Crítico automático.
 
-O Acerto Crítico automático não garante que
-o ataque acerte.
+O Acerto Crítico automático não garante que o ataque acerte.
 
-A jogada de ataque deve ser resolvida normalmente,
-respeitando as regras de alcance, Classe de Armadura,
-Vantagem, Desvantagem e Falha Crítica.
+A jogada de ataque deve ser resolvida normalmente, respeitando as regras de alcance, Classe de Armadura, Vantagem, Desvantagem e Falha Crítica.
 
-Essa regra não se aplica a efeitos que exigem
-apenas Testes de Resistência.
+Essa regra não se aplica a efeitos que exigem apenas Testes de Resistência.
 
-O dano crítico segue as regras estabelecidas
-no Capítulo 7 — Combate.
+O dano crítico segue as regras estabelecidas no Capítulo 7 — Combate.
 
 ### 17.1. Recuperação da Consciência
 
-Quando a condição Inconsciente
-é encerrada:
+Quando a condição Inconsciente é encerrada:
 
 - A aplicação derivada de Incapacitado é encerrada.
 - A criatura permanece Caída.
 - Outras condições e aplicações independentes permanecem ativas.
 
-Recuperar a consciência não
-restaura automaticamente
-a postura física da criatura.
+Recuperar a consciência não restaura automaticamente a postura física da criatura.
 
-Para deixar de estar Caída,
-a criatura deve levantar-se
-conforme as regras de deslocamento
-ou receber um efeito específico
-que permita encerrar essa condição.
+Para deixar de estar Caída, a criatura deve levantar-se conforme as regras de deslocamento ou receber um efeito específico que permita encerrar essa condição.
 
-Enquanto permanecer Inconsciente,
-a criatura não pode levantar-se
-normalmente.
+Enquanto permanecer Inconsciente, a criatura não pode levantar-se normalmente.
 
-A remoção convencional da condição
-Caído também não permite que
-uma criatura Inconsciente
-permaneça de pé.
+A remoção convencional da condição Caído também não permite que uma criatura Inconsciente permaneça de pé.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ### 17.2. Interação com Exaustão
 
-Uma criatura que deixe de estar
-Inconsciente devido à redução
-da Exaustão permanece Caída.
+Uma criatura que deixe de estar Inconsciente devido à redução da Exaustão permanece Caída.
 
-Caso ainda possua 4 níveis
-de Exaustão, seu deslocamento
-permanece igual a 0.
+Caso ainda possua 4 níveis de Exaustão, seu deslocamento permanece igual a 0.
 
-Consequentemente, a criatura
-não pode levantar-se normalmente
-até que esse impedimento
-seja encerrado.
+Consequentemente, a criatura não pode levantar-se normalmente até que esse impedimento seja encerrado.
 
-A condição Acelerado elimina
-o custo de deslocamento
-para levantar-se, mas não
-elimina impedimentos que
-impossibilitem esse movimento.
+A condição Acelerado elimina o custo de deslocamento para levantar-se, mas não elimina impedimentos que impossibilitem esse movimento.
 
 ---
 
 ## 18. Invisível
 
-Uma criatura Invisível não pode ser
-enxergada pelos meios visuais
-convencionais.
+Uma criatura Invisível não pode ser enxergada pelos meios visuais convencionais.
 
-Entretanto, ainda pode produzir sons,
-deixar rastros, deslocar objetos e
-provocar outras alterações perceptíveis
-no ambiente.
+Entretanto, ainda pode produzir sons, deixar rastros, deslocar objetos e provocar outras alterações perceptíveis no ambiente.
 
-A condição Invisível não torna
-automaticamente uma criatura Escondida.
+A condição Invisível não torna automaticamente uma criatura Escondida.
 
 ### 18.1. Efeitos em Combate
 
@@ -4406,39 +2420,23 @@ Enquanto estiver Invisível:
 - Seus ataques contra criaturas que não possuam percepção efetiva sobre ela possuem Vantagem.
 - Ataques realizados por criaturas que não possuam percepção efetiva sobre ela possuem Desvantagem.
 
-Criaturas que possuam percepção efetiva
-sobre o alvo Invisível não sofrem
-nem concedem esses modificadores
-provenientes da Invisibilidade.
+Criaturas que possuam percepção efetiva sobre o alvo Invisível não sofrem nem concedem esses modificadores provenientes da Invisibilidade.
 
-Outras fontes de Vantagem e Desvantagem
-continuam sendo aplicadas normalmente.
+Outras fontes de Vantagem e Desvantagem continuam sendo aplicadas normalmente.
 
 ### 18.2. Invisibilidade e Furtividade
 
-Tornar-se Invisível não elimina
-automaticamente o conhecimento
-que outras criaturas possuem
-sobre sua localização.
+Tornar-se Invisível não elimina automaticamente o conhecimento que outras criaturas possuem sobre sua localização.
 
-Uma criatura Invisível pode ser
-localizada por meio de sons,
-rastros, alterações ambientais
-ou sentidos especiais.
+Uma criatura Invisível pode ser localizada por meio de sons, rastros, alterações ambientais ou sentidos especiais.
 
-Para ocultar sua presença e localização,
-a criatura pode utilizar Furtividade,
-respeitando as regras de Percepção
-estabelecidas no Capítulo 7.
+Para ocultar sua presença e localização, a criatura pode utilizar Furtividade, respeitando as regras de Percepção estabelecidas no Capítulo 7.
 
-Uma criatura pode estar simultaneamente
-Invisível e Escondida.
+Uma criatura pode estar simultaneamente Invisível e Escondida.
 
 ### 18.3. Localização e Percepção Efetiva
 
-O conhecimento que um observador
-possui sobre uma criatura pode
-ser classificado da seguinte forma:
+O conhecimento que um observador possui sobre uma criatura pode ser classificado da seguinte forma:
 
 | Estado | Descrição |
 |---|---|
@@ -4447,117 +2445,63 @@ ser classificado da seguinte forma:
 | Localização exata | O observador conhece a posição atual da criatura |
 | Percepção efetiva | O observador consegue perceber a criatura com precisão suficiente para combater normalmente |
 
-Conhecer a localização aproximada
-ou exata de uma criatura não
-equivale automaticamente a possuir
-percepção efetiva sobre ela.
+Conhecer a localização aproximada ou exata de uma criatura não equivale automaticamente a possuir percepção efetiva sobre ela.
 
-Sentidos especiais, magias e habilidades
-podem conceder percepção efetiva,
-conforme suas respectivas descrições.
+Sentidos especiais, magias e habilidades podem conceder percepção efetiva, conforme suas respectivas descrições.
 
-A percepção efetiva neutraliza os
-modificadores de combate provenientes
-da Invisibilidade em relação ao
-observador correspondente.
+A percepção efetiva neutraliza os modificadores de combate provenientes da Invisibilidade em relação ao observador correspondente.
 
 Isso não remove a condição Invisível.
 
 ### 18.4. Ataques contra Posições Presumidas
 
-Uma criatura pode tentar atacar
-uma posição presumida quando não
-conhecer a localização exata
-de seu alvo.
+Uma criatura pode tentar atacar uma posição presumida quando não conhecer a localização exata de seu alvo.
 
-A posição escolhida deve respeitar
-o alcance, a cobertura e os demais
-requisitos do ataque.
+A posição escolhida deve respeitar o alcance, a cobertura e os demais requisitos do ataque.
 
-Caso o alvo não esteja na posição
-escolhida, o ataque erra automaticamente.
+Caso o alvo não esteja na posição escolhida, o ataque erra automaticamente.
 
-Um Acerto Crítico não permite atingir
-uma criatura que não esteja na
-posição atacada.
+Um Acerto Crítico não permite atingir uma criatura que não esteja na posição atacada.
 
-Caso o alvo esteja na posição
-escolhida, o ataque será resolvido
-normalmente, considerando a
-Desvantagem proveniente da
-Invisibilidade e os demais
-modificadores aplicáveis.
+Caso o alvo esteja na posição escolhida, o ataque será resolvido normalmente, considerando a Desvantagem proveniente da Invisibilidade e os demais modificadores aplicáveis.
 
-Independentemente do resultado,
-o ataque consome seus recursos
-convencionais, incluindo ações,
-munição e Pontos de Mana,
-quando aplicáveis.
+Independentemente do resultado, o ataque consome seus recursos convencionais, incluindo ações, munição e Pontos de Mana, quando aplicáveis.
 
 ### 18.5. Interação com Marcado
 
-Uma criatura Marcada não perde
-suas marcações ao tornar-se Invisível.
+Uma criatura Marcada não perde suas marcações ao tornar-se Invisível.
 
-O conhecimento aproximado ou exato
-da localização concedido por uma
-marcação não neutraliza automaticamente
-os modificadores da Invisibilidade.
+O conhecimento aproximado ou exato da localização concedido por uma marcação não neutraliza automaticamente os modificadores da Invisibilidade.
 
-Uma marcação somente concede
-percepção efetiva quando essa
-capacidade estiver prevista na
-habilidade responsável.
+Uma marcação somente concede percepção efetiva quando essa capacidade estiver prevista na habilidade responsável.
 
-As regras de alcance, cobertura
-e percepção continuam aplicáveis.
+As regras de alcance, cobertura e percepção continuam aplicáveis.
 
 ### 18.6. Magias e Efeitos em Área
 
-A condição Invisível não concede
-proteção automática contra
-magias e efeitos em área.
+A condição Invisível não concede proteção automática contra magias e efeitos em área.
 
-Uma criatura Invisível pode ser
-afetada normalmente quando estiver
-dentro da área válida de um efeito.
+Uma criatura Invisível pode ser afetada normalmente quando estiver dentro da área válida de um efeito.
 
-Testes de Resistência não recebem
-Vantagem ou Desvantagem automaticamente
-em razão da Invisibilidade.
+Testes de Resistência não recebem Vantagem ou Desvantagem automaticamente em razão da Invisibilidade.
 
-Magias e habilidades que exijam
-enxergar o alvo continuam respeitando
-esse requisito.
+Magias e habilidades que exijam enxergar o alvo continuam respeitando esse requisito.
 
-Uma capacidade de percepção especial
-somente substitui esse requisito
-quando suas regras permitirem.
+Uma capacidade de percepção especial somente substitui esse requisito quando suas regras permitirem.
 
 ### 18.7. Percepção Individual
 
-A detecção de uma criatura Invisível
-é determinada individualmente
-para cada observador.
+A detecção de uma criatura Invisível é determinada individualmente para cada observador.
 
-Uma criatura pode possuir percepção
-efetiva sobre um alvo Invisível,
-enquanto outras criaturas conhecem
-apenas sua localização aproximada,
-exata ou desconhecem sua posição.
+Uma criatura pode possuir percepção efetiva sobre um alvo Invisível, enquanto outras criaturas conhecem apenas sua localização aproximada, exata ou desconhecem sua posição.
 
-Uma criatura pode comunicar aos
-aliados as informações que possui
-sobre a localização do alvo.
+Uma criatura pode comunicar aos aliados as informações que possui sobre a localização do alvo.
 
-Compartilhar essas informações não
-concede automaticamente percepção
-efetiva aos demais observadores.
+Compartilhar essas informações não concede automaticamente percepção efetiva aos demais observadores.
 
 ### 18.8. Encerramento da Invisibilidade
 
-As seguintes situações não encerram
-automaticamente a condição Invisível:
+As seguintes situações não encerram automaticamente a condição Invisível:
 
 - Realizar ataques.
 - Conjurar magias.
@@ -4565,29 +2509,17 @@ automaticamente a condição Invisível:
 - Ser detectado.
 - Receber uma marcação.
 
-Uma criatura pode deixar de estar
-Escondida ao atacar ou produzir
-sinais perceptíveis sem perder
-sua Invisibilidade.
+Uma criatura pode deixar de estar Escondida ao atacar ou produzir sinais perceptíveis sem perder sua Invisibilidade.
 
-Cada aplicação da condição possui
-sua própria duração e seus próprios
-requisitos de encerramento.
+Cada aplicação da condição possui sua própria duração e seus próprios requisitos de encerramento.
 
-Quando a Invisibilidade depender
-de Concentração, seu encerramento
-segue as regras correspondentes.
+Quando a Invisibilidade depender de Concentração, seu encerramento segue as regras correspondentes.
 
 ### 18.9. Regras Específicas
 
-Magias, habilidades, sentidos especiais
-e outros efeitos podem estabelecer
-regras específicas de detecção,
-percepção e encerramento da
-Invisibilidade.
+Magias, habilidades, sentidos especiais e outros efeitos podem estabelecer regras específicas de detecção, percepção e encerramento da Invisibilidade.
 
-Nesses casos, a regra específica
-prevalece sobre a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 
@@ -4604,41 +2536,30 @@ Enquanto estiver Silenciada:
 
 ## 20. Lento
 
-A movimentação da criatura torna-se
-comprometida.
+A movimentação da criatura torna-se comprometida.
 
 Enquanto estiver Lenta:
 
 - Seu deslocamento é reduzido pela metade.
 - Não pode realizar Ataques de Oportunidade.
 
-A redução proporcional é aplicada
-após os bônus e penalidades
-numéricas de deslocamento.
+A redução proporcional é aplicada após os bônus e penalidades numéricas de deslocamento.
 
-Bônus numéricos de deslocamento
-não sofrem uma redução separada.
+Bônus numéricos de deslocamento não sofrem uma redução separada.
 
-Reduções proporcionais equivalentes
-não se acumulam automaticamente
-com a redução de Lento.
+Reduções proporcionais equivalentes não se acumulam automaticamente com a redução de Lento.
 
-A condição Lento pode coexistir
-com Acelerado.
+A condição Lento pode coexistir com Acelerado.
 
-Os demais efeitos de ambas
-as condições permanecem aplicáveis.
+Os demais efeitos de ambas as condições permanecem aplicáveis.
 
-As regras de cálculo e acúmulo
-de deslocamento estão disponíveis
-no Capítulo 7.
+As regras de cálculo e acúmulo de deslocamento estão disponíveis no Capítulo 7.
 
 ---
 
 ## 21. Acelerado
 
-A Essência Arcana potencializa
-os reflexos da criatura.
+A Essência Arcana potencializa os reflexos da criatura.
 
 Enquanto estiver Acelerada:
 
@@ -4646,148 +2567,70 @@ Enquanto estiver Acelerada:
 - Possui Vantagem em testes de Iniciativa.
 - Pode levantar-se da condição Caído sem gastar deslocamento.
 
-O bônus de deslocamento é aplicado
-antes dos modificadores proporcionais.
+O bônus de deslocamento é aplicado antes dos modificadores proporcionais.
 
-A condição Acelerado não permite
-ignorar restrições absolutas
-de deslocamento.
+A condição Acelerado não permite ignorar restrições absolutas de deslocamento.
 
-Levantar-se sem gastar deslocamento
-não permite ignorar impedimentos
-que impossibilitem a criatura
-de levantar-se.
+Levantar-se sem gastar deslocamento não permite ignorar impedimentos que impossibilitem a criatura de levantar-se.
 
-A condição Acelerado pode coexistir
-com Lento.
+A condição Acelerado pode coexistir com Lento.
 
-Os demais efeitos de ambas
-as condições permanecem aplicáveis.
+Os demais efeitos de ambas as condições permanecem aplicáveis.
 
-As regras de cálculo e acúmulo
-de deslocamento estão disponíveis
-no Capítulo 7.
+As regras de cálculo e acúmulo de deslocamento estão disponíveis no Capítulo 7.
 
 ---
 
 ## 22. Concentração
 
-Algumas habilidades, magias
-e outros efeitos permanecem
-ativos apenas enquanto
-a criatura mantiver foco.
+Algumas habilidades, magias e outros efeitos permanecem ativos apenas enquanto a criatura mantiver foco.
 
-Uma criatura pode manter
-apenas um efeito que exija
-Concentração por vez.
+Uma criatura pode manter apenas um efeito que exija Concentração por vez.
 
 ### 22.1. Teste de Concentração
 
-Sempre que sofrer dano
-enquanto mantém Concentração,
-a criatura deve realizar
-um Teste de Resistência
-de Constituição.
+Sempre que sofrer dano enquanto mantém Concentração, a criatura deve realizar um Teste de Resistência de Constituição.
 
-A Classe de Dificuldade
-corresponde ao maior valor entre:
+A Classe de Dificuldade corresponde ao maior valor entre:
 
 - 10.
 - Metade do dano final sofrido, arredondada para baixo.
 
-Cada ocorrência independente
-de dano exige seu próprio teste.
+Cada ocorrência independente de dano exige seu próprio teste.
 
-Múltiplos tipos de dano
-pertencentes à mesma ocorrência
-exigem apenas um teste.
+Múltiplos tipos de dano pertencentes à mesma ocorrência exigem apenas um teste.
 
-Dano final igual a 0
-não exige um teste
-provocado por dano.
+Dano final igual a 0 não exige um teste provocado por dano.
 
-A absorção de dano
-por Pontos de Vida
-Temporários não reduz
-o dano considerado
-no Teste de Concentração.
+A absorção de dano por Pontos de Vida Temporários não reduz o dano considerado no Teste de Concentração.
 
-Mesmo quando todo
-o dano final é
-absorvido por Pontos
-de Vida Temporários,
-a criatura deve
-realizar o teste.
+Mesmo quando todo o dano final é absorvido por Pontos de Vida Temporários, a criatura deve realizar o teste.
 
-A Classe de Dificuldade
-considera o dano final
-antes de sua distribuição
-entre Pontos de Vida
-Temporários e Vigor.
+A Classe de Dificuldade considera o dano final antes de sua distribuição entre Pontos de Vida Temporários e Vigor.
 
-Regras específicas
-podem estabelecer
-exceções.
+Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 5.2.3.
+As regras completas estão disponíveis no Capítulo 5, subseção 5.2.3.
 
-Quando ocorre uma
-transferência de dano,
-cada criatura considera
-individualmente o dano
-final que recebeu.
+Quando ocorre uma transferência de dano, cada criatura considera individualmente o dano final que recebeu.
 
-Uma criatura que
-não receba dano
-após uma transferência
-integral não realiza
-um Teste de
-Concentração provocado
-por aquele dano.
+Uma criatura que não receba dano após uma transferência integral não realiza um Teste de Concentração provocado por aquele dano.
 
-A criatura receptora
-realiza seu próprio
-teste caso receba
-dano e esteja
-mantendo Concentração.
+A criatura receptora realiza seu próprio teste caso receba dano e esteja mantendo Concentração.
 
-As regras de
-absorção por Pontos
-de Vida Temporários
-continuam aplicáveis ao
-dano transferido.
+As regras de absorção por Pontos de Vida Temporários continuam aplicáveis ao dano transferido.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 5.2.3.4.
+As regras completas estão disponíveis no Capítulo 5, subseção 5.2.3.4.
 
-Perturbações ambientais
-excepcionais também podem
-exigir testes, conforme
-determinação do Mestre.
+Perturbações ambientais excepcionais também podem exigir testes, conforme determinação do Mestre.
 
-As regras gerais
-de aplicação e
-absorção de dano
-pelos Pontos de
-Vida Temporários estão
-disponíveis no Capítulo 7,
-seção 19.
+As regras gerais de aplicação e absorção de dano pelos Pontos de Vida Temporários estão disponíveis no Capítulo 7, seção 19.
 
-A existência de
-uma reserva temporária
-não modifica automaticamente
-os requisitos do
-teste de Concentração.
+A existência de uma reserva temporária não modifica automaticamente os requisitos do teste de Concentração.
 
 ### 22.2. Encerramento da Concentração
 
-Uma criatura perde a
-Concentração quando:
+Uma criatura perde a Concentração quando:
 
 - Falha em um Teste de Concentração.
 - Inicia outro efeito que exija Concentração.
@@ -4798,41 +2641,25 @@ Concentração quando:
 - A duração do efeito termina.
 - Um requisito específico de encerramento é atendido.
 
-O encerramento voluntário
-não consome Ação, Ação Bônus
-ou Reação e pode ocorrer
-durante ou fora do próprio turno.
+O encerramento voluntário não consome Ação, Ação Bônus ou Reação e pode ocorrer durante ou fora do próprio turno.
 
-A remoção de uma condição
-que tenha provocado a perda
-da Concentração não restaura
-automaticamente o efeito
-anteriormente encerrado.
+A remoção de uma condição que tenha provocado a perda da Concentração não restaura automaticamente o efeito anteriormente encerrado.
 
 ### 22.3. Regras Complementares
 
-As regras completas de
-manutenção, testes e
-encerramento da Concentração
-estão disponíveis no
-Capítulo 5 — Magia.
+As regras completas de manutenção, testes e encerramento da Concentração estão disponíveis no Capítulo 5 — Magia.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ---
 
 ## 23. Exaustão
 
-O esforço físico ou mental ultrapassou
-os limites do personagem.
+O esforço físico ou mental ultrapassou os limites do personagem.
 
-A Exaustão representa um desgaste
-acumulado que compromete progressivamente
-as capacidades da criatura.
+A Exaustão representa um desgaste acumulado que compromete progressivamente as capacidades da criatura.
 
-Diferentemente das condições convencionais,
-a Exaustão possui níveis cumulativos.
+Diferentemente das condições convencionais, a Exaustão possui níveis cumulativos.
 
 ### 23.1. Níveis de Exaustão
 
@@ -4845,25 +2672,20 @@ a Exaustão possui níveis cumulativos.
 | 4 | Deslocamento reduzido a 0 |
 | 5 | A criatura fica Inconsciente |
 
-Cada nível de Exaustão mantém os
-efeitos aplicáveis dos níveis anteriores.
+Cada nível de Exaustão mantém os efeitos aplicáveis dos níveis anteriores.
 
-Os testes físicos seguem a classificação
-estabelecida no Capítulo 7.
+Os testes físicos seguem a classificação estabelecida no Capítulo 7.
 
 ### 23.2. Acúmulo de Exaustão
 
-Quando uma criatura recebe níveis
-de Exaustão, esses níveis são
-adicionados ao seu nível atual.
+Quando uma criatura recebe níveis de Exaustão, esses níveis são adicionados ao seu nível atual.
 
 A Exaustão possui os seguintes limites:
 
 - Nível mínimo: 0.
 - Nível máximo: 5.
 
-Níveis recebidos acima do limite
-máximo são desconsiderados.
+Níveis recebidos acima do limite máximo são desconsiderados.
 
 Por exemplo:
 
@@ -4875,85 +2697,54 @@ Por exemplo:
 | 4 | 2 | 5 |
 | 5 | 1 | 5 |
 
-Atingir ou ultrapassar o nível máximo
-não provoca morte automaticamente.
+Atingir ou ultrapassar o nível máximo não provoca morte automaticamente.
 
-Outras consequências da habilidade
-ou efeito responsável pela Exaustão
-continuam sendo aplicadas normalmente.
+Outras consequências da habilidade ou efeito responsável pela Exaustão continuam sendo aplicadas normalmente.
 
 ### 23.3. Aplicação Cumulativa das Penalidades
 
-As penalidades dos níveis de Exaustão
-são cumulativas.
+As penalidades dos níveis de Exaustão são cumulativas.
 
-Entretanto, penalidades equivalentes
-não são aplicadas repetidamente.
+Entretanto, penalidades equivalentes não são aplicadas repetidamente.
 
-Uma criatura com 3 níveis de Exaustão
-possui:
+Uma criatura com 3 níveis de Exaustão possui:
 
 - Desvantagem em testes físicos.
 - Deslocamento reduzido pela metade.
 - Desvantagem em ataques.
 - Desvantagem em testes de resistência.
 
-A redução de deslocamento do nível 2
-não é aplicada novamente a cada
-nível adicional.
+A redução de deslocamento do nível 2 não é aplicada novamente a cada nível adicional.
 
-Ao atingir o nível 4, o deslocamento
-da criatura torna-se igual a 0.
+Ao atingir o nível 4, o deslocamento da criatura torna-se igual a 0.
 
-Múltiplas fontes de Desvantagem
-seguem as regras gerais de Vantagem
-e Desvantagem do Capítulo 7.
+Múltiplas fontes de Desvantagem seguem as regras gerais de Vantagem e Desvantagem do Capítulo 7.
 
 ### 23.4. Interação com Outras Condições
 
-Ao atingir o nível 5 de Exaustão,
-a criatura recebe a condição
-Inconsciente.
+Ao atingir o nível 5 de Exaustão, a criatura recebe a condição Inconsciente.
 
-Consequentemente, também recebe
-as condições derivadas de Inconsciente,
-conforme suas respectivas regras.
+Consequentemente, também recebe as condições derivadas de Inconsciente, conforme suas respectivas regras.
 
-Enquanto permanecer no nível 5,
-a Exaustão continua impondo
-a condição Inconsciente.
+Enquanto permanecer no nível 5, a Exaustão continua impondo a condição Inconsciente.
 
-Remover apenas Inconsciente não
-elimina a Exaustão responsável
-por sua aplicação.
+Remover apenas Inconsciente não elimina a Exaustão responsável por sua aplicação.
 
-Quando a Exaustão for reduzida
-para um nível inferior a 5,
-a aplicação de Inconsciente
-provocada pela Exaustão é encerrada.
+Quando a Exaustão for reduzida para um nível inferior a 5, a aplicação de Inconsciente provocada pela Exaustão é encerrada.
 
-O encerramento das condições derivadas
-segue as regras da seção 29.
+O encerramento das condições derivadas segue as regras da seção 29.
 
-Outras aplicações independentes
-de condições permanecem ativas,
-conforme suas próprias regras.
+Outras aplicações independentes de condições permanecem ativas, conforme suas próprias regras.
 
-As penalidades correspondentes ao
-nível restante de Exaustão
-continuam sendo aplicadas.
+As penalidades correspondentes ao nível restante de Exaustão continuam sendo aplicadas.
 
 ### 23.5. Duração da Exaustão
 
-Por padrão, a Exaustão não possui
-duração numérica.
+Por padrão, a Exaustão não possui duração numérica.
 
-Seus níveis permanecem até que
-sejam removidos por um método
-válido de recuperação.
+Seus níveis permanecem até que sejam removidos por um método válido de recuperação.
 
-As seguintes situações não removem
-automaticamente níveis de Exaustão:
+As seguintes situações não removem automaticamente níveis de Exaustão:
 
 - Encerramento de um turno.
 - Encerramento de uma rodada.
@@ -4962,93 +2753,57 @@ automaticamente níveis de Exaustão:
 - Recuperação de Pontos de Vida.
 - Recuperação de Pontos de Mana.
 
-Habilidades e outros efeitos podem
-aplicar níveis temporários de
-Exaustão, desde que estabeleçam
-expressamente sua duração e seus
-requisitos de encerramento.
+Habilidades e outros efeitos podem aplicar níveis temporários de Exaustão, desde que estabeleçam expressamente sua duração e seus requisitos de encerramento.
 
 #### 23.5.1. Exaustão Permanente e Temporária
 
-Os níveis de Exaustão são
-classificados em duas categorias:
+Os níveis de Exaustão são classificados em duas categorias:
 
 - Exaustão Permanente.
 - Exaustão Temporária.
 
-A Exaustão Permanente não possui
-duração numérica e permanece
-até ser removida por um método
-válido de recuperação.
+A Exaustão Permanente não possui duração numérica e permanece até ser removida por um método válido de recuperação.
 
-A Exaustão Temporária possui
-uma duração ou um requisito
-específico de encerramento.
+A Exaustão Temporária possui uma duração ou um requisito específico de encerramento.
 
-Por padrão, níveis recebidos
-são considerados permanentes,
-salvo indicação contrária.
+Por padrão, níveis recebidos são considerados permanentes, salvo indicação contrária.
 
-Ambas as categorias contribuem
-igualmente para o nível total
-de Exaustão da criatura.
+Ambas as categorias contribuem igualmente para o nível total de Exaustão da criatura.
 
-As penalidades são determinadas
-pelo nível total, independentemente
-da categoria dos níveis recebidos.
+As penalidades são determinadas pelo nível total, independentemente da categoria dos níveis recebidos.
 
 #### 23.5.2. Controle das Aplicações Temporárias
 
-Cada aplicação de Exaustão
-Temporária mantém individualmente:
+Cada aplicação de Exaustão Temporária mantém individualmente:
 
 - Sua fonte de aplicação.
 - Sua quantidade de níveis restantes.
 - Sua duração restante.
 - Seus requisitos de encerramento.
 
-O encerramento de uma aplicação
-temporária remove exclusivamente
-os níveis restantes provenientes
-daquela aplicação.
+O encerramento de uma aplicação temporária remove exclusivamente os níveis restantes provenientes daquela aplicação.
 
-Níveis provenientes de outras
-fontes permanecem inalterados.
+Níveis provenientes de outras fontes permanecem inalterados.
 
-A contagem das durações segue
-as regras gerais estabelecidas
-na seção 29.
+A contagem das durações segue as regras gerais estabelecidas na seção 29.
 
 #### 23.5.3. Limite de Níveis
 
-O limite máximo de 5 níveis
-considera a soma dos níveis
-permanentes e temporários.
+O limite máximo de 5 níveis considera a soma dos níveis permanentes e temporários.
 
-Níveis excedentes são descartados
-imediatamente no momento
-da aplicação.
+Níveis excedentes são descartados imediatamente no momento da aplicação.
 
-Esses níveis não permanecem
-armazenados ou suprimidos
-para aplicação posterior.
+Esses níveis não permanecem armazenados ou suprimidos para aplicação posterior.
 
-Por exemplo, uma criatura com
-4 níveis permanentes que receba
-3 níveis temporários terá apenas
-1 nível temporário aplicado.
+Por exemplo, uma criatura com 4 níveis permanentes que receba 3 níveis temporários terá apenas 1 nível temporário aplicado.
 
-Os outros 2 níveis serão
-desconsiderados.
+Os outros 2 níveis serão desconsiderados.
 
-O encerramento de níveis
-temporários não restaura
-níveis anteriormente descartados.
+O encerramento de níveis temporários não restaura níveis anteriormente descartados.
 
 ### 23.6. Recuperação de Exaustão
 
-Níveis de Exaustão podem ser
-removidos através de:
+Níveis de Exaustão podem ser removidos através de:
 
 - Descanso Longo adequado.
 - Magias específicas.
@@ -5063,18 +2818,13 @@ removidos através de:
 | Habilidade | Conforme sua descrição |
 | Evento específico | Conforme determinado pelo Mestre |
 
-A recuperação nunca pode reduzir
-o nível de Exaustão abaixo de 0.
+A recuperação nunca pode reduzir o nível de Exaustão abaixo de 0.
 
-Ao atingir o nível 0, a criatura
-deixa de possuir a condição
-Exaustão.
+Ao atingir o nível 0, a criatura deixa de possuir a condição Exaustão.
 
 ### 23.7. Requisitos da Recuperação Natural
 
-Para remover um nível de Exaustão
-através de um Descanso Longo,
-a criatura deve possuir:
+Para remover um nível de Exaustão através de um Descanso Longo, a criatura deve possuir:
 
 - Descanso Longo concluído.
 - Alimentação adequada.
@@ -5082,25 +2832,15 @@ a criatura deve possuir:
 - Condições ambientais que permitam sua recuperação.
 - Ausência de fatores que impeçam a recuperação natural.
 
-O Mestre determina se as condições
-do descanso são suficientes para
-permitir a recuperação da Exaustão.
+O Mestre determina se as condições do descanso são suficientes para permitir a recuperação da Exaustão.
 
-Um Descanso Longo realizado em
-condições inadequadas pode recuperar
-outros recursos sem necessariamente
-remover níveis de Exaustão.
+Um Descanso Longo realizado em condições inadequadas pode recuperar outros recursos sem necessariamente remover níveis de Exaustão.
 
 ### 23.8. Remoção Parcial e Completa
 
-A Exaustão constitui uma exceção
-às regras convencionais de remoção
-de condições.
+A Exaustão constitui uma exceção às regras convencionais de remoção de condições.
 
-Efeitos que removam Exaustão devem
-estabelecer quantos níveis são
-removidos ou indicar expressamente
-sua remoção completa.
+Efeitos que removam Exaustão devem estabelecer quantos níveis são removidos ou indicar expressamente sua remoção completa.
 
 | Descrição | Resultado |
 |---|---|
@@ -5108,68 +2848,37 @@ sua remoção completa.
 | Remove 2 níveis de Exaustão | Reduz o nível atual em 2 |
 | Remove toda a Exaustão | Reduz o nível atual para 0 |
 
-Efeitos genéricos de remoção de
-condições não removem automaticamente
-níveis de Exaustão.
+Efeitos genéricos de remoção de condições não removem automaticamente níveis de Exaustão.
 
-A recuperação parcial encerra apenas
-as penalidades correspondentes aos
-níveis que deixaram de estar ativos.
+A recuperação parcial encerra apenas as penalidades correspondentes aos níveis que deixaram de estar ativos.
 
 #### 23.8.1. Prioridade de Remoção
 
-Quando um efeito remove níveis
-de Exaustão sem especificar
-sua categoria ou fonte,
-a remoção segue esta prioridade:
+Quando um efeito remove níveis de Exaustão sem especificar sua categoria ou fonte, a remoção segue esta prioridade:
 
 1. Níveis permanentes.
 2. Níveis temporários com maior duração restante.
 3. Níveis temporários com menor duração restante.
 
-Caso existam aplicações temporárias
-com durações restantes iguais,
-o beneficiário escolhe qual
-aplicação será afetada.
+Caso existam aplicações temporárias com durações restantes iguais, o beneficiário escolhe qual aplicação será afetada.
 
-Quando não for possível comparar
-objetivamente as durações ou
-os requisitos de encerramento,
-o beneficiário escolhe entre
-as aplicações temporárias elegíveis.
+Quando não for possível comparar objetivamente as durações ou os requisitos de encerramento, o beneficiário escolhe entre as aplicações temporárias elegíveis.
 
-Essa prioridade também se aplica
-à recuperação natural através
-de um Descanso Longo adequado.
+Essa prioridade também se aplica à recuperação natural através de um Descanso Longo adequado.
 
 #### 23.8.2. Remoção de Aplicações Temporárias
 
-Quando um efeito remove níveis
-de uma aplicação temporária,
-sua quantidade de níveis
-restantes deve ser atualizada.
+Quando um efeito remove níveis de uma aplicação temporária, sua quantidade de níveis restantes deve ser atualizada.
 
-Caso todos os níveis daquela
-aplicação sejam removidos,
-a aplicação de Exaustão
-é encerrada.
+Caso todos os níveis daquela aplicação sejam removidos, a aplicação de Exaustão é encerrada.
 
-Níveis removidos antecipadamente
-não podem ser descontados
-novamente quando a duração
-original da aplicação terminar.
+Níveis removidos antecipadamente não podem ser descontados novamente quando a duração original da aplicação terminar.
 
-O encerramento da aplicação
-de Exaustão não encerra
-automaticamente outros efeitos
-independentes da mesma habilidade.
+O encerramento da aplicação de Exaustão não encerra automaticamente outros efeitos independentes da mesma habilidade.
 
 #### 23.8.3. Remoção Específica
 
-Efeitos que especificam uma
-categoria ou fonte de Exaustão
-afetam exclusivamente os níveis
-correspondentes.
+Efeitos que especificam uma categoria ou fonte de Exaustão afetam exclusivamente os níveis correspondentes.
 
 | Descrição | Funcionamento |
 |---|---|
@@ -5180,9 +2889,7 @@ correspondentes.
 | Remove Exaustão de uma fonte específica | Afeta apenas os níveis restantes daquela fonte |
 | Remove toda a Exaustão | Remove todos os níveis permanentes e temporários |
 
-A remoção específica prevalece
-sobre a prioridade geral
-de recuperação.
+A remoção específica prevalece sobre a prioridade geral de recuperação.
 
 #### 23.8.4. Exemplos de Recuperação
 
@@ -5192,9 +2899,7 @@ Uma criatura possui:
 - 2 níveis temporários.
 - 5 níveis totais de Exaustão.
 
-Uma magia remove 1 nível
-de Exaustão sem especificar
-sua categoria.
+Uma magia remove 1 nível de Exaustão sem especificar sua categoria.
 
 O resultado será:
 
@@ -5202,22 +2907,16 @@ O resultado será:
 - 2 níveis temporários.
 - 4 níveis totais de Exaustão.
 
-Quando a aplicação temporária
-terminar, a criatura permanecerá
-com 2 níveis de Exaustão.
+Quando a aplicação temporária terminar, a criatura permanecerá com 2 níveis de Exaustão.
 
-Em outro exemplo, uma criatura
-possui exclusivamente:
+Em outro exemplo, uma criatura possui exclusivamente:
 
 - 2 níveis temporários com duração restante de 2 turnos.
 - 2 níveis temporários com duração restante de 4 turnos.
 
-Uma magia remove 1 nível
-de Exaustão.
+Uma magia remove 1 nível de Exaustão.
 
-A remoção afeta prioritariamente
-a aplicação com duração restante
-de 4 turnos.
+A remoção afeta prioritariamente a aplicação com duração restante de 4 turnos.
 
 O resultado será:
 
@@ -5225,33 +2924,19 @@ O resultado será:
 - 1 nível temporário com duração restante de 4 turnos.
 - 3 níveis totais de Exaustão.
 
-Quando a primeira aplicação
-terminar, permanecerá apenas
-1 nível de Exaustão.
+Quando a primeira aplicação terminar, permanecerá apenas 1 nível de Exaustão.
 
-Quando a segunda aplicação
-terminar, a Exaustão será
-reduzida ao nível 0.
+Quando a segunda aplicação terminar, a Exaustão será reduzida ao nível 0.
 
 ### 23.9. Regras Específicas
 
-Magias, habilidades e outros efeitos
-podem estabelecer regras específicas
-de aplicação, duração e recuperação
-da Exaustão.
+Magias, habilidades e outros efeitos podem estabelecer regras específicas de aplicação, duração e recuperação da Exaustão.
 
-A utilização do termo Exaustão no
-nome ou na descrição narrativa de
-uma habilidade não significa,
-por si só, que ela aplique níveis
-da condição universal Exaustão.
+A utilização do termo Exaustão no nome ou na descrição narrativa de uma habilidade não significa, por si só, que ela aplique níveis da condição universal Exaustão.
 
-A aplicação de níveis deve estar
-prevista expressamente nas regras
-do efeito responsável.
+A aplicação de níveis deve estar prevista expressamente nas regras do efeito responsável.
 
-Regras específicas prevalecem
-sobre as regras gerais desta seção.
+Regras específicas prevalecem sobre as regras gerais desta seção.
 
 ---
 
@@ -5321,74 +3006,46 @@ Enquanto estiver Petrificado:
 
 ## 29. Acúmulo de Condições
 
-Condições iguais não acumulam seus efeitos
-automaticamente, salvo quando uma regra
-específica permitir.
+Condições iguais não acumulam seus efeitos automaticamente, salvo quando uma regra específica permitir.
 
-Uma criatura pode receber múltiplas aplicações
-da mesma condição, provenientes de uma ou
-mais fontes.
+Uma criatura pode receber múltiplas aplicações da mesma condição, provenientes de uma ou mais fontes.
 
-Cada aplicação mantém individualmente suas
-características, intensidade, duração e
-requisitos de remoção.
+Cada aplicação mantém individualmente suas características, intensidade, duração e requisitos de remoção.
 
 ### 29.1. Intensidade dos Efeitos
 
-Quando múltiplas aplicações da mesma condição
-produzirem efeitos equivalentes, aplica-se
-apenas o efeito mais intenso.
+Quando múltiplas aplicações da mesma condição produzirem efeitos equivalentes, aplica-se apenas o efeito mais intenso.
 
-Efeitos equivalentes de mesma intensidade
-são aplicados uma única vez.
+Efeitos equivalentes de mesma intensidade são aplicados uma única vez.
 
-As aplicações menos intensas permanecem
-ativas, mas seus efeitos equivalentes
-ficam temporariamente suprimidos.
+As aplicações menos intensas permanecem ativas, mas seus efeitos equivalentes ficam temporariamente suprimidos.
 
-Quando a aplicação mais intensa terminar,
-a próxima aplicação ainda ativa poderá
-produzir seus efeitos normalmente.
+Quando a aplicação mais intensa terminar, a próxima aplicação ainda ativa poderá produzir seus efeitos normalmente.
 
-A intensidade de uma aplicação não deve
-ser combinada com a duração de outra.
+A intensidade de uma aplicação não deve ser combinada com a duração de outra.
 
-Quando não for possível determinar qual
-efeito é mais intenso, a interação deverá
-ser avaliada pelo Mestre, respeitando as
-regras específicas das habilidades envolvidas.
+Quando não for possível determinar qual efeito é mais intenso, a interação deverá ser avaliada pelo Mestre, respeitando as regras específicas das habilidades envolvidas.
 
 ### 29.2. Duração Individual
 
-Cada aplicação de uma condição possui
-sua própria duração.
+Cada aplicação de uma condição possui sua própria duração.
 
-A duração de uma aplicação continua sendo
-contabilizada normalmente, mesmo quando
-seus efeitos estiverem suprimidos por
-outra aplicação mais intensa.
+A duração de uma aplicação continua sendo contabilizada normalmente, mesmo quando seus efeitos estiverem suprimidos por outra aplicação mais intensa.
 
-A reaplicação de uma condição não soma
-automaticamente suas durações.
+A reaplicação de uma condição não soma automaticamente suas durações.
 
-Quando uma aplicação atingir o final
-de sua duração, apenas aquela aplicação
-será encerrada.
+Quando uma aplicação atingir o final de sua duração, apenas aquela aplicação será encerrada.
 
-A criatura permanece sob a condição
-enquanto existir pelo menos uma aplicação
-válida responsável por mantê-la.
+A criatura permanece sob a condição enquanto existir pelo menos uma aplicação válida responsável por mantê-la.
 
 ### 29.3. Exemplo de Intensidade e Duração
 
-Uma criatura recebe duas aplicações
-hipotéticas da condição Queimando:
+Uma criatura recebe duas aplicações hipotéticas da condição Queimando:
 
 - Fonte A: 1d6 de dano por turno durante 5 turnos.
 - Fonte B: 2d6 de dano por turno durante 2 turnos.
 
-Considerando que ambas as aplicações
-iniciem simultaneamente:
+Considerando que ambas as aplicações iniciem simultaneamente:
 
 | Turno | Dano Aplicado |
 |---|---|
@@ -5399,91 +3056,57 @@ iniciem simultaneamente:
 | 5 | 1d6 |
 | 6 | Nenhum |
 
-Durante os dois primeiros turnos,
-a Fonte B prevalece por possuir
-maior intensidade.
+Durante os dois primeiros turnos, a Fonte B prevalece por possuir maior intensidade.
 
-A duração da Fonte A continua sendo
-contabilizada normalmente.
+A duração da Fonte A continua sendo contabilizada normalmente.
 
-Quando a Fonte B termina, a Fonte A
-volta a produzir seus efeitos durante
-os três turnos restantes.
+Quando a Fonte B termina, a Fonte A volta a produzir seus efeitos durante os três turnos restantes.
 
 ### 29.4. Reaplicação de Condições
 
-Receber novamente uma condição não
-encerra automaticamente suas aplicações
-anteriores.
+Receber novamente uma condição não encerra automaticamente suas aplicações anteriores.
 
 Por exemplo:
 
-Uma criatura possui uma aplicação de
-Atordoado com duração restante de
-1 turno.
+Uma criatura possui uma aplicação de Atordoado com duração restante de 1 turno.
 
-Caso receba uma nova aplicação de
-Atordoado com duração de 3 turnos,
-ambas serão contabilizadas individualmente.
+Caso receba uma nova aplicação de Atordoado com duração de 3 turnos, ambas serão contabilizadas individualmente.
 
-A criatura permanecerá Atordoada por
-3 turnos, e não por 4 turnos, considerando
-que nenhuma outra regra interfira.
+A criatura permanecerá Atordoada por 3 turnos, e não por 4 turnos, considerando que nenhuma outra regra interfira.
 
-Os efeitos equivalentes da condição
-não serão multiplicados.
+Os efeitos equivalentes da condição não serão multiplicados.
 
 ### 29.5. Remoção de Condições
 
-A remoção de uma condição depende
-da natureza do efeito responsável
-por encerrá-la.
+A remoção de uma condição depende da natureza do efeito responsável por encerrá-la.
 
 #### Encerramento Natural
 
-Quando a duração de uma aplicação
-terminar, somente aquela aplicação
-será encerrada.
+Quando a duração de uma aplicação terminar, somente aquela aplicação será encerrada.
 
-Outras aplicações ainda válidas
-permanecem ativas.
+Outras aplicações ainda válidas permanecem ativas.
 
 #### Remoção de uma Fonte Específica
 
-Quando um efeito remover uma aplicação
-associada a determinada fonte, apenas
-a aplicação correspondente será encerrada.
+Quando um efeito remover uma aplicação associada a determinada fonte, apenas a aplicação correspondente será encerrada.
 
 Por exemplo:
 
-Destruir uma armadilha mágica responsável
-por provocar Restringido não remove
-automaticamente outra aplicação de
-Restringido provocada por uma corda.
+Destruir uma armadilha mágica responsável por provocar Restringido não remove automaticamente outra aplicação de Restringido provocada por uma corda.
 
 #### Remoção Completa da Condição
 
-Quando uma habilidade determinar
-genericamente a remoção de uma condição,
-todas as aplicações removíveis daquela
-condição serão encerradas.
+Quando uma habilidade determinar genericamente a remoção de uma condição, todas as aplicações removíveis daquela condição serão encerradas.
 
-Aplicações que possuam requisitos
-específicos de remoção devem respeitar
-suas respectivas regras.
+Aplicações que possuam requisitos específicos de remoção devem respeitar suas respectivas regras.
 
-Remover uma condição não elimina
-necessariamente a fonte responsável
-por provocá-la.
+Remover uma condição não elimina necessariamente a fonte responsável por provocá-la.
 
-Caso a fonte continue ativa, a condição
-poderá ser aplicada novamente, conforme
-as regras do efeito responsável.
+Caso a fonte continue ativa, a condição poderá ser aplicada novamente, conforme as regras do efeito responsável.
 
 ### 29.6. Condições Derivadas
 
-Algumas condições provocam outras
-condições como parte de seus efeitos.
+Algumas condições provocam outras condições como parte de seus efeitos.
 
 | Condição Principal | Condição Derivada |
 |---|---|
@@ -5493,111 +3116,61 @@ condições como parte de seus efeitos.
 | Congelado | Restringido |
 | Exaustão nível 5 | Inconsciente |
 
-Remover uma condição derivada não
-encerra automaticamente a condição
-principal responsável por provocá-la.
+Remover uma condição derivada não encerra automaticamente a condição principal responsável por provocá-la.
 
-Enquanto a condição principal continuar
-impondo a condição derivada, seus
-efeitos permanecem aplicáveis.
+Enquanto a condição principal continuar impondo a condição derivada, seus efeitos permanecem aplicáveis.
 
 Por exemplo:
 
-Remover Incapacitado de uma criatura
-Paralisada não permite que ela volte
-a agir enquanto permanecer Paralisada.
+Remover Incapacitado de uma criatura Paralisada não permite que ela volte a agir enquanto permanecer Paralisada.
 
-Para encerrar essa incapacitação,
-é necessário remover a condição
-Paralisado ou utilizar um efeito
-que estabeleça expressamente uma
-exceção.
+Para encerrar essa incapacitação, é necessário remover a condição Paralisado ou utilizar um efeito que estabeleça expressamente uma exceção.
 
-O encerramento da condição principal
-também encerra a aplicação derivada
-que dependa de sua permanência.
+O encerramento da condição principal também encerra a aplicação derivada que dependa de sua permanência.
 
-Outras aplicações independentes da
-condição derivada permanecem válidas.
+Outras aplicações independentes da condição derivada permanecem válidas.
 
 #### 29.6.1. Exceção de Postura Física
 
-A condição Caído provocada
-por Inconsciente constitui
-uma exceção às regras gerais
-de encerramento das condições
-derivadas.
+A condição Caído provocada por Inconsciente constitui uma exceção às regras gerais de encerramento das condições derivadas.
 
-Enquanto Inconsciente permanecer
-ativa, a criatura continua
-obrigatoriamente Caída,
-salvo regra específica.
+Enquanto Inconsciente permanecer ativa, a criatura continua obrigatoriamente Caída, salvo regra específica.
 
-Quando Inconsciente é encerrada,
-a aplicação derivada de
-Incapacitado também é encerrada,
-mas a condição Caído permanece.
+Quando Inconsciente é encerrada, a aplicação derivada de Incapacitado também é encerrada, mas a condição Caído permanece.
 
-A permanência de Caído passa
-a depender exclusivamente
-de seus próprios requisitos
-de encerramento e de outras
-condições que continuem
-impondo essa postura.
+A permanência de Caído passa a depender exclusivamente de seus próprios requisitos de encerramento e de outras condições que continuem impondo essa postura.
 
-A criatura deve levantar-se
-normalmente ou receber um
-efeito específico que permita
-encerrar a condição Caído.
+A criatura deve levantar-se normalmente ou receber um efeito específico que permita encerrar a condição Caído.
 
-Essa exceção não modifica
-as regras de encerramento
-das demais condições derivadas.
+Essa exceção não modifica as regras de encerramento das demais condições derivadas.
 
 ### 29.7. Efeitos Vinculados à Fonte
 
-Algumas condições possuem efeitos
-ou restrições vinculados à identidade
-da fonte responsável por provocá-las.
+Algumas condições possuem efeitos ou restrições vinculados à identidade da fonte responsável por provocá-las.
 
-Quando uma criatura receber essas
-condições de fontes diferentes,
-as restrições vinculadas a cada
-fonte permanecem aplicáveis.
+Quando uma criatura receber essas condições de fontes diferentes, as restrições vinculadas a cada fonte permanecem aplicáveis.
 
-Penalidades equivalentes não são
-multiplicadas automaticamente.
+Penalidades equivalentes não são multiplicadas automaticamente.
 
 Por exemplo:
 
-Uma criatura Amedrontada por dois
-inimigos diferentes:
+Uma criatura Amedrontada por dois inimigos diferentes:
 
 - Não pode se aproximar voluntariamente de nenhuma das duas fontes do medo.
 - Possui Desvantagem em ataques contra ambas as fontes do medo.
 - Possui Desvantagem em testes de Sabedoria, aplicada uma única vez.
 
-Condições como Marcado devem respeitar
-esse princípio, considerando também
-seus gatilhos, benefícios e limitações
-específicos.
+Condições como Marcado devem respeitar esse princípio, considerando também seus gatilhos, benefícios e limitações específicos.
 
 ### 29.8. Exceções ao Não Acúmulo
 
-Algumas condições possuem regras
-próprias de acúmulo.
+Algumas condições possuem regras próprias de acúmulo.
 
-A condição Exaustão, por exemplo,
-possui níveis cumulativos definidos
-em sua descrição.
+A condição Exaustão, por exemplo, possui níveis cumulativos definidos em sua descrição.
 
-Essas condições devem seguir suas
-respectivas regras, sem serem
-limitadas automaticamente pelas
-regras gerais de não acúmulo.
+Essas condições devem seguir suas respectivas regras, sem serem limitadas automaticamente pelas regras gerais de não acúmulo.
 
-Habilidades também podem permitir
-expressamente:
+Habilidades também podem permitir expressamente:
 
 - Acúmulo de intensidade.
 - Acúmulo de duração.
@@ -5606,78 +3179,45 @@ expressamente:
 
 ### 29.9. Regras Específicas
 
-Sempre que uma condição, habilidade
-ou outro efeito estabelecer regras
-específicas de acúmulo, duração,
-intensidade ou remoção, essas regras
-prevalecem sobre as regras gerais
-desta seção.
+Sempre que uma condição, habilidade ou outro efeito estabelecer regras específicas de acúmulo, duração, intensidade ou remoção, essas regras prevalecem sobre as regras gerais desta seção.
 
 ### 29.10. Início das Condições
 
-Uma condição começa a produzir seus
-efeitos imediatamente após sua
-aplicação válida, salvo quando sua
-descrição estabelecer outro momento.
+Uma condição começa a produzir seus efeitos imediatamente após sua aplicação válida, salvo quando sua descrição estabelecer outro momento.
 
-O início da condição não provoca
-automaticamente seus efeitos periódicos.
+O início da condição não provoca automaticamente seus efeitos periódicos.
 
-Efeitos periódicos devem respeitar
-seus respectivos gatilhos de ativação.
+Efeitos periódicos devem respeitar seus respectivos gatilhos de ativação.
 
 ### 29.11. Duração em Turnos
 
-Quando a duração de uma condição
-for expressa genericamente em turnos,
-sua contagem utiliza os turnos
-da criatura afetada.
+Quando a duração de uma condição for expressa genericamente em turnos, sua contagem utiliza os turnos da criatura afetada.
 
-A duração restante é reduzida em
-1 ao final de cada turno completo
-da criatura afetada.
+A duração restante é reduzida em 1 ao final de cada turno completo da criatura afetada.
 
-Quando a duração restante atingir 0,
-a aplicação correspondente é encerrada.
+Quando a duração restante atingir 0, a aplicação correspondente é encerrada.
 
-Os turnos de outras criaturas não
-reduzem essa duração.
+Os turnos de outras criaturas não reduzem essa duração.
 
-Cada aplicação mantém sua própria
-contagem, conforme as regras de
-acúmulo de condições.
+Cada aplicação mantém sua própria contagem, conforme as regras de acúmulo de condições.
 
 ### 29.12. Aplicação Durante o Próprio Turno
 
-Quando uma condição for aplicada após
-o início do turno da criatura afetada,
-aquele turno não será contabilizado
-como um turno completo para sua duração.
+Quando uma condição for aplicada após o início do turno da criatura afetada, aquele turno não será contabilizado como um turno completo para sua duração.
 
-A condição produz seus efeitos
-imediatamente, mas sua primeira
-redução de duração ocorre ao final
-do próximo turno completo da criatura.
+A condição produz seus efeitos imediatamente, mas sua primeira redução de duração ocorre ao final do próximo turno completo da criatura.
 
 Por exemplo:
 
-Uma criatura recebe Paralisado durante
-seu próprio turno, com duração de 1 turno.
+Uma criatura recebe Paralisado durante seu próprio turno, com duração de 1 turno.
 
-A criatura permanece Paralisada durante
-o restante daquele turno e durante
-seu próximo turno completo.
+A criatura permanece Paralisada durante o restante daquele turno e durante seu próximo turno completo.
 
-A condição termina ao final desse
-próximo turno, salvo quando for
-removida antecipadamente.
+A condição termina ao final desse próximo turno, salvo quando for removida antecipadamente.
 
 ### 29.13. Momentos Explícitos de Encerramento
 
-Quando um efeito determinar um momento
-específico de encerramento, sua duração
-não utiliza automaticamente a contagem
-genérica de turnos.
+Quando um efeito determinar um momento específico de encerramento, sua duração não utiliza automaticamente a contagem genérica de turnos.
 
 | Descrição | Encerramento |
 |---|---|
@@ -5689,31 +3229,19 @@ genérica de turnos.
 | Durante 1 rodada | No momento correspondente da ordem de iniciativa após 1 ciclo completo |
 | Durante 1 minuto | Após 10 rodadas completas de duração |
 
-Quando a contagem utilizar os turnos
-de uma criatura diferente daquela
-afetada, essa informação deve estar
-indicada na descrição do efeito.
+Quando a contagem utilizar os turnos de uma criatura diferente daquela afetada, essa informação deve estar indicada na descrição do efeito.
 
 ### 29.14. Efeitos Periódicos
 
-Condições que provocam efeitos
-periódicos devem respeitar seus
-momentos específicos de resolução.
+Condições que provocam efeitos periódicos devem respeitar seus momentos específicos de resolução.
 
-Uma condição que provoca dano no
-início do turno não provoca esse
-dano automaticamente no momento
-de sua aplicação.
+Uma condição que provoca dano no início do turno não provoca esse dano automaticamente no momento de sua aplicação.
 
-Os efeitos periódicos são resolvidos
-enquanto a aplicação correspondente
-estiver ativa e apta a produzir
-seus efeitos.
+Os efeitos periódicos são resolvidos enquanto a aplicação correspondente estiver ativa e apta a produzir seus efeitos.
 
 Por exemplo:
 
-Uma criatura recebe Queimando durante
-3 turnos completos.
+Uma criatura recebe Queimando durante 3 turnos completos.
 
 | Turno | Início do Turno | Final do Turno |
 |---|---|---|
@@ -5722,14 +3250,11 @@ Uma criatura recebe Queimando durante
 | 3 | Sofre 1d6 de dano de fogo | Condição encerrada |
 | 4 | Nenhum dano | Sem condição |
 
-Caso a condição seja removida antes
-de um gatilho periódico, o efeito
-correspondente não será aplicado.
+Caso a condição seja removida antes de um gatilho periódico, o efeito correspondente não será aplicado.
 
 ### 29.15. Condições sem Duração Numérica
 
-Nem todas as condições possuem
-uma duração expressa numericamente.
+Nem todas as condições possuem uma duração expressa numericamente.
 
 | Tipo de Duração | Encerramento |
 |---|---|
@@ -5742,34 +3267,23 @@ uma duração expressa numericamente.
 | Até ser removida | Quando seus requisitos de remoção forem atendidos |
 | Permanente | Quando uma regra específica permitir seu encerramento |
 
-Condições sem duração numérica não
-são encerradas automaticamente pela
-passagem de turnos ou rodadas.
+Condições sem duração numérica não são encerradas automaticamente pela passagem de turnos ou rodadas.
 
 ### 29.16. Interação com Outras Regras
 
-A contagem das durações continua
-normalmente mesmo quando uma criatura
-estiver impedida de agir.
+A contagem das durações continua normalmente mesmo quando uma criatura estiver impedida de agir.
 
-Aplicações temporariamente suprimidas
-também continuam tendo suas durações
-contabilizadas.
+Aplicações temporariamente suprimidas também continuam tendo suas durações contabilizadas.
 
-A resolução dos efeitos de início
-e final do turno segue a ordem
-estabelecida no Capítulo 7.
+A resolução dos efeitos de início e final do turno segue a ordem estabelecida no Capítulo 7.
 
-Regras específicas de duração,
-ativação e encerramento prevalecem
-sobre as regras gerais.
+Regras específicas de duração, ativação e encerramento prevalecem sobre as regras gerais.
 
 ---
 
 ## 30. Incapacitado
 
-A criatura perde temporariamente a capacidade
-de realizar ações e reagir ao ambiente.
+A criatura perde temporariamente a capacidade de realizar ações e reagir ao ambiente.
 
 Enquanto estiver Incapacitada:
 
@@ -5789,62 +3303,45 @@ A condição Incapacitado, por si só:
 - Não provoca falhas automáticas em testes.
 - Não desativa automaticamente características passivas.
 
-A criatura continua possuindo seus turnos
-normalmente e realizando Testes de Resistência
-quando exigidos.
+A criatura continua possuindo seus turnos normalmente e realizando Testes de Resistência quando exigidos.
 
-Danos periódicos e outros efeitos ativos
-continuam sendo resolvidos conforme suas
-respectivas regras.
+Danos periódicos e outros efeitos ativos continuam sendo resolvidos conforme suas respectivas regras.
 
 ### 30.2. Interação com Outras Condições
 
-As seguintes condições também provocam
-Incapacitado:
+As seguintes condições também provocam Incapacitado:
 
 - Paralisado.
 - Inconsciente.
 - Petrificado.
 
-Essas condições mantêm seus efeitos adicionais
-e suas respectivas limitações.
+Essas condições mantêm seus efeitos adicionais e suas respectivas limitações.
 
-Perder a capacidade de utilizar Reações
-não significa necessariamente estar Incapacitado.
+Perder a capacidade de utilizar Reações não significa necessariamente estar Incapacitado.
 
-Condições como Atordoado e Eletrificado
-não provocam Incapacitado automaticamente.
+Condições como Atordoado e Eletrificado não provocam Incapacitado automaticamente.
 
 ### 30.3. Interação com a Concentração
 
-Uma criatura perde imediatamente a Concentração
-ao ficar Incapacitada.
+Uma criatura perde imediatamente a Concentração ao ficar Incapacitada.
 
-Quando a condição terminar, a Concentração
-perdida não será restaurada automaticamente.
+Quando a condição terminar, a Concentração perdida não será restaurada automaticamente.
 
 ### 30.4. Duração e Acúmulo
 
-A duração da condição é determinada pela
-habilidade ou efeito responsável por provocá-la.
+A duração da condição é determinada pela habilidade ou efeito responsável por provocá-la.
 
 Os efeitos de Incapacitado não se acumulam.
 
-Quando múltiplas fontes provocarem Incapacitado,
-a criatura permanece sob essa condição enquanto
-pelo menos uma dessas fontes continuar ativa.
+Quando múltiplas fontes provocarem Incapacitado, a criatura permanece sob essa condição enquanto pelo menos uma dessas fontes continuar ativa.
 
-O encerramento de uma fonte não remove a condição
-enquanto outra fonte continuar provocando-a.
+O encerramento de uma fonte não remove a condição enquanto outra fonte continuar provocando-a.
 
 ### 30.5. Regras Específicas
 
-Habilidades, magias e outros efeitos podem
-estabelecer restrições adicionais ou exceções
-ao funcionamento da condição.
+Habilidades, magias e outros efeitos podem estabelecer restrições adicionais ou exceções ao funcionamento da condição.
 
-Nesses casos, a regra específica prevalece
-sobre a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 

@@ -66,10 +66,7 @@ A magia não surge do vazio.
 
 Ela assume forma através da identidade de quem a invoca.
 
-Cada indivíduo nasce ligado
-a uma única afinidade elemental,
-que representa uma manifestação
-da sua Essência Arcana.
+Cada indivíduo nasce ligado a uma única afinidade elemental, que representa uma manifestação da sua Essência Arcana.
 
 Esse vínculo não é uma escolha superficial, é uma extensão da própria natureza do personagem.
 
@@ -81,11 +78,7 @@ E quanto mais fiel for a essa essência, mais poderosa será sua expressão.
 
 ### 2.1. Estrutura Elemental
 
-Existem doze elementos
-conhecidos no New World,
-divididos entre seis elementos
-principais e seis elementos
-derivados.
+Existem doze elementos conhecidos no New World, divididos entre seis elementos principais e seis elementos derivados.
 
 | Elemento Principal | Elemento Derivado |
 |---|---|
@@ -96,29 +89,17 @@ derivados.
 | Luz | Cura |
 | Escuridão | Umbra |
 
-Os elementos derivados
-possuem uma relação de
-origem com seus respectivos
-elementos principais.
+Os elementos derivados possuem uma relação de origem com seus respectivos elementos principais.
 
-Essa relação não representa
-uma evolução obrigatória
-ou superioridade elemental.
+Essa relação não representa uma evolução obrigatória ou superioridade elemental.
 
 ### 2.2. Independência das Afinidades
 
-Cada indivíduo nasce com
-apenas uma afinidade elemental.
+Cada indivíduo nasce com apenas uma afinidade elemental.
 
-Possuir afinidade com um
-elemento principal não
-concede automaticamente
-domínio sobre seu derivado.
+Possuir afinidade com um elemento principal não concede automaticamente domínio sobre seu derivado.
 
-Da mesma forma, possuir
-afinidade com um elemento
-derivado não concede domínio
-sobre seu elemento principal.
+Da mesma forma, possuir afinidade com um elemento derivado não concede domínio sobre seu elemento principal.
 
 Por exemplo:
 
@@ -127,14 +108,9 @@ Por exemplo:
 - Um usuário de Água não possui automaticamente domínio sobre Gelo.
 - Um usuário de Gelo não possui automaticamente domínio sobre Água.
 
-Cada elemento possui
-características e possibilidades
-próprias de manifestação.
+Cada elemento possui características e possibilidades próprias de manifestação.
 
-A afinidade elemental não
-determina a personalidade,
-as intenções ou a moralidade
-de um indivíduo.
+A afinidade elemental não determina a personalidade, as intenções ou a moralidade de um indivíduo.
 
 ### 2.3. Natureza dos Elementos
 
@@ -153,82 +129,48 @@ de um indivíduo.
 | Escuridão | Ausência de luz e manipulação de sombras. |
 | Umbra | Necromancia, controle dos mortos e subjugação de almas. |
 
-Essas características
-representam a identidade
-geral dos elementos.
+Essas características representam a identidade geral dos elementos.
 
-Não constituem uma lista
-exaustiva de todas as suas
-possíveis manifestações.
+Não constituem uma lista exaustiva de todas as suas possíveis manifestações.
 
-A criação de novas técnicas
-deve respeitar a natureza
-do elemento, os limites
-da conjuração e a aprovação
-do Mestre.
+A criação de novas técnicas deve respeitar a natureza do elemento, os limites da conjuração e a aprovação do Mestre.
 
 ### 2.4. Escuridão
 
-Escuridão representa
-a ausência de luz e
-a manipulação de sombras.
+Escuridão representa a ausência de luz e a manipulação de sombras.
 
-Sua natureza constitui
-uma contraposição ao
-elemento Luz.
+Sua natureza constitui uma contraposição ao elemento Luz.
 
-Entretanto, possuir afinidade
-com Escuridão não significa
-possuir uma natureza maligna.
+Entretanto, possuir afinidade com Escuridão não significa possuir uma natureza maligna.
 
-A utilização desse elemento
-depende das escolhas,
-intenções e capacidades
-de seu usuário.
+A utilização desse elemento depende das escolhas, intenções e capacidades de seu usuário.
 
 ### 2.5. Umbra
 
-Umbra é um elemento
-derivado da Escuridão.
+Umbra é um elemento derivado da Escuridão.
 
-Sua natureza está relacionada
-à necromancia e à manipulação
-dos mortos.
+Sua natureza está relacionada à necromancia e à manipulação dos mortos.
 
-Suas manifestações podem
-envolver:
+Suas manifestações podem envolver:
 
 - Controle de corpos mortos.
 - Manipulação de espíritos.
 - Aprisionamento de almas.
 - Subjugação forçada de manifestações espirituais.
 
-O domínio sobre os mortos
-e suas almas pode ocorrer
-de maneira forçada,
-independentemente da
-vontade dessas entidades.
+O domínio sobre os mortos e suas almas pode ocorrer de maneira forçada, independentemente da vontade dessas entidades.
 
-Umbra é extremamente raro
-entre os indivíduos do
-New World.
+Umbra é extremamente raro entre os indivíduos do New World.
 
-Sua utilização como
-afinidade natural está
-reservada aos personagens
-controlados pelo Mestre.
+Sua utilização como afinidade natural está reservada aos personagens controlados pelo Mestre.
 
 ### 2.6. Etéreo
 
-Etéreo é um elemento
-derivado do Vento.
+Etéreo é um elemento derivado do Vento.
 
-Sua natureza está relacionada
-às manifestações imateriais,
-espirituais e psíquicas.
+Sua natureza está relacionada às manifestações imateriais, espirituais e psíquicas.
 
-Suas possíveis manifestações
-incluem:
+Suas possíveis manifestações incluem:
 
 - Intangibilidade.
 - Travessia de obstáculos físicos.
@@ -238,45 +180,21 @@ incluem:
 - Influência sobre manifestações emocionais.
 - Interação com espíritos e almas.
 
-As capacidades manifestadas
-por usuários de Etéreo
-podem variar significativamente
-entre indivíduos.
+As capacidades manifestadas por usuários de Etéreo podem variar significativamente entre indivíduos.
 
-Possuir afinidade com Etéreo
-não concede automaticamente
-todas essas capacidades.
+Possuir afinidade com Etéreo não concede automaticamente todas essas capacidades.
 
-Determinadas manifestações
-podem permitir que seu
-usuário desestabilize
-emocionalmente uma criatura
-através de suas memórias
-ou sentimentos.
+Determinadas manifestações podem permitir que seu usuário desestabilize emocionalmente uma criatura através de suas memórias ou sentimentos.
 
-Outras podem permitir
-interações com almas
-aprisionadas, incluindo
-a possibilidade de libertá-las.
+Outras podem permitir interações com almas aprisionadas, incluindo a possibilidade de libertá-las.
 
-Etéreo é extremamente raro
-entre indivíduos, sendo
-encontrado com maior
-frequência em artefatos
-e itens provenientes
-do passado.
+Etéreo é extremamente raro entre indivíduos, sendo encontrado com maior frequência em artefatos e itens provenientes do passado.
 
-Sua utilização como
-afinidade natural está
-reservada aos personagens
-controlados pelo Mestre.
+Sua utilização como afinidade natural está reservada aos personagens controlados pelo Mestre.
 
 ### 2.7. Raridade e Criação de Personagens
 
-Os elementos disponíveis
-para seleção pelos jogadores
-durante a criação de
-personagens são:
+Os elementos disponíveis para seleção pelos jogadores durante a criação de personagens são:
 
 - Fogo.
 - Raio.
@@ -289,38 +207,19 @@ personagens são:
 - Cura.
 - Escuridão.
 
-Umbra e Etéreo não estão
-disponíveis para seleção
-pelos jogadores durante
-a criação de personagens.
+Umbra e Etéreo não estão disponíveis para seleção pelos jogadores durante a criação de personagens.
 
-Esses elementos possuem
-raridade excepcional e
-sua presença no mundo
-é determinada pelo Mestre.
+Esses elementos possuem raridade excepcional e sua presença no mundo é determinada pelo Mestre.
 
-A restrição de seleção
-não impede a existência
-de NPCs, criaturas, itens
-ou artefatos que manifestem
-esses elementos.
+A restrição de seleção não impede a existência de NPCs, criaturas, itens ou artefatos que manifestem esses elementos.
 
-A aquisição de artefatos
-de Umbra ou Etéreo por
-personagens jogadores
-é excepcional e depende
-da decisão do Mestre.
+A aquisição de artefatos de Umbra ou Etéreo por personagens jogadores é excepcional e depende da decisão do Mestre.
 
 ### 2.8. Transformações Físicas
 
-Uma manifestação elemental
-pode produzir consequências
-físicas relacionadas a
-outros elementos.
+Uma manifestação elemental pode produzir consequências físicas relacionadas a outros elementos.
 
-Essas consequências não
-representam a aquisição
-de uma nova afinidade.
+Essas consequências não representam a aquisição de uma nova afinidade.
 
 Exemplos:
 
@@ -330,84 +229,37 @@ Exemplos:
 - Uma manifestação de Fogo pode aquecer uma estrutura metálica.
 - Uma corrente de Vento pode espalhar chamas existentes.
 
-Um usuário de Raio pode
-utilizar uma faísca para
-acender uma tocha.
+Um usuário de Raio pode utilizar uma faísca para acender uma tocha.
 
-Isso não concede ao usuário
-a capacidade de conjurar
-ou controlar Fogo diretamente.
+Isso não concede ao usuário a capacidade de conjurar ou controlar Fogo diretamente.
 
-Da mesma forma, um usuário
-de Gelo não adquire
-domínio sobre a água
-resultante do derretimento
-de suas manifestações.
+Da mesma forma, um usuário de Gelo não adquire domínio sobre a água resultante do derretimento de suas manifestações.
 
-Transformações físicas
-dependem das características
-dos efeitos, do ambiente
-e das circunstâncias
-em que ocorrem.
+Transformações físicas dependem das características dos efeitos, do ambiente e das circunstâncias em que ocorrem.
 
-A criatividade dos jogadores
-pode ser utilizada para
-explorar essas possibilidades,
-respeitando as regras
-do sistema.
+A criatividade dos jogadores pode ser utilizada para explorar essas possibilidades, respeitando as regras do sistema.
 
 ### 2.9. Utilização de Itens Mágicos
 
-Um indivíduo pode utilizar
-itens mágicos que manifestem
-elementos diferentes de
-sua afinidade natural.
+Um indivíduo pode utilizar itens mágicos que manifestem elementos diferentes de sua afinidade natural.
 
-Nesses casos, a manifestação
-elemental é proveniente
-da energia arcana imbuída
-no item.
+Nesses casos, a manifestação elemental é proveniente da energia arcana imbuída no item.
 
-A utilização do item
-não concede ao portador
-uma nova afinidade elemental.
+A utilização do item não concede ao portador uma nova afinidade elemental.
 
-Itens mágicos convencionais
-possuem energia arcana
-finita, consumida conforme
-a utilização de suas
-propriedades mágicas.
+Itens mágicos convencionais possuem energia arcana finita, consumida conforme a utilização de suas propriedades mágicas.
 
-O consumo dessa energia
-provoca o desgaste
-progressivo do item.
+O consumo dessa energia provoca o desgaste progressivo do item.
 
-Ao atingir seu limite
-de desgaste, o item
-se quebra.
+Ao atingir seu limite de desgaste, o item se quebra.
 
-A afinidade elemental
-do portador não altera
-automaticamente esse
-processo de desgaste.
+A afinidade elemental do portador não altera automaticamente esse processo de desgaste.
 
-Um usuário de Fogo
-consome a energia de
-um item mágico de Fogo
-da mesma forma que um
-usuário de outro elemento,
-salvo regra específica.
+Um usuário de Fogo consome a energia de um item mágico de Fogo da mesma forma que um usuário de outro elemento, salvo regra específica.
 
-As regras de funcionamento,
-consumo e desgaste dos
-itens mágicos pertencem
-ao sistema de equipamentos
-e encantamentos.
+As regras de funcionamento, consumo e desgaste dos itens mágicos pertencem ao sistema de equipamentos e encantamentos.
 
-Artefatos possuem natureza
-própria e seguem as regras
-específicas estabelecidas
-no Capítulo 9.
+Artefatos possuem natureza própria e seguem as regras específicas estabelecidas no Capítulo 9.
 
 ---
 
@@ -520,40 +372,25 @@ Efeitos que normalmente exigem Concentração incluem:
 
 ### 5.2. Teste de Concentração
 
-Sempre que sofrer dano enquanto
-mantém Concentração, a criatura
-deve realizar um Teste de
-Resistência de Constituição.
+Sempre que sofrer dano enquanto mantém Concentração, a criatura deve realizar um Teste de Resistência de Constituição.
 
-Esse teste determina se a
-criatura consegue manter
-o efeito ativo.
+Esse teste determina se a criatura consegue manter o efeito ativo.
 
 #### 5.2.1. Cálculo do Teste
 
-O Teste de Concentração utiliza
-a seguinte fórmula:
+O Teste de Concentração utiliza a seguinte fórmula:
 
 **1d20 + Modificador de Constituição + Bônus de Proficiência, se aplicável**
 
-O Bônus de Proficiência somente
-é adicionado caso a criatura
-possua proficiência em Testes
-de Resistência de Constituição.
+O Bônus de Proficiência somente é adicionado caso a criatura possua proficiência em Testes de Resistência de Constituição.
 
-As regras gerais de Testes
-de Resistência permanecem
-aplicáveis.
+As regras gerais de Testes de Resistência permanecem aplicáveis.
 
-O resultado deve igualar
-ou superar a Classe de
-Dificuldade do teste.
+O resultado deve igualar ou superar a Classe de Dificuldade do teste.
 
 #### 5.2.2. Classe de Dificuldade
 
-A Classe de Dificuldade
-do Teste de Concentração
-corresponde ao maior valor entre:
+A Classe de Dificuldade do Teste de Concentração corresponde ao maior valor entre:
 
 - 10.
 - Metade do dano final sofrido, arredondada para baixo.
@@ -575,101 +412,41 @@ corresponde ao maior valor entre:
 
 #### 5.2.3. Dano Final Sofrido
 
-O cálculo da Classe de
-Dificuldade considera
-exclusivamente o dano final
-efetivamente sofrido pela criatura.
+O cálculo da Classe de Dificuldade considera exclusivamente o dano final efetivamente sofrido pela criatura.
 
-Todas as reduções, resistências,
-vulnerabilidades, imunidades
-e demais proteções aplicáveis
-devem ser resolvidas antes
-do cálculo da CD.
+Todas as reduções, resistências, vulnerabilidades, imunidades e demais proteções aplicáveis devem ser resolvidas antes do cálculo da CD.
 
 ##### Exemplo
 
-Uma criatura recebe um ataque
-que causa inicialmente
-40 pontos de dano.
+Uma criatura recebe um ataque que causa inicialmente 40 pontos de dano.
 
-Após aplicar Bloqueio e
-Resistência, sofre apenas
-15 pontos de dano.
+Após aplicar Bloqueio e Resistência, sofre apenas 15 pontos de dano.
 
-A Classe de Dificuldade
-do Teste de Concentração
-será igual a 10.
+A Classe de Dificuldade do Teste de Concentração será igual a 10.
 
-O dano original do ataque
-não é utilizado diretamente
-no cálculo da CD.
+O dano original do ataque não é utilizado diretamente no cálculo da CD.
 
 ##### 5.2.3.1. Pontos de Vida Temporários
 
-A absorção de dano
-por Pontos de Vida
-Temporários não corresponde
-a uma redução
-do dano final sofrido.
+A absorção de dano por Pontos de Vida Temporários não corresponde a uma redução do dano final sofrido.
 
-O cálculo da Classe
-de Dificuldade do
-Teste de Concentração
-considera o dano final
-antes de sua distribuição
-entre Pontos de Vida
-Temporários e Vigor.
+O cálculo da Classe de Dificuldade do Teste de Concentração considera o dano final antes de sua distribuição entre Pontos de Vida Temporários e Vigor.
 
-Uma criatura que
-tenha todo o dano
-absorvido por Pontos
-de Vida Temporários
-continua sujeita ao
-Teste de Concentração.
+Uma criatura que tenha todo o dano absorvido por Pontos de Vida Temporários continua sujeita ao Teste de Concentração.
 
-A ausência de perda
-de Vigor não significa
-que a criatura
-não sofreu dano.
+A ausência de perda de Vigor não significa que a criatura não sofreu dano.
 
-Os Pontos de
-Vida Temporários são
-consumidos antes do
-Vigor da criatura,
-após a determinação
-do dano final.
+Os Pontos de Vida Temporários são consumidos antes do Vigor da criatura, após a determinação do dano final.
 
-Essa ordem de
-absorção não modifica
-o valor utilizado
-para determinar a
-CD do teste
-de Concentração.
+Essa ordem de absorção não modifica o valor utilizado para determinar a CD do teste de Concentração.
 
-As regras completas
-de aplicação, absorção,
-acúmulo, substituição e
-duração dos Pontos
-de Vida Temporários
-estão disponíveis no
-Capítulo 7,
-seção 19.
+As regras completas de aplicação, absorção, acúmulo, substituição e duração dos Pontos de Vida Temporários estão disponíveis no Capítulo 7, seção 19.
 
 ##### 5.2.3.2. Redução e Absorção de Dano
 
-Reduções de dano,
-Bloqueio, Resistências,
-Vulnerabilidades e Imunidades
-modificam o dano final
-conforme suas respectivas
-regras.
+Reduções de dano, Bloqueio, Resistências, Vulnerabilidades e Imunidades modificam o dano final conforme suas respectivas regras.
 
-A absorção por
-Pontos de Vida
-Temporários não modifica
-o valor utilizado
-no cálculo da
-Classe de Dificuldade.
+A absorção por Pontos de Vida Temporários não modifica o valor utilizado no cálculo da Classe de Dificuldade.
 
 | Dano Final | Dano Absorvido por PV Temporários | Vigor Perdido | CD |
 |---|---|---|---|
@@ -681,133 +458,49 @@ Classe de Dificuldade.
 
 ##### 5.2.3.3. Regras Específicas
 
-Habilidades, magias,
-itens e demais
-efeitos podem estabelecer
-proteções específicas
-contra a perda
-de Concentração.
+Habilidades, magias, itens e demais efeitos podem estabelecer proteções específicas contra a perda de Concentração.
 
-A concessão de
-Pontos de Vida
-Temporários não implica
-automaticamente essa
-propriedade.
+A concessão de Pontos de Vida Temporários não implica automaticamente essa propriedade.
 
-Regras específicas
-podem estabelecer
-exceções às regras
-gerais de Concentração.
+Regras específicas podem estabelecer exceções às regras gerais de Concentração.
 
 ##### 5.2.3.4. Transferência de Dano
 
-Quando um efeito
-permite transferir dano
-entre criaturas, o
-Teste de Concentração
-considera individualmente
-o dano final recebido
-por cada criatura.
+Quando um efeito permite transferir dano entre criaturas, o Teste de Concentração considera individualmente o dano final recebido por cada criatura.
 
-O dano originalmente
-destinado a uma
-criatura não é
-utilizado diretamente
-no cálculo da
-Classe de Dificuldade
-quando parte ou
-a totalidade desse
-dano é transferida.
+O dano originalmente destinado a uma criatura não é utilizado diretamente no cálculo da Classe de Dificuldade quando parte ou a totalidade desse dano é transferida.
 
-Cada criatura que
-receber dano enquanto
-mantém Concentração
-deve realizar seu
-próprio teste.
+Cada criatura que receber dano enquanto mantém Concentração deve realizar seu próprio teste.
 
-Uma criatura cujo
-dano final seja
-igual a 0 após
-a transferência não
-realiza um Teste
-de Concentração provocado
-por aquele dano.
+Uma criatura cujo dano final seja igual a 0 após a transferência não realiza um Teste de Concentração provocado por aquele dano.
 
-A absorção do
-dano transferido por
-Pontos de Vida
-Temporários não reduz
-o valor considerado
-no cálculo da
-Classe de Dificuldade.
+A absorção do dano transferido por Pontos de Vida Temporários não reduz o valor considerado no cálculo da Classe de Dificuldade.
 
 ###### 5.2.3.4.1. Exemplo de Transferência
 
-Uma criatura receberia
-40 pontos de dano.
+Uma criatura receberia 40 pontos de dano.
 
-Um efeito permite
-que outra criatura
-receba metade desse
-dano.
+Um efeito permite que outra criatura receba metade desse dano.
 
-Após a resolução
-da transferência e
-das demais regras
-aplicáveis, cada criatura
-recebe 20 pontos
-de dano final.
+Após a resolução da transferência e das demais regras aplicáveis, cada criatura recebe 20 pontos de dano final.
 
-Caso ambas estejam
-mantendo Concentração,
-cada uma realiza
-seu próprio teste
-com CD 10.
+Caso ambas estejam mantendo Concentração, cada uma realiza seu próprio teste com CD 10.
 
-Caso todo o dano
-seja transferido e
-a criatura originalmente
-atingida não receba
-dano final, apenas
-a criatura receptora
-estará sujeita ao
-teste provocado pelo
-dano recebido, caso
-mantenha Concentração.
+Caso todo o dano seja transferido e a criatura originalmente atingida não receba dano final, apenas a criatura receptora estará sujeita ao teste provocado pelo dano recebido, caso mantenha Concentração.
 
 ###### 5.2.3.4.2. Limites da Transferência
 
-Estas regras estabelecem
-exclusivamente a interação
-entre a transferência
-de dano e os
-Testes de Concentração.
+Estas regras estabelecem exclusivamente a interação entre a transferência de dano e os Testes de Concentração.
 
-A possibilidade de
-transferir dano depende
-da existência de
-uma regra ou
-efeito que permita
-essa transferência.
+A possibilidade de transferir dano depende da existência de uma regra ou efeito que permita essa transferência.
 
-A resolução da
-transferência deve respeitar
-os requisitos e
-as limitações do
-efeito responsável.
+A resolução da transferência deve respeitar os requisitos e as limitações do efeito responsável.
 
-Regras específicas
-podem estabelecer
-exceções às regras
-gerais de Concentração.
+Regras específicas podem estabelecer exceções às regras gerais de Concentração.
 
 #### 5.2.4. Dano Reduzido a Zero
 
-Uma ocorrência de dano
-cujo resultado final seja
-igual a 0 não exige um
-Teste de Concentração
-provocado por dano.
+Uma ocorrência de dano cujo resultado final seja igual a 0 não exige um Teste de Concentração provocado por dano.
 
 Isso inclui situações como:
 
@@ -817,28 +510,17 @@ Isso inclui situações como:
 - Imunidades que eliminam todo o dano.
 - Outras proteções que reduzem o dano final a 0.
 
-Entretanto, efeitos que
-encerrem diretamente a
-Concentração continuam
-aplicáveis, mesmo quando
-não causam dano.
+Entretanto, efeitos que encerrem diretamente a Concentração continuam aplicáveis, mesmo quando não causam dano.
 
 #### 5.2.5. Múltiplas Ocorrências de Dano
 
-Cada ocorrência independente
-de dano exige seu próprio
-Teste de Concentração.
+Cada ocorrência independente de dano exige seu próprio Teste de Concentração.
 
-Danos provenientes de ataques
-ou efeitos independentes
-não são somados para calcular
-uma única Classe de Dificuldade.
+Danos provenientes de ataques ou efeitos independentes não são somados para calcular uma única Classe de Dificuldade.
 
 ##### Exemplo
 
-Uma criatura recebe três
-ataques consecutivos enquanto
-mantém Concentração.
+Uma criatura recebe três ataques consecutivos enquanto mantém Concentração.
 
 | Ataque | Dano Final Sofrido | CD |
 |---|---|---|
@@ -846,30 +528,17 @@ mantém Concentração.
 | Segundo | 12 | 10 |
 | Terceiro | 24 | 12 |
 
-Cada ataque exige um teste
-independente, desde que
-a Concentração permaneça ativa.
+Cada ataque exige um teste independente, desde que a Concentração permaneça ativa.
 
-Caso a criatura falhe em
-qualquer um dos testes,
-a Concentração termina
-imediatamente.
+Caso a criatura falhe em qualquer um dos testes, a Concentração termina imediatamente.
 
-Ocorrências posteriores
-de dano não exigem novos
-testes para o efeito
-anteriormente encerrado.
+Ocorrências posteriores de dano não exigem novos testes para o efeito anteriormente encerrado.
 
 #### 5.2.6. Múltiplos Tipos de Dano
 
-Uma única ocorrência de dano
-pode possuir múltiplos
-tipos de dano.
+Uma única ocorrência de dano pode possuir múltiplos tipos de dano.
 
-Nessa situação, realiza-se
-apenas um Teste de Concentração,
-considerando o dano final
-total daquela ocorrência.
+Nessa situação, realiza-se apenas um Teste de Concentração, considerando o dano final total daquela ocorrência.
 
 ##### Exemplo
 
@@ -879,53 +548,27 @@ Um ataque causa:
 - 8 pontos de dano de fogo.
 - 6 pontos de dano elétrico.
 
-Considerando que esses valores
-representam os componentes
-finais do dano, a criatura
-sofre um total de 28 pontos.
+Considerando que esses valores representam os componentes finais do dano, a criatura sofre um total de 28 pontos.
 
-Será realizado apenas um
-Teste de Concentração
-com CD igual a 14.
+Será realizado apenas um Teste de Concentração com CD igual a 14.
 
-A quantidade de dados,
-tipos de dano ou componentes
-adicionais não determina
-a quantidade de testes.
+A quantidade de dados, tipos de dano ou componentes adicionais não determina a quantidade de testes.
 
-Acertos Críticos também
-não exigem testes adicionais
-apenas por serem críticos.
+Acertos Críticos também não exigem testes adicionais apenas por serem críticos.
 
 #### 5.2.7. Danos Periódicos
 
-Danos periódicos exigem
-Testes de Concentração
-normalmente.
+Danos periódicos exigem Testes de Concentração normalmente.
 
-Cada ocorrência independente
-de dano periódico deve
-ser resolvida separadamente.
+Cada ocorrência independente de dano periódico deve ser resolvida separadamente.
 
-Por exemplo, uma criatura
-que esteja simultaneamente
-Queimando e Sangrando
-deve realizar um teste
-para cada ocorrência
-independente de dano.
+Por exemplo, uma criatura que esteja simultaneamente Queimando e Sangrando deve realizar um teste para cada ocorrência independente de dano.
 
-A ordem de resolução
-segue as regras gerais
-de turnos e efeitos
-periódicos.
+A ordem de resolução segue as regras gerais de turnos e efeitos periódicos.
 
 #### 5.2.8. Interação com Outras Regras
 
-Por utilizar um Teste de
-Resistência de Constituição,
-o Teste de Concentração
-está sujeito às regras
-gerais de:
+Por utilizar um Teste de Resistência de Constituição, o Teste de Concentração está sujeito às regras gerais de:
 
 - Proficiência.
 - Vantagem e Desvantagem.
@@ -933,22 +576,13 @@ gerais de:
 - Falhas automáticas, quando aplicáveis.
 - Condições e outros efeitos.
 
-Resultados naturais de 1
-ou 20 não representam
-automaticamente falha
-ou sucesso.
+Resultados naturais de 1 ou 20 não representam automaticamente falha ou sucesso.
 
-Condições que encerrem
-diretamente a Concentração
-não exigem um teste
-para determinar sua perda.
+Condições que encerrem diretamente a Concentração não exigem um teste para determinar sua perda.
 
 #### 5.2.9. Perturbações Ambientais
 
-Situações ambientais
-excepcionais podem exigir
-Testes de Concentração,
-mesmo quando não causam dano.
+Situações ambientais excepcionais podem exigir Testes de Concentração, mesmo quando não causam dano.
 
 Exemplos incluem:
 
@@ -958,34 +592,21 @@ Exemplos incluem:
 - Perturbações arcanas.
 - Outros acontecimentos capazes de comprometer o foco.
 
-Nessas situações, o Mestre
-determina a necessidade
-do teste e sua Classe
-de Dificuldade conforme
-a intensidade do acontecimento.
+Nessas situações, o Mestre determina a necessidade do teste e sua Classe de Dificuldade conforme a intensidade do acontecimento.
 
-Essa possibilidade não
-substitui a obrigatoriedade
-dos testes provocados
-por dano.
+Essa possibilidade não substitui a obrigatoriedade dos testes provocados por dano.
 
 #### 5.2.10. Resultado do Teste
 
-Em caso de sucesso,
-a Concentração permanece ativa.
+Em caso de sucesso, a Concentração permanece ativa.
 
-Em caso de falha,
-a Concentração e o efeito
-que depende dela terminam
-imediatamente.
+Em caso de falha, a Concentração e o efeito que depende dela terminam imediatamente.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ### 5.3. Encerramento da Concentração
 
-A Concentração termina
-imediatamente quando:
+A Concentração termina imediatamente quando:
 
 - A criatura falha em um Teste de Concentração.
 - Inicia outro efeito que exija Concentração.
@@ -996,16 +617,11 @@ imediatamente quando:
 - A duração do efeito termina.
 - Um requisito específico de encerramento é atendido.
 
-O encerramento da Concentração
-também encerra o efeito
-que depende de sua manutenção,
-salvo indicação contrária.
+O encerramento da Concentração também encerra o efeito que depende de sua manutenção, salvo indicação contrária.
 
 #### 5.3.1. Encerramento Voluntário
 
-Uma criatura pode encerrar
-voluntariamente sua
-Concentração.
+Uma criatura pode encerrar voluntariamente sua Concentração.
 
 Esse encerramento:
 
@@ -1015,100 +631,43 @@ Esse encerramento:
 - Pode ocorrer durante o próprio turno.
 - Pode ocorrer fora do próprio turno.
 
-O encerramento produz efeitos
-a partir do momento em que
-ocorre.
+O encerramento produz efeitos a partir do momento em que ocorre.
 
-Acontecimentos anteriormente
-resolvidos não são desfeitos.
+Acontecimentos anteriormente resolvidos não são desfeitos.
 
 #### 5.3.2. Interação com Incapacitado
 
-Uma criatura perde imediatamente
-a Concentração ao ficar
-Incapacitada.
+Uma criatura perde imediatamente a Concentração ao ficar Incapacitada.
 
-Não é necessário realizar
-um Teste de Concentração
-nessa situação.
+Não é necessário realizar um Teste de Concentração nessa situação.
 
-A remoção de Incapacitado
-ou a recuperação da consciência
-não restaura automaticamente
-uma Concentração anteriormente
-perdida.
+A remoção de Incapacitado ou a recuperação da consciência não restaura automaticamente uma Concentração anteriormente perdida.
 
 #### 5.3.3. Substituição da Concentração
 
-Uma criatura pode manter
-apenas um efeito que exija
-Concentração por vez,
-salvo regra específica.
+Uma criatura pode manter apenas um efeito que exija Concentração por vez, salvo regra específica.
 
-Ao iniciar outro efeito
-que também exija Concentração,
-o efeito anterior é encerrado
-imediatamente antes de
-o novo entrar em vigor.
+Ao iniciar outro efeito que também exija Concentração, o efeito anterior é encerrado imediatamente antes de o novo entrar em vigor.
 
-Antes do encerramento,
-devem ser verificados
-os recursos e requisitos
-necessários para realizar
-a nova manifestação.
+Antes do encerramento, devem ser verificados os recursos e requisitos necessários para realizar a nova manifestação.
 
-Caso a nova manifestação
-não possa ser realizada
-por falta de recursos
-ou requisitos, o efeito
-anterior permanece ativo,
-salvo outra regra
-de encerramento.
+Caso a nova manifestação não possa ser realizada por falta de recursos ou requisitos, o efeito anterior permanece ativo, salvo outra regra de encerramento.
 
-Essa substituição não permite
-manter o efeito anterior
-suspenso para retomá-lo
-posteriormente.
+Essa substituição não permite manter o efeito anterior suspenso para retomá-lo posteriormente.
 
-Quando uma manifestação
-também estiver sujeita
-ao limite de efeitos
-maiores, devem ser
-observadas as regras
-de substituição simultânea
-estabelecidas na
-subseção 17.5.6.
+Quando uma manifestação também estiver sujeita ao limite de efeitos maiores, devem ser observadas as regras de substituição simultânea estabelecidas na subseção 17.5.6.
 
-O início de uma
-nova conjuração não
-encerra automaticamente
-a Concentração de
-uma manifestação anterior.
+O início de uma nova conjuração não encerra automaticamente a Concentração de uma manifestação anterior.
 
-Caso a nova conjuração
-seja interrompida ou
-cancelada antes da
-substituição, a manifestação
-anterior permanece ativa,
-desde que nenhuma outra
-regra determine seu
-encerramento.
+Caso a nova conjuração seja interrompida ou cancelada antes da substituição, a manifestação anterior permanece ativa, desde que nenhuma outra regra determine seu encerramento.
 
-As regras de interrupção
-durante a substituição
-estão disponíveis na
-subseção 17.5.6.3.
+As regras de interrupção durante a substituição estão disponíveis na subseção 17.5.6.3.
 
 #### 5.3.4. Regras Específicas
 
-Habilidades, magias e outros
-efeitos podem estabelecer
-requisitos específicos
-de manutenção ou encerramento
-da Concentração.
+Habilidades, magias e outros efeitos podem estabelecer requisitos específicos de manutenção ou encerramento da Concentração.
 
-Regras específicas prevalecem
-sobre as regras gerais.
+Regras específicas prevalecem sobre as regras gerais.
 
 ### 5.4. Limites de Efeitos Persistentes
 
@@ -1120,64 +679,31 @@ Salvo descrição contrária:
 
 Magias persistentes devem gerar vantagem estratégica gradual, e não substituir completamente ações contínuas de combate.
 
-A sobreposição espacial
-não permite ignorar
-os limites de Concentração,
-Sustentação ou manutenção
-dos efeitos.
+A sobreposição espacial não permite ignorar os limites de Concentração, Sustentação ou manutenção dos efeitos.
 
-As regras completas de
-sobreposição de áreas
-persistentes estão disponíveis
-no Capítulo 6.
+As regras completas de sobreposição de áreas persistentes estão disponíveis no Capítulo 6.
 
 #### 5.4.1. Interações Elementais
 
-A Essência Arcana manifesta-se
-de diferentes formas através
-dos elementos.
+A Essência Arcana manifesta-se de diferentes formas através dos elementos.
 
-Quando manifestações elementais
-entram em contato, suas
-características podem provocar
-interações entre os efeitos.
+Quando manifestações elementais entram em contato, suas características podem provocar interações entre os efeitos.
 
-Essas interações podem modificar
-a maneira como determinadas
-magias afetam o ambiente
-e as criaturas presentes.
+Essas interações podem modificar a maneira como determinadas magias afetam o ambiente e as criaturas presentes.
 
-As interações elementais
-representam uma possibilidade
-estratégica de combinar,
-enfraquecer, transformar
-ou propagar efeitos.
+As interações elementais representam uma possibilidade estratégica de combinar, enfraquecer, transformar ou propagar efeitos.
 
-A simples presença de
-elementos diferentes não
-garante automaticamente
-uma reação específica.
+A simples presença de elementos diferentes não garante automaticamente uma reação específica.
 
-A ocorrência e as consequências
-de uma interação dependem
-das características dos
-efeitos envolvidos, das
-regras específicas e da
-avaliação do Mestre.
+A ocorrência e as consequências de uma interação dependem das características dos efeitos envolvidos, das regras específicas e da avaliação do Mestre.
 
-As regras gerais de
-interações elementais entre
-áreas persistentes estão
-disponíveis no Capítulo 6.
+As regras gerais de interações elementais entre áreas persistentes estão disponíveis no Capítulo 6.
 
 #### 5.4.2. Fontes de Interação Elemental
 
-As interações elementais
-não estão restritas
-às áreas persistentes.
+As interações elementais não estão restritas às áreas persistentes.
 
-Podem ocorrer através
-do contato entre:
+Podem ocorrer através do contato entre:
 
 - Áreas persistentes.
 - Magias instantâneas.
@@ -1188,58 +714,29 @@ do contato entre:
 - Artefatos.
 - Outros efeitos de natureza elemental.
 
-Para que uma interação
-ocorra, deve existir uma
-manifestação efetivamente
-capaz de interagir.
+Para que uma interação ocorra, deve existir uma manifestação efetivamente capaz de interagir.
 
-A simples afinidade
-elemental de uma criatura
-não provoca automaticamente
-uma reação.
+A simples afinidade elemental de uma criatura não provoca automaticamente uma reação.
 
-Possuir afinidade com Água,
-por exemplo, não torna
-uma criatura automaticamente
-mais vulnerável a Raio.
+Possuir afinidade com Água, por exemplo, não torna uma criatura automaticamente mais vulnerável a Raio.
 
 #### 5.4.3. Reações Naturais
 
-Reações naturais ocorrem
-como consequência do
-contato entre manifestações
-elementais compatíveis.
+Reações naturais ocorrem como consequência do contato entre manifestações elementais compatíveis.
 
-Por padrão, não exigem
-um custo adicional de Mana.
+Por padrão, não exigem um custo adicional de Mana.
 
-Os custos e requisitos
-das manifestações originais
-continuam aplicáveis.
+Os custos e requisitos das manifestações originais continuam aplicáveis.
 
-A ocorrência de uma reação
-natural depende das
-características dos efeitos
-e das condições necessárias
-para sua realização.
+A ocorrência de uma reação natural depende das características dos efeitos e das condições necessárias para sua realização.
 
-Uma reação natural não
-concede automaticamente
-domínio sobre o elemento
-resultante.
+Uma reação natural não concede automaticamente domínio sobre o elemento resultante.
 
 #### 5.4.4. Reações Manipuladas
 
-Uma reação manipulada
-ocorre quando um indivíduo
-tenta controlar, direcionar,
-intensificar ou prolongar
-uma interação além de
-suas consequências naturais.
+Uma reação manipulada ocorre quando um indivíduo tenta controlar, direcionar, intensificar ou prolongar uma interação além de suas consequências naturais.
 
-Conforme a natureza
-da manipulação, podem
-ser exigidos:
+Conforme a natureza da manipulação, podem ser exigidos:
 
 - Custos adicionais de Mana.
 - Utilização de ações.
@@ -1249,21 +746,13 @@ ser exigidos:
 - Habilidades específicas.
 - Magias específicas.
 
-A manipulação deve respeitar
-a afinidade elemental
-do indivíduo e os limites
-de suas capacidades.
+A manipulação deve respeitar a afinidade elemental do indivíduo e os limites de suas capacidades.
 
-O Mestre determina os
-requisitos aplicáveis
-quando não existirem
-regras específicas.
+O Mestre determina os requisitos aplicáveis quando não existirem regras específicas.
 
 #### 5.4.5. Intensidade das Reações
 
-As interações elementais
-podem ser classificadas
-conforme sua intensidade.
+As interações elementais podem ser classificadas conforme sua intensidade.
 
 | Intensidade | Características |
 |---|---|
@@ -1271,56 +760,29 @@ conforme sua intensidade.
 | Média | Consequências relevantes e controle localizado. |
 | Pesada | Transformações significativas, grande controle ou neutralização de efeitos poderosos. |
 
-Quanto maior o impacto
-da reação, maiores devem
-ser os cuidados com
-seus requisitos e limitações.
+Quanto maior o impacto da reação, maiores devem ser os cuidados com seus requisitos e limitações.
 
-Os círculos das magias
-envolvidas não são
-somados automaticamente.
+Os círculos das magias envolvidas não são somados automaticamente.
 
-A combinação de duas
-magias não produz
-automaticamente um efeito
-de círculo superior.
+A combinação de duas magias não produz automaticamente um efeito de círculo superior.
 
-As regras de equilíbrio
-e os limites de poder
-continuam aplicáveis.
+As regras de equilíbrio e os limites de poder continuam aplicáveis.
 
 #### 5.4.6. Limites de Afinidade
 
-A relação de origem
-entre dois elementos
-não garante automaticamente
-uma interação especial.
+A relação de origem entre dois elementos não garante automaticamente uma interação especial.
 
-Elementos principais e
-derivados não possuem
-amplificação automática
-entre si.
+Elementos principais e derivados não possuem amplificação automática entre si.
 
-As interações dependem
-das manifestações envolvidas,
-e não apenas da relação
-entre seus elementos.
+As interações dependem das manifestações envolvidas, e não apenas da relação entre seus elementos.
 
-As regras completas de
-resolução das interações
-elementais estão disponíveis
-no Capítulo 6.
+As regras completas de resolução das interações elementais estão disponíveis no Capítulo 6.
 
 #### 5.4.7. Gatilhos de Ativação
 
-Magias que estabelecem
-áreas persistentes devem
-informar as circunstâncias
-necessárias para a
-ativação de seus efeitos.
+Magias que estabelecem áreas persistentes devem informar as circunstâncias necessárias para a ativação de seus efeitos.
 
-Os gatilhos podem
-estar relacionados:
+Os gatilhos podem estar relacionados:
 
 - À criação da área.
 - À entrada de criaturas.
@@ -1329,128 +791,51 @@ estar relacionados:
 - Ao deslocamento da área.
 - A circunstâncias específicas.
 
-Uma magia pode possuir
-múltiplos gatilhos
-de ativação.
+Uma magia pode possuir múltiplos gatilhos de ativação.
 
-A existência de uma
-área persistente não
-concede automaticamente
-todos esses gatilhos.
+A existência de uma área persistente não concede automaticamente todos esses gatilhos.
 
 #### 5.4.8. Frequência de Ativação
 
-Salvo descrição contrária,
-uma mesma criatura pode
-sofrer apenas uma ativação
-de um mesmo efeito
-persistente durante
-cada turno.
+Salvo descrição contrária, uma mesma criatura pode sofrer apenas uma ativação de um mesmo efeito persistente durante cada turno.
 
-O limite considera
-o turno atualmente
-em andamento,
-independentemente da
-criatura que o realiza.
+O limite considera o turno atualmente em andamento, independentemente da criatura que o realiza.
 
-Múltiplos gatilhos
-de um mesmo efeito
-compartilham esse limite.
+Múltiplos gatilhos de um mesmo efeito compartilham esse limite.
 
-Ativações válidas
-consomem a disponibilidade
-de frequência do efeito,
-mesmo quando suas
-consequências são
-suprimidas por outro
-efeito equivalente.
+Ativações válidas consomem a disponibilidade de frequência do efeito, mesmo quando suas consequências são suprimidas por outro efeito equivalente.
 
-A supressão não
-restabelece automaticamente
-a disponibilidade
-consumida.
+A supressão não restabelece automaticamente a disponibilidade consumida.
 
-As regras completas
-de consumo da frequência
-estão disponíveis no
-Capítulo 6.
+As regras completas de consumo da frequência estão disponíveis no Capítulo 6.
 
-A frequência de ativação
-deve ser considerada
-durante a criação
-e o equilíbrio
-de novas magias.
+A frequência de ativação deve ser considerada durante a criação e o equilíbrio de novas magias.
 
-Uma área capaz de
-afetar uma criatura
-durante múltiplos turnos
-de uma mesma rodada
-pode produzir um impacto
-superior ao de uma
-área limitada a uma
-ativação por rodada.
+Uma área capaz de afetar uma criatura durante múltiplos turnos de uma mesma rodada pode produzir um impacto superior ao de uma área limitada a uma ativação por rodada.
 
 ##### 5.4.8.1. Frequência Fora de Combate
 
-Fora de combate,
-a frequência de ativação
-dos efeitos persistentes
-utiliza intervalos
-de seis segundos,
-salvo descrição contrária.
+Fora de combate, a frequência de ativação dos efeitos persistentes utiliza intervalos de seis segundos, salvo descrição contrária.
 
-Os gatilhos dependentes
-de turnos utilizam
-os limites correspondentes
-desses intervalos.
+Os gatilhos dependentes de turnos utilizam os limites correspondentes desses intervalos.
 
-Os demais gatilhos
-continuam dependendo
-de suas respectivas
-condições de ativação.
+Os demais gatilhos continuam dependendo de suas respectivas condições de ativação.
 
-A frequência fora
-de combate deve
-ser considerada durante
-a criação e o
-equilíbrio de magias
-persistentes.
+A frequência fora de combate deve ser considerada durante a criação e o equilíbrio de magias persistentes.
 
-A utilização desses
-intervalos não concede
-automaticamente ações
-ou recuperação de
-recursos.
+A utilização desses intervalos não concede automaticamente ações ou recuperação de recursos.
 
-As regras completas
-de resolução fora
-de combate estão
-disponíveis no Capítulo 6,
-subseção 10.6.7.
+As regras completas de resolução fora de combate estão disponíveis no Capítulo 6, subseção 10.6.7.
 
 #### 5.4.9. Efeitos Contínuos
 
-Magias persistentes
-podem produzir efeitos
-que permanecem aplicáveis
-enquanto suas condições
-forem atendidas.
+Magias persistentes podem produzir efeitos que permanecem aplicáveis enquanto suas condições forem atendidas.
 
-Esses efeitos não
-estão sujeitos ao
-limite de frequência
-das ativações individuais.
+Esses efeitos não estão sujeitos ao limite de frequência das ativações individuais.
 
-As regras de duração,
-Concentração, Sustentação,
-acúmulo e supressão
-continuam aplicáveis.
+As regras de duração, Concentração, Sustentação, acúmulo e supressão continuam aplicáveis.
 
-As regras completas
-de gatilhos e frequência
-de ativação estão
-disponíveis no
-Capítulo 6.
+As regras completas de gatilhos e frequência de ativação estão disponíveis no Capítulo 6.
 
 ---
 
@@ -1537,28 +922,13 @@ Elas não existem para uso constante.
 
 Elas existem para momentos decisivos.
 
-Manifestações prolongadas
-de grande impacto
-podem ser classificadas
-como efeitos maiores.
+Manifestações prolongadas de grande impacto podem ser classificadas como efeitos maiores.
 
-A classificação de
-uma manifestação como
-efeito maior não
-depende exclusivamente
-de seu Círculo Arcano.
+A classificação de uma manifestação como efeito maior não depende exclusivamente de seu Círculo Arcano.
 
-Magias de alto impacto
-continuam sujeitas
-às limitações próprias
-de seus respectivos
-círculos.
+Magias de alto impacto continuam sujeitas às limitações próprias de seus respectivos círculos.
 
-As regras de classificação
-e manutenção de efeitos
-maiores estão disponíveis
-na subseção 17.5
-deste capítulo.
+As regras de classificação e manutenção de efeitos maiores estão disponíveis na subseção 17.5 deste capítulo.
 
 ---
 
@@ -1584,11 +954,9 @@ Quando uma magia exige resistência, utiliza-se:
 
 `CD = 8 + Bônus de Proficiência + Modificador do Atributo Principal`
 
-O atributo principal é determinado pela classe ou pela
-habilidade utilizada.
+O atributo principal é determinado pela classe ou pela habilidade utilizada.
 
-Caso uma habilidade ou magia estabeleça uma fórmula
-específica, sua descrição terá prioridade sobre a regra geral.
+Caso uma habilidade ou magia estabeleça uma fórmula específica, sua descrição terá prioridade sobre a regra geral.
 
 
 ### 12.2. Testes de Resistência
@@ -1599,40 +967,24 @@ Em caso de sucesso, o efeito pode ser reduzido ou anulado.
 
 ### 12.3. Concentração
 
-Magias contínuas podem exigir
-foco constante do conjurador.
+Magias contínuas podem exigir foco constante do conjurador.
 
-Sempre que sofrer dano
-enquanto mantém Concentração,
-a criatura deve realizar
-um Teste de Resistência
-de Constituição.
+Sempre que sofrer dano enquanto mantém Concentração, a criatura deve realizar um Teste de Resistência de Constituição.
 
-A Classe de Dificuldade
-corresponde ao maior valor entre:
+A Classe de Dificuldade corresponde ao maior valor entre:
 
 - 10.
 - Metade do dano final sofrido, arredondada para baixo.
 
-Cada ocorrência independente
-de dano exige seu próprio teste.
+Cada ocorrência independente de dano exige seu próprio teste.
 
-Dano final igual a 0 não
-exige um teste provocado
-por dano.
+Dano final igual a 0 não exige um teste provocado por dano.
 
-Em caso de falha,
-a Concentração termina
-imediatamente.
+Em caso de falha, a Concentração termina imediatamente.
 
-As regras completas de
-manutenção e encerramento
-da Concentração estão
-disponíveis na seção 5
-deste capítulo.
+As regras completas de manutenção e encerramento da Concentração estão disponíveis na seção 5 deste capítulo.
 
-A mente que perde o controle…
-perde também a magia.
+A mente que perde o controle… perde também a magia.
 
 ---
 
@@ -1723,26 +1075,13 @@ Escolha apenas UMA:
 
 ### 17.5. Efeitos de Grande Poder
 
-Manifestações mágicas podem
-possuir diferentes níveis
-de impacto sobre o usuário,
-outras criaturas e o
-campo de batalha.
+Manifestações mágicas podem possuir diferentes níveis de impacto sobre o usuário, outras criaturas e o campo de batalha.
 
-Para determinar suas
-limitações de manutenção,
-essas manifestações são
-classificadas como efeitos
-convencionais ou efeitos
-maiores.
+Para determinar suas limitações de manutenção, essas manifestações são classificadas como efeitos convencionais ou efeitos maiores.
 
 #### 17.5.1. Efeitos Convencionais
 
-Efeitos convencionais
-complementam as capacidades
-do personagem sem produzir
-alterações prolongadas
-de grande impacto.
+Efeitos convencionais complementam as capacidades do personagem sem produzir alterações prolongadas de grande impacto.
 
 São exemplos:
 
@@ -1753,13 +1092,9 @@ São exemplos:
 - Invocações de menor impacto.
 - Manifestações auxiliares.
 
-Efeitos convencionais
-não possuem um limite
-universal de quantidade
-simultânea.
+Efeitos convencionais não possuem um limite universal de quantidade simultânea.
 
-Entretanto, continuam
-sujeitos às regras de:
+Entretanto, continuam sujeitos às regras de:
 
 - Concentração.
 - Sustentação.
@@ -1770,14 +1105,7 @@ sujeitos às regras de:
 
 #### 17.5.2. Efeitos Maiores
 
-Efeitos maiores são
-manifestações mágicas
-capazes de alterar
-significativamente as
-capacidades de uma
-criatura ou o campo
-de batalha de maneira
-prolongada.
+Efeitos maiores são manifestações mágicas capazes de alterar significativamente as capacidades de uma criatura ou o campo de batalha de maneira prolongada.
 
 São exemplos:
 
@@ -1788,51 +1116,25 @@ São exemplos:
 - Manipulações significativas do terreno.
 - Aprimoramentos mágicos massivos.
 
-Nem toda transformação,
-invocação ou área
-persistente é automaticamente
-classificada como um
-efeito maior.
+Nem toda transformação, invocação ou área persistente é automaticamente classificada como um efeito maior.
 
-A classificação depende
-das características,
-intensidade, duração
-e impacto da manifestação.
+A classificação depende das características, intensidade, duração e impacto da manifestação.
 
-Essa classificação deve
-ser estabelecida durante
-a criação e aprovação
-da magia ou habilidade
-pelo Mestre.
+Essa classificação deve ser estabelecida durante a criação e aprovação da magia ou habilidade pelo Mestre.
 
 #### 17.5.3. Limite de Efeitos Maiores
 
-Salvo descrição contrária,
-uma criatura pode manter
-apenas um efeito mágico
-maior ativo simultaneamente.
+Salvo descrição contrária, uma criatura pode manter apenas um efeito mágico maior ativo simultaneamente.
 
-Esse limite é independente
-das regras de Concentração
-e Sustentação.
+Esse limite é independente das regras de Concentração e Sustentação.
 
-Possuir Mana suficiente
-para manter múltiplas
-manifestações não permite
-ignorar o limite de
-efeitos maiores.
+Possuir Mana suficiente para manter múltiplas manifestações não permite ignorar o limite de efeitos maiores.
 
-A ausência de requisitos
-de Concentração ou
-Sustentação também não
-permite ignorar esse
-limite.
+A ausência de requisitos de Concentração ou Sustentação também não permite ignorar esse limite.
 
 #### 17.5.4. Concentração e Sustentação
 
-Os limites de Concentração,
-Sustentação e efeitos
-maiores são independentes.
+Os limites de Concentração, Sustentação e efeitos maiores são independentes.
 
 | Mecânica | Limite Geral |
 |---|---|
@@ -1841,35 +1143,17 @@ maiores são independentes.
 | Efeito Maior | Um efeito simultâneo. |
 | Efeitos Convencionais | Sem limite universal de quantidade. |
 
-Uma manifestação pode
-estar sujeita a mais
-de uma dessas limitações.
+Uma manifestação pode estar sujeita a mais de uma dessas limitações.
 
-Um efeito maior que
-exige Concentração ocupa
-simultaneamente o limite
-de efeitos maiores e
-o limite de Concentração.
+Um efeito maior que exige Concentração ocupa simultaneamente o limite de efeitos maiores e o limite de Concentração.
 
-Um efeito maior que
-exige Sustentação ocupa
-o limite de efeitos
-maiores e exige o
-pagamento dos custos
-de manutenção.
+Um efeito maior que exige Sustentação ocupa o limite de efeitos maiores e exige o pagamento dos custos de manutenção.
 
-Quando uma manifestação
-exige Concentração e
-Sustentação, ambas as
-regras devem ser atendidas.
+Quando uma manifestação exige Concentração e Sustentação, ambas as regras devem ser atendidas.
 
 #### 17.5.5. Combinações de Efeitos
 
-A manutenção de um
-efeito maior não impede
-automaticamente a utilização
-de outras manifestações
-mágicas.
+A manutenção de um efeito maior não impede automaticamente a utilização de outras manifestações mágicas.
 
 | Primeiro Efeito | Segundo Efeito | Permitido |
 |---|---|---|
@@ -1882,68 +1166,29 @@ mágicas.
 | Maior sem Concentração | Maior sem Concentração | Não |
 | Maior com Sustentação | Maior com Sustentação | Não |
 
-As combinações apresentadas
-consideram que todos
-os demais requisitos
-e limitações foram
-atendidos.
+As combinações apresentadas consideram que todos os demais requisitos e limitações foram atendidos.
 
-Ataques mágicos instantâneos
-e manifestações convencionais
-podem ser utilizados
-durante a manutenção
-de um efeito maior.
+Ataques mágicos instantâneos e manifestações convencionais podem ser utilizados durante a manutenção de um efeito maior.
 
 #### 17.5.6. Substituição de Efeitos Maiores
 
-Uma criatura pode
-substituir um efeito
-maior ativo por
-uma nova manifestação
-classificada como efeito
-maior.
+Uma criatura pode substituir um efeito maior ativo por uma nova manifestação classificada como efeito maior.
 
-O efeito anterior
-é encerrado imediatamente
-antes de o novo
-efeito entrar em vigor.
+O efeito anterior é encerrado imediatamente antes de o novo efeito entrar em vigor.
 
-Os recursos utilizados
-na manifestação anterior
-não são recuperados.
+Os recursos utilizados na manifestação anterior não são recuperados.
 
-O efeito encerrado
-não pode ser retomado
-automaticamente.
+O efeito encerrado não pode ser retomado automaticamente.
 
-Caso a nova manifestação
-não possa ser realizada
-por falta de recursos
-ou requisitos, o efeito
-anterior permanece ativo,
-desde que nenhuma outra
-regra determine seu
-encerramento.
+Caso a nova manifestação não possa ser realizada por falta de recursos ou requisitos, o efeito anterior permanece ativo, desde que nenhuma outra regra determine seu encerramento.
 
-As regras de Concentração
-e Sustentação continuam
-aplicáveis durante
-a substituição.
+As regras de Concentração e Sustentação continuam aplicáveis durante a substituição.
 
 ##### 17.5.6.1. Substituição Simultânea de Manifestações
 
-Uma nova manifestação
-pode exigir simultaneamente
-a substituição de efeitos
-de Concentração e
-de efeitos maiores.
+Uma nova manifestação pode exigir simultaneamente a substituição de efeitos de Concentração e de efeitos maiores.
 
-Quando isso ocorrer,
-todos os efeitos cuja
-substituição seja necessária
-devem ser identificados
-antes da realização
-da nova manifestação.
+Quando isso ocorrer, todos os efeitos cuja substituição seja necessária devem ser identificados antes da realização da nova manifestação.
 
 | Nova Manifestação | Limites Considerados para Substituição |
 |---|---|
@@ -1952,34 +1197,17 @@ da nova manifestação.
 | Maior sem Concentração | Efeitos maiores. |
 | Maior com Concentração | Concentração e efeitos maiores. |
 
-A substituição ocorre
-somente quando necessária
-para respeitar os limites
-de manutenção aplicáveis.
+A substituição ocorre somente quando necessária para respeitar os limites de manutenção aplicáveis.
 
-Uma manifestação que
-ocupa simultaneamente
-ambos os limites deve
-ser encerrada apenas
-uma vez.
+Uma manifestação que ocupa simultaneamente ambos os limites deve ser encerrada apenas uma vez.
 
-A utilização de uma
-magia instantânea ou
-convencional não encerra
-automaticamente uma
-transformação ou outro
-efeito maior.
+A utilização de uma magia instantânea ou convencional não encerra automaticamente uma transformação ou outro efeito maior.
 
-O encerramento depende
-dos limites de manutenção
-envolvidos e das regras
-específicas das manifestações.
+O encerramento depende dos limites de manutenção envolvidos e das regras específicas das manifestações.
 
 ##### 17.5.6.2. Verificação dos Requisitos
 
-Antes de realizar
-uma substituição,
-devem ser verificados:
+Antes de realizar uma substituição, devem ser verificados:
 
 - Os recursos necessários.
 - Os requisitos de utilização.
@@ -1987,77 +1215,31 @@ devem ser verificados:
 - Os efeitos que precisarão ser encerrados.
 - As exceções específicas aplicáveis.
 
-O responsável pela
-manifestação deve ser
-informado sobre os
-efeitos que serão
-encerrados antes de
-confirmar sua utilização.
+O responsável pela manifestação deve ser informado sobre os efeitos que serão encerrados antes de confirmar sua utilização.
 
-Caso a nova manifestação
-não possa ser realizada
-por falta de recursos
-ou requisitos, os efeitos
-anteriores permanecem
-ativos, salvo outra
-regra de encerramento.
+Caso a nova manifestação não possa ser realizada por falta de recursos ou requisitos, os efeitos anteriores permanecem ativos, salvo outra regra de encerramento.
 
-Após a confirmação
-e o atendimento dos
-requisitos, os efeitos
-que precisam ser
-substituídos são encerrados
-imediatamente antes de
-a nova manifestação
-entrar em vigor.
+Após a confirmação e o atendimento dos requisitos, os efeitos que precisam ser substituídos são encerrados imediatamente antes de a nova manifestação entrar em vigor.
 
-Os recursos utilizados
-nos efeitos encerrados
-não são recuperados.
+Os recursos utilizados nos efeitos encerrados não são recuperados.
 
-Efeitos encerrados não
-podem ser retomados
-automaticamente.
+Efeitos encerrados não podem ser retomados automaticamente.
 
-Regras específicas
-prevalecem sobre
-as regras gerais.
+Regras específicas prevalecem sobre as regras gerais.
 
 ##### 17.5.6.3. Interrupção Durante a Substituição
 
-O início de uma
-conjuração não encerra
-automaticamente as
-manifestações que deverão
-ser substituídas.
+O início de uma conjuração não encerra automaticamente as manifestações que deverão ser substituídas.
 
-A substituição ocorre
-imediatamente antes de
-a nova manifestação
-entrar em vigor,
-após o atendimento
-de seus requisitos.
+A substituição ocorre imediatamente antes de a nova manifestação entrar em vigor, após o atendimento de seus requisitos.
 
-Caso a conjuração
-seja interrompida ou
-cancelada antes desse
-momento, a substituição
-não é realizada.
+Caso a conjuração seja interrompida ou cancelada antes desse momento, a substituição não é realizada.
 
-As manifestações anteriores
-permanecem ativas,
-desde que nenhuma
-outra regra determine
-seu encerramento.
+As manifestações anteriores permanecem ativas, desde que nenhuma outra regra determine seu encerramento.
 
 ###### 17.5.6.3.1. Manutenção das Manifestações Anteriores
 
-Durante a conjuração
-da nova manifestação,
-as manifestações anteriores
-continuam sujeitas às
-suas respectivas regras
-de manutenção.
+Durante a conjuração da nova manifestação, as manifestações anteriores continuam sujeitas às suas respectivas regras de manutenção.
 
 Continuam aplicáveis:
 
@@ -2067,160 +1249,63 @@ Continuam aplicáveis:
 - As condições de manutenção.
 - As regras específicas de encerramento.
 
-A tentativa de
-substituição não protege
-as manifestações anteriores
-contra outras causas
-de encerramento.
+A tentativa de substituição não protege as manifestações anteriores contra outras causas de encerramento.
 
-Uma manifestação encerrada
-por outra regra
-não é restaurada
-caso a nova conjuração
-seja interrompida.
+Uma manifestação encerrada por outra regra não é restaurada caso a nova conjuração seja interrompida.
 
 ###### 17.5.6.3.2. Conclusão da Substituição
 
-Quando a nova
-manifestação estiver pronta
-para entrar em vigor,
-são encerradas as
-manifestações anteriores
-que ocupam os limites
-necessários.
+Quando a nova manifestação estiver pronta para entrar em vigor, são encerradas as manifestações anteriores que ocupam os limites necessários.
 
-A substituição respeita
-as regras de
-Concentração e de
-manutenção de Efeitos
-Maiores.
+A substituição respeita as regras de Concentração e de manutenção de Efeitos Maiores.
 
-Uma vez realizada
-a substituição, o
-encerramento posterior
-da nova manifestação
-não restaura as
-manifestações substituídas.
+Uma vez realizada a substituição, o encerramento posterior da nova manifestação não restaura as manifestações substituídas.
 
 ###### 17.5.6.3.3. Recursos Utilizados
 
-A preservação das
-manifestações anteriores
-não implica automaticamente
-a recuperação dos
-recursos utilizados na
-nova conjuração.
+A preservação das manifestações anteriores não implica automaticamente a recuperação dos recursos utilizados na nova conjuração.
 
-A resolução dos
-recursos utilizados segue
-as regras aplicáveis
-à interrupção ou
-ao cancelamento da
-conjuração.
+A resolução dos recursos utilizados segue as regras aplicáveis à interrupção ou ao cancelamento da conjuração.
 
-Regras específicas
-podem estabelecer
-exceções às regras
-gerais de substituição.
+Regras específicas podem estabelecer exceções às regras gerais de substituição.
 
 #### 17.5.7. Responsabilidade pela Manutenção
 
-O limite de efeitos
-maiores é aplicado
-à criatura responsável
-pela manutenção da
-manifestação.
+O limite de efeitos maiores é aplicado à criatura responsável pela manutenção da manifestação.
 
-Receber os benefícios
-de um efeito maior
-mantido por outra
-criatura não ocupa
-automaticamente o limite
-de efeitos maiores
-do beneficiário.
+Receber os benefícios de um efeito maior mantido por outra criatura não ocupa automaticamente o limite de efeitos maiores do beneficiário.
 
-Uma criatura pode
-manter seu próprio
-efeito maior e receber
-efeitos maiores provenientes
-de outras criaturas.
+Uma criatura pode manter seu próprio efeito maior e receber efeitos maiores provenientes de outras criaturas.
 
-As regras de equivalência,
-intensidade, acúmulo
-e supressão continuam
-aplicáveis.
+As regras de equivalência, intensidade, acúmulo e supressão continuam aplicáveis.
 
 #### 17.5.8. Itens Mágicos e Artefatos
 
-Manifestações provenientes
-de itens mágicos e
-Artefatos podem possuir
-regras próprias de
-manutenção.
+Manifestações provenientes de itens mágicos e Artefatos podem possuir regras próprias de manutenção.
 
-Quando uma manifestação
-é classificada como
-efeito maior, sua
-descrição deve estabelecer
-se ocupa o limite
-de efeitos maiores
-do usuário.
+Quando uma manifestação é classificada como efeito maior, sua descrição deve estabelecer se ocupa o limite de efeitos maiores do usuário.
 
-A responsabilidade pela
-manutenção deve ser
-considerada durante
-essa classificação.
+A responsabilidade pela manutenção deve ser considerada durante essa classificação.
 
-A utilização de um
-item mágico ou Artefato
-não concede automaticamente
-uma exceção ao limite
-de efeitos maiores.
+A utilização de um item mágico ou Artefato não concede automaticamente uma exceção ao limite de efeitos maiores.
 
-As regras específicas
-de equipamentos,
-encantamentos e Artefatos
-continuam aplicáveis.
+As regras específicas de equipamentos, encantamentos e Artefatos continuam aplicáveis.
 
 #### 17.5.9. Manifestações Ambientais
 
-Manifestações naturais
-do ambiente não ocupam
-automaticamente o limite
-de efeitos maiores
-das criaturas presentes.
+Manifestações naturais do ambiente não ocupam automaticamente o limite de efeitos maiores das criaturas presentes.
 
-Entretanto, uma manifestação
-ambiental produzida e
-mantida por uma criatura
-segue as regras de
-classificação e manutenção
-correspondentes.
+Entretanto, uma manifestação ambiental produzida e mantida por uma criatura segue as regras de classificação e manutenção correspondentes.
 
 #### 17.5.10. Regras Específicas
 
-Magias, habilidades,
-características de classe
-e Artefatos podem
-estabelecer exceções
-ao limite geral
-de efeitos maiores.
+Magias, habilidades, características de classe e Artefatos podem estabelecer exceções ao limite geral de efeitos maiores.
 
-Essas exceções devem
-estar expressamente
-previstas em suas
-descrições.
+Essas exceções devem estar expressamente previstas em suas descrições.
 
-Uma exceção ao limite
-de efeitos maiores
-não concede automaticamente
-uma exceção às regras
-de Concentração,
-Sustentação ou acúmulo.
+Uma exceção ao limite de efeitos maiores não concede automaticamente uma exceção às regras de Concentração, Sustentação ou acúmulo.
 
-Regras específicas
-prevalecem sobre
-as regras gerais.
+Regras específicas prevalecem sobre as regras gerais.
 
 ### 17.6. Regra de Equilíbrio
 
@@ -2445,10 +1530,7 @@ Exemplos:
 
 Toda magia deve refletir a identidade do usuário.
 
-As manifestações naturais
-de um indivíduo devem
-respeitar sua afinidade
-elemental.
+As manifestações naturais de um indivíduo devem respeitar sua afinidade elemental.
 
 O elemento influencia:
 
@@ -2460,28 +1542,13 @@ O elemento influencia:
 
 Dois personagens podem usar o mesmo elemento de formas completamente diferentes.
 
-A relação entre elementos
-principais e derivados
-não concede domínio
-automático sobre outras
-afinidades.
+A relação entre elementos principais e derivados não concede domínio automático sobre outras afinidades.
 
-Transformações físicas
-e interações elementais
-não representam a
-aquisição de uma nova
-afinidade.
+Transformações físicas e interações elementais não representam a aquisição de uma nova afinidade.
 
-Manifestações provenientes
-de itens mágicos e
-artefatos seguem as
-regras de suas respectivas
-fontes.
+Manifestações provenientes de itens mágicos e artefatos seguem as regras de suas respectivas fontes.
 
-As regras de identidade
-e afinidade elemental
-estão disponíveis na
-seção 2 deste capítulo.
+As regras de identidade e afinidade elemental estão disponíveis na seção 2 deste capítulo.
 ### 19.3. Círculo Arcano
 
 O círculo define o nível de poder da magia.
@@ -2594,38 +1661,19 @@ Magias com maior área, duração prolongada, efeitos de controle ou múltiplas 
 
 #### 19.8.1. Sustentação de Magias
 
-Algumas magias de grande duração
-ou impacto contínuo exigem
-um esforço constante para
-manter sua conexão com
-a Essência Arcana.
+Algumas magias de grande duração ou impacto contínuo exigem um esforço constante para manter sua conexão com a Essência Arcana.
 
-A Sustentação representa
-o consumo contínuo de Mana
-necessário para manter
-determinados efeitos ativos.
+A Sustentação representa o consumo contínuo de Mana necessário para manter determinados efeitos ativos.
 
-Magias com grande área de efeito,
-transformações poderosas,
-invocações prolongadas ou
-efeitos persistentes de alto
-impacto costumam utilizar
-essa mecânica para representar
-o desgaste contínuo causado
-pela manipulação da Essência Arcana.
+Magias com grande área de efeito, transformações poderosas, invocações prolongadas ou efeitos persistentes de alto impacto costumam utilizar essa mecânica para representar o desgaste contínuo causado pela manipulação da Essência Arcana.
 
 ##### 19.8.1.1. Sustentação e Concentração
 
-Sustentação e Concentração
-são mecânicas independentes.
+Sustentação e Concentração são mecânicas independentes.
 
-A Sustentação representa
-a alimentação contínua
-da magia com Essência Arcana.
+A Sustentação representa a alimentação contínua da magia com Essência Arcana.
 
-A Concentração representa
-o foco necessário para
-manter determinado efeito ativo.
+A Concentração representa o foco necessário para manter determinado efeito ativo.
 
 Uma magia pode exigir:
 
@@ -2634,74 +1682,37 @@ Uma magia pode exigir:
 - Apenas Concentração.
 - Sustentação e Concentração simultaneamente.
 
-Quando uma magia exigir
-ambas as mecânicas, todos
-os requisitos devem ser
-atendidos simultaneamente.
+Quando uma magia exigir ambas as mecânicas, todos os requisitos devem ser atendidos simultaneamente.
 
-A perda de qualquer um
-desses requisitos encerra
-a magia imediatamente.
+A perda de qualquer um desses requisitos encerra a magia imediatamente.
 
-Pagar o custo de Sustentação
-não impede a perda
-da Concentração.
+Pagar o custo de Sustentação não impede a perda da Concentração.
 
-Manter a Concentração
-não elimina a necessidade
-de pagar a Sustentação.
+Manter a Concentração não elimina a necessidade de pagar a Sustentação.
 
 ##### 19.8.1.2. Custo Inicial e Manutenção
 
-Quando uma magia possuir
-a característica Sustentação,
-seu custo inicial é pago
-normalmente ao ser conjurada.
+Quando uma magia possuir a característica Sustentação, seu custo inicial é pago normalmente ao ser conjurada.
 
-O custo inicial estabelece
-o primeiro período de
-manutenção da manifestação,
-salvo regra específica.
+O custo inicial estabelece o primeiro período de manutenção da manifestação, salvo regra específica.
 
-Esse período corresponde
-a seis segundos de
-saldo temporal de Sustentação.
+Esse período corresponde a seis segundos de saldo temporal de Sustentação.
 
-Durante o combate,
-a necessidade de pagamento
-é verificada no início
-de cada turno do
-responsável pela manutenção.
+Durante o combate, a necessidade de pagamento é verificada no início de cada turno do responsável pela manutenção.
 
-O pagamento somente será
-exigido quando o saldo
-temporal for igual ou
-inferior a zero.
+O pagamento somente será exigido quando o saldo temporal for igual ou inferior a zero.
 
-Caso exista saldo temporal
-positivo, a manifestação
-permanece coberta pelos
-recursos anteriormente utilizados.
+Caso exista saldo temporal positivo, a manifestação permanece coberta pelos recursos anteriormente utilizados.
 
-Os pagamentos posteriores
-respeitam essa mesma
-regra enquanto a
-manifestação permanecer ativa.
+Os pagamentos posteriores respeitam essa mesma regra enquanto a manifestação permanecer ativa.
 
-O custo de Sustentação
-não é cobrado adicionalmente
-no momento da conjuração,
-salvo indicação contrária.
+O custo de Sustentação não é cobrado adicionalmente no momento da conjuração, salvo indicação contrária.
 
-As regras de saldo
-temporal estão disponíveis
-na subseção 19.8.1.3.8.
+As regras de saldo temporal estão disponíveis na subseção 19.8.1.3.8.
 
 ##### 19.8.1.3. Momento do Pagamento
 
-O pagamento da Sustentação
-respeita a ordem geral
-de resolução do turno.
+O pagamento da Sustentação respeita a ordem geral de resolução do turno.
 
 No início do turno:
 
@@ -2710,105 +1721,45 @@ No início do turno:
 3. São verificados os saldos temporais e resolvidos os pagamentos de Sustentação exigidos pelos efeitos ainda ativos.
 4. São resolvidos os demais efeitos de início do turno.
 
-O pagamento da Sustentação
-ocorre antes dos demais
-efeitos periódicos de
-início do turno.
+O pagamento da Sustentação ocorre antes dos demais efeitos periódicos de início do turno.
 
-Uma magia cuja duração
-já tenha terminado não
-exige um novo pagamento.
+Uma magia cuja duração já tenha terminado não exige um novo pagamento.
 
-Uma magia que não seja
-mantida não produz os
-benefícios periódicos que
-dependeriam de sua continuidade
-naquele turno.
+Uma magia que não seja mantida não produz os benefícios periódicos que dependeriam de sua continuidade naquele turno.
 
-As regras completas de
-resolução dos turnos estão
-disponíveis no Capítulo 7.
+As regras completas de resolução dos turnos estão disponíveis no Capítulo 7.
 
 ###### 19.8.1.3.1. Sustentação Fora de Combate
 
-Fora de combate,
-o pagamento da Sustentação
-utiliza o tempo transcorrido
-como referência.
+Fora de combate, o pagamento da Sustentação utiliza o tempo transcorrido como referência.
 
-Salvo descrição contrária,
-cada intervalo de
-seis segundos corresponde
-a um intervalo
-de Sustentação.
+Salvo descrição contrária, cada intervalo de seis segundos corresponde a um intervalo de Sustentação.
 
-O custo inicial
-é pago normalmente
-durante a conjuração.
+O custo inicial é pago normalmente durante a conjuração.
 
-O primeiro pagamento
-de Sustentação ocorre
-seis segundos após
-a conjuração.
+O primeiro pagamento de Sustentação ocorre seis segundos após a conjuração.
 
-Os pagamentos posteriores
-ocorrem a cada novo
-intervalo de seis segundos,
-enquanto a manifestação
-permanecer ativa.
+Os pagamentos posteriores ocorrem a cada novo intervalo de seis segundos, enquanto a manifestação permanecer ativa.
 
-As regras de disponibilidade
-de Mana, pagamento integral,
-Concentração e encerramento
-continuam aplicáveis.
+As regras de disponibilidade de Mana, pagamento integral, Concentração e encerramento continuam aplicáveis.
 
-Uma manifestação cuja
-duração tenha terminado
-não exige um novo
-pagamento de Sustentação.
+Uma manifestação cuja duração tenha terminado não exige um novo pagamento de Sustentação.
 
 ###### 19.8.1.3.2. Controle do Tempo
 
-O Mestre é responsável
-por determinar o tempo
-transcorrido durante
-a exploração e demais
-situações fora de combate.
+O Mestre é responsável por determinar o tempo transcorrido durante a exploração e demais situações fora de combate.
 
-Não é necessário
-realizar individualmente
-a contagem de cada
-intervalo de seis segundos.
+Não é necessário realizar individualmente a contagem de cada intervalo de seis segundos.
 
-Quando nenhuma ocorrência
-intermediária modificar
-a manutenção da manifestação,
-os custos correspondentes
-a múltiplos intervalos
-podem ser calculados
-conjuntamente.
+Quando nenhuma ocorrência intermediária modificar a manutenção da manifestação, os custos correspondentes a múltiplos intervalos podem ser calculados conjuntamente.
 
-Esse cálculo não permite
-ignorar os requisitos
-de manutenção de
-cada intervalo.
+Esse cálculo não permite ignorar os requisitos de manutenção de cada intervalo.
 
-Caso a criatura não
-possua recursos suficientes
-para manter a manifestação
-durante todo o período,
-o efeito é encerrado
-no primeiro intervalo
-cujo pagamento não
-possa ser realizado.
+Caso a criatura não possua recursos suficientes para manter a manifestação durante todo o período, o efeito é encerrado no primeiro intervalo cujo pagamento não possa ser realizado.
 
 ###### 19.8.1.3.3. Transição entre Exploração e Combate
 
-O início ou encerramento
-de um combate não
-reinicia automaticamente
-a manutenção de uma
-manifestação sustentada.
+O início ou encerramento de um combate não reinicia automaticamente a manutenção de uma manifestação sustentada.
 
 Durante a transição:
 
@@ -2819,19 +1770,11 @@ Durante a transição:
 - Um mesmo intervalo não pode exigir pagamentos duplicados.
 - A manifestação não é encerrada exclusivamente pela transição.
 
-A conversão temporal
-deve preservar o
-progresso da manutenção
-da manifestação.
+A conversão temporal deve preservar o progresso da manutenção da manifestação.
 
 **Entrada em Combate**
 
-Antes do início
-do combate, devem
-ser resolvidos os
-pagamentos de Sustentação
-já exigidos durante
-a exploração.
+Antes do início do combate, devem ser resolvidos os pagamentos de Sustentação já exigidos durante a exploração.
 
 No início de cada turno do responsável pela manutenção, incluindo seu primeiro turno após a entrada em combate, deve ser verificado o saldo temporal de cada manifestação sustentada.
 
@@ -2843,26 +1786,13 @@ A entrada em combate não modifica as regras de verificação e regularização 
 
 As regras completas de sincronização dos pagamentos estão disponíveis na subseção 19.8.1.3.9.
 
-Essa conversão admite
-uma aproximação temporal
-decorrente da resolução
-do combate em
-turnos e rodadas.
+Essa conversão admite uma aproximação temporal decorrente da resolução do combate em turnos e rodadas.
 
-A aproximação não
-constitui um novo
-pagamento nem concede
-um novo período
-integral de Sustentação.
+A aproximação não constitui um novo pagamento nem concede um novo período integral de Sustentação.
 
 **Retorno à Exploração**
 
-Quando o combate
-terminar, as manifestações
-ainda ativas retornam
-às regras de
-Sustentação fora de
-combate.
+Quando o combate terminar, as manifestações ainda ativas retornam às regras de Sustentação fora de combate.
 
 Devem ser preservados:
 
@@ -2872,418 +1802,173 @@ Devem ser preservados:
 - A duração restante da manifestação.
 - Os demais requisitos de manutenção.
 
-O encerramento do
-combate não concede
-automaticamente seis segundos
-adicionais de Sustentação.
+O encerramento do combate não concede automaticamente seis segundos adicionais de Sustentação.
 
 **Transições Sucessivas**
 
-Transições sucessivas entre
-exploração e combate
-não renovam automaticamente
-o período de
-Sustentação anteriormente pago.
+Transições sucessivas entre exploração e combate não renovam automaticamente o período de Sustentação anteriormente pago.
 
-O Mestre deve
-preservar o registro
-dos pagamentos e
-do progresso temporal
-da manifestação.
+O Mestre deve preservar o registro dos pagamentos e do progresso temporal da manifestação.
 
-A dispensa do
-primeiro pagamento em
-combate não pode
-ser utilizada para
-renovar gratuitamente um
-período de manutenção
-já consumido.
+A dispensa do primeiro pagamento em combate não pode ser utilizada para renovar gratuitamente um período de manutenção já consumido.
 
-As regras de
-conversão temporal estão
-disponíveis no Capítulo 6,
-subseção 10.6.7.9.
+As regras de conversão temporal estão disponíveis no Capítulo 6, subseção 10.6.7.9.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ###### 19.8.1.3.4. Limites da Resolução Temporal
 
-A utilização de intervalos
-de seis segundos fora
-de combate estabelece
-uma referência para
-o pagamento da Sustentação.
+A utilização de intervalos de seis segundos fora de combate estabelece uma referência para o pagamento da Sustentação.
 
-Essa referência não
-determina automaticamente
-a ativação de outros
-efeitos periódicos,
-a recuperação de recursos
-ou a utilização de
-habilidades dependentes
-de turnos.
+Essa referência não determina automaticamente a ativação de outros efeitos periódicos, a recuperação de recursos ou a utilização de habilidades dependentes de turnos.
 
-Essas mecânicas seguem
-suas respectivas regras.
+Essas mecânicas seguem suas respectivas regras.
 
-Frequências específicas
-de Sustentação prevalecem
-sobre o intervalo geral
-estabelecido nesta seção.
+Frequências específicas de Sustentação prevalecem sobre o intervalo geral estabelecido nesta seção.
 
 ###### 19.8.1.3.5. Ordem de Pagamento Fora de Combate
 
-O pagamento da
-Sustentação fora de
-combate respeita a
-ordem geral de
-resolução dos intervalos.
+O pagamento da Sustentação fora de combate respeita a ordem geral de resolução dos intervalos.
 
-Os pagamentos aplicáveis
-ocorrem após:
+Os pagamentos aplicáveis ocorrem após:
 
 - A resolução dos gatilhos de encerramento do intervalo anterior.
 - O encerramento das manifestações cuja duração terminou.
 
-Os pagamentos ocorrem
-antes:
+Os pagamentos ocorrem antes:
 
 - Do restabelecimento da frequência de ativação.
 - Da resolução dos gatilhos de início do novo intervalo.
 
-Uma manifestação cujo
-pagamento não possa
-ser realizado é
-encerrada antes de
-produzir consequências
-no novo intervalo.
+Uma manifestação cujo pagamento não possa ser realizado é encerrada antes de produzir consequências no novo intervalo.
 
-O encerramento não
-anula retroativamente
-as consequências produzidas
-durante o intervalo
-anterior.
+O encerramento não anula retroativamente as consequências produzidas durante o intervalo anterior.
 
-As regras completas
-de resolução dos
-intervalos estão disponíveis
-no Capítulo 6,
-subseção 10.6.7.7.
+As regras completas de resolução dos intervalos estão disponíveis no Capítulo 6, subseção 10.6.7.7.
 
 ###### 19.8.1.3.6. Sincronização dos Pagamentos
 
-A resolução temporal
-fora de combate
-utiliza uma referência
-de tempo compartilhada.
+A resolução temporal fora de combate utiliza uma referência de tempo compartilhada.
 
-Entretanto, os pagamentos
-de Sustentação possuem
-contagens individuais para
-cada manifestação.
+Entretanto, os pagamentos de Sustentação possuem contagens individuais para cada manifestação.
 
-O primeiro pagamento
-ocorre seis segundos
-após a conjuração,
-salvo regra específica.
+O primeiro pagamento ocorre seis segundos após a conjuração, salvo regra específica.
 
-Os pagamentos seguintes
-ocorrem a cada
-seis segundos enquanto
-a manifestação permanecer
-ativa e exigir
-Sustentação.
+Os pagamentos seguintes ocorrem a cada seis segundos enquanto a manifestação permanecer ativa e exigir Sustentação.
 
-Os intervalos gerais
-de frequência de
-ativação não modificam
-automaticamente os momentos
-de pagamento.
+Os intervalos gerais de frequência de ativação não modificam automaticamente os momentos de pagamento.
 
-Uma manifestação criada
-durante um intervalo
-geral não precisa
-realizar seu primeiro
-pagamento de Sustentação
-no encerramento daquele
-intervalo, caso ainda
-não tenham transcorrido
-seis segundos desde
-sua conjuração.
+Uma manifestação criada durante um intervalo geral não precisa realizar seu primeiro pagamento de Sustentação no encerramento daquele intervalo, caso ainda não tenham transcorrido seis segundos desde sua conjuração.
 
-Pagamentos podem ocorrer
-entre os limites
-dos intervalos gerais.
+Pagamentos podem ocorrer entre os limites dos intervalos gerais.
 
-Quando um pagamento
-coincidir com o
-limite de um
-intervalo geral, deve
-ser respeitada a
-ordem de resolução
-estabelecida no Capítulo 6,
-subseção 10.6.7.7.
+Quando um pagamento coincidir com o limite de um intervalo geral, deve ser respeitada a ordem de resolução estabelecida no Capítulo 6, subseção 10.6.7.7.
 
-Quando o pagamento
-coincidir com o
-encerramento por duração
-máxima da manifestação,
-não será exigido
-um novo pagamento.
+Quando o pagamento coincidir com o encerramento por duração máxima da manifestação, não será exigido um novo pagamento.
 
-A criação ou
-o encerramento de
-outras manifestações não
-reinicia nem modifica
-automaticamente a contagem
-dos pagamentos.
+A criação ou o encerramento de outras manifestações não reinicia nem modifica automaticamente a contagem dos pagamentos.
 
-As regras completas
-de sincronização temporal
-estão disponíveis no
-Capítulo 6,
-subseção 10.6.7.8.
+As regras completas de sincronização temporal estão disponíveis no Capítulo 6, subseção 10.6.7.8.
 
 ###### 19.8.1.3.7. Sustentação em Rodadas Parcialmente Concluídas
 
-O encerramento de
-um combate durante
-uma rodada parcialmente
-concluída deve considerar
-o tempo contabilizado
-conforme as regras
-do Capítulo 7,
-subseção 2.1.2.
+O encerramento de um combate durante uma rodada parcialmente concluída deve considerar o tempo contabilizado conforme as regras do Capítulo 7, subseção 2.1.2.
 
-O período de
-Sustentação anteriormente coberto
-deve considerar o
-progresso temporal da
-manifestação.
+O período de Sustentação anteriormente coberto deve considerar o progresso temporal da manifestação.
 
-Caso esse período
-tenha sido consumido,
-o pagamento aplicável
-deve ser resolvido
-antes que a
-manifestação continue ativa
-durante a exploração.
+Caso esse período tenha sido consumido, o pagamento aplicável deve ser resolvido antes que a manifestação continue ativa durante a exploração.
 
-Caso o responsável
-não possa realizar
-o pagamento exigido,
-a manifestação é
-encerrada conforme as
-regras de Sustentação.
+Caso o responsável não possa realizar o pagamento exigido, a manifestação é encerrada conforme as regras de Sustentação.
 
-Uma manifestação que
-atinja sua duração
-máxima é encerrada
-antes de uma
-nova cobrança.
+Uma manifestação que atinja sua duração máxima é encerrada antes de uma nova cobrança.
 
-Pagamentos realizados durante
-o combate permanecem
-válidos.
+Pagamentos realizados durante o combate permanecem válidos.
 
-Um mesmo período
-de manutenção não
-pode ser cobrado
-mais de uma
-vez.
+Um mesmo período de manutenção não pode ser cobrado mais de uma vez.
 
-O encerramento do
-combate não concede
-automaticamente um novo
-período de Sustentação.
+O encerramento do combate não concede automaticamente um novo período de Sustentação.
 
-Transições sucessivas não
-renovam gratuitamente períodos
-anteriormente consumidos.
+Transições sucessivas não renovam gratuitamente períodos anteriormente consumidos.
 
-As regras de
-conversão temporal estão
-disponíveis no Capítulo 6,
-subseção 10.6.7.9.
+As regras de conversão temporal estão disponíveis no Capítulo 6, subseção 10.6.7.9.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ###### 19.8.1.3.8. Saldo Temporal da Sustentação
 
-Cada manifestação sustentada
-possui um saldo
-temporal individual.
+Cada manifestação sustentada possui um saldo temporal individual.
 
-Esse saldo representa
-o período de
-manutenção coberto pelos
-recursos anteriormente utilizados.
+Esse saldo representa o período de manutenção coberto pelos recursos anteriormente utilizados.
 
-O saldo temporal
-da Sustentação é
-independente da duração
-restante da manifestação.
+O saldo temporal da Sustentação é independente da duração restante da manifestação.
 
 **Saldo Inicial**
 
-O custo inicial
-da conjuração cobre
-os primeiros seis
-segundos de manutenção,
-salvo regra específica.
+O custo inicial da conjuração cobre os primeiros seis segundos de manutenção, salvo regra específica.
 
 **Consumo do Saldo**
 
-O tempo transcorrido
-reduz o saldo
-temporal da Sustentação.
+O tempo transcorrido reduz o saldo temporal da Sustentação.
 
-A contabilização deve
-respeitar as regras
-de resolução temporal
-aplicáveis à manifestação.
+A contabilização deve respeitar as regras de resolução temporal aplicáveis à manifestação.
 
-A entrada ou
-o encerramento de
-um combate não
-reinicia automaticamente esse
-saldo.
+A entrada ou o encerramento de um combate não reinicia automaticamente esse saldo.
 
 **Renovação do Saldo**
 
-Cada pagamento de
-Sustentação acrescenta seis
-segundos ao saldo
-temporal existente, salvo
-regra específica.
+Cada pagamento de Sustentação acrescenta seis segundos ao saldo temporal existente, salvo regra específica.
 
-O pagamento não
-substitui automaticamente o
-saldo anterior por
-seis segundos completos.
+O pagamento não substitui automaticamente o saldo anterior por seis segundos completos.
 
-O tempo excedente
-anteriormente contabilizado deve
-ser considerado na
-renovação do saldo.
+O tempo excedente anteriormente contabilizado deve ser considerado na renovação do saldo.
 
 **Saldo Temporariamente Negativo**
 
-Durante a resolução
-temporal em combate,
-o saldo pode
-assumir temporariamente um
-valor negativo.
+Durante a resolução temporal em combate, o saldo pode assumir temporariamente um valor negativo.
 
-Esse valor representa
-tempo de manutenção
-ainda não regularizado
-em decorrência da
-aproximação temporal utilizada.
+Esse valor representa tempo de manutenção ainda não regularizado em decorrência da aproximação temporal utilizada.
 
-Um saldo temporal
-negativo não representa
-uma dívida de
-Mana.
+Um saldo temporal negativo não representa uma dívida de Mana.
 
-Também não permite
-a realização de
-pagamentos parciais ou
-a utilização de
-Mana negativa.
+Também não permite a realização de pagamentos parciais ou a utilização de Mana negativa.
 
 **Regularização do Saldo**
 
-A regularização deve
-respeitar os momentos
-de pagamento estabelecidos
-pelas regras de
-Sustentação.
+A regularização deve respeitar os momentos de pagamento estabelecidos pelas regras de Sustentação.
 
-Durante o retorno
-à exploração, o
-saldo temporal deve
-ser regularizado antes
-que a manifestação
-continue ativa.
+Durante o retorno à exploração, o saldo temporal deve ser regularizado antes que a manifestação continue ativa.
 
-Cada pagamento acrescenta
-seu respectivo período
-de manutenção ao
-saldo existente.
+Cada pagamento acrescenta seu respectivo período de manutenção ao saldo existente.
 
-O tempo excedente
-não é descartado
-durante a regularização.
+O tempo excedente não é descartado durante a regularização.
 
 **Mana Insuficiente**
 
-Caso o responsável
-não possa realizar
-o pagamento exigido,
-a manifestação é
-encerrada conforme as
-regras de Sustentação.
+Caso o responsável não possa realizar o pagamento exigido, a manifestação é encerrada conforme as regras de Sustentação.
 
-O saldo temporal
-negativo não permite
-que uma manifestação
-permaneça ativa indefinidamente
-sem os pagamentos
-exigidos.
+O saldo temporal negativo não permite que uma manifestação permaneça ativa indefinidamente sem os pagamentos exigidos.
 
 **Duração Máxima**
 
-Caso a manifestação
-atinja sua duração
-máxima no momento
-da resolução, seu
-encerramento precede uma
-nova cobrança de
-Sustentação.
+Caso a manifestação atinja sua duração máxima no momento da resolução, seu encerramento precede uma nova cobrança de Sustentação.
 
-O saldo temporal
-positivo não prolonga
-a duração máxima
-da manifestação.
+O saldo temporal positivo não prolonga a duração máxima da manifestação.
 
 **Exemplo de Regularização**
 
-Uma manifestação possui
-custo inicial de
-4 PM e
-Sustentação de 2 PM
-a cada seis
-segundos.
+Uma manifestação possui custo inicial de 4 PM e Sustentação de 2 PM a cada seis segundos.
 
-Após quatro segundos
-de exploração, restam
-dois segundos de
-manutenção cobertos.
+Após quatro segundos de exploração, restam dois segundos de manutenção cobertos.
 
-Um combate parcialmente
-concluído contabiliza seis
-segundos.
+Um combate parcialmente concluído contabiliza seis segundos.
 
-O saldo temporal
-passa a ser
-igual a menos
-quatro segundos.
+O saldo temporal passa a ser igual a menos quatro segundos.
 
-Durante o retorno
-à exploração, o
-responsável realiza um
-pagamento de 2 PM.
+Durante o retorno à exploração, o responsável realiza um pagamento de 2 PM.
 
-Esse pagamento acrescenta
-seis segundos ao
-saldo existente.
+Esse pagamento acrescenta seis segundos ao saldo existente.
 
-A manifestação permanece
-com dois segundos
-de manutenção cobertos.
+A manifestação permanece com dois segundos de manutenção cobertos.
 
 | Ocorrência | Saldo Temporal |
 |---|---|
@@ -3294,57 +1979,27 @@ de manutenção cobertos.
 
 **Limitações**
 
-A contabilização do
-saldo temporal não
-modifica automaticamente os
-custos de Sustentação.
+A contabilização do saldo temporal não modifica automaticamente os custos de Sustentação.
 
-Um mesmo período
-de manutenção não
-pode ser contabilizado
-ou cobrado mais
-de uma vez.
+Um mesmo período de manutenção não pode ser contabilizado ou cobrado mais de uma vez.
 
-Transições sucessivas não
-recuperam períodos anteriormente
-consumidos.
+Transições sucessivas não recuperam períodos anteriormente consumidos.
 
-O saldo temporal
-não constitui um
-recurso independente que
-possa ser transferido
-entre manifestações.
+O saldo temporal não constitui um recurso independente que possa ser transferido entre manifestações.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ###### 19.8.1.3.9. Sincronização dos Pagamentos em Combate
 
-Durante o combate,
-a verificação da
-Sustentação ocorre no
-início do turno
-do responsável pela
-manutenção da manifestação.
+Durante o combate, a verificação da Sustentação ocorre no início do turno do responsável pela manutenção da manifestação.
 
-A verificação ocorre
-após o encerramento
-dos efeitos cuja
-duração terminou e
-a recuperação dos
-recursos aplicáveis.
+A verificação ocorre após o encerramento dos efeitos cuja duração terminou e a recuperação dos recursos aplicáveis.
 
-A resolução antecede
-os demais efeitos
-de início do
-turno.
+A resolução antecede os demais efeitos de início do turno.
 
 **Verificação do Saldo**
 
-Cada manifestação sustentada
-deve ter seu
-saldo temporal verificado
-individualmente.
+Cada manifestação sustentada deve ter seu saldo temporal verificado individualmente.
 
 | Saldo Temporal | Resultado |
 |---|---|
@@ -3352,148 +2007,61 @@ individualmente.
 | Igual a zero | Pagamento exigido. |
 | Inferior a zero | Pagamento exigido. |
 
-Um saldo temporal
-positivo representa um
-período de manutenção
-anteriormente coberto.
+Um saldo temporal positivo representa um período de manutenção anteriormente coberto.
 
-O início do
-turno não exige
-automaticamente um novo
-pagamento quando ainda
-existe saldo positivo.
+O início do turno não exige automaticamente um novo pagamento quando ainda existe saldo positivo.
 
 **Regularização do Saldo**
 
-Quando o saldo
-temporal for igual
-ou inferior a
-zero, devem ser
-resolvidos os pagamentos
-necessários para restabelecer
-um saldo positivo.
+Quando o saldo temporal for igual ou inferior a zero, devem ser resolvidos os pagamentos necessários para restabelecer um saldo positivo.
 
-Cada pagamento acrescenta
-seu respectivo período
-de manutenção ao
-saldo existente.
+Cada pagamento acrescenta seu respectivo período de manutenção ao saldo existente.
 
-Salvo regra específica,
-cada pagamento acrescenta
-seis segundos.
+Salvo regra específica, cada pagamento acrescenta seis segundos.
 
-Caso um único
-pagamento não seja
-suficiente para restabelecer
-um saldo positivo,
-serão necessários pagamentos
-adicionais.
+Caso um único pagamento não seja suficiente para restabelecer um saldo positivo, serão necessários pagamentos adicionais.
 
-O responsável deve
-possuir os recursos
-necessários para realizar
-integralmente a regularização
-exigida.
+O responsável deve possuir os recursos necessários para realizar integralmente a regularização exigida.
 
-Não são permitidos
-pagamentos parciais ou
-valores negativos de
-Mana.
+Não são permitidos pagamentos parciais ou valores negativos de Mana.
 
 **Múltiplas Manifestações**
 
-Cada manifestação possui
-seu próprio saldo
-temporal e seus
-respectivos custos de
-manutenção.
+Cada manifestação possui seu próprio saldo temporal e seus respectivos custos de manutenção.
 
-Quando múltiplas manifestações
-exigirem pagamentos simultaneamente,
-o responsável poderá
-escolher quais deseja
-manter, respeitando seus
-recursos disponíveis.
+Quando múltiplas manifestações exigirem pagamentos simultaneamente, o responsável poderá escolher quais deseja manter, respeitando seus recursos disponíveis.
 
-Manifestações com saldo
-positivo não exigem
-novos pagamentos naquele
-momento.
+Manifestações com saldo positivo não exigem novos pagamentos naquele momento.
 
 **Encerramento da Manifestação**
 
-Caso o responsável
-não possa ou
-não deseje realizar
-a regularização exigida,
-a manifestação será
-encerrada imediatamente.
+Caso o responsável não possa ou não deseje realizar a regularização exigida, a manifestação será encerrada imediatamente.
 
-O encerramento não
-anula retroativamente as
-consequências anteriormente resolvidas.
+O encerramento não anula retroativamente as consequências anteriormente resolvidas.
 
-Uma manifestação cuja
-duração máxima tenha
-terminado não exige
-novos pagamentos.
+Uma manifestação cuja duração máxima tenha terminado não exige novos pagamentos.
 
 **Transições Temporais**
 
-As manifestações anteriormente
-existentes durante a
-exploração preservam seus
-saldos temporais ao
-entrarem em combate.
+As manifestações anteriormente existentes durante a exploração preservam seus saldos temporais ao entrarem em combate.
 
-A verificação realizada
-no primeiro turno
-do responsável segue
-as mesmas regras
-aplicáveis aos turnos
-posteriores.
+A verificação realizada no primeiro turno do responsável segue as mesmas regras aplicáveis aos turnos posteriores.
 
-A existência de
-saldo positivo dispensa
-o pagamento naquele
-turno.
+A existência de saldo positivo dispensa o pagamento naquele turno.
 
-O retorno à
-exploração respeita as
-regras de regularização
-estabelecidas nas subseções
-19.8.1.3.7 e 19.8.1.3.8.
+O retorno à exploração respeita as regras de regularização estabelecidas nas subseções 19.8.1.3.7 e 19.8.1.3.8.
 
 **Exemplo de Sincronização**
 
-Uma manifestação possui
-custo inicial de
-4 PM e
-Sustentação de 2 PM
-por período de
-seis segundos.
+Uma manifestação possui custo inicial de 4 PM e Sustentação de 2 PM por período de seis segundos.
 
-Após quatro segundos
-de exploração, seu
-saldo temporal corresponde
-a dois segundos.
+Após quatro segundos de exploração, seu saldo temporal corresponde a dois segundos.
 
-Durante o primeiro
-turno do responsável,
-nenhum pagamento é
-exigido.
+Durante o primeiro turno do responsável, nenhum pagamento é exigido.
 
-Após a contabilização
-da primeira rodada,
-o saldo temporal
-corresponde a menos
-quatro segundos.
+Após a contabilização da primeira rodada, o saldo temporal corresponde a menos quatro segundos.
 
-No início do
-turno seguinte, o
-responsável paga 2 PM,
-acrescentando seis segundos
-ao saldo existente.
+No início do turno seguinte, o responsável paga 2 PM, acrescentando seis segundos ao saldo existente.
 
 | Ocorrência | Saldo Temporal | Pagamento |
 |---|---|---|
@@ -3507,96 +2075,41 @@ ao saldo existente.
 
 **Limitações**
 
-O saldo temporal
-negativo não permite
-adiar voluntariamente pagamentos
-obrigatórios.
+O saldo temporal negativo não permite adiar voluntariamente pagamentos obrigatórios.
 
-A regularização não
-restabelece automaticamente a
-frequência de ativação
-dos efeitos persistentes.
+A regularização não restabelece automaticamente a frequência de ativação dos efeitos persistentes.
 
-A existência de
-saldo positivo não
-elimina os demais
-requisitos de manutenção.
+A existência de saldo positivo não elimina os demais requisitos de manutenção.
 
-As regras de
-Concentração, duração, condições
-e encerramento permanecem
-aplicáveis.
+As regras de Concentração, duração, condições e encerramento permanecem aplicáveis.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ###### 19.8.1.3.10. Manifestações Criadas Durante o Combate
 
-Uma manifestação criada
-durante o combate
-utiliza seu ponto
-de criação na
-ordem de iniciativa
-como referência temporal
-individual.
+Uma manifestação criada durante o combate utiliza seu ponto de criação na ordem de iniciativa como referência temporal individual.
 
-O custo inicial
-estabelece normalmente seu
-primeiro período de
-manutenção.
+O custo inicial estabelece normalmente seu primeiro período de manutenção.
 
-O encerramento da
-rodada de criação
-não consome automaticamente
-esse período.
+O encerramento da rodada de criação não consome automaticamente esse período.
 
 **Contabilização do Saldo**
 
-Cada retorno ao
-ponto de referência
-temporal contabiliza seis
-segundos de manutenção.
+Cada retorno ao ponto de referência temporal contabiliza seis segundos de manutenção.
 
-O tempo contabilizado
-reduz o saldo
-temporal da Sustentação.
+O tempo contabilizado reduz o saldo temporal da Sustentação.
 
-Quando a manifestação
-for criada durante
-o turno do
-responsável pela manutenção,
-a contabilização ocorre
-antes da verificação
-de Sustentação no
-início de seu
-próximo turno.
+Quando a manifestação for criada durante o turno do responsável pela manutenção, a contabilização ocorre antes da verificação de Sustentação no início de seu próximo turno.
 
-A contabilização respeita
-o encerramento por
-duração máxima antes
-da exigência de
-novos pagamentos.
+A contabilização respeita o encerramento por duração máxima antes da exigência de novos pagamentos.
 
 **Criação Fora do Próprio Turno**
 
-Uma manifestação criada
-fora do turno
-do responsável utiliza
-o ponto da
-iniciativa em que
-foi efetivamente criada.
+Uma manifestação criada fora do turno do responsável utiliza o ponto da iniciativa em que foi efetivamente criada.
 
-A contabilização temporal
-não modifica automaticamente
-o momento de
-pagamento da Sustentação.
+A contabilização temporal não modifica automaticamente o momento de pagamento da Sustentação.
 
-Os pagamentos continuam
-sendo verificados no
-início do turno
-do responsável pela
-manutenção, conforme as
-regras gerais.
+Os pagamentos continuam sendo verificados no início do turno do responsável pela manutenção, conforme as regras gerais.
 
 **Independência da Referência Temporal**
 
@@ -3616,84 +2129,39 @@ As regras completas de preservação das referências temporais estão disponív
 
 **Encerramento Antecipado do Combate**
 
-Caso o combate
-termine antes da
-próxima contabilização temporal,
-deve ser verificada
-a existência de
-atuação efetiva desde
-a última referência
-da manifestação.
+Caso o combate termine antes da próxima contabilização temporal, deve ser verificada a existência de atuação efetiva desde a última referência da manifestação.
 
-Caso exista atuação
-efetiva, será contabilizado
-um único período
-de seis segundos.
+Caso exista atuação efetiva, será contabilizado um único período de seis segundos.
 
-Caso não exista
-atuação efetiva, nenhum
-período adicional será
-contabilizado.
+Caso não exista atuação efetiva, nenhum período adicional será contabilizado.
 
-Um período anteriormente
-contabilizado não pode
-ser contabilizado novamente.
+Um período anteriormente contabilizado não pode ser contabilizado novamente.
 
-A manifestação ainda
-ativa deve respeitar
-as regras de
-regularização da Sustentação
-durante o retorno
-à exploração.
+A manifestação ainda ativa deve respeitar as regras de regularização da Sustentação durante o retorno à exploração.
 
 **Manifestações Anteriores ao Combate**
 
-Manifestações anteriormente existentes
-durante a exploração
-continuam utilizando as
-regras de conversão
-temporal.
+Manifestações anteriormente existentes durante a exploração continuam utilizando as regras de conversão temporal.
 
-A entrada em
-combate não reinicia
-seus saldos temporais
-nem estabelece automaticamente
-um novo período
-de manutenção.
+A entrada em combate não reinicia seus saldos temporais nem estabelece automaticamente um novo período de manutenção.
 
 **Limitações**
 
-A referência temporal
-individual não modifica
-a frequência de
-ativação da manifestação.
+A referência temporal individual não modifica a frequência de ativação da manifestação.
 
-Também não concede
-automaticamente ações, reações,
-deslocamento ou recuperação
-de recursos.
+Também não concede automaticamente ações, reações, deslocamento ou recuperação de recursos.
 
-As regras completas
-de contabilização temporal
-estão disponíveis no
-Capítulo 6,
-subseção 10.6.7.9.15.
+As regras completas de contabilização temporal estão disponíveis no Capítulo 6, subseção 10.6.7.9.15.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ##### 19.8.1.4. Mana Insuficiente
 
-O custo de Sustentação
-deve ser pago integralmente.
+O custo de Sustentação deve ser pago integralmente.
 
-Caso o conjurador não possa
-ou não deseje pagar esse
-custo, a magia termina
-imediatamente.
+Caso o conjurador não possa ou não deseje pagar esse custo, a magia termina imediatamente.
 
-Por padrão, a Sustentação
-não permite:
+Por padrão, a Sustentação não permite:
 
 - Pagamentos parciais.
 - Mana negativa.
@@ -3701,11 +2169,7 @@ não permite:
 - Conversão automática de Vigor em Mana.
 - Aplicação automática de níveis de Exaustão.
 
-Quando não houver Mana
-suficiente para realizar
-o pagamento integral,
-nenhum pagamento parcial
-será efetuado.
+Quando não houver Mana suficiente para realizar o pagamento integral, nenhum pagamento parcial será efetuado.
 
 | Mana Disponível | Custo | Resultado | Mana Restante |
 |---|---|---|---|
@@ -3714,41 +2178,23 @@ será efetuado.
 | 1 PM | 2 PM | Encerra | 1 PM |
 | 0 PM | 2 PM | Encerra | 0 PM |
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ##### 19.8.1.5. Mana Igual a Zero
 
-Atingir 0 PM não encerra
-automaticamente uma magia
-cujo custo de Sustentação
-já tenha sido pago.
+Atingir 0 PM não encerra automaticamente uma magia cujo custo de Sustentação já tenha sido pago.
 
-A magia permanece ativa
-enquanto seus demais
-requisitos forem atendidos.
+A magia permanece ativa enquanto seus demais requisitos forem atendidos.
 
-No próximo momento de
-pagamento, o conjurador
-deverá possuir Mana
-suficiente para realizar
-a manutenção normalmente.
+No próximo momento de pagamento, o conjurador deverá possuir Mana suficiente para realizar a manutenção normalmente.
 
-Caso contrário, a magia
-será encerrada.
+Caso contrário, a magia será encerrada.
 
 ##### 19.8.1.6. Múltiplas Magias Sustentadas
 
-A Sustentação não possui
-um limite universal próprio
-de efeitos simultâneos.
+A Sustentação não possui um limite universal próprio de efeitos simultâneos.
 
-Uma criatura pode manter
-múltiplas magias sustentadas,
-desde que consiga pagar
-seus respectivos custos
-e respeite os demais
-limites do sistema.
+Uma criatura pode manter múltiplas magias sustentadas, desde que consiga pagar seus respectivos custos e respeite os demais limites do sistema.
 
 Continuam aplicáveis:
 
@@ -3758,37 +2204,23 @@ Continuam aplicáveis:
 - Os requisitos individuais das magias.
 - A quantidade de Mana disponível.
 
-A possibilidade de sustentar
-múltiplas magias não permite
-ignorar essas limitações.
+A possibilidade de sustentar múltiplas magias não permite ignorar essas limitações.
 
-Cada magia mantém seu
-próprio custo, duração
-e requisitos de encerramento.
+Cada magia mantém seu próprio custo, duração e requisitos de encerramento.
 
 ##### 19.8.1.7. Prioridade de Pagamento
 
-Quando uma criatura possuir
-múltiplas magias sustentadas,
-ela poderá escolher quais
-efeitos deseja manter.
+Quando uma criatura possuir múltiplas magias sustentadas, ela poderá escolher quais efeitos deseja manter.
 
-Cada custo de Sustentação
-deve ser pago integralmente.
+Cada custo de Sustentação deve ser pago integralmente.
 
-Não existe uma ordem
-obrigatória de pagamento
-baseada no círculo, custo
-ou antiguidade das magias.
+Não existe uma ordem obrigatória de pagamento baseada no círculo, custo ou antiguidade das magias.
 
-Os efeitos cujos custos
-não forem pagos são
-encerrados imediatamente.
+Os efeitos cujos custos não forem pagos são encerrados imediatamente.
 
 ###### Exemplo
 
-Uma criatura mantém três
-magias sustentadas:
+Uma criatura mantém três magias sustentadas:
 
 | Magia | Custo de Sustentação |
 |---|---|
@@ -3796,67 +2228,33 @@ magias sustentadas:
 | Magia B | 3 PM |
 | Magia C | 4 PM |
 
-O custo total corresponde
-a 9 PM por turno.
+O custo total corresponde a 9 PM por turno.
 
-Caso possua apenas 5 PM,
-a criatura poderá escolher
-manter as magias A e B,
-pagando um total de 5 PM.
+Caso possua apenas 5 PM, a criatura poderá escolher manter as magias A e B, pagando um total de 5 PM.
 
-Também poderá escolher
-manter apenas a magia C,
-pagando 4 PM e permanecendo
-com 1 PM.
+Também poderá escolher manter apenas a magia C, pagando 4 PM e permanecendo com 1 PM.
 
-As magias não mantidas
-são encerradas.
+As magias não mantidas são encerradas.
 
 ##### 19.8.1.8. Interação com Condições
 
-Sofrer dano não exige
-um teste de manutenção
-de Sustentação por si só.
+Sofrer dano não exige um teste de manutenção de Sustentação por si só.
 
-Caso a magia também exija
-Concentração, os respectivos
-testes continuam obrigatórios.
+Caso a magia também exija Concentração, os respectivos testes continuam obrigatórios.
 
-Uma criatura Incapacitada
-não pode realizar voluntariamente
-novos pagamentos de Sustentação.
+Uma criatura Incapacitada não pode realizar voluntariamente novos pagamentos de Sustentação.
 
-Uma magia que exija apenas
-Sustentação não termina
-automaticamente quando
-seu conjurador fica
-Incapacitado ou Inconsciente.
+Uma magia que exija apenas Sustentação não termina automaticamente quando seu conjurador fica Incapacitado ou Inconsciente.
 
-Ela poderá permanecer ativa
-até o próximo momento
-de pagamento, desde que
-seus demais requisitos
-sejam atendidos.
+Ela poderá permanecer ativa até o próximo momento de pagamento, desde que seus demais requisitos sejam atendidos.
 
-Caso o impedimento permaneça
-no momento do pagamento,
-a magia será encerrada.
+Caso o impedimento permaneça no momento do pagamento, a magia será encerrada.
 
-Caso a criatura recupere
-sua capacidade antes desse
-momento, poderá realizar
-o pagamento normalmente.
+Caso a criatura recupere sua capacidade antes desse momento, poderá realizar o pagamento normalmente.
 
-Magias que também exijam
-Concentração continuam
-sujeitas ao encerramento
-imediato provocado pela
-perda da Concentração.
+Magias que também exijam Concentração continuam sujeitas ao encerramento imediato provocado pela perda da Concentração.
 
-A morte do conjurador
-encerra imediatamente
-suas magias sustentadas,
-salvo indicação contrária.
+A morte do conjurador encerra imediatamente suas magias sustentadas, salvo indicação contrária.
 
 | Situação | Apenas Sustentação | Sustentação e Concentração |
 |---|---|---|
@@ -3869,9 +2267,7 @@ salvo indicação contrária.
 
 ##### 19.8.1.9. Encerramento Voluntário
 
-Uma criatura pode encerrar
-voluntariamente uma magia
-que esteja sustentando.
+Uma criatura pode encerrar voluntariamente uma magia que esteja sustentando.
 
 Esse encerramento:
 
@@ -3881,35 +2277,21 @@ Esse encerramento:
 - Pode ocorrer durante o próprio turno.
 - Pode ocorrer fora do próprio turno.
 
-O encerramento produz efeitos
-a partir do momento em que
-ocorre.
+O encerramento produz efeitos a partir do momento em que ocorre.
 
-Acontecimentos anteriormente
-resolvidos não são desfeitos.
+Acontecimentos anteriormente resolvidos não são desfeitos.
 
-O custo inicial e os custos
-de Sustentação anteriormente
-pagos não são devolvidos.
+O custo inicial e os custos de Sustentação anteriormente pagos não são devolvidos.
 
-Uma magia encerrada não
-pode ser retomada apenas
-mediante um novo pagamento
-de Sustentação.
+Uma magia encerrada não pode ser retomada apenas mediante um novo pagamento de Sustentação.
 
-Para restaurar o efeito,
-será necessário conjurar
-novamente a magia,
-salvo indicação contrária.
+Para restaurar o efeito, será necessário conjurar novamente a magia, salvo indicação contrária.
 
 ##### 19.8.1.10. Duração Máxima
 
-A Sustentação não aumenta
-automaticamente a duração
-máxima de uma magia.
+A Sustentação não aumenta automaticamente a duração máxima de uma magia.
 
-Uma magia pode possuir
-simultaneamente:
+Uma magia pode possuir simultaneamente:
 
 - Custo inicial.
 - Custo de Sustentação.
@@ -3917,26 +2299,15 @@ simultaneamente:
 - Duração máxima.
 - Requisitos específicos de encerramento.
 
-O pagamento da Sustentação
-mantém o efeito dentro
-de seus limites de duração.
+O pagamento da Sustentação mantém o efeito dentro de seus limites de duração.
 
-Ao atingir sua duração
-máxima, a magia termina,
-mesmo que o conjurador
-ainda possua Mana suficiente
-para continuar pagando.
+Ao atingir sua duração máxima, a magia termina, mesmo que o conjurador ainda possua Mana suficiente para continuar pagando.
 
 ##### 19.8.1.11. Regras Específicas
 
-Magias, habilidades e outros
-efeitos podem estabelecer
-custos, limites, requisitos
-e momentos específicos
-de Sustentação.
+Magias, habilidades e outros efeitos podem estabelecer custos, limites, requisitos e momentos específicos de Sustentação.
 
-Regras específicas prevalecem
-sobre as regras gerais.
+Regras específicas prevalecem sobre as regras gerais.
 
 ### 19.9. Testes de Resistência
 
@@ -3951,8 +2322,7 @@ Caso uma classe possua formas alternativas de Expressão Arcana, sua caracterís
 
 ### 19.10. Concentração
 
-Magias persistentes podem
-exigir foco contínuo.
+Magias persistentes podem exigir foco contínuo.
 
 Regras gerais:
 
@@ -3964,8 +2334,7 @@ Regras gerais:
 - Dano final igual a 0 não exige um teste provocado por dano.
 - Falhar no teste encerra imediatamente a Concentração.
 
-A Concentração também termina
-quando a criatura:
+A Concentração também termina quando a criatura:
 
 - Inicia outro efeito que exija Concentração.
 - Fica Incapacitada.
@@ -3975,81 +2344,41 @@ quando a criatura:
 - Atinge o término da duração do efeito.
 - Atende a um requisito específico de encerramento.
 
-O encerramento voluntário
-não consome Ação, Ação Bônus
-ou Reação.
+O encerramento voluntário não consome Ação, Ação Bônus ou Reação.
 
-As regras completas estão
-disponíveis na seção 5
-deste capítulo.
+As regras completas estão disponíveis na seção 5 deste capítulo.
 
 #### 19.10.1. Acúmulo de Efeitos
 
-Os efeitos mágicos seguem
-as regras gerais de acúmulo
-estabelecidas nos Capítulos
-6 e 7.
+Os efeitos mágicos seguem as regras gerais de acúmulo estabelecidas nos Capítulos 6 e 7.
 
-Efeitos distintos podem
-ser acumulados, desde que
-seus requisitos e limitações
-sejam respeitados.
+Efeitos distintos podem ser acumulados, desde que seus requisitos e limitações sejam respeitados.
 
-Aplicações repetidas de
-um mesmo efeito ou de
-efeitos equivalentes não
-se acumulam automaticamente,
-mesmo quando provenientes
-de conjuradores diferentes.
+Aplicações repetidas de um mesmo efeito ou de efeitos equivalentes não se acumulam automaticamente, mesmo quando provenientes de conjuradores diferentes.
 
 ##### 19.10.1.1. Equivalência dos Efeitos
 
-A equivalência entre efeitos
-mágicos considera sua
-natureza, finalidade e
-características mecânicas.
+A equivalência entre efeitos mágicos considera sua natureza, finalidade e características mecânicas.
 
-O nome, elemento, círculo
-ou conjurador de uma magia
-não determina isoladamente
-se seus efeitos são
-equivalentes ou cumulativos.
+O nome, elemento, círculo ou conjurador de uma magia não determina isoladamente se seus efeitos são equivalentes ou cumulativos.
 
-Efeitos que possuem valores
-numéricos semelhantes não
-são necessariamente equivalentes.
+Efeitos que possuem valores numéricos semelhantes não são necessariamente equivalentes.
 
-Em situações ambíguas,
-o Mestre determina se
-os efeitos são equivalentes.
+Em situações ambíguas, o Mestre determina se os efeitos são equivalentes.
 
 ##### 19.10.1.2. Intensidade dos Efeitos
 
-Quando múltiplas aplicações
-produzirem efeitos equivalentes,
-prevalece o efeito de
-maior intensidade.
+Quando múltiplas aplicações produzirem efeitos equivalentes, prevalece o efeito de maior intensidade.
 
-Entre bônus equivalentes,
-prevalece o maior valor.
+Entre bônus equivalentes, prevalece o maior valor.
 
-Entre penalidades equivalentes,
-prevalece a penalidade
-mais intensa.
+Entre penalidades equivalentes, prevalece a penalidade mais intensa.
 
-Efeitos equivalentes de
-mesma intensidade são
-aplicados uma única vez.
+Efeitos equivalentes de mesma intensidade são aplicados uma única vez.
 
-A aplicação mais recente
-não substitui automaticamente
-uma aplicação mais intensa.
+A aplicação mais recente não substitui automaticamente uma aplicação mais intensa.
 
-Quando as intensidades
-não puderem ser comparadas
-diretamente, o Mestre
-determina qual efeito
-deve prevalecer.
+Quando as intensidades não puderem ser comparadas diretamente, o Mestre determina qual efeito deve prevalecer.
 
 | Situação | Resultado |
 |---|---|
@@ -4059,14 +2388,11 @@ deve prevalecer.
 | Penalidades equivalentes de -2 e -4 | -4 |
 | Bônus e penalidades distintos de +3 e -2 | +1 |
 
-As regras gerais de
-Vantagem e Desvantagem
-continuam aplicáveis.
+As regras gerais de Vantagem e Desvantagem continuam aplicáveis.
 
 ##### 19.10.1.3. Duração Individual
 
-Cada aplicação mágica
-mantém sua própria:
+Cada aplicação mágica mantém sua própria:
 
 - Fonte.
 - Intensidade.
@@ -4074,62 +2400,34 @@ mantém sua própria:
 - Requisitos de manutenção.
 - Condições de encerramento.
 
-A aplicação de um efeito
-equivalente não reinicia,
-prolonga ou encerra
-automaticamente a duração
-das aplicações anteriores.
+A aplicação de um efeito equivalente não reinicia, prolonga ou encerra automaticamente a duração das aplicações anteriores.
 
 As durações não são somadas.
 
-Não é permitido combinar
-a intensidade de uma
-aplicação com a duração
-de outra.
+Não é permitido combinar a intensidade de uma aplicação com a duração de outra.
 
 ##### 19.10.1.4. Supressão de Efeitos
 
-Quando um efeito equivalente
-mais intenso prevalecer,
-os efeitos menos intensos
-ficam temporariamente
-suprimidos.
+Quando um efeito equivalente mais intenso prevalecer, os efeitos menos intensos ficam temporariamente suprimidos.
 
-A supressão não representa
-o encerramento da aplicação
-mágica responsável.
+A supressão não representa o encerramento da aplicação mágica responsável.
 
-Efeitos suprimidos continuam
-seguindo suas durações
-e requisitos originais.
+Efeitos suprimidos continuam seguindo suas durações e requisitos originais.
 
-Quando o efeito mais intenso
-terminar, outro efeito
-equivalente que ainda
-esteja ativo poderá voltar
-a produzir seus benefícios
-ou penalidades.
+Quando o efeito mais intenso terminar, outro efeito equivalente que ainda esteja ativo poderá voltar a produzir seus benefícios ou penalidades.
 
-Uma aplicação encerrada
-não pode voltar a produzir
-efeitos apenas porque
-outra aplicação terminou.
+Uma aplicação encerrada não pode voltar a produzir efeitos apenas porque outra aplicação terminou.
 
 ###### Exemplo
 
-Duas magias equivalentes
-são aplicadas antes do
-início do primeiro turno
-completo da criatura afetada.
+Duas magias equivalentes são aplicadas antes do início do primeiro turno completo da criatura afetada.
 
 | Magia | Benefício | Duração |
 |---|---|---|
 | Magia A | +2 CA | 5 turnos |
 | Magia B | +4 CA | 2 turnos |
 
-Considerando que ambas
-permaneçam válidas durante
-suas respectivas durações:
+Considerando que ambas permaneçam válidas durante suas respectivas durações:
 
 | Turno | Bônus Aplicado |
 |---|---|
@@ -4139,27 +2437,17 @@ suas respectivas durações:
 | 4º | +2 CA |
 | 5º | +2 CA |
 
-Durante os dois primeiros
-turnos, o benefício da
-Magia A permanece suprimido.
+Durante os dois primeiros turnos, o benefício da Magia A permanece suprimido.
 
-Sua duração continua
-sendo contabilizada normalmente.
+Sua duração continua sendo contabilizada normalmente.
 
-Após o encerramento da
-Magia B, a Magia A volta
-a produzir seu benefício
-pelos três turnos restantes.
+Após o encerramento da Magia B, a Magia A volta a produzir seu benefício pelos três turnos restantes.
 
 ##### 19.10.1.5. Concentração e Sustentação
 
-A supressão de um efeito
-mágico não elimina seus
-requisitos de manutenção.
+A supressão de um efeito mágico não elimina seus requisitos de manutenção.
 
-Uma magia que possua
-efeitos suprimidos continua
-sujeita às suas regras de:
+Uma magia que possua efeitos suprimidos continua sujeita às suas regras de:
 
 - Concentração.
 - Testes de Concentração.
@@ -4167,138 +2455,65 @@ sujeita às suas regras de:
 - Duração.
 - Requisitos específicos de manutenção.
 
-Caso a magia exija
-Sustentação, seus custos
-continuam sendo cobrados
-normalmente.
+Caso a magia exija Sustentação, seus custos continuam sendo cobrados normalmente.
 
-Caso exija Concentração,
-o conjurador deve continuar
-mantendo-a normalmente.
+Caso exija Concentração, o conjurador deve continuar mantendo-a normalmente.
 
-A perda de qualquer
-requisito obrigatório
-encerra a magia conforme
-suas regras.
+A perda de qualquer requisito obrigatório encerra a magia conforme suas regras.
 
-A supressão não permite
-manter gratuitamente
-uma magia sustentada
-nem liberar o limite
-de Concentração.
+A supressão não permite manter gratuitamente uma magia sustentada nem liberar o limite de Concentração.
 
 ##### 19.10.1.6. Magias com Múltiplos Efeitos
 
-Uma magia pode possuir
-múltiplos componentes
-mecânicos.
+Uma magia pode possuir múltiplos componentes mecânicos.
 
-A supressão de um
-componente equivalente
-não encerra automaticamente
-a magia responsável.
+A supressão de um componente equivalente não encerra automaticamente a magia responsável.
 
-Os demais componentes
-que não forem suprimidos
-continuam produzindo
-seus efeitos normalmente,
-desde que seus requisitos
-sejam atendidos.
+Os demais componentes que não forem suprimidos continuam produzindo seus efeitos normalmente, desde que seus requisitos sejam atendidos.
 
 ###### Exemplo
 
-Duas magias possuem
-os seguintes efeitos:
+Duas magias possuem os seguintes efeitos:
 
 | Efeito | Magia A | Magia B |
 |---|---|---|
 | Bônus de CA | +2 | +4 |
 | Resistência ao fogo | Sim | Não |
 
-Considerando que os
-bônus de CA sejam
-equivalentes, a criatura
-receberá:
+Considerando que os bônus de CA sejam equivalentes, a criatura receberá:
 
 - +4 CA, proveniente da Magia B.
 - Resistência ao fogo, proveniente da Magia A.
 
-Apenas o bônus de CA
-da Magia A permanece
-suprimido.
+Apenas o bônus de CA da Magia A permanece suprimido.
 
-Sua Resistência ao fogo
-continua aplicável.
+Sua Resistência ao fogo continua aplicável.
 
 ##### 19.10.1.7. Dano Instantâneo e Periódico
 
-As regras de acúmulo
-de efeitos persistentes
-não impedem a resolução
-de ocorrências independentes
-de dano instantâneo.
+As regras de acúmulo de efeitos persistentes não impedem a resolução de ocorrências independentes de dano instantâneo.
 
-Múltiplas conjurações
-da mesma magia de dano
-instantâneo são resolvidas
-normalmente, respeitando
-seus requisitos e limitações.
+Múltiplas conjurações da mesma magia de dano instantâneo são resolvidas normalmente, respeitando seus requisitos e limitações.
 
-Ataques independentes
-concedidos por uma magia
-também são resolvidos
-individualmente.
+Ataques independentes concedidos por uma magia também são resolvidos individualmente.
 
-Aplicações equivalentes
-de dano periódico seguem
-as regras de intensidade
-e não acúmulo.
+Aplicações equivalentes de dano periódico seguem as regras de intensidade e não acúmulo.
 
-Entre efeitos periódicos
-equivalentes que possuem
-uma ativação válida
-durante uma mesma
-ocorrência, prevalece
-o mais intenso.
+Entre efeitos periódicos equivalentes que possuem uma ativação válida durante uma mesma ocorrência, prevalece o mais intenso.
 
-A existência de um
-efeito periódico mais
-intenso não impede
-automaticamente a ativação
-de um efeito equivalente
-menos intenso quando
-o primeiro não possui
-uma ativação válida.
+A existência de um efeito periódico mais intenso não impede automaticamente a ativação de um efeito equivalente menos intenso quando o primeiro não possui uma ativação válida.
 
-Efeitos ativados em
-ocorrências diferentes
-podem produzir suas
-consequências individualmente,
-respeitando seus respectivos
-gatilhos e limites
-de frequência.
+Efeitos ativados em ocorrências diferentes podem produzir suas consequências individualmente, respeitando seus respectivos gatilhos e limites de frequência.
 
-As regras de comparação
-por ocorrência estão
-disponíveis no Capítulo 6,
-na subseção 10.6.9.
+As regras de comparação por ocorrência estão disponíveis no Capítulo 6, na subseção 10.6.9.
 
-Efeitos periódicos distintos
-podem produzir seus danos
-independentemente, conforme
-as regras gerais.
+Efeitos periódicos distintos podem produzir seus danos independentemente, conforme as regras gerais.
 
-A supressão não pausa
-a duração nem armazena
-ocorrências de dano
-periódico para aplicação
-posterior.
+A supressão não pausa a duração nem armazena ocorrências de dano periódico para aplicação posterior.
 
 ##### 19.10.1.8. Condições Aplicadas por Magias
 
-Condições aplicadas por
-magias seguem as regras
-estabelecidas no Capítulo 6.
+Condições aplicadas por magias seguem as regras estabelecidas no Capítulo 6.
 
 Isso inclui suas regras de:
 
@@ -4310,60 +2525,29 @@ Isso inclui suas regras de:
 - Condições derivadas.
 - Efeitos vinculados à fonte.
 
-Condições que possuam
-regras próprias de acúmulo,
-como Exaustão, continuam
-seguindo suas respectivas
-definições.
+Condições que possuam regras próprias de acúmulo, como Exaustão, continuam seguindo suas respectivas definições.
 
-A origem mágica de uma
-condição não modifica
-automaticamente suas
-regras universais.
+A origem mágica de uma condição não modifica automaticamente suas regras universais.
 
 ##### 19.10.1.9. Encerramento e Remoção
 
-Cada aplicação mágica
-mantém seus próprios
-requisitos de encerramento
-e remoção.
+Cada aplicação mágica mantém seus próprios requisitos de encerramento e remoção.
 
-O encerramento de uma
-aplicação não encerra
-automaticamente outras
-aplicações equivalentes.
+O encerramento de uma aplicação não encerra automaticamente outras aplicações equivalentes.
 
-A perda de Concentração
-ou a interrupção da
-Sustentação encerra
-os efeitos que dependem
-da respectiva manutenção.
+A perda de Concentração ou a interrupção da Sustentação encerra os efeitos que dependem da respectiva manutenção.
 
-Efeitos suprimidos continuam
-sujeitos às regras de
-remoção e dissipação
-aplicáveis.
+Efeitos suprimidos continuam sujeitos às regras de remoção e dissipação aplicáveis.
 
-A supressão não protege
-uma aplicação contra
-seu encerramento.
+A supressão não protege uma aplicação contra seu encerramento.
 
-Quando uma aplicação
-for encerrada, seus
-efeitos deixam de ser
-considerados no cálculo
-dos efeitos aplicáveis.
+Quando uma aplicação for encerrada, seus efeitos deixam de ser considerados no cálculo dos efeitos aplicáveis.
 
 ##### 19.10.1.10. Regras Específicas
 
-Magias, habilidades e
-outros efeitos podem
-estabelecer regras próprias
-de acúmulo, intensidade,
-duração e manutenção.
+Magias, habilidades e outros efeitos podem estabelecer regras próprias de acúmulo, intensidade, duração e manutenção.
 
-Regras específicas prevalecem
-sobre as regras gerais.
+Regras específicas prevalecem sobre as regras gerais.
 
 ### 19.11. Efeitos Secundários
 
@@ -4401,36 +2585,15 @@ Quanto maior o impacto, maior deve ser a limitação.
 
 #### 19.12.1. Classificação do Efeito
 
-A descrição de uma
-magia deve informar
-sua classificação como
-efeito convencional
-ou efeito maior.
+A descrição de uma magia deve informar sua classificação como efeito convencional ou efeito maior.
 
-Essa classificação
-deve considerar as
-características e o
-impacto da manifestação.
+Essa classificação deve considerar as características e o impacto da manifestação.
 
-A classificação não
-substitui os requisitos
-de Concentração,
-Sustentação, duração
-ou demais limitações.
+A classificação não substitui os requisitos de Concentração, Sustentação, duração ou demais limitações.
 
-Quando uma magia
-possuir uma exceção
-ao limite de efeitos
-maiores, essa exceção
-deve estar expressamente
-prevista em sua
-descrição.
+Quando uma magia possuir uma exceção ao limite de efeitos maiores, essa exceção deve estar expressamente prevista em sua descrição.
 
-As regras completas
-de classificação e
-manutenção estão
-disponíveis na
-subseção 17.5.
+As regras completas de classificação e manutenção estão disponíveis na subseção 17.5.
 
 ---
 

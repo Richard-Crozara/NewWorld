@@ -99,40 +99,17 @@ Durante seu turno, um personagem pode realizar:
 | 5 | Resolução dos efeitos de final do turno |
 | 6 | Atualização das durações e encerramento dos efeitos expirados |
 
-Os pagamentos de Sustentação
-ocorrem após a recuperação
-dos recursos aplicáveis
-e antes dos demais efeitos
-de início do turno.
+Os pagamentos de Sustentação ocorrem após a recuperação dos recursos aplicáveis e antes dos demais efeitos de início do turno.
 
-Efeitos cujos custos
-não forem pagos são
-encerrados antes da
-resolução dos demais
-efeitos de início do turno.
+Efeitos cujos custos não forem pagos são encerrados antes da resolução dos demais efeitos de início do turno.
 
-Criaturas impedidas de agir continuam
-possuindo seus turnos.
+Criaturas impedidas de agir continuam possuindo seus turnos.
 
-Criaturas na condição
-Morrendo que não
-estejam estabilizadas realizam
-seus Testes de
-Sobrevivência durante a
-resolução dos demais
-efeitos de início
-do turno.
+Criaturas na condição Morrendo que não estejam estabilizadas realizam seus Testes de Sobrevivência durante a resolução dos demais efeitos de início do turno.
 
-A recuperação de
-Vigor nessa etapa
-permite a atuação
-posterior da criatura,
-respeitando suas demais
-condições e limitações.
+A recuperação de Vigor nessa etapa permite a atuação posterior da criatura, respeitando suas demais condições e limitações.
 
-Efeitos simultâneos sem ordem específica
-são resolvidos na sequência determinada
-pelo Mestre.
+Efeitos simultâneos sem ordem específica são resolvidos na sequência determinada pelo Mestre.
 
 ### Contagem das Durações
 
@@ -143,18 +120,15 @@ pelo Mestre.
 - Efeitos periódicos respeitam seus próprios gatilhos.
 - Momentos explícitos de encerramento possuem prioridade.
 
-As regras completas estão disponíveis
-nos capítulos 6 e 7.
+As regras completas estão disponíveis nos capítulos 6 e 7.
 
 ---
 
 ## 4. Movimento
 
-Cada criatura possui um deslocamento
-definido.
+Cada criatura possui um deslocamento definido.
 
-O deslocamento pode ser dividido
-antes e depois de uma ação.
+O deslocamento pode ser dividido antes e depois de uma ação.
 
 ### 4.1. Ordem de Aplicação
 
@@ -176,11 +150,9 @@ antes e depois de uma ação.
 
 ### 4.3. Acelerado e Lento
 
-Acelerado concede +3 metros
-de deslocamento.
+Acelerado concede +3 metros de deslocamento.
 
-Lento reduz o deslocamento
-resultante pela metade.
+Lento reduz o deslocamento resultante pela metade.
 
 As duas condições podem coexistir.
 
@@ -195,15 +167,11 @@ As duas condições podem coexistir.
 
 ### 4.4. Deslocamento Restante
 
-Deslocamento Restante =
-máximo(0, Deslocamento Máximo Atual - Deslocamento Gasto)
+Deslocamento Restante = máximo(0, Deslocamento Máximo Atual - Deslocamento Gasto)
 
-Alterações de deslocamento durante
-o turno recalculam o valor máximo
-atual sem reiniciar o valor gasto.
+Alterações de deslocamento durante o turno recalculam o valor máximo atual sem reiniciar o valor gasto.
 
-O deslocamento gasto é reiniciado
-no início do próprio turno.
+O deslocamento gasto é reiniciado no início do próprio turno.
 
 ### 4.5. Levantar-se da Condição Caído
 
@@ -221,9 +189,7 @@ no início do próprio turno.
 | Forçado | Não | Não |
 | Teletransporte | Não automaticamente | Não |
 
-Deslocamento igual a 0 não impede
-automaticamente deslocamento
-forçado ou teletransporte.
+Deslocamento igual a 0 não impede automaticamente deslocamento forçado ou teletransporte.
 
 #### 4.6.1. Movimentação Concedida por Habilidades
 
@@ -243,18 +209,11 @@ forçado ou teletransporte.
 | Pode mover-se até 3 metros | Concede movimentação independente de até 3 metros |
 | Pode mover-se até metade do deslocamento | Utiliza metade do deslocamento máximo atual |
 
-Distâncias proporcionais consideram
-todos os modificadores aplicáveis
-ao deslocamento máximo atual.
+Distâncias proporcionais consideram todos os modificadores aplicáveis ao deslocamento máximo atual.
 
-Distâncias fixas não são
-automaticamente modificadas
-por bônus ou penalidades
-de deslocamento.
+Distâncias fixas não são automaticamente modificadas por bônus ou penalidades de deslocamento.
 
-Restrições absolutas continuam
-impedindo movimentações
-voluntárias concedidas.
+Restrições absolutas continuam impedindo movimentações voluntárias concedidas.
 
 #### 4.6.3. Limitações da Movimentação Concedida
 
@@ -266,17 +225,13 @@ voluntárias concedidas.
 - Incapacitado impede habilidades que exijam Ações, Ações Bônus ou Reações, mas não impede movimentação isoladamente.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas de movimentação
-concedida estão disponíveis
-no Capítulo 7.
+As regras completas de movimentação concedida estão disponíveis no Capítulo 7.
 
 ### 4.7. Regras Específicas
 
-Habilidades e outros efeitos
-podem estabelecer exceções.
+Habilidades e outros efeitos podem estabelecer exceções.
 
-As regras completas de deslocamento
-estão disponíveis no Capítulo 7.
+As regras completas de deslocamento estão disponíveis no Capítulo 7.
 
 ---
 
@@ -432,8 +387,7 @@ Regras específicas podem estabelecer exceções.
 
 #### Ataques à Distância
 
-O primeiro valor de alcance de uma arma
-representa seu alcance normal.
+O primeiro valor de alcance de uma arma representa seu alcance normal.
 
 O segundo valor representa seu alcance máximo.
 
@@ -443,20 +397,16 @@ O segundo valor representa seu alcance máximo.
 | Acima do normal e até o máximo | Desvantagem |
 | Acima do alcance máximo | Ataque impossível |
 
-Vantagem e acertos críticos não permitem
-ultrapassar o alcance máximo.
+Vantagem e acertos críticos não permitem ultrapassar o alcance máximo.
 
 #### Ataques à Distância em Combate Próximo
 
-Ataques à distância sofrem Desvantagem
-quando existir uma criatura hostil
-a até 1,5 metro do atacante que:
+Ataques à distância sofrem Desvantagem quando existir uma criatura hostil a até 1,5 metro do atacante que:
 
 - Possa percebê-lo.
 - Não esteja incapacitada.
 
-A criatura hostil não precisa ser o alvo
-do ataque.
+A criatura hostil não precisa ser o alvo do ataque.
 
 Múltiplas fontes de Desvantagem não se acumulam.
 
@@ -490,19 +440,15 @@ O dano original nunca pode ser inferior a zero.
 
 ### Alcance dos Ataques Mágicos
 
-Magias utilizam o alcance estabelecido
-em suas respectivas descrições.
+Magias utilizam o alcance estabelecido em suas respectivas descrições.
 
 Alcance e área de efeito são medidas distintas.
 
-Ataques mágicos à distância seguem as regras
-de Desvantagem por ameaças próximas.
+Ataques mágicos à distância seguem as regras de Desvantagem por ameaças próximas.
 
-Magias que exigem apenas Testes de Resistência
-não recebem automaticamente essa penalidade.
+Magias que exigem apenas Testes de Resistência não recebem automaticamente essa penalidade.
 
-A divisão entre alcance normal e alcance máximo
-não é aplicada automaticamente às magias.
+A divisão entre alcance normal e alcance máximo não é aplicada automaticamente às magias.
 
 Regras específicas podem estabelecer exceções.
 
@@ -536,8 +482,7 @@ Se o resultado da Esquiva for igual ou superior à rolagem de ataque do inimigo,
 
 Uma Esquiva bem-sucedida evita todo o dano.
 
-Acertos críticos também podem ser esquivados,
-seguindo os mesmos critérios de uma Esquiva convencional.
+Acertos críticos também podem ser esquivados, seguindo os mesmos critérios de uma Esquiva convencional.
 
 Cada personagem pode realizar apenas uma tentativa de Esquiva contra um mesmo ataque.
 
@@ -577,29 +522,19 @@ O dano recebido é reduzido em:
 
 Algumas habilidades podem melhorar essa redução.
 
-O Bloqueio pode reduzir o dano recebido a zero,
-mas nunca a um valor negativo.
+O Bloqueio pode reduzir o dano recebido a zero, mas nunca a um valor negativo.
 
-Quando houver Resistência ao tipo de dano recebido,
-o Bloqueio é aplicado antes da Resistência.
+Quando houver Resistência ao tipo de dano recebido, o Bloqueio é aplicado antes da Resistência.
 
-O dano final é arredondado para baixo quando possuir
-um valor fracionário.
+O dano final é arredondado para baixo quando possuir um valor fracionário.
 
-Modificadores negativos de Constituição são considerados
-normalmente, mas a redução total do Bloqueio nunca pode
-ser inferior a zero.
+Modificadores negativos de Constituição são considerados normalmente, mas a redução total do Bloqueio nunca pode ser inferior a zero.
 
-Quando atingido por um ataque direto que possa ser
-fisicamente interceptado, o personagem pode utilizar
-sua Reação para bloquear parte do impacto.
+Quando atingido por um ataque direto que possa ser fisicamente interceptado, o personagem pode utilizar sua Reação para bloquear parte do impacto.
 
-Isso inclui ataques corpo a corpo, projéteis físicos,
-disparos de armas de fogo e projéteis mágicos.
+Isso inclui ataques corpo a corpo, projéteis físicos, disparos de armas de fogo e projéteis mágicos.
 
-Efeitos em área, ataques exclusivamente mentais e
-danos contínuos não podem ser bloqueados, salvo
-quando uma regra específica permitir.
+Efeitos em área, ataques exclusivamente mentais e danos contínuos não podem ser bloqueados, salvo quando uma regra específica permitir.
 
 ### Combinação de Defesas
 
@@ -629,12 +564,9 @@ Regras específicas podem estabelecer exceções.
 
 ### Acúmulo de Reduções de Dano
 
-Reduções de dano provenientes de fontes distintas
-podem ser combinadas, desde que seus requisitos,
-custos, gatilhos e limitações sejam respeitados.
+Reduções de dano provenientes de fontes distintas podem ser combinadas, desde que seus requisitos, custos, gatilhos e limitações sejam respeitados.
 
-A mesma fonte não pode ser aplicada repetidamente
-ao mesmo dano, salvo exceção explícita.
+A mesma fonte não pode ser aplicada repetidamente ao mesmo dano, salvo exceção explícita.
 
 A ordem de aplicação é:
 
@@ -646,11 +578,9 @@ A ordem de aplicação é:
 6. Soma dos componentes de dano restantes.
 7. Arredondamento para baixo e aplicação do dano final.
 
-Reduções proporcionais são aplicadas
-sucessivamente, e não somadas.
+Reduções proporcionais são aplicadas sucessivamente, e não somadas.
 
-Resistências podem ser combinadas com outras
-formas de redução de dano.
+Resistências podem ser combinadas com outras formas de redução de dano.
 
 O dano final nunca pode ser inferior a zero.
 
@@ -658,57 +588,39 @@ Regras específicas podem estabelecer exceções.
 
 ### Distribuição de Reduções em Danos Mistos
 
-Cada tipo de dano mantém seu próprio valor
-durante a resolução.
+Cada tipo de dano mantém seu próprio valor durante a resolução.
 
-Reduções numéricas específicas são aplicadas
-primeiro e afetam exclusivamente os componentes
-permitidos por suas regras.
+Reduções numéricas específicas são aplicadas primeiro e afetam exclusivamente os componentes permitidos por suas regras.
 
 #### Prioridade das Reduções Específicas
 
-Reduções específicas são aplicadas da mais
-restritiva para a mais abrangente.
+Reduções específicas são aplicadas da mais restritiva para a mais abrangente.
 
-A prioridade é determinada pela quantidade
-de tipos de dano que cada redução pode afetar.
+A prioridade é determinada pela quantidade de tipos de dano que cada redução pode afetar.
 
-Em caso de empate, o defensor determina
-a ordem de aplicação.
+Em caso de empate, o defensor determina a ordem de aplicação.
 
-Essa escolha não permite a ativação
-retroativa de habilidades.
+Essa escolha não permite a ativação retroativa de habilidades.
 
 #### Distribuição Proporcional
 
-Reduções numéricas específicas que afetam
-múltiplos componentes são distribuídas
-proporcionalmente entre os componentes
-elegíveis restantes.
+Reduções numéricas específicas que afetam múltiplos componentes são distribuídas proporcionalmente entre os componentes elegíveis restantes.
 
-Reduções numéricas gerais são distribuídas
-proporcionalmente entre os componentes aplicáveis
-restantes após as reduções específicas.
+Reduções numéricas gerais são distribuídas proporcionalmente entre os componentes aplicáveis restantes após as reduções específicas.
 
-A redução não é multiplicada pela quantidade
-de tipos de dano presentes no ataque.
+A redução não é multiplicada pela quantidade de tipos de dano presentes no ataque.
 
-A redução efetivamente aplicada não pode
-superar o dano total aplicável.
+A redução efetivamente aplicada não pode superar o dano total aplicável.
 
-Valores excedentes não podem ser transferidos
-para componentes incompatíveis.
+Valores excedentes não podem ser transferidos para componentes incompatíveis.
 
-Reduções proporcionais são aplicadas
-individualmente aos componentes que podem afetar.
+Reduções proporcionais são aplicadas individualmente aos componentes que podem afetar.
 
 #### Exemplo
 
-Um ataque causa 12 pontos de dano cortante
-e 8 pontos de dano de Fogo.
+Um ataque causa 12 pontos de dano cortante e 8 pontos de dano de Fogo.
 
-Uma redução numérica geral reduz 5 pontos
-do dano total.
+Uma redução numérica geral reduz 5 pontos do dano total.
 
 | Componente | Dano Original | Redução | Dano Restante |
 |---|---|---|---|
@@ -718,11 +630,9 @@ do dano total.
 
 #### Arredondamento
 
-Valores fracionários são preservados durante
-todas as etapas do cálculo.
+Valores fracionários são preservados durante todas as etapas do cálculo.
 
-O arredondamento para baixo ocorre somente
-após a soma dos componentes finais.
+O arredondamento para baixo ocorre somente após a soma dos componentes finais.
 
 Nenhum componente pode possuir dano negativo.
 
@@ -738,27 +648,21 @@ Regras específicas podem estabelecer exceções.
 
 Resistências ao mesmo tipo de dano não se acumulam.
 
-Vulnerabilidades ao mesmo tipo de dano também
-não se acumulam.
+Vulnerabilidades ao mesmo tipo de dano também não se acumulam.
 
-Resistência e Vulnerabilidade simultaneamente
-aplicáveis ao mesmo dano se anulam.
+Resistência e Vulnerabilidade simultaneamente aplicáveis ao mesmo dano se anulam.
 
 A Imunidade prevalece sobre ambas.
 
 #### Múltiplos Tipos de Dano
 
-Cada tipo de dano deve ser considerado
-individualmente para a aplicação de Resistência,
-Vulnerabilidade e Imunidade.
+Cada tipo de dano deve ser considerado individualmente para a aplicação de Resistência, Vulnerabilidade e Imunidade.
 
-Uma proteção ou fraqueza relacionada a um tipo
-de dano não modifica automaticamente os demais.
+Uma proteção ou fraqueza relacionada a um tipo de dano não modifica automaticamente os demais.
 
 #### Efeitos que Ignoram Proteções
 
-Ignorar Resistência não significa ignorar
-Imunidade ou remover Vulnerabilidade.
+Ignorar Resistência não significa ignorar Imunidade ou remover Vulnerabilidade.
 
 Regras específicas podem estabelecer exceções.
 
@@ -766,31 +670,19 @@ Regras específicas podem estabelecer exceções.
 
 ## 14. Ataque de Oportunidade
 
-Quando uma criatura sai voluntariamente
-do alcance corpo a corpo de um inimigo,
-este pode utilizar sua Reação para realizar
-um ataque corpo a corpo, salvo quando uma
-regra permitir evitar esse ataque.
+Quando uma criatura sai voluntariamente do alcance corpo a corpo de um inimigo, este pode utilizar sua Reação para realizar um ataque corpo a corpo, salvo quando uma regra permitir evitar esse ataque.
 
-O alcance considerado corresponde ao alcance
-do ataque corpo a corpo utilizado.
+O alcance considerado corresponde ao alcance do ataque corpo a corpo utilizado.
 
-O ataque ocorre imediatamente antes de
-a criatura sair desse alcance.
+O ataque ocorre imediatamente antes de a criatura sair desse alcance.
 
-Movimentos forçados e teletransportes
-não provocam Ataques de Oportunidade.
+Movimentos forçados e teletransportes não provocam Ataques de Oportunidade.
 
-Movimentos voluntários concedidos
-por habilidades podem provocar
-Ataques de Oportunidade, salvo
-indicação contrária.
+Movimentos voluntários concedidos por habilidades podem provocar Ataques de Oportunidade, salvo indicação contrária.
 
-Entrar no alcance de um inimigo não provoca
-automaticamente um Ataque de Oportunidade.
+Entrar no alcance de um inimigo não provoca automaticamente um Ataque de Oportunidade.
 
-Cada Ataque de Oportunidade consome
-uma Reação disponível.
+Cada Ataque de Oportunidade consome uma Reação disponível.
 
 Regras específicas podem estabelecer exceções.
 
@@ -823,40 +715,29 @@ Vantagens não se acumulam entre si.
 
 Desvantagens não se acumulam entre si.
 
-Caso uma mesma rolagem possua pelo menos uma
-fonte de Vantagem e uma fonte de Desvantagem,
-ambas as mecânicas são anuladas.
+Caso uma mesma rolagem possua pelo menos uma fonte de Vantagem e uma fonte de Desvantagem, ambas as mecânicas são anuladas.
 
-Nesse caso, utiliza-se apenas 1d20,
-independentemente da quantidade de fontes.
+Nesse caso, utiliza-se apenas 1d20, independentemente da quantidade de fontes.
 
 Apenas fontes aplicáveis à rolagem são consideradas.
 
 ### 16.4. Bônus e Penalidades Numéricas
 
-Bônus e penalidades numéricas são independentes
-das mecânicas de Vantagem e Desvantagem.
+Bônus e penalidades numéricas são independentes das mecânicas de Vantagem e Desvantagem.
 
-O cancelamento de Vantagem e Desvantagem não
-remove os bônus ou penalidades numéricas aplicáveis.
+O cancelamento de Vantagem e Desvantagem não remove os bônus ou penalidades numéricas aplicáveis.
 
 #### Acúmulo de Modificadores
 
-Bônus e penalidades provenientes de efeitos
-distintos podem ser acumulados.
+Bônus e penalidades provenientes de efeitos distintos podem ser acumulados.
 
-Aplicações repetidas de um mesmo efeito ou
-de efeitos equivalentes não se acumulam
-automaticamente, mesmo quando provenientes
-de personagens diferentes.
+Aplicações repetidas de um mesmo efeito ou de efeitos equivalentes não se acumulam automaticamente, mesmo quando provenientes de personagens diferentes.
 
 Entre bônus não cumulativos, prevalece o maior.
 
-Entre penalidades não cumulativas, prevalece
-a mais intensa.
+Entre penalidades não cumulativas, prevalece a mais intensa.
 
-Os modificadores aplicáveis são somados
-algebricamente.
+Os modificadores aplicáveis são somados algebricamente.
 
 #### Exemplos
 
@@ -870,21 +751,15 @@ algebricamente.
 
 #### Duração dos Efeitos
 
-Efeitos não cumulativos continuam seguindo
-suas durações e condições originais.
+Efeitos não cumulativos continuam seguindo suas durações e condições originais.
 
-Quando o efeito mais intenso terminar, outro
-efeito não cumulativo que ainda esteja ativo
-poderá voltar a contribuir para o valor final.
+Quando o efeito mais intenso terminar, outro efeito não cumulativo que ainda esteja ativo poderá voltar a contribuir para o valor final.
 
-Regras específicas de acúmulo prevalecem
-sobre as regras gerais.
+Regras específicas de acúmulo prevalecem sobre as regras gerais.
 
 #### Acúmulo de Efeitos Mágicos
 
-Efeitos mágicos seguem
-as regras gerais de
-acúmulo de efeitos.
+Efeitos mágicos seguem as regras gerais de acúmulo de efeitos.
 
 - Efeitos distintos podem acumular conforme seus requisitos.
 - Efeitos equivalentes não acumulam automaticamente.
@@ -896,10 +771,7 @@ acúmulo de efeitos.
 
 #### Supressão de Efeitos Mágicos
 
-Efeitos equivalentes menos
-intensos permanecem suprimidos
-enquanto outro efeito
-mais intenso prevalecer.
+Efeitos equivalentes menos intensos permanecem suprimidos enquanto outro efeito mais intenso prevalecer.
 
 Durante a supressão:
 
@@ -909,22 +781,13 @@ Durante a supressão:
 - Os requisitos de manutenção permanecem aplicáveis.
 - As regras de encerramento e remoção continuam válidas.
 
-Quando o efeito mais intenso
-terminar, outro efeito
-equivalente ainda ativo
-poderá voltar a produzir
-seus efeitos.
+Quando o efeito mais intenso terminar, outro efeito equivalente ainda ativo poderá voltar a produzir seus efeitos.
 
 #### Magias com Múltiplos Efeitos
 
-A supressão de um
-componente equivalente
-não encerra automaticamente
-toda a magia.
+A supressão de um componente equivalente não encerra automaticamente toda a magia.
 
-Componentes distintos
-que não estejam suprimidos
-continuam aplicáveis.
+Componentes distintos que não estejam suprimidos continuam aplicáveis.
 
 #### Dano e Condições
 
@@ -934,16 +797,11 @@ continuam aplicáveis.
 - Condições aplicadas por magias seguem as regras do Capítulo 6.
 - Condições com regras próprias de acúmulo preservam suas definições.
 
-As regras completas de
-acúmulo de efeitos mágicos
-estão disponíveis no
-Capítulo 5 — Magia.
+As regras completas de acúmulo de efeitos mágicos estão disponíveis no Capítulo 5 — Magia.
 
 #### Sobreposição de Áreas Persistentes
 
-Áreas persistentes podem
-ocupar simultaneamente
-uma mesma região.
+Áreas persistentes podem ocupar simultaneamente uma mesma região.
 
 - A sobreposição pode ser parcial ou completa.
 - Efeitos equivalentes não acumulam automaticamente.
@@ -960,9 +818,7 @@ uma mesma região.
 
 #### Interações Elementais
 
-Áreas de natureza elemental
-podem interagir quando
-seus efeitos entram em contato.
+Áreas de natureza elemental podem interagir quando seus efeitos entram em contato.
 
 | Interação | Resultado Possível |
 |---|---|
@@ -973,25 +829,13 @@ seus efeitos entram em contato.
 | Alteração Ambiental | Modificação do ambiente. |
 | Coexistência | Ausência de reação relevante. |
 
-A ocorrência e a intensidade
-das interações dependem
-dos elementos, círculos,
-características dos efeitos,
-ambiente e regras específicas.
+A ocorrência e a intensidade das interações dependem dos elementos, círculos, características dos efeitos, ambiente e regras específicas.
 
-Interações não previstas
-por regras específicas
-são avaliadas pelo Mestre.
+Interações não previstas por regras específicas são avaliadas pelo Mestre.
 
-A sobreposição elemental
-não garante automaticamente
-dano adicional, condições,
-ampliação de área ou
-cancelamento de efeitos.
+A sobreposição elemental não garante automaticamente dano adicional, condições, ampliação de área ou cancelamento de efeitos.
 
-As regras completas estão
-disponíveis no Capítulo 6,
-na seção Área Persistente.
+As regras completas estão disponíveis no Capítulo 6, na seção Área Persistente.
 
 ### 16.5. Percepção Passiva
 
@@ -1006,8 +850,7 @@ Os demais modificadores aplicáveis são preservados.
 
 ### 16.6. Regras Específicas
 
-Regras específicas podem estabelecer exceções
-às regras gerais de Vantagem e Desvantagem.
+Regras específicas podem estabelecer exceções às regras gerais de Vantagem e Desvantagem.
 
 ---
 
@@ -1072,29 +915,22 @@ Regras específicas podem estabelecer exceções.
 
 ## 18. Falha Crítica
 
-Ao obter um resultado natural 1 no d20 em uma
-jogada de ataque:
+Ao obter um resultado natural 1 no d20 em uma jogada de ataque:
 
 - O ataque falha automaticamente, independentemente
   dos modificadores, bônus e da CA do alvo.
 
-O Mestre pode narrar pequenas consequências
-apropriadas à situação, sem causar punições
-excessivas ao personagem.
+O Mestre pode narrar pequenas consequências apropriadas à situação, sem causar punições excessivas ao personagem.
 
 Essas consequências são opcionais.
 
 ### Resultados Naturais em Outros Testes
 
-As regras gerais de acerto e falha crítica aplicam-se
-exclusivamente às jogadas de ataque.
+As regras gerais de acerto e falha crítica aplicam-se exclusivamente às jogadas de ataque.
 
-Nos demais testes e rolagens, resultados naturais
-de 1 e 20 não representam automaticamente falha
-ou sucesso.
+Nos demais testes e rolagens, resultados naturais de 1 e 20 não representam automaticamente falha ou sucesso.
 
-Cada rolagem segue suas respectivas regras e
-considera os modificadores aplicáveis.
+Cada rolagem segue suas respectivas regras e considera os modificadores aplicáveis.
 
 Regras específicas podem estabelecer exceções.
 
@@ -1134,11 +970,9 @@ Em disputas entre Furtividade e Percepção, um empate preserva o estado atual.
 | Escondido | Evitou a detecção do observador |
 | Detectado | Teve sua presença ou localização identificada |
 
-Esses estados são considerados
-individualmente para cada observador.
+Esses estados são considerados individualmente para cada observador.
 
-Uma criatura Invisível não está
-automaticamente Escondida.
+Uma criatura Invisível não está automaticamente Escondida.
 
 ### 19.3. Localização e Percepção Efetiva
 
@@ -1149,9 +983,7 @@ automaticamente Escondida.
 | Localização exata | Posição atual da criatura |
 | Percepção efetiva | Percepção suficiente para combater normalmente |
 
-Conhecer a localização de uma
-criatura não concede automaticamente
-percepção efetiva.
+Conhecer a localização de uma criatura não concede automaticamente percepção efetiva.
 
 ### 19.4. Invisibilidade em Combate
 
@@ -1162,12 +994,9 @@ percepção efetiva.
 | Localização exata | Desvantagem | Vantagem |
 | Percepção efetiva | Normal | Normal |
 
-Os resultados da tabela consideram
-exclusivamente os modificadores
-provenientes da Invisibilidade.
+Os resultados da tabela consideram exclusivamente os modificadores provenientes da Invisibilidade.
 
-Outras fontes de Vantagem e
-Desvantagem continuam aplicáveis.
+Outras fontes de Vantagem e Desvantagem continuam aplicáveis.
 
 ### 19.5. Ataques contra Posições Presumidas
 
@@ -1189,8 +1018,7 @@ Desvantagem continuam aplicáveis.
 - Ser detectado não encerra automaticamente Invisibilidade.
 - Regras específicas possuem prioridade.
 
-As regras completas estão disponíveis
-nos capítulos 6 e 7.
+As regras completas estão disponíveis nos capítulos 6 e 7.
 
 ---
 
@@ -1233,10 +1061,7 @@ Cada magia informa exatamente qual mecânica utiliza.
 
 ### 20.3. Interações Elementais
 
-Interações podem ocorrer
-entre magias, habilidades,
-itens, artefatos e
-manifestações naturais.
+Interações podem ocorrer entre magias, habilidades, itens, artefatos e manifestações naturais.
 
 - A simples afinidade elemental não provoca uma reação.
 - A relação entre elementos principais e derivados não garante amplificação.
@@ -1248,9 +1073,7 @@ manifestações naturais.
 - Reações em cadeia não podem reiniciar indefinidamente a ocorrência original.
 - Uma mesma ocorrência não pode atingir repetidamente uma criatura através da mesma reação em cadeia.
 
-As regras completas estão
-disponíveis nos Capítulos
-5 e 6.
+As regras completas estão disponíveis nos Capítulos 5 e 6.
 
 ### 20.4. Gatilhos de Áreas Persistentes
 
@@ -1290,9 +1113,7 @@ Salvo descrição contrária:
 - Sobreposição e interações elementais não reiniciam automaticamente o limite.
 - Regras específicas podem estabelecer frequências diferentes.
 
-As regras completas
-estão disponíveis no
-Capítulo 6.
+As regras completas estão disponíveis no Capítulo 6.
 
 #### 20.5.1. Frequência Fora de Combate
 
@@ -1311,34 +1132,15 @@ Salvo descrição contrária:
 
 #### 20.5.2. Transição e Controle do Tempo
 
-O início ou encerramento
-de um combate não
-reinicia automaticamente
-a duração ou os
-limites de frequência
-dos efeitos persistentes.
+O início ou encerramento de um combate não reinicia automaticamente a duração ou os limites de frequência dos efeitos persistentes.
 
-O Mestre pode utilizar
-uma ordem de iniciativa
-quando a situação
-exigir maior precisão.
+O Mestre pode utilizar uma ordem de iniciativa quando a situação exigir maior precisão.
 
-Os intervalos de
-seis segundos não
-concedem automaticamente
-ações, reações,
-deslocamento adicional
-ou recuperação de
-recursos.
+Os intervalos de seis segundos não concedem automaticamente ações, reações, deslocamento adicional ou recuperação de recursos.
 
-Regras específicas
-podem estabelecer
-exceções.
+Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-subseção 10.6.7.
+As regras completas estão disponíveis no Capítulo 6, subseção 10.6.7.
 
 #### 20.5.3. Ordem de Resolução dos Intervalos
 
@@ -1359,10 +1161,7 @@ subseção 10.6.7.
 - Não ocorre recuperação automática de ações, reações ou recursos.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-subseção 10.6.7.7.
+As regras completas estão disponíveis no Capítulo 6, subseção 10.6.7.7.
 
 #### 20.5.4. Sincronização dos Intervalos Temporais
 
@@ -1384,10 +1183,7 @@ subseção 10.6.7.7.
 - Ocorrências coincidentes com os limites dos intervalos respeitam a ordem de resolução estabelecida.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-subseção 10.6.7.8.
+As regras completas estão disponíveis no Capítulo 6, subseção 10.6.7.8.
 
 #### 20.5.5. Conversão Temporal entre Exploração e Combate
 
@@ -1427,10 +1223,7 @@ subseção 10.6.7.8.
 - Manifestações encerradas não são restauradas.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-subseção 10.6.7.9.
+As regras completas estão disponíveis no Capítulo 6, subseção 10.6.7.9.
 
 #### 20.5.6. Contabilização de Rodadas Parcialmente Concluídas
 
@@ -1448,12 +1241,7 @@ subseção 10.6.7.9.
 - Transições sucessivas não recuperam duração ou períodos de Sustentação anteriormente consumidos.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 7,
-subseção 2.1.2,
-e no Capítulo 6,
-subseção 10.6.7.9.
+As regras completas estão disponíveis no Capítulo 7, subseção 2.1.2, e no Capítulo 6, subseção 10.6.7.9.
 
 #### 20.5.7. Saldo Temporal da Sustentação
 
@@ -1470,10 +1258,7 @@ subseção 10.6.7.9.
 - O saldo temporal não prolonga a duração máxima da manifestação.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.8.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.8.
 
 #### 20.5.8. Referências Temporais Individuais
 
@@ -1497,10 +1282,7 @@ subseção 19.8.1.3.8.
 - A referência temporal não modifica automaticamente a frequência de ativação.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-subseção 10.6.7.9.15.
+As regras completas estão disponíveis no Capítulo 6, subseção 10.6.7.9.15.
 
 ### 20.6. Classificação dos Efeitos Mágicos
 
@@ -1509,16 +1291,9 @@ subseção 10.6.7.9.15.
 | Convencional | Manifestação complementar de menor impacto. |
 | Maior | Manifestação prolongada de grande impacto. |
 
-Nem toda transformação,
-invocação ou área
-persistente é automaticamente
-classificada como um
-efeito maior.
+Nem toda transformação, invocação ou área persistente é automaticamente classificada como um efeito maior.
 
-A classificação deve
-ser estabelecida durante
-a criação e aprovação
-da manifestação.
+A classificação deve ser estabelecida durante a criação e aprovação da manifestação.
 
 ### 20.7. Limites de Manutenção
 
@@ -1560,10 +1335,7 @@ da manifestação.
 - Magias instantâneas ou convencionais não encerram automaticamente transformações ou outros efeitos maiores.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-de substituição estão
-disponíveis no Capítulo 5,
-subseções 5.3.3 e 17.5.6.
+As regras completas de substituição estão disponíveis no Capítulo 5, subseções 5.3.3 e 17.5.6.
 
 #### 20.8.2. Interrupção Durante a Substituição
 
@@ -1576,10 +1348,7 @@ subseções 5.3.3 e 17.5.6.
 - A preservação das manifestações anteriores não implica automaticamente a recuperação dos recursos utilizados na nova conjuração.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 17.5.6.3.
+As regras completas estão disponíveis no Capítulo 5, subseção 17.5.6.3.
 
 ### 20.9. Responsabilidade pela Manutenção
 
@@ -1590,10 +1359,7 @@ subseção 17.5.6.3.
 - Exceções devem estar expressamente previstas.
 - Exceções ao limite de efeitos maiores não modificam automaticamente os limites de Concentração ou Sustentação.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 17.5.
+As regras completas estão disponíveis no Capítulo 5, subseção 17.5.
 
 ---
 
@@ -1619,9 +1385,7 @@ O efeito pode ser reduzido ou anulado, conforme a descrição da habilidade util
 | Testes de Resistência | Apenas Testes de Resistência |
 | Jogadas de ataque | Apenas jogadas de ataque |
 
-Testes físicos e mentais não incluem
-automaticamente Testes de Resistência
-ou jogadas de ataque.
+Testes físicos e mentais não incluem automaticamente Testes de Resistência ou jogadas de ataque.
 
 ### Falhas Automáticas
 
@@ -1632,8 +1396,7 @@ Quando uma regra determinar falha automática:
 - Proficiência e bônus numéricos não anulam a falha.
 - A falha não é considerada uma Falha Crítica.
 
-As consequências seguem a descrição
-da habilidade ou efeito responsável.
+As consequências seguem a descrição da habilidade ou efeito responsável.
 
 ### Interação com Condições
 
@@ -1648,12 +1411,9 @@ da habilidade ou efeito responsável.
 | Petrificado | FOR e DES | Falha automática |
 | Exaustão nível 3 ou superior | Todos | Desvantagem |
 
-Incapacitado, por si só, não provoca
-falhas automáticas em Testes de Resistência.
+Incapacitado, por si só, não provoca falhas automáticas em Testes de Resistência.
 
-Cego e Surdo provocam falhas automáticas
-em testes que dependam necessariamente
-do sentido comprometido.
+Cego e Surdo provocam falhas automáticas em testes que dependam necessariamente do sentido comprometido.
 
 Regras específicas podem estabelecer exceções.
 
@@ -1671,23 +1431,15 @@ O atributo principal depende da habilidade utilizada.
 
 ## 23. Concentração
 
-Uma criatura pode manter
-apenas um efeito que exija
-Concentração por vez.
+Uma criatura pode manter apenas um efeito que exija Concentração por vez.
 
-Ao iniciar outro efeito
-que exija Concentração,
-o anterior termina imediatamente.
+Ao iniciar outro efeito que exija Concentração, o anterior termina imediatamente.
 
 ### 23.1. Teste de Concentração
 
 **Teste = 1d20 + Modificador de Constituição + Bônus de Proficiência, se aplicável**
 
-O Bônus de Proficiência
-somente é adicionado caso
-a criatura possua proficiência
-em Testes de Resistência
-de Constituição.
+O Bônus de Proficiência somente é adicionado caso a criatura possua proficiência em Testes de Resistência de Constituição.
 
 **CD = maior valor entre 10 e metade do dano final sofrido, arredondada para baixo.**
 
@@ -1708,10 +1460,7 @@ de Constituição.
 - O resultado deve igualar ou superar a CD.
 - Falhar encerra imediatamente a Concentração.
 
-Perturbações ambientais
-excepcionais também podem
-exigir testes, conforme
-determinação do Mestre.
+Perturbações ambientais excepcionais também podem exigir testes, conforme determinação do Mestre.
 
 ### 23.2. Encerramento da Concentração
 
@@ -1726,37 +1475,23 @@ determinação do Mestre.
 | Término da duração | Encerra |
 | Requisito específico de encerramento | Conforme o efeito |
 
-Encerrar voluntariamente
-a Concentração não consome
-Ação, Ação Bônus ou Reação.
+Encerrar voluntariamente a Concentração não consome Ação, Ação Bônus ou Reação.
 
-O encerramento voluntário
-pode ocorrer durante ou
-fora do próprio turno.
+O encerramento voluntário pode ocorrer durante ou fora do próprio turno.
 
-Uma Concentração perdida
-não é restaurada automaticamente.
+Uma Concentração perdida não é restaurada automaticamente.
 
-As regras completas estão
-disponíveis no Capítulo 5 — Magia.
+As regras completas estão disponíveis no Capítulo 5 — Magia.
 
 ### 23.3. Sustentação de Mana
 
-A Sustentação representa
-o consumo contínuo de Mana
-necessário para manter
-determinados efeitos ativos.
+A Sustentação representa o consumo contínuo de Mana necessário para manter determinados efeitos ativos.
 
-Sustentação e Concentração
-são mecânicas independentes.
+Sustentação e Concentração são mecânicas independentes.
 
-Uma magia pode exigir
-apenas uma delas, ambas
-ou nenhuma.
+Uma magia pode exigir apenas uma delas, ambas ou nenhuma.
 
-Quando ambas forem exigidas,
-a perda de qualquer uma
-encerra a magia.
+Quando ambas forem exigidas, a perda de qualquer uma encerra a magia.
 
 #### 23.3.1. Pagamento
 
@@ -1773,13 +1508,7 @@ encerra a magia.
 - Atingir 0 PM após um pagamento válido não encerra automaticamente o efeito.
 - Manifestações cuja duração tenha terminado não exigem novos pagamentos.
 
-A verificação e
-o pagamento ocorrem
-após a recuperação
-dos recursos aplicáveis
-e antes dos
-demais efeitos de
-início do turno.
+A verificação e o pagamento ocorrem após a recuperação dos recursos aplicáveis e antes dos demais efeitos de início do turno.
 
 ##### 23.3.1.1. Sustentação Fora de Combate
 
@@ -1793,48 +1522,23 @@ Salvo descrição contrária:
 - Uma manifestação cuja duração tenha terminado não exige novo pagamento.
 - O Mestre pode calcular conjuntamente os custos de múltiplos intervalos, respeitando os requisitos de manutenção.
 
-O pagamento ocorre
-após os gatilhos
-de encerramento do
-intervalo anterior e
-a verificação da
-duração dos efeitos.
+O pagamento ocorre após os gatilhos de encerramento do intervalo anterior e a verificação da duração dos efeitos.
 
-O pagamento antecede
-o restabelecimento da
-frequência de ativação
-e os gatilhos de
-início do novo
-intervalo.
+O pagamento antecede o restabelecimento da frequência de ativação e os gatilhos de início do novo intervalo.
 
-A ordem completa
-de resolução está
-disponível na subseção
-20.5.3 deste apêndice.
+A ordem completa de resolução está disponível na subseção 20.5.3 deste apêndice.
 
-Os pagamentos de
-Sustentação possuem contagens
-individuais por manifestação.
+Os pagamentos de Sustentação possuem contagens individuais por manifestação.
 
-Os intervalos gerais
-de frequência de
-ativação não antecipam,
-adiam ou reiniciam
-automaticamente esses pagamentos.
+Os intervalos gerais de frequência de ativação não antecipam, adiam ou reiniciam automaticamente esses pagamentos.
 
-Pagamentos podem ocorrer
-entre os limites
-dos intervalos gerais.
+Pagamentos podem ocorrer entre os limites dos intervalos gerais.
 
-As regras de
-sincronização temporal estão
-disponíveis na subseção
-20.5.4 deste apêndice.
+As regras de sincronização temporal estão disponíveis na subseção 20.5.4 deste apêndice.
 
 ##### 23.3.1.2. Transição entre Exploração e Combate
 
-O início ou encerramento
-de um combate:
+O início ou encerramento de um combate:
 
 - Não reinicia a duração da manifestação.
 - Não recupera recursos anteriormente utilizados.
@@ -1842,67 +1546,36 @@ de um combate:
 - Não provoca cobranças duplicadas pelo mesmo intervalo.
 - Não encerra automaticamente a manifestação.
 
-Durante a entrada
-em combate:
+Durante a entrada em combate:
 
 - Pagamentos já exigidos são resolvidos antes do início da iniciativa.
 - O saldo temporal da Sustentação é verificado no início de cada turno do responsável.
 - Saldo temporal positivo dispensa novos pagamentos.
 - Saldo temporal igual ou inferior a zero exige regularização.
 
-Durante o retorno
-à exploração:
+Durante o retorno à exploração:
 
 - Os pagamentos realizados permanecem válidos.
 - O período de Sustentação ainda coberto é preservado.
 - O encerramento do combate não concede automaticamente seis segundos adicionais de manutenção.
 
-Transições sucessivas não
-renovam gratuitamente períodos
-de Sustentação anteriormente
-consumidos.
+Transições sucessivas não renovam gratuitamente períodos de Sustentação anteriormente consumidos.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.3.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.3.
 
-As regras gerais
-de conversão temporal
-estão disponíveis na
-subseção 20.5.5 deste
-apêndice.
+As regras gerais de conversão temporal estão disponíveis na subseção 20.5.5 deste apêndice.
 
-A contabilização de
-rodadas parcialmente concluídas
-também deve ser
-considerada na Sustentação.
+A contabilização de rodadas parcialmente concluídas também deve ser considerada na Sustentação.
 
-Caso o período
-anteriormente coberto tenha
-sido consumido, o
-pagamento aplicável deve
-ser resolvido antes
-da continuidade da
-manifestação durante a
-exploração.
+Caso o período anteriormente coberto tenha sido consumido, o pagamento aplicável deve ser resolvido antes da continuidade da manifestação durante a exploração.
 
-O encerramento por
-duração máxima precede
-uma nova cobrança.
+O encerramento por duração máxima precede uma nova cobrança.
 
-Pagamentos anteriormente realizados
-não são cobrados
-novamente pelo mesmo
-período de manutenção.
+Pagamentos anteriormente realizados não são cobrados novamente pelo mesmo período de manutenção.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.7.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.7.
 
 ##### 23.3.1.3. Saldo Temporal da Sustentação
 
@@ -1932,10 +1605,7 @@ subseção 19.8.1.3.7.
 | Combate de 6 segundos | -4 segundos |
 | Pagamento de Sustentação | 2 segundos |
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.8.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.8.
 
 ##### 23.3.1.4. Sincronização dos Pagamentos em Combate
 
@@ -1957,10 +1627,7 @@ subseção 19.8.1.3.8.
 - A mesma regra é aplicável ao primeiro turno e aos turnos posteriores.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.9.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.9.
 
 ##### 23.3.1.5. Manifestações Criadas Durante o Combate
 
@@ -1979,16 +1646,11 @@ subseção 19.8.1.3.9.
 - Um mesmo período não pode ser contabilizado ou cobrado mais de uma vez.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 19.8.1.3.10.
+As regras completas estão disponíveis no Capítulo 5, subseção 19.8.1.3.10.
 
 #### 23.3.2. Múltiplos Efeitos Sustentados
 
-A Sustentação não possui
-um limite universal próprio
-de efeitos simultâneos.
+A Sustentação não possui um limite universal próprio de efeitos simultâneos.
 
 Continuam aplicáveis:
 
@@ -1998,13 +1660,9 @@ Continuam aplicáveis:
 - Os requisitos individuais das magias.
 - A quantidade de Mana disponível.
 
-A criatura escolhe quais
-efeitos deseja manter
-e paga integralmente
-seus respectivos custos.
+A criatura escolhe quais efeitos deseja manter e paga integralmente seus respectivos custos.
 
-Efeitos não mantidos
-são encerrados.
+Efeitos não mantidos são encerrados.
 
 #### 23.3.3. Interação com Condições
 
@@ -2017,9 +1675,7 @@ são encerrados.
 | Morte | Encerra imediatamente | Encerra imediatamente |
 | Sustentação não paga | Encerra | Encerra |
 
-Uma criatura Incapacitada
-não pode realizar voluntariamente
-novos pagamentos de Sustentação.
+Uma criatura Incapacitada não pode realizar voluntariamente novos pagamentos de Sustentação.
 
 #### 23.3.4. Encerramento e Duração
 
@@ -2030,9 +1686,7 @@ novos pagamentos de Sustentação.
 - A Sustentação não aumenta automaticamente a duração máxima do efeito.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas de
-Sustentação estão disponíveis
-no Capítulo 5 — Magia.
+As regras completas de Sustentação estão disponíveis no Capítulo 5 — Magia.
 
 ---
 
@@ -2063,8 +1717,7 @@ Também remove efeitos temporários, conforme descrito nas condições.
 
 ### Recuperação de Exaustão
 
-Um Descanso Longo adequado remove
-1 nível de Exaustão.
+Um Descanso Longo adequado remove 1 nível de Exaustão.
 
 A recuperação natural exige:
 
@@ -2074,24 +1727,15 @@ A recuperação natural exige:
 - Condições ambientais favoráveis à recuperação.
 - Ausência de fatores que impeçam a recuperação natural.
 
-O Mestre determina se as condições
-do descanso permitem a recuperação
-da Exaustão.
+O Mestre determina se as condições do descanso permitem a recuperação da Exaustão.
 
-Um Descanso Longo realizado em
-condições inadequadas pode recuperar
-outros recursos sem remover
-níveis de Exaustão.
+Um Descanso Longo realizado em condições inadequadas pode recuperar outros recursos sem remover níveis de Exaustão.
 
-A recuperação não pode reduzir
-a Exaustão abaixo do nível 0.
+A recuperação não pode reduzir a Exaustão abaixo do nível 0.
 
-Regras específicas podem estabelecer
-outros métodos ou quantidades
-de recuperação.
+Regras específicas podem estabelecer outros métodos ou quantidades de recuperação.
 
-As regras completas de Exaustão
-estão disponíveis no Capítulo 6.
+As regras completas de Exaustão estão disponíveis no Capítulo 6.
 
 ---
 
@@ -2124,12 +1768,7 @@ Esta tabela reúne as fórmulas apresentadas neste apêndice.
 
 ## 27. Pontos de Vida Temporários
 
-Os Pontos de
-Vida Temporários representam
-uma reserva adicional
-de proteção independente
-do Vigor atual
-e máximo.
+Os Pontos de Vida Temporários representam uma reserva adicional de proteção independente do Vigor atual e máximo.
 
 ### 27.1. Aplicação e Absorção
 
@@ -2187,34 +1826,20 @@ Dano aplicado ao Vigor:
 
 ### 27.6. Exemplo
 
-Uma criatura possui
-45 pontos de
-Vigor e 15
-Pontos de Vida
-Temporários.
+Uma criatura possui 45 pontos de Vigor e 15 Pontos de Vida Temporários.
 
-Ela sofre 20
-pontos de dano
-final.
+Ela sofre 20 pontos de dano final.
 
 | Recurso | Antes | Depois |
 |---|---|---|
 | Vigor | 45 | 40 |
 | Pontos de Vida Temporários | 15 | 0 |
 
-Caso esteja mantendo
-Concentração, o teste
-considera os 20
-pontos de dano
-final.
+Caso esteja mantendo Concentração, o teste considera os 20 pontos de dano final.
 
-As regras completas
-estão disponíveis no
-Capítulo 7,
-seção 19.
+As regras completas estão disponíveis no Capítulo 7, seção 19.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ---
 
@@ -2267,11 +1892,7 @@ Fora de combate, os testes seguem a contabilização temporal individual da cria
 | Segunda | 20 |
 | Terceira ou posterior | 25 |
 
-O contador de
-ocorrências é reiniciado
-após a conclusão
-de um Descanso
-Longo.
+O contador de ocorrências é reiniciado após a conclusão de um Descanso Longo.
 
 ### 28.4. Criatura Estabilizada
 
@@ -2312,13 +1933,9 @@ Longo.
 - A estabilização médica não recupera criaturas mortas.
 - Efeitos de ressurreição exigem autorização explícita.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-seção 1.
+As regras completas estão disponíveis no Capítulo 6, seção 1.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 ### 28.8. Recuperação Natural
 
@@ -2420,19 +2037,11 @@ Morte Instantânea:
 | Inimigos comuns | Morte ao atingir 0 de Vigor |
 | Criaturas com regras específicas | Conforme sua descrição |
 
-O Mestre pode
-determinar a aplicação
-de Morrendo a
-outras criaturas.
+O Mestre pode determinar a aplicação de Morrendo a outras criaturas.
 
-Essa determinação não
-concede imunidade automática
-à morte instantânea.
+Essa determinação não concede imunidade automática à morte instantânea.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-seção 1.
+As regras completas estão disponíveis no Capítulo 6, seção 1.
 
 ### 28.13. Nocaute por Dano Não Letal
 

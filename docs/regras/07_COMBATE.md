@@ -83,22 +83,15 @@ Reações podem ser utilizadas dentro ou fora do próprio turno, desde que seus 
 
 O combate é organizado em turnos e rodadas.
 
-Um turno representa o período individual
-de atuação de uma criatura.
+Um turno representa o período individual de atuação de uma criatura.
 
-Uma rodada representa um ciclo completo
-da ordem de iniciativa, durante o qual
-cada participante possui seu turno.
+Uma rodada representa um ciclo completo da ordem de iniciativa, durante o qual cada participante possui seu turno.
 
-Cada rodada representa aproximadamente
-6 segundos de tempo dentro do mundo.
+Cada rodada representa aproximadamente 6 segundos de tempo dentro do mundo.
 
-Embora os turnos sejam resolvidos
-individualmente, as ações dos participantes
-ocorrem dentro do mesmo intervalo narrativo.
+Embora os turnos sejam resolvidos individualmente, as ações dos participantes ocorrem dentro do mesmo intervalo narrativo.
 
-A quantidade de participantes não altera
-a duração de uma rodada.
+A quantidade de participantes não altera a duração de uma rodada.
 
 | Tempo | Rodadas |
 |---|---|
@@ -110,78 +103,37 @@ a duração de uma rodada.
 
 #### 2.1.1. Transição entre Exploração e Combate
 
-O início ou encerramento
-da iniciativa modifica a
-forma de resolução temporal
-da situação.
+O início ou encerramento da iniciativa modifica a forma de resolução temporal da situação.
 
-A transição não reinicia
-automaticamente a duração,
-a Sustentação ou a
-frequência de ativação das
-manifestações existentes.
+A transição não reinicia automaticamente a duração, a Sustentação ou a frequência de ativação das manifestações existentes.
 
-Os turnos individuais não
-representam intervalos independentes
-de seis segundos.
+Os turnos individuais não representam intervalos independentes de seis segundos.
 
-A conversão temporal utiliza
-as rodadas como referência,
-respeitando o progresso anteriormente
-registrado.
+A conversão temporal utiliza as rodadas como referência, respeitando o progresso anteriormente registrado.
 
-As regras completas de
-conversão temporal estão disponíveis
-no Capítulo 6,
-subseção 10.6.7.9.
+As regras completas de conversão temporal estão disponíveis no Capítulo 6, subseção 10.6.7.9.
 
-As regras de Sustentação
-durante a transição estão
-disponíveis no Capítulo 5,
-subseção 19.8.1.3.3.
+As regras de Sustentação durante a transição estão disponíveis no Capítulo 5, subseção 19.8.1.3.3.
 
 #### 2.1.2. Contabilização Temporal das Rodadas
 
-Cada rodada completa
-contabiliza seis segundos
-de tempo narrativo.
+Cada rodada completa contabiliza seis segundos de tempo narrativo.
 
-A quantidade de
-participantes não modifica
-o tempo contabilizado
-por rodada.
+A quantidade de participantes não modifica o tempo contabilizado por rodada.
 
-O encerramento de
-um combate durante
-uma rodada parcialmente
-concluída segue as
-regras de contabilização
-estabelecidas nesta subseção.
+O encerramento de um combate durante uma rodada parcialmente concluída segue as regras de contabilização estabelecidas nesta subseção.
 
 ##### 2.1.2.1. Rodadas Parcialmente Concluídas
 
-Quando um combate
-terminar durante uma
-rodada em que
-tenha ocorrido atuação
-efetiva, serão contabilizados
-seis segundos referentes
-àquela rodada.
+Quando um combate terminar durante uma rodada em que tenha ocorrido atuação efetiva, serão contabilizados seis segundos referentes àquela rodada.
 
-Não é necessário
-que todos os
-participantes tenham realizado
-seus respectivos turnos.
+Não é necessário que todos os participantes tenham realizado seus respectivos turnos.
 
-A contabilização representa
-uma aproximação temporal
-da resolução do
-combate.
+A contabilização representa uma aproximação temporal da resolução do combate.
 
 ##### 2.1.2.2. Atuação Efetiva
 
-São consideradas formas
-de atuação efetiva:
+São consideradas formas de atuação efetiva:
 
 - Realização de ataques.
 - Conjuração de magias.
@@ -191,69 +143,31 @@ de atuação efetiva:
 - Resolução de efeitos periódicos.
 - Resolução efetiva de um turno.
 
-Um turno efetivamente
-resolvido é considerado
-mesmo quando a
-criatura estiver impedida
-de agir.
+Um turno efetivamente resolvido é considerado mesmo quando a criatura estiver impedida de agir.
 
-O Mestre determina
-se outras ocorrências
-representam atuação efetiva
-durante a rodada.
+O Mestre determina se outras ocorrências representam atuação efetiva durante a rodada.
 
 ##### 2.1.2.3. Iniciativa sem Atuação
 
-A realização da
-rolagem de iniciativa
-não constitui, por
-si só, atuação
-efetiva.
+A realização da rolagem de iniciativa não constitui, por si só, atuação efetiva.
 
-A organização dos
-participantes e o
-cancelamento da iniciativa
-antes de qualquer
-atuação efetiva não
-acrescentam automaticamente seis
-segundos ao tempo
-transcorrido.
+A organização dos participantes e o cancelamento da iniciativa antes de qualquer atuação efetiva não acrescentam automaticamente seis segundos ao tempo transcorrido.
 
 ##### 2.1.2.4. Contabilização Única
 
-Uma mesma rodada
-não pode ser
-contabilizada mais de
-uma vez.
+Uma mesma rodada não pode ser contabilizada mais de uma vez.
 
-Caso o combate
-termine imediatamente após
-a conclusão de
-uma rodada, nenhum
-intervalo adicional será
-contabilizado.
+Caso o combate termine imediatamente após a conclusão de uma rodada, nenhum intervalo adicional será contabilizado.
 
-Uma rodada seguinte
-sem atuação efetiva
-não acrescenta tempo
-ao encerramento do
-combate.
+Uma rodada seguinte sem atuação efetiva não acrescenta tempo ao encerramento do combate.
 
 ##### 2.1.2.5. Limites da Contabilização
 
-A contabilização temporal
-de uma rodada
-parcialmente concluída não
-equivale à resolução
-dos turnos restantes.
+A contabilização temporal de uma rodada parcialmente concluída não equivale à resolução dos turnos restantes.
 
-Não são resolvidos
-retroativamente os turnos
-dos participantes que
-ainda não agiram.
+Não são resolvidos retroativamente os turnos dos participantes que ainda não agiram.
 
-A contabilização não
-concede automaticamente:
+A contabilização não concede automaticamente:
 
 - Ações.
 - Ações Bônus.
@@ -263,10 +177,7 @@ concede automaticamente:
 - Novas utilizações de habilidades.
 - Gatilhos de início ou encerramento de turno.
 
-As durações determinadas
-por turnos específicos
-continuam sujeitas às
-suas respectivas regras.
+As durações determinadas por turnos específicos continuam sujeitas às suas respectivas regras.
 
 ##### 2.1.2.6. Exemplos de Contabilização
 
@@ -279,69 +190,29 @@ suas respectivas regras.
 | Duas rodadas completas e uma parcial com atuação efetiva | 18 segundos |
 | Três rodadas completas e uma rodada seguinte sem atuação efetiva | 18 segundos |
 
-As regras de
-conversão temporal das
-manifestações estão disponíveis
-no Capítulo 6,
-subseção 10.6.7.9.
+As regras de conversão temporal das manifestações estão disponíveis no Capítulo 6, subseção 10.6.7.9.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 #### 2.1.3. Referências Temporais Individuais
 
-Manifestações criadas durante
-o combate podem
-possuir referências temporais
-individuais para a
-contabilização de sua
-duração e manutenção.
+Manifestações criadas durante o combate podem possuir referências temporais individuais para a contabilização de sua duração e manutenção.
 
-O ponto de
-criação na ordem
-de iniciativa estabelece
-a referência temporal
-da manifestação.
+O ponto de criação na ordem de iniciativa estabelece a referência temporal da manifestação.
 
-Cada retorno ao
-ponto de referência
-contabiliza aproximadamente seis
-segundos.
+Cada retorno ao ponto de referência contabiliza aproximadamente seis segundos.
 
-O encerramento da
-rodada de criação
-não contabiliza automaticamente
-seis segundos de
-existência da manifestação.
+O encerramento da rodada de criação não contabiliza automaticamente seis segundos de existência da manifestação.
 
-Durante o encerramento
-antecipado do combate,
-a contabilização individual
-deve considerar a
-atuação efetiva ocorrida
-desde a última
-referência temporal.
+Durante o encerramento antecipado do combate, a contabilização individual deve considerar a atuação efetiva ocorrida desde a última referência temporal.
 
-Um período anteriormente
-contabilizado não pode
-ser contabilizado novamente.
+Um período anteriormente contabilizado não pode ser contabilizado novamente.
 
-A referência temporal
-individual não modifica
-a duração geral
-das rodadas nem
-a ordem de
-iniciativa.
+A referência temporal individual não modifica a duração geral das rodadas nem a ordem de iniciativa.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-subseção 10.6.7.9.15.
+As regras completas estão disponíveis no Capítulo 6, subseção 10.6.7.9.15.
 
-As regras de
-Sustentação estão disponíveis
-no Capítulo 5,
-subseção 19.8.1.3.10.
+As regras de Sustentação estão disponíveis no Capítulo 5, subseção 19.8.1.3.10.
 
 ##### 2.1.3.1. Independência das Referências Temporais
 
@@ -390,92 +261,49 @@ Caso a criatura seja removida do combate, o ponto de referência continuará vá
 
 ### 2.2. Ordem de Resolução do Turno
 
-Cada turno segue uma sequência geral
-de resolução.
+Cada turno segue uma sequência geral de resolução.
 
 #### 1. Início do Turno
 
-São encerrados os efeitos cuja duração
-termina no início daquele turno.
+São encerrados os efeitos cuja duração termina no início daquele turno.
 
 #### 2. Recuperação de Recursos
 
-São recuperadas as Reações e os demais
-recursos que possuam regras de recuperação
-no início do turno.
+São recuperadas as Reações e os demais recursos que possuam regras de recuperação no início do turno.
 
-Cada recurso deve respeitar suas próprias
-regras, limitações e condições de recuperação.
+Cada recurso deve respeitar suas próprias regras, limitações e condições de recuperação.
 
 #### 3. Efeitos de Início do Turno
 
-São resolvidos os efeitos que possuem
-gatilhos no início do turno.
+São resolvidos os efeitos que possuem gatilhos no início do turno.
 
 ##### Pagamento de Sustentação
 
-Primeiramente, são verificados
-os saldos temporais
-de Sustentação dos
-efeitos que permanecem
-ativos.
+Primeiramente, são verificados os saldos temporais de Sustentação dos efeitos que permanecem ativos.
 
-Manifestações com saldo
-temporal positivo não
-exigem novos pagamentos.
+Manifestações com saldo temporal positivo não exigem novos pagamentos.
 
-Manifestações com saldo
-temporal igual ou
-inferior a zero
-exigem a regularização
-da Sustentação.
+Manifestações com saldo temporal igual ou inferior a zero exigem a regularização da Sustentação.
 
-A criatura deve
-pagar integralmente os
-custos exigidos pelos
-efeitos que deseja
-manter, respeitando seus
-requisitos e limitações.
+A criatura deve pagar integralmente os custos exigidos pelos efeitos que deseja manter, respeitando seus requisitos e limitações.
 
-Efeitos cuja regularização
-exigida não possa
-ou não seja
-realizada são encerrados
-imediatamente.
+Efeitos cuja regularização exigida não possa ou não seja realizada são encerrados imediatamente.
 
-A verificação e
-o pagamento ocorrem
-após a recuperação
-dos recursos aplicáveis
-e antes dos
-demais efeitos de
-início do turno.
+A verificação e o pagamento ocorrem após a recuperação dos recursos aplicáveis e antes dos demais efeitos de início do turno.
 
-As regras completas
-de Sustentação estão
-disponíveis no Capítulo 5,
-subseção 19.8.1.
+As regras completas de Sustentação estão disponíveis no Capítulo 5, subseção 19.8.1.
 
 ##### Demais Efeitos de Início do Turno
 
-Após resolver os pagamentos
-de Sustentação, são resolvidos
-os demais efeitos que possuem
-gatilhos no início do turno,
-incluindo:
+Após resolver os pagamentos de Sustentação, são resolvidos os demais efeitos que possuem gatilhos no início do turno, incluindo:
 
 - Danos periódicos.
 - Testes exigidos por condições.
 - Habilidades com gatilhos de início do turno.
 
-Efeitos simultâneos que
-não possuam uma ordem
-específica seguem as regras
-estabelecidas na seção 2.4.
+Efeitos simultâneos que não possuam uma ordem específica seguem as regras estabelecidas na seção 2.4.
 
-Regras específicas podem
-estabelecer exceções à
-ordem geral de resolução.
+Regras específicas podem estabelecer exceções à ordem geral de resolução.
 
 ##### Testes de Sobrevivência
 
@@ -485,43 +313,21 @@ A exigibilidade dos testes deve respeitar as regras de sincronização temporal 
 
 A entrada em combate não exige automaticamente a realização de um Teste de Sobrevivência no primeiro turno da criatura.
 
-A condição Incapacitado
-não impede a
-realização desses testes.
+A condição Incapacitado não impede a realização desses testes.
 
-Os Testes de
-Sobrevivência respeitam as
-regras gerais de
-resolução dos efeitos
-simultâneos.
+Os Testes de Sobrevivência respeitam as regras gerais de resolução dos efeitos simultâneos.
 
-Caso a criatura
-recupere Vigor durante
-essa etapa, poderá
-realizar as atividades
-permitidas durante a
-etapa de atuação.
+Caso a criatura recupere Vigor durante essa etapa, poderá realizar as atividades permitidas durante a etapa de atuação.
 
-As demais condições
-e limitações da
-criatura permanecem aplicáveis.
+As demais condições e limitações da criatura permanecem aplicáveis.
 
-Caso a criatura
-morra durante essa
-etapa, não poderá
-realizar as atividades
-posteriores de seu
-turno.
+Caso a criatura morra durante essa etapa, não poderá realizar as atividades posteriores de seu turno.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-seção 1.
+As regras completas estão disponíveis no Capítulo 6, seção 1.
 
 #### 4. Atuação da Criatura
 
-A criatura pode realizar suas atividades
-permitidas, incluindo:
+A criatura pode realizar suas atividades permitidas, incluindo:
 
 - Movimento.
 - Ação.
@@ -529,13 +335,11 @@ permitidas, incluindo:
 - Interações livres.
 - Outras atividades permitidas por suas habilidades.
 
-Essas atividades respeitam as condições,
-recursos e limitações da criatura.
+Essas atividades respeitam as condições, recursos e limitações da criatura.
 
 #### 5. Efeitos de Final do Turno
 
-São resolvidos os efeitos que possuem
-gatilhos no final do turno, incluindo:
+São resolvidos os efeitos que possuem gatilhos no final do turno, incluindo:
 
 - Danos periódicos.
 - Testes de Resistência.
@@ -543,97 +347,55 @@ gatilhos no final do turno, incluindo:
 
 #### 6. Atualização das Durações
 
-São reduzidas as durações dos efeitos
-cuja contagem utiliza aquele turno.
+São reduzidas as durações dos efeitos cuja contagem utiliza aquele turno.
 
-Também são encerrados os efeitos cuja
-duração tenha atingido seu limite ou
-cujo encerramento esteja previsto para
-o final daquele turno.
+Também são encerrados os efeitos cuja duração tenha atingido seu limite ou cujo encerramento esteja previsto para o final daquele turno.
 
 ### 2.3. Criaturas Impedidas de Agir
 
-Uma criatura continua possuindo seu turno
-mesmo quando estiver Incapacitada ou sob
-outros efeitos que impeçam sua atuação.
+Uma criatura continua possuindo seu turno mesmo quando estiver Incapacitada ou sob outros efeitos que impeçam sua atuação.
 
-Os efeitos de início e final do turno,
-a recuperação de recursos e a contagem
-das durações continuam sendo resolvidos,
-respeitando as limitações específicas
-da criatura.
+Os efeitos de início e final do turno, a recuperação de recursos e a contagem das durações continuam sendo resolvidos, respeitando as limitações específicas da criatura.
 
-Possuir um turno não significa que
-a criatura esteja autorizada a realizar
-ações, ações bônus ou reações.
+Possuir um turno não significa que a criatura esteja autorizada a realizar ações, ações bônus ou reações.
 
 ### 2.4. Efeitos Simultâneos
 
-Quando múltiplos efeitos precisarem ser
-resolvidos no mesmo momento e não
-possuírem uma ordem específica, o Mestre
-determina sua sequência de resolução.
+Quando múltiplos efeitos precisarem ser resolvidos no mesmo momento e não possuírem uma ordem específica, o Mestre determina sua sequência de resolução.
 
-Reações podem ser utilizadas durante
-a resolução desses efeitos, desde que
-seus gatilhos, custos e demais requisitos
-sejam atendidos.
+Reações podem ser utilizadas durante a resolução desses efeitos, desde que seus gatilhos, custos e demais requisitos sejam atendidos.
 
 ### 2.5. Durações em Combate
 
-Efeitos podem possuir durações expressas
-em turnos, rodadas, unidades de tempo
-ou momentos específicos do combate.
+Efeitos podem possuir durações expressas em turnos, rodadas, unidades de tempo ou momentos específicos do combate.
 
-Uma duração expressa em rodadas termina
-quando o combate alcançar novamente
-o momento correspondente da ordem de
-iniciativa, após a quantidade de ciclos
-completos determinada pelo efeito.
+Uma duração expressa em rodadas termina quando o combate alcançar novamente o momento correspondente da ordem de iniciativa, após a quantidade de ciclos completos determinada pelo efeito.
 
 Por exemplo:
 
-Um efeito aplicado durante o turno
-do Guerreiro, com duração de 1 rodada,
-permanece ativo até o momento
-correspondente do próximo turno
-do Guerreiro.
+Um efeito aplicado durante o turno do Guerreiro, com duração de 1 rodada, permanece ativo até o momento correspondente do próximo turno do Guerreiro.
 
-A duração de uma condição expressa
-genericamente em turnos utiliza os
-turnos completos da criatura afetada,
-conforme as regras do Capítulo 6.
+A duração de uma condição expressa genericamente em turnos utiliza os turnos completos da criatura afetada, conforme as regras do Capítulo 6.
 
-Efeitos com momentos explícitos de
-encerramento devem respeitar suas
-respectivas descrições.
+Efeitos com momentos explícitos de encerramento devem respeitar suas respectivas descrições.
 
 ### 2.6. Regras Específicas
 
-Habilidades, magias, condições e outros
-efeitos podem estabelecer momentos
-específicos de ativação, resolução,
-recuperação ou encerramento.
+Habilidades, magias, condições e outros efeitos podem estabelecer momentos específicos de ativação, resolução, recuperação ou encerramento.
 
-Nesses casos, a regra específica
-prevalece sobre a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 
 ## 3. Movimento
 
-Cada criatura possui um valor de
-deslocamento que determina a distância
-que pode percorrer voluntariamente
-durante seu turno.
+Cada criatura possui um valor de deslocamento que determina a distância que pode percorrer voluntariamente durante seu turno.
 
-O movimento pode ser dividido antes
-e depois da ação.
+O movimento pode ser dividido antes e depois da ação.
 
 ### Exemplo
 
-Uma criatura com 9 metros de
-deslocamento pode:
+Uma criatura com 9 metros de deslocamento pode:
 
 - Caminhar 6 metros.
 - Atacar um inimigo.
@@ -641,21 +403,15 @@ deslocamento pode:
 
 ### 3.1. Deslocamento Base
 
-O deslocamento base de uma criatura
-é determinado por suas características
-raciais, naturais ou específicas.
+O deslocamento base de uma criatura é determinado por suas características raciais, naturais ou específicas.
 
-Transformações, habilidades e outros
-efeitos podem substituir o deslocamento
-base da criatura.
+Transformações, habilidades e outros efeitos podem substituir o deslocamento base da criatura.
 
-A substituição do deslocamento base
-não representa um bônus numérico.
+A substituição do deslocamento base não representa um bônus numérico.
 
 ### 3.2. Classificação dos Modificadores
 
-Os modificadores de deslocamento
-podem ser classificados da seguinte forma:
+Os modificadores de deslocamento podem ser classificados da seguinte forma:
 
 | Categoria | Descrição |
 |---|---|
@@ -667,8 +423,7 @@ podem ser classificados da seguinte forma:
 
 ### 3.3. Ordem de Aplicação
 
-O deslocamento máximo atual deve
-ser calculado na seguinte ordem:
+O deslocamento máximo atual deve ser calculado na seguinte ordem:
 
 1. Determinar o deslocamento base.
 2. Aplicar substituições do deslocamento base.
@@ -677,9 +432,7 @@ ser calculado na seguinte ordem:
 5. Aplicar restrições absolutas.
 6. Garantir que o resultado final não seja inferior a 0.
 
-A ordem em que os efeitos foram
-recebidos não altera a ordem
-de aplicação dos modificadores.
+A ordem em que os efeitos foram recebidos não altera a ordem de aplicação dos modificadores.
 
 #### Exemplo
 
@@ -690,8 +443,7 @@ Uma criatura possui:
 - Uma penalidade de 3 metros.
 - Exaustão de nível 2.
 
-Seu deslocamento será calculado
-da seguinte forma:
+Seu deslocamento será calculado da seguinte forma:
 
 | Etapa | Resultado |
 |---|---|
@@ -700,50 +452,33 @@ da seguinte forma:
 | Penalidade numérica | 9 m |
 | Redução de Exaustão | 4,5 m |
 
-O deslocamento máximo atual
-da criatura será de 4,5 metros.
+O deslocamento máximo atual da criatura será de 4,5 metros.
 
 ### 3.4. Acúmulo de Modificadores Numéricos
 
-Bônus e penalidades numéricas
-de deslocamento seguem as regras
-gerais de acúmulo de modificadores.
+Bônus e penalidades numéricas de deslocamento seguem as regras gerais de acúmulo de modificadores.
 
-Efeitos distintos e cumulativos
-são somados ou subtraídos.
+Efeitos distintos e cumulativos são somados ou subtraídos.
 
-Efeitos iguais ou equivalentes
-não se acumulam automaticamente.
+Efeitos iguais ou equivalentes não se acumulam automaticamente.
 
-Regras específicas podem estabelecer
-exceções.
+Regras específicas podem estabelecer exceções.
 
 ### 3.5. Acúmulo de Modificadores Proporcionais
 
-Modificadores proporcionais são
-aplicados após os modificadores
-numéricos.
+Modificadores proporcionais são aplicados após os modificadores numéricos.
 
-Reduções proporcionais equivalentes
-não se acumulam automaticamente,
-mesmo quando provenientes de
-condições diferentes.
+Reduções proporcionais equivalentes não se acumulam automaticamente, mesmo quando provenientes de condições diferentes.
 
-Quando reduções equivalentes
-possuírem intensidades diferentes,
-aplica-se apenas a mais intensa.
+Quando reduções equivalentes possuírem intensidades diferentes, aplica-se apenas a mais intensa.
 
-Modificadores proporcionais distintos
-que possam ser acumulados são
-aplicados sucessivamente.
+Modificadores proporcionais distintos que possam ser acumulados são aplicados sucessivamente.
 
-Seus percentuais não são somados
-diretamente.
+Seus percentuais não são somados diretamente.
 
 #### Exemplos
 
-Considerando uma criatura com
-12 metros de deslocamento:
+Considerando uma criatura com 12 metros de deslocamento:
 
 | Efeito | Deslocamento Final |
 |---|---|
@@ -753,32 +488,21 @@ Considerando uma criatura com
 | Duas aplicações de Lento | 6 m |
 | Reduções distintas e cumulativas de 50% e 25% | 4,5 m |
 
-Habilidades específicas podem
-permitir expressamente o acúmulo
-de reduções proporcionais equivalentes.
+Habilidades específicas podem permitir expressamente o acúmulo de reduções proporcionais equivalentes.
 
 ### 3.6. Interação entre Acelerado e Lento
 
-As condições Acelerado e Lento
-podem permanecer ativas
-simultaneamente.
+As condições Acelerado e Lento podem permanecer ativas simultaneamente.
 
-O bônus numérico de Acelerado
-é aplicado antes da redução
-proporcional de Lento.
+O bônus numérico de Acelerado é aplicado antes da redução proporcional de Lento.
 
-A redução de Lento é aplicada
-uma única vez sobre o deslocamento
-resultante.
+A redução de Lento é aplicada uma única vez sobre o deslocamento resultante.
 
-Os bônus numéricos não sofrem
-uma redução proporcional separada
-antes do cálculo total.
+Os bônus numéricos não sofrem uma redução proporcional separada antes do cálculo total.
 
 #### Exemplo
 
-Uma criatura com deslocamento
-base de 9 metros possui:
+Uma criatura com deslocamento base de 9 metros possui:
 
 | Condição | Deslocamento Final |
 |---|---|
@@ -787,16 +511,11 @@ base de 9 metros possui:
 | Lento | 4,5 m |
 | Acelerado e Lento | 6 m |
 
-Os demais benefícios e penalidades
-dessas condições permanecem
-aplicáveis normalmente.
+Os demais benefícios e penalidades dessas condições permanecem aplicáveis normalmente.
 
 ### 3.7. Restrições Absolutas de Deslocamento
 
-Efeitos que determinam que o
-deslocamento de uma criatura
-seja igual a 0 prevalecem
-sobre os demais modificadores.
+Efeitos que determinam que o deslocamento de uma criatura seja igual a 0 prevalecem sobre os demais modificadores.
 
 Entre esses efeitos estão:
 
@@ -807,60 +526,39 @@ Entre esses efeitos estão:
 - Petrificado.
 - Exaustão de nível 4 ou superior.
 
-Enquanto uma restrição absoluta
-estiver ativa, bônus de deslocamento
-não permitem que a criatura
-se movimente voluntariamente.
+Enquanto uma restrição absoluta estiver ativa, bônus de deslocamento não permitem que a criatura se movimente voluntariamente.
 
-Quando a restrição terminar,
-o deslocamento é recalculado
-considerando os demais efeitos
-que permanecerem ativos.
+Quando a restrição terminar, o deslocamento é recalculado considerando os demais efeitos que permanecerem ativos.
 
-Regras específicas podem permitir
-ignorar determinadas restrições.
+Regras específicas podem permitir ignorar determinadas restrições.
 
 ### 3.8. Deslocamento Máximo, Gasto e Restante
 
-O movimento durante um turno
-considera três valores:
+O movimento durante um turno considera três valores:
 
 - Deslocamento máximo atual: distância permitida após a aplicação dos modificadores.
 - Deslocamento gasto: quantidade de deslocamento já utilizada durante o turno.
 - Deslocamento restante: quantidade de deslocamento ainda disponível.
 
-O deslocamento restante é calculado
-pela seguinte fórmula:
+O deslocamento restante é calculado pela seguinte fórmula:
 
-Deslocamento Restante =
-máximo(0, Deslocamento Máximo Atual - Deslocamento Gasto)
+Deslocamento Restante = máximo(0, Deslocamento Máximo Atual - Deslocamento Gasto)
 
-O deslocamento gasto é reiniciado
-no início do próprio turno
-da criatura.
+O deslocamento gasto é reiniciado no início do próprio turno da criatura.
 
 ### 3.9. Alterações Durante o Turno
 
-Quando uma criatura recebe ou perde
-um modificador de deslocamento
-durante seu turno, seu deslocamento
-máximo atual deve ser recalculado.
+Quando uma criatura recebe ou perde um modificador de deslocamento durante seu turno, seu deslocamento máximo atual deve ser recalculado.
 
-O deslocamento já gasto permanece
-inalterado.
+O deslocamento já gasto permanece inalterado.
 
-Caso o deslocamento máximo atual
-se torne inferior ao deslocamento
-gasto, o deslocamento restante
-torna-se igual a 0.
+Caso o deslocamento máximo atual se torne inferior ao deslocamento gasto, o deslocamento restante torna-se igual a 0.
 
-A criatura não retorna à posição
-anterior em razão dessa redução.
+A criatura não retorna à posição anterior em razão dessa redução.
 
 #### Exemplo
 
-Uma criatura começa seu turno
-com 9 metros de deslocamento.
+Uma criatura começa seu turno com 9 metros de deslocamento.
 
 | Evento | Máximo | Gasto | Restante |
 |---|---|---|---|
@@ -870,39 +568,25 @@ com 9 metros de deslocamento.
 | Lento é removido | 9 m | 6 m | 3 m |
 | Recebe Acelerado | 12 m | 6 m | 6 m |
 
-Receber bônus ou remover penalidades
-não reinicia o deslocamento gasto.
+Receber bônus ou remover penalidades não reinicia o deslocamento gasto.
 
 ### 3.10. Levantar-se da Condição Caído
 
-Levantar-se da condição Caído
-consome metade do deslocamento
-máximo atual da criatura.
+Levantar-se da condição Caído consome metade do deslocamento máximo atual da criatura.
 
-A criatura deve possuir deslocamento
-restante suficiente para pagar
-esse custo.
+A criatura deve possuir deslocamento restante suficiente para pagar esse custo.
 
-Uma criatura com deslocamento
-igual a 0 não pode levantar-se
-normalmente.
+Uma criatura com deslocamento igual a 0 não pode levantar-se normalmente.
 
-A condição Acelerado permite
-levantar-se sem gastar deslocamento,
-mas não permite ignorar restrições
-absolutas de deslocamento ou outros
-impedimentos aplicáveis.
+A condição Acelerado permite levantar-se sem gastar deslocamento, mas não permite ignorar restrições absolutas de deslocamento ou outros impedimentos aplicáveis.
 
-Regras específicas podem estabelecer
-exceções.
+Regras específicas podem estabelecer exceções.
 
 ### 3.11. Valores Fracionários
 
-Valores fracionários de deslocamento
-são preservados durante os cálculos.
+Valores fracionários de deslocamento são preservados durante os cálculos.
 
-Não existe arredondamento automático
-dos modificadores de deslocamento.
+Não existe arredondamento automático dos modificadores de deslocamento.
 
 Por exemplo:
 
@@ -910,28 +594,17 @@ Por exemplo:
 - Metade de 7,5 metros corresponde a 3,75 metros.
 - Metade de 4,5 metros corresponde a 2,25 metros.
 
-A representação dessas distâncias
-em mapas de combate segue suas
-regras específicas.
+A representação dessas distâncias em mapas de combate segue suas regras específicas.
 
 ### 3.12. Movimento Voluntário e Forçado
 
-Movimento voluntário ocorre quando
-a criatura realiza sua própria
-movimentação.
+Movimento voluntário ocorre quando a criatura realiza sua própria movimentação.
 
-Movimento forçado ocorre quando
-um efeito externo desloca a criatura
-sem que ela realize sua própria
-movimentação.
+Movimento forçado ocorre quando um efeito externo desloca a criatura sem que ela realize sua própria movimentação.
 
-Uma habilidade concedida por outra
-criatura pode permitir movimento
-voluntário.
+Uma habilidade concedida por outra criatura pode permitir movimento voluntário.
 
-A origem externa da habilidade
-não torna automaticamente o
-movimento forçado.
+A origem externa da habilidade não torna automaticamente o movimento forçado.
 
 O deslocamento forçado:
 
@@ -939,26 +612,15 @@ O deslocamento forçado:
 - Não provoca Ataques de Oportunidade.
 - Não ativa efeitos dependentes de movimento voluntário.
 
-Uma criatura com deslocamento
-igual a 0 ainda pode ser afetada
-por deslocamento forçado, salvo
-quando uma regra específica
-impedir esse movimento.
+Uma criatura com deslocamento igual a 0 ainda pode ser afetada por deslocamento forçado, salvo quando uma regra específica impedir esse movimento.
 
-Movimentos voluntários concedidos
-por habilidades respeitam os
-requisitos, limites e custos
-estabelecidos pelo efeito responsável.
+Movimentos voluntários concedidos por habilidades respeitam os requisitos, limites e custos estabelecidos pelo efeito responsável.
 
 #### 3.12.1. Movimentação Concedida por Habilidades
 
-Habilidades, magias e outros efeitos
-podem conceder movimentação
-voluntária adicional à criatura.
+Habilidades, magias e outros efeitos podem conceder movimentação voluntária adicional à criatura.
 
-Por padrão, essa movimentação
-é independente do deslocamento
-convencional da criatura.
+Por padrão, essa movimentação é independente do deslocamento convencional da criatura.
 
 A movimentação concedida:
 
@@ -967,20 +629,13 @@ A movimentação concedida:
 - Não reinicia o deslocamento gasto.
 - Não consome antecipadamente o deslocamento do próximo turno.
 
-Essas regras são aplicáveis
-tanto durante quanto fora
-do próprio turno da criatura.
+Essas regras são aplicáveis tanto durante quanto fora do próprio turno da criatura.
 
-A utilização dessa movimentação
-respeita os custos, requisitos
-e momentos de ativação
-estabelecidos pela habilidade.
+A utilização dessa movimentação respeita os custos, requisitos e momentos de ativação estabelecidos pela habilidade.
 
 #### 3.12.2. Distâncias Fixas e Proporcionais
 
-A descrição do efeito determina
-como a movimentação concedida
-deve ser calculada.
+A descrição do efeito determina como a movimentação concedida deve ser calculada.
 
 | Descrição | Funcionamento |
 |---|---|
@@ -988,38 +643,21 @@ deve ser calculada.
 | Pode mover-se até 3 metros | Concede movimentação independente de até 3 metros |
 | Pode mover-se até metade do deslocamento | Concede movimentação independente calculada proporcionalmente |
 
-Quando uma habilidade utiliza
-o deslocamento da criatura
-como referência, considera-se
-seu deslocamento máximo atual
-no momento da movimentação.
+Quando uma habilidade utiliza o deslocamento da criatura como referência, considera-se seu deslocamento máximo atual no momento da movimentação.
 
-Todos os modificadores aplicáveis
-devem ser considerados conforme
-a ordem estabelecida nesta seção.
+Todos os modificadores aplicáveis devem ser considerados conforme a ordem estabelecida nesta seção.
 
-O deslocamento convencional
-anteriormente gasto não interfere
-nesse cálculo.
+O deslocamento convencional anteriormente gasto não interfere nesse cálculo.
 
-Distâncias fixas concedidas
-por habilidades não são
-automaticamente alteradas
-por modificadores numéricos
-ou proporcionais de deslocamento.
+Distâncias fixas concedidas por habilidades não são automaticamente alteradas por modificadores numéricos ou proporcionais de deslocamento.
 
-Restrições absolutas e outros
-impedimentos de movimentação
-continuam aplicáveis.
+Restrições absolutas e outros impedimentos de movimentação continuam aplicáveis.
 
 ##### Exemplo
 
-Uma habilidade permite que
-uma criatura se movimente
-até metade de seu deslocamento.
+Uma habilidade permite que uma criatura se movimente até metade de seu deslocamento.
 
-Considerando um deslocamento
-base de 9 metros:
+Considerando um deslocamento base de 9 metros:
 
 | Condição | Deslocamento Máximo Atual | Movimentação Concedida |
 |---|---|---|
@@ -1029,64 +667,37 @@ base de 9 metros:
 | Acelerado e Lento | 6 m | 3 m |
 | Restrição absoluta | 0 m | 0 m |
 
-Os valores fracionários
-são preservados.
+Os valores fracionários são preservados.
 
 #### 3.12.3. Movimentação Fora do Próprio Turno
 
-Uma criatura pode realizar
-movimentação voluntária fora
-de seu próprio turno quando
-uma habilidade ou outro efeito
-permitir expressamente.
+Uma criatura pode realizar movimentação voluntária fora de seu próprio turno quando uma habilidade ou outro efeito permitir expressamente.
 
-Essa movimentação não exige
-deslocamento convencional restante.
+Essa movimentação não exige deslocamento convencional restante.
 
-Caso a habilidade exija
-uma Reação, a criatura deve
-possuir uma Reação disponível
-e atender aos demais requisitos
-de ativação.
+Caso a habilidade exija uma Reação, a criatura deve possuir uma Reação disponível e atender aos demais requisitos de ativação.
 
-A movimentação concedida
-não consome automaticamente
-o deslocamento do próximo turno.
+A movimentação concedida não consome automaticamente o deslocamento do próximo turno.
 
 ##### Exemplo
 
-Uma criatura possui 9 metros
-de deslocamento máximo atual.
+Uma criatura possui 9 metros de deslocamento máximo atual.
 
-Durante seu turno, utiliza
-todos os 9 metros disponíveis.
+Durante seu turno, utiliza todos os 9 metros disponíveis.
 
-Posteriormente, uma habilidade
-permite que ela utilize sua
-Reação para mover-se até
-metade de seu deslocamento.
+Posteriormente, uma habilidade permite que ela utilize sua Reação para mover-se até metade de seu deslocamento.
 
-A criatura poderá percorrer
-até 4,5 metros, mesmo que
-seu deslocamento convencional
-restante seja igual a 0.
+A criatura poderá percorrer até 4,5 metros, mesmo que seu deslocamento convencional restante seja igual a 0.
 
-No início de seu próximo turno,
-o deslocamento gasto será
-reiniciado normalmente.
+No início de seu próximo turno, o deslocamento gasto será reiniciado normalmente.
 
 #### 3.12.4. Movimentação Durante o Próprio Turno
 
-Movimentações concedidas durante
-o próprio turno também são
-independentes do deslocamento
-convencional, salvo indicação
-contrária.
+Movimentações concedidas durante o próprio turno também são independentes do deslocamento convencional, salvo indicação contrária.
 
 ##### Exemplo
 
-Uma criatura possui 9 metros
-de deslocamento máximo atual.
+Uma criatura possui 9 metros de deslocamento máximo atual.
 
 | Evento | Deslocamento Convencional Restante |
 |---|---|
@@ -1095,159 +706,91 @@ de deslocamento máximo atual.
 | Habilidade permite mover-se 4,5 metros | 3 m |
 | Caminha mais 3 metros | 0 m |
 
-A criatura percorreu um total
-de 13,5 metros:
+A criatura percorreu um total de 13,5 metros:
 
 - 9 metros de movimentação convencional.
 - 4,5 metros de movimentação concedida.
 
 #### 3.12.5. Interação com Condições
 
-Movimentações voluntárias
-concedidas por habilidades
-continuam sujeitas às condições
-e aos impedimentos aplicáveis
-à criatura.
+Movimentações voluntárias concedidas por habilidades continuam sujeitas às condições e aos impedimentos aplicáveis à criatura.
 
-Condições que modificam
-o deslocamento máximo atual
-afetam movimentações concedidas
-que utilizem esse valor
-como referência.
+Condições que modificam o deslocamento máximo atual afetam movimentações concedidas que utilizem esse valor como referência.
 
-Restrições absolutas de
-deslocamento impedem
-movimentações voluntárias
-concedidas, mesmo quando
-possuírem uma distância fixa.
+Restrições absolutas de deslocamento impedem movimentações voluntárias concedidas, mesmo quando possuírem uma distância fixa.
 
-A condição Incapacitado,
-isoladamente, não impede
-movimentação voluntária.
+A condição Incapacitado, isoladamente, não impede movimentação voluntária.
 
-Entretanto, impede a utilização
-de habilidades que exijam
-Ações, Ações Bônus ou Reações
-da criatura incapacitada.
+Entretanto, impede a utilização de habilidades que exijam Ações, Ações Bônus ou Reações da criatura incapacitada.
 
-Regras específicas podem
-estabelecer exceções.
+Regras específicas podem estabelecer exceções.
 
 #### 3.12.6. Interação com Ataques de Oportunidade
 
-Movimentações voluntárias
-concedidas por habilidades
-podem provocar Ataques
-de Oportunidade normalmente.
+Movimentações voluntárias concedidas por habilidades podem provocar Ataques de Oportunidade normalmente.
 
-Uma habilidade pode estabelecer
-que sua movimentação não
-provoque Ataques de Oportunidade.
+Uma habilidade pode estabelecer que sua movimentação não provoque Ataques de Oportunidade.
 
 Essa proteção pode ser:
 
 - Geral, impedindo todos os Ataques de Oportunidade provocados pela movimentação.
 - Específica, impedindo apenas Ataques de Oportunidade de determinadas criaturas.
 
-Os limites da proteção
-são determinados pela
-descrição da habilidade.
+Os limites da proteção são determinados pela descrição da habilidade.
 
 #### 3.12.7. Utilização e Armazenamento
 
-A movimentação concedida
-deve ser utilizada no momento
-estabelecido pelo efeito
-responsável.
+A movimentação concedida deve ser utilizada no momento estabelecido pelo efeito responsável.
 
-Distâncias concedidas que
-não forem utilizadas são
-descartadas.
+Distâncias concedidas que não forem utilizadas são descartadas.
 
-Essas distâncias não são
-armazenadas para utilização
-posterior nem adicionadas
-ao deslocamento convencional.
+Essas distâncias não são armazenadas para utilização posterior nem adicionadas ao deslocamento convencional.
 
-Uma habilidade pode permitir
-expressamente o armazenamento
-ou a utilização posterior
-da movimentação concedida.
+Uma habilidade pode permitir expressamente o armazenamento ou a utilização posterior da movimentação concedida.
 
 #### 3.12.8. Interação com a Condição Caído
 
-Uma movimentação concedida
-não permite automaticamente
-levantar-se da condição Caído.
+Uma movimentação concedida não permite automaticamente levantar-se da condição Caído.
 
-O custo para levantar-se
-continua seguindo as regras
-estabelecidas na seção 3.10.
+O custo para levantar-se continua seguindo as regras estabelecidas na seção 3.10.
 
-Uma habilidade pode permitir
-expressamente:
+Uma habilidade pode permitir expressamente:
 
 - Levantar-se da condição Caído.
 - Utilizar parte da movimentação concedida para pagar o custo de levantar-se.
 - Ignorar determinados impedimentos de movimentação.
 
-A condição Acelerado continua
-permitindo levantar-se sem
-gastar deslocamento, respeitando
-os demais requisitos aplicáveis.
+A condição Acelerado continua permitindo levantar-se sem gastar deslocamento, respeitando os demais requisitos aplicáveis.
 
-Regras específicas prevalecem
-sobre as regras gerais.
+Regras específicas prevalecem sobre as regras gerais.
 
 ### 3.13. Teletransporte
 
-O teletransporte não consome
-automaticamente o deslocamento
-próprio da criatura.
+O teletransporte não consome automaticamente o deslocamento próprio da criatura.
 
-Uma criatura com deslocamento
-igual a 0 pode ser teleportada
-por um efeito válido.
+Uma criatura com deslocamento igual a 0 pode ser teleportada por um efeito válido.
 
-O teletransporte não provoca
-Ataques de Oportunidade.
+O teletransporte não provoca Ataques de Oportunidade.
 
-Os requisitos e impedimentos
-específicos do efeito utilizado
-continuam aplicáveis.
+Os requisitos e impedimentos específicos do efeito utilizado continuam aplicáveis.
 
 ### 3.14. Interação com Ataques de Oportunidade
 
-Movimentos voluntários podem
-provocar Ataques de Oportunidade
-quando atenderem aos requisitos
-estabelecidos na seção 10.
+Movimentos voluntários podem provocar Ataques de Oportunidade quando atenderem aos requisitos estabelecidos na seção 10.
 
-Isso inclui movimentos voluntários
-concedidos por habilidades,
-salvo indicação contrária.
+Isso inclui movimentos voluntários concedidos por habilidades, salvo indicação contrária.
 
-Movimentos forçados e teletransportes
-não provocam Ataques de Oportunidade.
+Movimentos forçados e teletransportes não provocam Ataques de Oportunidade.
 
-A condição Lento impede a criatura
-afetada de realizar Ataques de
-Oportunidade, mesmo quando outros
-efeitos aumentarem seu deslocamento.
+A condição Lento impede a criatura afetada de realizar Ataques de Oportunidade, mesmo quando outros efeitos aumentarem seu deslocamento.
 
 ### 3.15. Regras Específicas
 
-Raças, classes, magias, equipamentos
-e outros efeitos podem estabelecer
-regras específicas de deslocamento.
+Raças, classes, magias, equipamentos e outros efeitos podem estabelecer regras específicas de deslocamento.
 
-Essas regras podem modificar
-a ordem de aplicação, os limites,
-os custos e as restrições
-estabelecidas nesta seção.
+Essas regras podem modificar a ordem de aplicação, os limites, os custos e as restrições estabelecidas nesta seção.
 
-Regras específicas prevalecem
-sobre as regras gerais.
+Regras específicas prevalecem sobre as regras gerais.
 
 ---
 
@@ -1421,17 +964,11 @@ Cada tentativa de Esquiva consome uma Reação disponível do personagem.
 
 #### Esquiva contra Acertos Críticos
 
-Acertos críticos também podem ser evitados por meio
-da Esquiva.
+Acertos críticos também podem ser evitados por meio da Esquiva.
 
-Um resultado natural dentro da margem de acerto
-crítico aplicável garante o acerto automático contra
-a Classe de Armadura (CA), mas não impede que o
-defensor utilize sua Reação para Esquivar.
+Um resultado natural dentro da margem de acerto crítico aplicável garante o acerto automático contra a Classe de Armadura (CA), mas não impede que o defensor utilize sua Reação para Esquivar.
 
-A Esquiva segue sua regra convencional: se o resultado
-for igual ou superior ao resultado do ataque, o golpe
-é completamente evitado, incluindo todo o dano crítico.
+A Esquiva segue sua regra convencional: se o resultado for igual ou superior ao resultado do ataque, o golpe é completamente evitado, incluindo todo o dano crítico.
 
 #### Limite de Tentativas de Esquiva
 
@@ -1523,22 +1060,17 @@ Assim como a Esquiva, cada Bloqueio consome uma Reação disponível do personag
 
 O Bloqueio pode reduzir o dano recebido a zero.
 
-Caso a redução seja igual ou superior ao dano do ataque,
-o personagem não sofre dano.
+Caso a redução seja igual ou superior ao dano do ataque, o personagem não sofre dano.
 
-O dano final nunca pode ser negativo, e qualquer redução
-excedente é desconsiderada.
+O dano final nunca pode ser negativo, e qualquer redução excedente é desconsiderada.
 
 #### Interação entre Bloqueio e Resistência
 
-Quando um personagem utiliza o Bloqueio e possui
-Resistência ao tipo de dano recebido, a redução
-do Bloqueio é aplicada primeiro.
+Quando um personagem utiliza o Bloqueio e possui Resistência ao tipo de dano recebido, a redução do Bloqueio é aplicada primeiro.
 
 A Resistência é aplicada sobre o dano restante.
 
-Caso o resultado final possua um valor fracionário,
-ele deve ser arredondado para baixo.
+Caso o resultado final possua um valor fracionário, ele deve ser arredondado para baixo.
 
 Exemplo:
 
@@ -1551,14 +1083,11 @@ Exemplo:
 
 #### Redução Mínima do Bloqueio
 
-Modificadores negativos de Constituição são considerados
-normalmente no cálculo da redução de dano do Bloqueio.
+Modificadores negativos de Constituição são considerados normalmente no cálculo da redução de dano do Bloqueio.
 
 Entretanto, a redução total nunca pode ser inferior a zero.
 
-Caso a soma do modificador de Constituição com os bônus
-de escudos ou habilidades resulte em um valor negativo,
-a redução será considerada igual a zero.
+Caso a soma do modificador de Constituição com os bônus de escudos ou habilidades resulte em um valor negativo, a redução será considerada igual a zero.
 
 Exemplo:
 
@@ -1571,9 +1100,7 @@ Exemplo:
 
 #### Ataques que Podem ser Bloqueados
 
-O Bloqueio pode ser utilizado contra ataques diretos
-que possam ser fisicamente interceptados,
-independentemente de sua origem.
+O Bloqueio pode ser utilizado contra ataques diretos que possam ser fisicamente interceptados, independentemente de sua origem.
 
 Isso inclui:
 
@@ -1590,11 +1117,9 @@ O Bloqueio convencional não pode ser utilizado contra:
 - Danos contínuos causados por condições.
 - Efeitos que não possam ser fisicamente interceptados.
 
-Habilidades, equipamentos e efeitos específicos podem
-estabelecer exceções a essa regra.
+Habilidades, equipamentos e efeitos específicos podem estabelecer exceções a essa regra.
 
-Em situações ambíguas, o Mestre determina se o ataque
-pode ser bloqueado.
+Em situações ambíguas, o Mestre determina se o ataque pode ser bloqueado.
 
 #### Combinação de Esquiva e Bloqueio
 
@@ -1675,37 +1200,27 @@ O dano deve ser resolvido na seguinte ordem:
 7. Arredondar o resultado final para baixo e
    aplicar o dano.
 
-Valores fracionários devem ser preservados durante
-todas as etapas do cálculo.
+Valores fracionários devem ser preservados durante todas as etapas do cálculo.
 
-Nenhum componente de dano pode possuir valor
-inferior a zero.
+Nenhum componente de dano pode possuir valor inferior a zero.
 
 O dano final também nunca pode ser inferior a zero.
 
 ##### Distribuição das Reduções Numéricas
 
-Quando um ataque ou efeito causar múltiplos tipos
-de dano, cada componente deverá manter seu próprio
-valor durante a resolução.
+Quando um ataque ou efeito causar múltiplos tipos de dano, cada componente deverá manter seu próprio valor durante a resolução.
 
-Uma redução numérica não é multiplicada pela
-quantidade de tipos de dano presentes no ataque.
+Uma redução numérica não é multiplicada pela quantidade de tipos de dano presentes no ataque.
 
 ###### Reduções Numéricas Específicas
 
-Reduções específicas afetam exclusivamente os
-componentes de dano permitidos por suas regras.
+Reduções específicas afetam exclusivamente os componentes de dano permitidos por suas regras.
 
-Essas reduções são aplicadas antes das reduções
-numéricas gerais.
+Essas reduções são aplicadas antes das reduções numéricas gerais.
 
-Quando múltiplas reduções específicas forem
-aplicáveis ao mesmo ataque, devem ser resolvidas
-da mais restritiva para a mais abrangente.
+Quando múltiplas reduções específicas forem aplicáveis ao mesmo ataque, devem ser resolvidas da mais restritiva para a mais abrangente.
 
-A prioridade é determinada pela quantidade
-de tipos de dano que cada redução pode afetar.
+A prioridade é determinada pela quantidade de tipos de dano que cada redução pode afetar.
 
 | Prioridade | Tipos de Dano Afetados |
 |---|---|
@@ -1714,41 +1229,27 @@ de tipos de dano que cada redução pode afetar.
 | 3ª | Três tipos de dano |
 | Demais | Ordem crescente de abrangência |
 
-Caso duas ou mais reduções possuam a mesma
-prioridade, o defensor determina a ordem
-de aplicação entre elas.
+Caso duas ou mais reduções possuam a mesma prioridade, o defensor determina a ordem de aplicação entre elas.
 
-A escolha dessa ordem não permite a ativação
-retroativa de habilidades cujos momentos
-de ativação já tenham passado.
+A escolha dessa ordem não permite a ativação retroativa de habilidades cujos momentos de ativação já tenham passado.
 
-Quando uma redução específica puder afetar
-múltiplos componentes de dano, seu valor
-deverá ser distribuído proporcionalmente
-entre os componentes elegíveis restantes.
+Quando uma redução específica puder afetar múltiplos componentes de dano, seu valor deverá ser distribuído proporcionalmente entre os componentes elegíveis restantes.
 
-A redução efetivamente aplicada não pode
-superar a soma dos componentes elegíveis.
+A redução efetivamente aplicada não pode superar a soma dos componentes elegíveis.
 
 A distribuição segue a fórmula:
 
-Redução do componente = Redução efetiva x
-(Dano do componente / Dano total aplicável)
+Redução do componente = Redução efetiva x (Dano do componente / Dano total aplicável)
 
-Caso o dano total aplicável seja igual a zero,
-nenhuma redução adicional será aplicada.
+Caso o dano total aplicável seja igual a zero, nenhuma redução adicional será aplicada.
 
-Caso uma redução específica seja superior ao dano
-que pode afetar, seu valor excedente não poderá
-ser transferido para componentes incompatíveis.
+Caso uma redução específica seja superior ao dano que pode afetar, seu valor excedente não poderá ser transferido para componentes incompatíveis.
 
-Os valores fracionários devem ser preservados
-durante todas as etapas do cálculo.
+Os valores fracionários devem ser preservados durante todas as etapas do cálculo.
 
 Por exemplo:
 
-Um ataque causa 12 pontos de dano cortante e
-8 pontos de dano de Fogo.
+Um ataque causa 12 pontos de dano cortante e 8 pontos de dano de Fogo.
 
 Uma habilidade reduz 5 pontos de dano físico.
 
@@ -1771,8 +1272,7 @@ O defensor possui duas proteções:
   ou perfurante, distribuídos entre os componentes
   elegíveis.
 
-A Proteção A é aplicada primeiro, pois afeta
-uma quantidade menor de tipos de dano.
+A Proteção A é aplicada primeiro, pois afeta uma quantidade menor de tipos de dano.
 
 | Componente | Dano Original | Após Proteção A | Após Proteção B |
 |---|---|---|---|
@@ -1781,41 +1281,30 @@ uma quantidade menor de tipos de dano.
 | Fogo | 10 | 10 | 10 |
 | Total | 30 | 20 | 10 |
 
-O dano restante após as reduções numéricas
-específicas é de 10 pontos.
+O dano restante após as reduções numéricas específicas é de 10 pontos.
 
-As demais etapas de resolução do dano
-são aplicadas normalmente.
+As demais etapas de resolução do dano são aplicadas normalmente.
 
-Regras específicas podem estabelecer
-exceções à ordem e à distribuição das reduções.
+Regras específicas podem estabelecer exceções à ordem e à distribuição das reduções.
 ###### Reduções Numéricas Gerais
 
-Reduções numéricas gerais são distribuídas
-proporcionalmente entre os componentes de dano
-que podem ser afetados.
+Reduções numéricas gerais são distribuídas proporcionalmente entre os componentes de dano que podem ser afetados.
 
-A proporção deve considerar os valores restantes
-após a aplicação das reduções numéricas específicas.
+A proporção deve considerar os valores restantes após a aplicação das reduções numéricas específicas.
 
-A redução efetivamente aplicada não pode superar
-a soma dos componentes de dano aplicáveis.
+A redução efetivamente aplicada não pode superar a soma dos componentes de dano aplicáveis.
 
 A distribuição segue a fórmula:
 
-Redução do componente = Redução efetiva x
-(Dano do componente / Dano total aplicável)
+Redução do componente = Redução efetiva x (Dano do componente / Dano total aplicável)
 
-Caso o dano total aplicável seja igual a zero,
-nenhuma redução adicional será aplicada.
+Caso o dano total aplicável seja igual a zero, nenhuma redução adicional será aplicada.
 
 Por exemplo:
 
-Um ataque causa 12 pontos de dano cortante e
-8 pontos de dano de Fogo.
+Um ataque causa 12 pontos de dano cortante e 8 pontos de dano de Fogo.
 
-O defensor utiliza um Bloqueio que reduz
-5 pontos de dano.
+O defensor utiliza um Bloqueio que reduz 5 pontos de dano.
 
 - Dano total original: 20.
 - Proporção do dano cortante: 60%.
@@ -1828,38 +1317,29 @@ O defensor utiliza um Bloqueio que reduz
 
 ###### Limitações
 
-A distribuição proporcional deve considerar
-apenas os componentes que a redução pode afetar.
+A distribuição proporcional deve considerar apenas os componentes que a redução pode afetar.
 
 Nenhum componente pode possuir dano negativo.
 
-Regras específicas podem estabelecer métodos
-diferentes de distribuição.
+Regras específicas podem estabelecer métodos diferentes de distribuição.
 
 ##### Reduções Proporcionais
 
-Reduções proporcionais provenientes de fontes
-distintas são aplicadas sucessivamente,
-e não somadas.
+Reduções proporcionais provenientes de fontes distintas são aplicadas sucessivamente, e não somadas.
 
-Por exemplo, duas reduções de 50% aplicadas
-sobre um dano de 40 resultam em:
+Por exemplo, duas reduções de 50% aplicadas sobre um dano de 40 resultam em:
 
 - Dano original: 40.
 - Após a primeira redução: 20.
 - Após a segunda redução: 10.
 - Dano final: 10.
 
-Quando um ataque possuir múltiplos tipos de dano,
-cada redução proporcional deverá ser aplicada
-individualmente aos componentes que puder afetar.
+Quando um ataque possuir múltiplos tipos de dano, cada redução proporcional deverá ser aplicada individualmente aos componentes que puder afetar.
 
-Os valores fracionários resultantes devem ser
-preservados até o cálculo do dano total final.
+Os valores fracionários resultantes devem ser preservados até o cálculo do dano total final.
 ##### Resistência, Vulnerabilidade e Imunidade
 
-Resistência, Vulnerabilidade e Imunidade modificam
-o dano recebido conforme o tipo de dano correspondente.
+Resistência, Vulnerabilidade e Imunidade modificam o dano recebido conforme o tipo de dano correspondente.
 
 | Mecânica | Efeito |
 |---|---|
@@ -1867,23 +1347,17 @@ o dano recebido conforme o tipo de dano correspondente.
 | Vulnerabilidade | Dobra o dano recebido |
 | Imunidade | Reduz o dano recebido a zero |
 
-Essas mecânicas são aplicadas após as reduções
-numéricas e proporcionais de dano.
+Essas mecânicas são aplicadas após as reduções numéricas e proporcionais de dano.
 
 ###### Acúmulo e Interação
 
-Múltiplas fontes de Resistência ao mesmo tipo
-de dano não se acumulam.
+Múltiplas fontes de Resistência ao mesmo tipo de dano não se acumulam.
 
-Múltiplas fontes de Vulnerabilidade ao mesmo tipo
-de dano também não se acumulam.
+Múltiplas fontes de Vulnerabilidade ao mesmo tipo de dano também não se acumulam.
 
-Quando Resistência e Vulnerabilidade forem
-simultaneamente aplicáveis ao mesmo dano,
-ambas se anulam.
+Quando Resistência e Vulnerabilidade forem simultaneamente aplicáveis ao mesmo dano, ambas se anulam.
 
-A Imunidade prevalece sobre a Resistência
-e a Vulnerabilidade.
+A Imunidade prevalece sobre a Resistência e a Vulnerabilidade.
 
 | Características Aplicáveis | Multiplicador |
 |---|---|
@@ -1896,25 +1370,17 @@ e a Vulnerabilidade.
 | Vulnerabilidade e Imunidade | x0 |
 | Resistência, Vulnerabilidade e Imunidade | x0 |
 
-Resistências podem ser combinadas com outras
-reduções numéricas ou proporcionais que não
-sejam classificadas como Resistência.
+Resistências podem ser combinadas com outras reduções numéricas ou proporcionais que não sejam classificadas como Resistência.
 
 ###### Múltiplos Tipos de Dano
 
-Quando um ataque ou efeito causar mais de um
-tipo de dano, cada tipo deverá ser considerado
-individualmente para a aplicação de Resistência,
-Vulnerabilidade e Imunidade.
+Quando um ataque ou efeito causar mais de um tipo de dano, cada tipo deverá ser considerado individualmente para a aplicação de Resistência, Vulnerabilidade e Imunidade.
 
-A proteção ou fraqueza relacionada a um tipo
-de dano não modifica automaticamente os demais
-tipos de dano presentes no mesmo ataque.
+A proteção ou fraqueza relacionada a um tipo de dano não modifica automaticamente os demais tipos de dano presentes no mesmo ataque.
 
 Por exemplo:
 
-Uma espada encantada causa 12 pontos de dano
-cortante e 8 pontos de dano de Fogo.
+Uma espada encantada causa 12 pontos de dano cortante e 8 pontos de dano de Fogo.
 
 Caso o alvo possua Resistência a Fogo:
 
@@ -1928,20 +1394,15 @@ Caso o alvo possua Imunidade a Fogo:
 - Dano de Fogo: 0.
 - Dano total recebido: 12.
 
-Após a aplicação de todas as reduções, Resistências,
-Vulnerabilidades e Imunidades, os componentes
-restantes devem ser somados.
+Após a aplicação de todas as reduções, Resistências, Vulnerabilidades e Imunidades, os componentes restantes devem ser somados.
 
-O arredondamento para baixo ocorre somente após
-a soma de todos os componentes de dano.
+O arredondamento para baixo ocorre somente após a soma de todos os componentes de dano.
 
-Valores individuais não devem ser arredondados
-durante as etapas intermediárias.
+Valores individuais não devem ser arredondados durante as etapas intermediárias.
 
 Por exemplo:
 
-Um ataque causa 7 pontos de dano cortante e
-3 pontos de dano de Fogo.
+Um ataque causa 7 pontos de dano cortante e 3 pontos de dano de Fogo.
 
 Uma redução numérica geral de 5 pontos é aplicada.
 
@@ -1958,18 +1419,13 @@ Caso o alvo também possua Resistência a Fogo:
 
 ###### Efeitos que Ignoram Proteções
 
-Uma habilidade ou efeito que ignore Resistências
-não ignora automaticamente Imunidades.
+Uma habilidade ou efeito que ignore Resistências não ignora automaticamente Imunidades.
 
-Ignorar Resistência também não remove
-Vulnerabilidades aplicáveis ao dano causado.
+Ignorar Resistência também não remove Vulnerabilidades aplicáveis ao dano causado.
 
-Caso uma Resistência seja ignorada, ela não
-participará do cálculo do dano.
+Caso uma Resistência seja ignorada, ela não participará do cálculo do dano.
 
-Habilidades, magias, equipamentos, artefatos
-e outros efeitos podem estabelecer exceções
-específicas a essas regras.
+Habilidades, magias, equipamentos, artefatos e outros efeitos podem estabelecer exceções específicas a essas regras.
 
 ##### Exemplo de Reduções Combinadas
 
@@ -1994,21 +1450,13 @@ Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ## 10. Ataque de Oportunidade
 
-Sempre que uma criatura sair voluntariamente
-do alcance corpo a corpo de um inimigo sem
-utilizar uma habilidade que permita isso,
-o oponente pode utilizar sua Reação para
-realizar um ataque corpo a corpo.
+Sempre que uma criatura sair voluntariamente do alcance corpo a corpo de um inimigo sem utilizar uma habilidade que permita isso, o oponente pode utilizar sua Reação para realizar um ataque corpo a corpo.
 
-Cada Ataque de Oportunidade consome uma
-Reação disponível do personagem.
+Cada Ataque de Oportunidade consome uma Reação disponível do personagem.
 
 ### Alcance do Ataque de Oportunidade
 
-O alcance utilizado para determinar
-um Ataque de Oportunidade corresponde
-ao alcance corpo a corpo do ataque
-que será realizado.
+O alcance utilizado para determinar um Ataque de Oportunidade corresponde ao alcance corpo a corpo do ataque que será realizado.
 
 Por exemplo:
 
@@ -2017,31 +1465,19 @@ Por exemplo:
 - Uma arma com a propriedade Alcance
   possui alcance padrão de 3 metros.
 
-O Ataque de Oportunidade é realizado
-imediatamente antes de a criatura sair
-do alcance aplicável.
+O Ataque de Oportunidade é realizado imediatamente antes de a criatura sair do alcance aplicável.
 
-Entrar no alcance corpo a corpo de um inimigo
-não provoca automaticamente um Ataque
-de Oportunidade.
+Entrar no alcance corpo a corpo de um inimigo não provoca automaticamente um Ataque de Oportunidade.
 
 ### Limitações
 
-Movimentos forçados e teletransportes
-não provocam Ataques de Oportunidade.
+Movimentos forçados e teletransportes não provocam Ataques de Oportunidade.
 
-Movimentos voluntários concedidos
-por habilidades podem provocar
-Ataques de Oportunidade, salvo
-quando uma regra específica
-estabelecer o contrário.
+Movimentos voluntários concedidos por habilidades podem provocar Ataques de Oportunidade, salvo quando uma regra específica estabelecer o contrário.
 
-O personagem deve possuir uma Reação disponível
-e respeitar os requisitos do ataque utilizado.
+O personagem deve possuir uma Reação disponível e respeitar os requisitos do ataque utilizado.
 
-Habilidades específicas podem modificar
-os gatilhos, o alcance e as demais regras
-dos Ataques de Oportunidade.
+Habilidades específicas podem modificar os gatilhos, o alcance e as demais regras dos Ataques de Oportunidade.
 
 
 
@@ -2062,8 +1498,7 @@ Essa opção representa um personagem focado exclusivamente em sobreviver durant
 
 ## 12. Vantagem e Desvantagem
 
-Diversas habilidades, condições e circunstâncias
-podem conceder Vantagem ou Desvantagem.
+Diversas habilidades, condições e circunstâncias podem conceder Vantagem ou Desvantagem.
 
 ### 12.1. Vantagem
 
@@ -2075,22 +1510,15 @@ Role dois d20 e utilize o menor resultado.
 
 ### 12.3. Acúmulo e Anulação
 
-Múltiplas fontes de Vantagem não se acumulam
-entre si.
+Múltiplas fontes de Vantagem não se acumulam entre si.
 
-Múltiplas fontes de Desvantagem também não se
-acumulam entre si.
+Múltiplas fontes de Desvantagem também não se acumulam entre si.
 
-Quando uma mesma rolagem possuir pelo menos uma
-fonte de Vantagem e uma fonte de Desvantagem,
-ambas as mecânicas são anuladas.
+Quando uma mesma rolagem possuir pelo menos uma fonte de Vantagem e uma fonte de Desvantagem, ambas as mecânicas são anuladas.
 
-Nesse caso, o personagem realiza a rolagem
-utilizando apenas um d20, independentemente
-da quantidade de fontes de cada tipo.
+Nesse caso, o personagem realiza a rolagem utilizando apenas um d20, independentemente da quantidade de fontes de cada tipo.
 
-Apenas fontes aplicáveis à rolagem em questão
-devem ser consideradas.
+Apenas fontes aplicáveis à rolagem em questão devem ser consideradas.
 
 #### Exemplos
 
@@ -2107,30 +1535,21 @@ devem ser consideradas.
 
 ### 12.4. Bônus e Penalidades Numéricas
 
-Vantagem e Desvantagem são mecânicas distintas
-dos bônus e penalidades numéricas.
+Vantagem e Desvantagem são mecânicas distintas dos bônus e penalidades numéricas.
 
-Bônus numéricos acrescentam valores ao resultado
-da rolagem.
+Bônus numéricos acrescentam valores ao resultado da rolagem.
 
-Penalidades numéricas subtraem valores do resultado
-da rolagem.
+Penalidades numéricas subtraem valores do resultado da rolagem.
 
-O cancelamento entre Vantagem e Desvantagem não
-remove os bônus ou penalidades numéricas aplicáveis.
+O cancelamento entre Vantagem e Desvantagem não remove os bônus ou penalidades numéricas aplicáveis.
 
-Um personagem pode receber Vantagem ou Desvantagem
-e, simultaneamente, receber bônus ou penalidades
-numéricas na mesma rolagem.
+Um personagem pode receber Vantagem ou Desvantagem e, simultaneamente, receber bônus ou penalidades numéricas na mesma rolagem.
 
 #### Acúmulo de Efeitos Distintos
 
-Bônus e penalidades numéricas provenientes de
-efeitos distintos podem ser acumulados, desde
-que sejam aplicáveis à mesma rolagem ou valor.
+Bônus e penalidades numéricas provenientes de efeitos distintos podem ser acumulados, desde que sejam aplicáveis à mesma rolagem ou valor.
 
-Os modificadores aplicáveis são somados
-algebricamente.
+Os modificadores aplicáveis são somados algebricamente.
 
 Por exemplo:
 
@@ -2140,65 +1559,45 @@ Por exemplo:
 
 #### Acúmulo de Efeitos Iguais ou Equivalentes
 
-Aplicações repetidas de um mesmo efeito ou de
-efeitos equivalentes não se acumulam automaticamente.
+Aplicações repetidas de um mesmo efeito ou de efeitos equivalentes não se acumulam automaticamente.
 
-Essa restrição também se aplica quando os efeitos
-são provenientes de personagens diferentes.
+Essa restrição também se aplica quando os efeitos são provenientes de personagens diferentes.
 
 Entre bônus não cumulativos, prevalece o maior valor.
 
-Entre penalidades não cumulativas, prevalece
-a penalidade mais intensa.
+Entre penalidades não cumulativas, prevalece a penalidade mais intensa.
 
-A equivalência entre efeitos deve considerar
-suas regras e características, e não apenas
-seus valores numéricos.
+A equivalência entre efeitos deve considerar suas regras e características, e não apenas seus valores numéricos.
 
-Em situações ambíguas, cabe ao Mestre determinar
-se os efeitos são equivalentes.
+Em situações ambíguas, cabe ao Mestre determinar se os efeitos são equivalentes.
 
 #### Duração dos Efeitos Não Cumulativos
 
-Efeitos que deixam de contribuir para o valor
-final devido às regras de acúmulo continuam
-seguindo suas durações e condições originais.
+Efeitos que deixam de contribuir para o valor final devido às regras de acúmulo continuam seguindo suas durações e condições originais.
 
-Caso o efeito mais intenso termine, outro efeito
-não cumulativo que ainda esteja ativo poderá
-voltar a contribuir para o valor final.
+Caso o efeito mais intenso termine, outro efeito não cumulativo que ainda esteja ativo poderá voltar a contribuir para o valor final.
 
 Por exemplo:
 
-Um personagem recebe duas aplicações de um mesmo
-efeito, uma concedendo +2 e outra concedendo +3.
+Um personagem recebe duas aplicações de um mesmo efeito, uma concedendo +2 e outra concedendo +3.
 
-Enquanto ambas estiverem ativas, considera-se
-apenas o bônus de +3.
+Enquanto ambas estiverem ativas, considera-se apenas o bônus de +3.
 
-Caso o efeito de +3 termine enquanto o efeito
-de +2 permanecer ativo, considera-se o bônus de +2.
+Caso o efeito de +3 termine enquanto o efeito de +2 permanecer ativo, considera-se o bônus de +2.
 
 #### Regras Específicas de Acúmulo
 
-As regras gerais de acúmulo não substituem
-as regras específicas de outras mecânicas.
+As regras gerais de acúmulo não substituem as regras específicas de outras mecânicas.
 
-Proficiência, Especialização, Classe de Armadura,
-margens de acerto crítico, reduções de dano,
-resistências, condições e demais efeitos seguem
-suas respectivas regras.
+Proficiência, Especialização, Classe de Armadura, margens de acerto crítico, reduções de dano, resistências, condições e demais efeitos seguem suas respectivas regras.
 
-Regras específicas podem permitir, restringir
-ou impedir o acúmulo de determinados modificadores.
+Regras específicas podem permitir, restringir ou impedir o acúmulo de determinados modificadores.
 
-Nesses casos, a regra específica prevalece sobre
-a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ### 12.5. Interação com a Percepção Passiva
 
-Na Percepção Passiva, Vantagem e Desvantagem
-seguem as regras de acúmulo e anulação.
+Na Percepção Passiva, Vantagem e Desvantagem seguem as regras de acúmulo e anulação.
 
 - Uma ou mais fontes de Vantagem: +5.
 - Uma ou mais fontes de Desvantagem: -5.
@@ -2209,12 +1608,9 @@ Os demais modificadores aplicáveis são preservados.
 
 ### 12.6. Regras Específicas
 
-Habilidades, magias, condições, equipamentos,
-artefatos e outros efeitos podem estabelecer
-exceções às regras gerais de Vantagem e Desvantagem.
+Habilidades, magias, condições, equipamentos, artefatos e outros efeitos podem estabelecer exceções às regras gerais de Vantagem e Desvantagem.
 
-Nesses casos, a regra específica prevalece sobre
-a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 
@@ -2355,20 +1751,15 @@ Quando um ataque obtém um resultado natural 1 no d20:
 
 ### Consequências Narrativas
 
-O Mestre poderá narrar pequenas consequências
-apropriadas à situação, sem causar punições
-excessivas ao personagem.
+O Mestre poderá narrar pequenas consequências apropriadas à situação, sem causar punições excessivas ao personagem.
 
-Essas consequências são opcionais e não fazem
-parte obrigatória da resolução de uma falha crítica.
+Essas consequências são opcionais e não fazem parte obrigatória da resolução de uma falha crítica.
 
 ### Resultados Naturais em Outros Testes
 
-As regras gerais de acerto e falha crítica aplicam-se
-exclusivamente às jogadas de ataque.
+As regras gerais de acerto e falha crítica aplicam-se exclusivamente às jogadas de ataque.
 
-Resultados naturais de 1 e 20 não representam
-automaticamente falha ou sucesso em:
+Resultados naturais de 1 e 20 não representam automaticamente falha ou sucesso em:
 
 - Testes de atributo.
 - Testes de perícia.
@@ -2378,19 +1769,13 @@ automaticamente falha ou sucesso em:
 - Testes de concentração.
 - Rolagens de iniciativa.
 
-Essas rolagens seguem suas respectivas regras,
-considerando o resultado total e os modificadores
-aplicáveis.
+Essas rolagens seguem suas respectivas regras, considerando o resultado total e os modificadores aplicáveis.
 
 ### Regras Específicas
 
-Habilidades, magias, condições, equipamentos,
-artefatos e outras mecânicas podem estabelecer
-efeitos específicos para determinados resultados
-naturais no d20.
+Habilidades, magias, condições, equipamentos, artefatos e outras mecânicas podem estabelecer efeitos específicos para determinados resultados naturais no d20.
 
-Nesses casos, a regra específica prevalece sobre
-a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 
@@ -2517,8 +1902,7 @@ Quando uma magia exige um teste de resistência:
 
 **1d20 + Destreza + Bônus de Proficiência (quando proficiente)**
 
-Caso o personagem possua Especialização em Furtividade,
-o Bônus de Proficiência é duplicado.
+Caso o personagem possua Especialização em Furtividade, o Bônus de Proficiência é duplicado.
 
 A Furtividade é utilizada para se esconder, evitar a detecção e permanecer despercebido.
 
@@ -2589,9 +1973,7 @@ Regras específicas de habilidades ou efeitos prevalecem sobre essas regras gera
 
 #### 17.8.5. Estados de Percepção
 
-A percepção de uma criatura é
-determinada individualmente em
-relação a cada observador.
+A percepção de uma criatura é determinada individualmente em relação a cada observador.
 
 Uma criatura pode estar:
 
@@ -2600,24 +1982,15 @@ Uma criatura pode estar:
 - Escondida: conseguiu evitar a detecção do observador.
 - Detectada: teve sua presença ou localização identificada pelo observador.
 
-Esses estados não são necessariamente
-exclusivos.
+Esses estados não são necessariamente exclusivos.
 
-Uma criatura pode estar Invisível
-e Escondida simultaneamente, assim
-como pode estar Invisível e ter
-sua localização conhecida.
+Uma criatura pode estar Invisível e Escondida simultaneamente, assim como pode estar Invisível e ter sua localização conhecida.
 
-Estar Escondido ou Detectado
-representa um estado de percepção
-relativo ao observador, e não
-uma condição universal independente.
+Estar Escondido ou Detectado representa um estado de percepção relativo ao observador, e não uma condição universal independente.
 
 #### 17.8.6. Níveis de Conhecimento da Localização
 
-O conhecimento que um observador
-possui sobre outra criatura pode
-ser classificado da seguinte forma:
+O conhecimento que um observador possui sobre outra criatura pode ser classificado da seguinte forma:
 
 | Estado | Informação Disponível |
 |---|---|
@@ -2626,62 +1999,31 @@ ser classificado da seguinte forma:
 | Localização exata | Conhece a posição atual da criatura |
 | Percepção efetiva | Consegue perceber a criatura com precisão suficiente para combater normalmente |
 
-Identificar a localização de uma
-criatura não concede automaticamente
-percepção efetiva sobre ela.
+Identificar a localização de uma criatura não concede automaticamente percepção efetiva sobre ela.
 
-O grau de informação obtido depende
-dos sentidos disponíveis, das
-circunstâncias e das regras
-da habilidade utilizada.
+O grau de informação obtido depende dos sentidos disponíveis, das circunstâncias e das regras da habilidade utilizada.
 
-O Mestre determina as informações
-obtidas quando não houver uma
-regra específica.
+O Mestre determina as informações obtidas quando não houver uma regra específica.
 
 #### 17.8.7. Detecção de Criaturas Invisíveis
 
-Uma criatura Invisível ainda pode
-ser detectada por meio de sons,
-rastros, alterações ambientais
-ou sentidos especiais.
+Uma criatura Invisível ainda pode ser detectada por meio de sons, rastros, alterações ambientais ou sentidos especiais.
 
-A Invisibilidade não concede
-automaticamente sucesso em testes
-de Furtividade.
+A Invisibilidade não concede automaticamente sucesso em testes de Furtividade.
 
-Quando uma criatura Invisível
-utilizar Furtividade, sua detecção
-segue as regras convencionais
-de Percepção Ativa e Passiva,
-considerando os sentidos disponíveis
-ao observador.
+Quando uma criatura Invisível utilizar Furtividade, sua detecção segue as regras convencionais de Percepção Ativa e Passiva, considerando os sentidos disponíveis ao observador.
 
-Um teste de Percepção não permite
-enxergar uma criatura Invisível
-por meios visuais convencionais.
+Um teste de Percepção não permite enxergar uma criatura Invisível por meios visuais convencionais.
 
-Entretanto, pode permitir identificar
-sua presença ou localização por
-meio de outros sinais perceptíveis.
+Entretanto, pode permitir identificar sua presença ou localização por meio de outros sinais perceptíveis.
 
 #### 17.8.8. Percepção Efetiva em Combate
 
-Uma criatura possui percepção efetiva
-quando consegue perceber seu alvo
-com precisão suficiente para
-combater normalmente.
+Uma criatura possui percepção efetiva quando consegue perceber seu alvo com precisão suficiente para combater normalmente.
 
-A percepção efetiva pode ser
-obtida por meio de visão adequada,
-sentidos especiais, magias ou
-habilidades que concedam essa
-capacidade.
+A percepção efetiva pode ser obtida por meio de visão adequada, sentidos especiais, magias ou habilidades que concedam essa capacidade.
 
-Conhecer apenas a localização
-aproximada ou exata do alvo
-não é suficiente para neutralizar
-os modificadores da Invisibilidade.
+Conhecer apenas a localização aproximada ou exata do alvo não é suficiente para neutralizar os modificadores da Invisibilidade.
 
 | Percepção do Observador | Ataques contra o Invisível | Ataques do Invisível contra o Observador |
 |---|---|---|
@@ -2690,69 +2032,39 @@ os modificadores da Invisibilidade.
 | Localização exata | Desvantagem | Vantagem |
 | Percepção efetiva | Sem modificador de Invisibilidade | Sem modificador de Invisibilidade |
 
-Outras fontes de Vantagem e
-Desvantagem continuam sendo
-aplicadas normalmente.
+Outras fontes de Vantagem e Desvantagem continuam sendo aplicadas normalmente.
 
 #### 17.8.9. Ataques contra Alvos não Localizados
 
-Quando uma criatura não conhecer
-a localização exata de seu alvo,
-poderá tentar atacar uma posição
-presumida.
+Quando uma criatura não conhecer a localização exata de seu alvo, poderá tentar atacar uma posição presumida.
 
-A posição escolhida deve respeitar
-os requisitos de alcance, cobertura
-e direcionamento do ataque.
+A posição escolhida deve respeitar os requisitos de alcance, cobertura e direcionamento do ataque.
 
-Caso o alvo não esteja na posição
-escolhida, o ataque erra automaticamente,
-independentemente de seu resultado.
+Caso o alvo não esteja na posição escolhida, o ataque erra automaticamente, independentemente de seu resultado.
 
-Caso esteja na posição escolhida,
-o ataque será resolvido conforme
-as regras convencionais e os
-modificadores aplicáveis.
+Caso esteja na posição escolhida, o ataque será resolvido conforme as regras convencionais e os modificadores aplicáveis.
 
-Um Acerto Crítico não permite
-atingir um alvo ausente da
-posição atacada.
+Um Acerto Crítico não permite atingir um alvo ausente da posição atacada.
 
-Os recursos utilizados para realizar
-o ataque são consumidos normalmente.
+Os recursos utilizados para realizar o ataque são consumidos normalmente.
 
 #### 17.8.10. Compartilhamento de Informações
 
-Uma criatura pode comunicar aos
-aliados as informações que possui
-sobre a presença ou localização
-de outra criatura.
+Uma criatura pode comunicar aos aliados as informações que possui sobre a presença ou localização de outra criatura.
 
-As informações compartilhadas
-correspondem ao conhecimento
-disponível no momento da comunicação.
+As informações compartilhadas correspondem ao conhecimento disponível no momento da comunicação.
 
-Conhecer uma localização informada
-por outra criatura não concede
-automaticamente percepção efetiva.
+Conhecer uma localização informada por outra criatura não concede automaticamente percepção efetiva.
 
-A detecção e a percepção continuam
-sendo determinadas individualmente
-para cada observador.
+A detecção e a percepção continuam sendo determinadas individualmente para cada observador.
 
 #### 17.8.11. Regras Específicas
 
-Sentidos especiais, magias,
-habilidades e condições podem
-estabelecer regras específicas
-de percepção e detecção.
+Sentidos especiais, magias, habilidades e condições podem estabelecer regras específicas de percepção e detecção.
 
-Essas regras possuem prioridade
-sobre as regras gerais.
+Essas regras possuem prioridade sobre as regras gerais.
 
-As regras completas da condição
-Invisível estão disponíveis no
-Capítulo 6.
+As regras completas da condição Invisível estão disponíveis no Capítulo 6.
 
 ### 17.9. Bloqueio
 
@@ -2789,17 +2101,11 @@ Exemplos:
 
 #### 17.10.1. Falhas Automáticas
 
-Algumas condições e habilidades podem
-determinar que uma criatura falhe
-automaticamente em determinados testes.
+Algumas condições e habilidades podem determinar que uma criatura falhe automaticamente em determinados testes.
 
-Quando uma falha automática for aplicável,
-não será necessário realizar a rolagem,
-salvo quando uma regra específica determinar
-o contrário.
+Quando uma falha automática for aplicável, não será necessário realizar a rolagem, salvo quando uma regra específica determinar o contrário.
 
-Uma falha automática não pode ser anulada
-por:
+Uma falha automática não pode ser anulada por:
 
 - Vantagem.
 - Bônus de Proficiência.
@@ -2807,33 +2113,21 @@ por:
 - Bônus numéricos.
 - Bônus provenientes de Cobertura.
 
-Falhas automáticas não são consideradas
-Falhas Críticas.
+Falhas automáticas não são consideradas Falhas Críticas.
 
-As consequências da falha são determinadas
-pela habilidade ou efeito responsável
-pelo teste.
+As consequências da falha são determinadas pela habilidade ou efeito responsável pelo teste.
 
 #### 17.10.2. Condições e Testes de Resistência
 
-Condições podem provocar Desvantagem
-ou falhas automáticas em determinados
-Testes de Resistência.
+Condições podem provocar Desvantagem ou falhas automáticas em determinados Testes de Resistência.
 
-A condição Incapacitado, por si só,
-não provoca falhas automáticas.
+A condição Incapacitado, por si só, não provoca falhas automáticas.
 
-As condições Paralisado, Inconsciente
-e Petrificado provocam falhas automáticas
-nos Testes de Resistência de Força
-e Destreza.
+As condições Paralisado, Inconsciente e Petrificado provocam falhas automáticas nos Testes de Resistência de Força e Destreza.
 
-As demais penalidades devem seguir
-as descrições das respectivas condições
-no Capítulo 6.
+As demais penalidades devem seguir as descrições das respectivas condições no Capítulo 6.
 
-Regras específicas podem estabelecer
-exceções.
+Regras específicas podem estabelecer exceções.
 
 ### 17.11. Cálculo do Dano
 
@@ -2920,16 +2214,11 @@ Após o cálculo do dano original, são aplicadas as regras de redução de dano
 
 ### 17.12. Alcance e Distância dos Ataques
 
-O alcance determina a distância máxima na qual
-um ataque pode atingir seu alvo.
+O alcance determina a distância máxima na qual um ataque pode atingir seu alvo.
 
-Um ataque não pode ser realizado contra um alvo
-fora de seu alcance máximo, salvo quando uma
-regra específica permitir.
+Um ataque não pode ser realizado contra um alvo fora de seu alcance máximo, salvo quando uma regra específica permitir.
 
-Vantagem, bônus numéricos e acertos críticos
-não permitem ultrapassar o alcance máximo
-de um ataque.
+Vantagem, bônus numéricos e acertos críticos não permitem ultrapassar o alcance máximo de um ataque.
 
 #### 17.12.1. Ataques Corpo a Corpo
 
@@ -2941,15 +2230,11 @@ de um ataque.
 | Ataque natural | Conforme sua descrição |
 | Habilidade especial | Conforme sua descrição |
 
-Uma arma pode atingir alvos em qualquer
-distância dentro de seu alcance, salvo
-quando possuir uma restrição específica.
+Uma arma pode atingir alvos em qualquer distância dentro de seu alcance, salvo quando possuir uma restrição específica.
 
 #### 17.12.2. Ataques à Distância
 
-Armas que possuem dois valores de alcance
-utilizam o primeiro como alcance normal
-e o segundo como alcance máximo.
+Armas que possuem dois valores de alcance utilizam o primeiro como alcance normal e o segundo como alcance máximo.
 
 | Distância | Efeito |
 |---|---|
@@ -2965,21 +2250,16 @@ Uma arma possui alcance de 18/54 metros.
 - Acima de 18 e até 54 metros: ataque com Desvantagem.
 - Acima de 54 metros: ataque impossível.
 
-Essas regras também se aplicam às armas
-arremessadas e às armas de fogo que utilizem
-dois valores de alcance.
+Essas regras também se aplicam às armas arremessadas e às armas de fogo que utilizem dois valores de alcance.
 
 #### 17.12.3. Ataques à Distância em Combate Próximo
 
-Um personagem sofre Desvantagem em ataques
-à distância quando existir uma criatura hostil
-a até 1,5 metro dele que:
+Um personagem sofre Desvantagem em ataques à distância quando existir uma criatura hostil a até 1,5 metro dele que:
 
 - Possa percebê-lo.
 - Não esteja incapacitada.
 
-A criatura hostil não precisa ser o alvo
-do ataque realizado.
+A criatura hostil não precisa ser o alvo do ataque realizado.
 
 Essa regra se aplica a:
 
@@ -2988,131 +2268,94 @@ Essa regra se aplica a:
 - Ataques com armas arremessadas.
 - Ataques mágicos à distância.
 
-Magias e habilidades que exigem apenas
-Testes de Resistência não recebem
-automaticamente essa penalidade.
+Magias e habilidades que exigem apenas Testes de Resistência não recebem automaticamente essa penalidade.
 
 #### 17.12.4. Vantagem e Desvantagem
 
-Desvantagens provenientes da distância
-e de ameaças próximas seguem as regras
-convencionais de Vantagem e Desvantagem.
+Desvantagens provenientes da distância e de ameaças próximas seguem as regras convencionais de Vantagem e Desvantagem.
 
 Múltiplas fontes de Desvantagem não se acumulam.
 
-A existência simultânea de Vantagem
-e Desvantagem resulta em uma rolagem normal.
+A existência simultânea de Vantagem e Desvantagem resulta em uma rolagem normal.
 
-O cancelamento de Desvantagem não permite
-realizar ataques contra alvos fora
-do alcance máximo.
+O cancelamento de Desvantagem não permite realizar ataques contra alvos fora do alcance máximo.
 
 #### 17.12.5. Alcance das Magias
 
-Magias e habilidades mágicas utilizam
-o alcance estabelecido em suas descrições.
+Magias e habilidades mágicas utilizam o alcance estabelecido em suas descrições.
 
-A divisão entre alcance normal e alcance máximo
-não é aplicada automaticamente às magias.
+A divisão entre alcance normal e alcance máximo não é aplicada automaticamente às magias.
 
-Quando uma magia possuir dois valores
-de alcance, devem ser respeitadas suas
-regras específicas.
+Quando uma magia possuir dois valores de alcance, devem ser respeitadas suas regras específicas.
 
 Alcance e área de efeito são medidas distintas.
 
-O alcance determina a distância na qual
-o alvo ou ponto de origem da magia pode
-ser selecionado.
+O alcance determina a distância na qual o alvo ou ponto de origem da magia pode ser selecionado.
 
-A área de efeito determina a região afetada
-a partir desse ponto de origem.
+A área de efeito determina a região afetada a partir desse ponto de origem.
 
 Por exemplo:
 
-Uma magia possui alcance de 18 metros
-e área circular com raio de 3 metros.
+Uma magia possui alcance de 18 metros e área circular com raio de 3 metros.
 
-Seu ponto de origem pode ser posicionado
-a até 18 metros do conjurador.
+Seu ponto de origem pode ser posicionado a até 18 metros do conjurador.
 
-Parte da área de efeito poderá se estender
-além dessa distância, respeitando as demais
-regras da magia.
+Parte da área de efeito poderá se estender além dessa distância, respeitando as demais regras da magia.
 
-As regras de Cobertura e propagação
-de efeitos continuam aplicáveis.
+As regras de Cobertura e propagação de efeitos continuam aplicáveis.
 
 #### 17.12.6. Regras Específicas
 
-Habilidades, magias, equipamentos, artefatos
-e outras características podem modificar
-o alcance dos ataques ou eliminar determinadas
-penalidades relacionadas à distância.
+Habilidades, magias, equipamentos, artefatos e outras características podem modificar o alcance dos ataques ou eliminar determinadas penalidades relacionadas à distância.
 
-Nesses casos, a regra específica prevalece
-sobre a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ### 17.13. Classificação dos Testes
 
-As regras do sistema distinguem testes de
-atributo, testes de perícia, Testes de
-Resistência e jogadas de ataque.
+As regras do sistema distinguem testes de atributo, testes de perícia, Testes de Resistência e jogadas de ataque.
 
-Essas categorias possuem funções distintas,
-mesmo quando utilizam o mesmo atributo.
+Essas categorias possuem funções distintas, mesmo quando utilizam o mesmo atributo.
 
 #### 17.13.1. Testes Físicos
 
-Testes físicos são testes de atributo ou
-perícia que utilizam:
+Testes físicos são testes de atributo ou perícia que utilizam:
 
 - Força.
 - Destreza.
 - Constituição.
 
-A expressão testes físicos não inclui
-automaticamente jogadas de ataque ou
-Testes de Resistência.
+A expressão testes físicos não inclui automaticamente jogadas de ataque ou Testes de Resistência.
 
 #### 17.13.2. Testes Mentais
 
-Testes mentais são testes de atributo ou
-perícia que utilizam:
+Testes mentais são testes de atributo ou perícia que utilizam:
 
 - Inteligência.
 - Sabedoria.
 - Carisma.
 
-A expressão testes mentais não inclui
-automaticamente jogadas de ataque ou
-Testes de Resistência.
+A expressão testes mentais não inclui automaticamente jogadas de ataque ou Testes de Resistência.
 
 #### 17.13.3. Testes de um Atributo Específico
 
-Quando uma regra mencionar genericamente
-testes de determinado atributo, seus efeitos
-se aplicam aos:
+Quando uma regra mencionar genericamente testes de determinado atributo, seus efeitos se aplicam aos:
 
 - Testes de atributo correspondentes.
 - Testes de perícia que utilizem esse atributo.
 - Testes de Resistência desse atributo.
 
-Jogadas de ataque não são afetadas
-automaticamente por essa expressão.
+Jogadas de ataque não são afetadas automaticamente por essa expressão.
 
 Por exemplo:
 
-Uma condição que provoca Desvantagem
-em testes de Destreza afeta:
+Uma condição que provoca Desvantagem em testes de Destreza afeta:
 
 - Testes convencionais de Destreza.
 - Testes de Acrobacia.
 - Testes de Furtividade.
 - Testes de Resistência de Destreza.
 
-Entretanto, não provoca automaticamente
-Desvantagem em ataques que utilizem Destreza.
+Entretanto, não provoca automaticamente Desvantagem em ataques que utilizem Destreza.
 
 #### 17.13.4. Resumo das Categorias
 
@@ -3126,12 +2369,9 @@ Desvantagem em ataques que utilizem Destreza.
 
 #### 17.13.5. Regras Específicas
 
-Habilidades, condições e outros efeitos podem
-estabelecer categorias específicas de testes
-afetados por seus benefícios ou penalidades.
+Habilidades, condições e outros efeitos podem estabelecer categorias específicas de testes afetados por seus benefícios ou penalidades.
 
-Nesses casos, a regra específica prevalece
-sobre a regra geral.
+Nesses casos, a regra específica prevalece sobre a regra geral.
 
 ---
 
@@ -3156,86 +2396,41 @@ BP = Bônus de Proficiência.
 | Dano Mágico | Conforme a descrição da magia |
 | Dano de Habilidade Especial | Conforme a descrição da habilidade |
 
-Quando o personagem possuir Especialização na perícia
-utilizada, o Bônus de Proficiência correspondente é
-duplicado.
+Quando o personagem possuir Especialização na perícia utilizada, o Bônus de Proficiência correspondente é duplicado.
 
 ---
 
 ## 19. Pontos de Vida Temporários
 
-Os Pontos de
-Vida Temporários representam
-uma reserva adicional
-de proteção concedida
-por habilidades, magias,
-itens ou outros
-efeitos específicos.
+Os Pontos de Vida Temporários representam uma reserva adicional de proteção concedida por habilidades, magias, itens ou outros efeitos específicos.
 
-Essa reserva é
-independente do Vigor
-atual e máximo
-da criatura.
+Essa reserva é independente do Vigor atual e máximo da criatura.
 
 ### 19.1. Aplicação
 
-A concessão de
-Pontos de Vida
-Temporários não representa
-uma forma de
-cura.
+A concessão de Pontos de Vida Temporários não representa uma forma de cura.
 
-Sua aplicação não
-aumenta o Vigor
-atual ou máximo
-da criatura.
+Sua aplicação não aumenta o Vigor atual ou máximo da criatura.
 
-A quantidade concedida
-é determinada pela
-descrição da habilidade,
-magia ou efeito
-responsável.
+A quantidade concedida é determinada pela descrição da habilidade, magia ou efeito responsável.
 
-A reserva pode
-possuir um valor
-superior ao Vigor
-máximo da criatura,
-salvo regra específica.
+A reserva pode possuir um valor superior ao Vigor máximo da criatura, salvo regra específica.
 
 ### 19.2. Absorção de Dano
 
-Os Pontos de
-Vida Temporários são
-consumidos antes do
-Vigor da criatura.
+Os Pontos de Vida Temporários são consumidos antes do Vigor da criatura.
 
-A absorção ocorre
-após a resolução
-das defesas, reduções
-e demais modificadores
-aplicáveis ao dano.
+A absorção ocorre após a resolução das defesas, reduções e demais modificadores aplicáveis ao dano.
 
-O dano final
-consome primeiramente a
-reserva de Pontos
-de Vida Temporários.
+O dano final consome primeiramente a reserva de Pontos de Vida Temporários.
 
-Caso o dano
-final seja superior
-à reserva disponível,
-o valor excedente
-é aplicado ao
-Vigor da criatura.
+Caso o dano final seja superior à reserva disponível, o valor excedente é aplicado ao Vigor da criatura.
 
-A reserva não
-pode assumir valores
-negativos.
+A reserva não pode assumir valores negativos.
 
 #### 19.2.1. Ordem de Resolução
 
-A aplicação do
-dano respeita a
-seguinte ordem:
+A aplicação do dano respeita a seguinte ordem:
 
 1. Determinação do dano original.
 2. Resolução das defesas e modificadores aplicáveis.
@@ -3245,46 +2440,21 @@ seguinte ordem:
 6. Verificação de morte instantânea por dano massivo, quando aplicável.
 7. Resolução das demais consequências do dano.
 
-Essa sequência não
-substitui as regras
-específicas de cálculo
-e resolução do
-dano.
+Essa sequência não substitui as regras específicas de cálculo e resolução do dano.
 
-A morte instantânea
-por dano massivo
-considera o excedente
-após a absorção
-pelos Pontos de
-Vida Temporários e
-a redução do
-Vigor a 0.
+A morte instantânea por dano massivo considera o excedente após a absorção pelos Pontos de Vida Temporários e a redução do Vigor a 0.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-subseção 1.12.
+As regras completas estão disponíveis no Capítulo 6, subseção 1.12.
 
 #### 19.2.2. Exemplo de Absorção
 
-Uma criatura possui
-45 pontos de
-Vigor e 15
-Pontos de Vida
-Temporários.
+Uma criatura possui 45 pontos de Vigor e 15 Pontos de Vida Temporários.
 
-Ela sofre 20
-pontos de dano
-final.
+Ela sofre 20 pontos de dano final.
 
-Os primeiros 15
-pontos de dano
-consomem integralmente sua
-reserva temporária.
+Os primeiros 15 pontos de dano consomem integralmente sua reserva temporária.
 
-Os cinco pontos
-restantes são aplicados
-ao seu Vigor.
+Os cinco pontos restantes são aplicados ao seu Vigor.
 
 | Recurso | Antes | Depois |
 |---|---|---|
@@ -3293,292 +2463,120 @@ ao seu Vigor.
 
 ### 19.3. Acúmulo
 
-Uma criatura possui
-uma única reserva
-de Pontos de
-Vida Temporários, salvo
-regra específica.
+Uma criatura possui uma única reserva de Pontos de Vida Temporários, salvo regra específica.
 
-Concessões independentes de
-Pontos de Vida
-Temporários não são
-somadas automaticamente.
+Concessões independentes de Pontos de Vida Temporários não são somadas automaticamente.
 
-Ao receber uma
-nova concessão enquanto
-possui uma reserva
-ativa, a criatura
-deve escolher entre:
+Ao receber uma nova concessão enquanto possui uma reserva ativa, a criatura deve escolher entre:
 
 - Manter sua reserva atual.
 - Substituir integralmente sua reserva pela nova concessão.
 
-A comparação considera
-a quantidade restante
-da reserva atual,
-e não sua
-quantidade originalmente concedida.
+A comparação considera a quantidade restante da reserva atual, e não sua quantidade originalmente concedida.
 
 #### 19.3.1. Manutenção da Reserva
 
-Caso a criatura
-escolha manter sua
-reserva atual, a
-nova concessão é
-descartada.
+Caso a criatura escolha manter sua reserva atual, a nova concessão é descartada.
 
-A reserva existente
-preserva sua quantidade,
-origem, duração e
-demais propriedades.
+A reserva existente preserva sua quantidade, origem, duração e demais propriedades.
 
-A nova concessão
-não renova automaticamente
-a duração da
-reserva anterior.
+A nova concessão não renova automaticamente a duração da reserva anterior.
 
 #### 19.3.2. Substituição da Reserva
 
-Caso a criatura
-escolha receber a
-nova concessão, sua
-reserva anterior é
-integralmente substituída.
+Caso a criatura escolha receber a nova concessão, sua reserva anterior é integralmente substituída.
 
-A nova reserva
-utiliza sua própria
-quantidade, origem, duração
-e propriedades.
+A nova reserva utiliza sua própria quantidade, origem, duração e propriedades.
 
-A quantidade restante
-da reserva anterior
-é descartada definitivamente.
+A quantidade restante da reserva anterior é descartada definitivamente.
 
-A reserva substituída
-não retorna quando
-a nova reserva
-for consumida ou
-encerrada.
+A reserva substituída não retorna quando a nova reserva for consumida ou encerrada.
 
 #### 19.3.3. Exemplo de Substituição
 
-Uma criatura possui
-20 Pontos de
-Vida Temporários provenientes
-de uma habilidade.
+Uma criatura possui 20 Pontos de Vida Temporários provenientes de uma habilidade.
 
-Após absorver 15
-pontos de dano,
-restam cinco pontos
-em sua reserva.
+Após absorver 15 pontos de dano, restam cinco pontos em sua reserva.
 
-Uma segunda habilidade
-concede 12 Pontos
-de Vida Temporários.
+Uma segunda habilidade concede 12 Pontos de Vida Temporários.
 
-A criatura pode
-manter os cinco
-pontos restantes ou
-substituí-los pelos 12
-pontos da nova
-concessão.
+A criatura pode manter os cinco pontos restantes ou substituí-los pelos 12 pontos da nova concessão.
 
-Os valores não
-são somados.
+Os valores não são somados.
 
 ### 19.4. Modificação da Reserva
 
-Uma habilidade pode
-estabelecer explicitamente um
-aumento na quantidade
-de Pontos de
-Vida Temporários concedidos
-por outro efeito.
+Uma habilidade pode estabelecer explicitamente um aumento na quantidade de Pontos de Vida Temporários concedidos por outro efeito.
 
-Nesse caso, o
-aumento integra a
-concessão modificada.
+Nesse caso, o aumento integra a concessão modificada.
 
-Essa modificação não
-constitui necessariamente uma
-segunda reserva independente.
+Essa modificação não constitui necessariamente uma segunda reserva independente.
 
-Uma regra específica
-também pode permitir
-o aumento de
-uma reserva existente.
+Uma regra específica também pode permitir o aumento de uma reserva existente.
 
-A existência dessas
-exceções não permite
-o acúmulo automático
-de concessões independentes.
+A existência dessas exceções não permite o acúmulo automático de concessões independentes.
 
 ### 19.5. Duração
 
-Os Pontos de
-Vida Temporários respeitam
-a duração estabelecida
-pela fonte responsável
-por sua concessão.
+Os Pontos de Vida Temporários respeitam a duração estabelecida pela fonte responsável por sua concessão.
 
-Quando nenhuma duração
-específica for estabelecida,
-a reserva permanece
-até ser integralmente
-consumida ou até
-a conclusão do
-próximo Descanso Longo
-da criatura.
+Quando nenhuma duração específica for estabelecida, a reserva permanece até ser integralmente consumida ou até a conclusão do próximo Descanso Longo da criatura.
 
-O encerramento de
-um combate não
-remove automaticamente os
-Pontos de Vida
-Temporários.
+O encerramento de um combate não remove automaticamente os Pontos de Vida Temporários.
 
-A realização de
-um Descanso Curto
-também não remove
-automaticamente a reserva.
+A realização de um Descanso Curto também não remove automaticamente a reserva.
 
 #### 19.5.1. Dependência da Fonte
 
-Uma reserva pode
-depender da manutenção
-de uma transformação,
-magia, habilidade ou
-outro efeito ativo.
+Uma reserva pode depender da manutenção de uma transformação, magia, habilidade ou outro efeito ativo.
 
-Quando essa dependência
-existir, o encerramento
-da fonte também
-encerra a reserva
-correspondente.
+Quando essa dependência existir, o encerramento da fonte também encerra a reserva correspondente.
 
-Reservas independentes não
-são encerradas automaticamente
-pelo término da
-habilidade que concedeu
-uma reserva anteriormente
-substituída.
+Reservas independentes não são encerradas automaticamente pelo término da habilidade que concedeu uma reserva anteriormente substituída.
 
 #### 19.5.2. Controle Individual
 
-A reserva ativa
-deve preservar as
-informações necessárias para
-determinar sua origem,
-duração e requisitos
-de manutenção.
+A reserva ativa deve preservar as informações necessárias para determinar sua origem, duração e requisitos de manutenção.
 
-A substituição de
-uma reserva também
-substitui suas respectivas
-informações de controle.
+A substituição de uma reserva também substitui suas respectivas informações de controle.
 
 ### 19.6. Interação com a Cura
 
-A recuperação convencional
-de Vigor não
-recupera Pontos de
-Vida Temporários consumidos.
+A recuperação convencional de Vigor não recupera Pontos de Vida Temporários consumidos.
 
-Uma criatura pode
-recuperar seu Vigor
-normalmente enquanto possui
-uma reserva temporária.
+Uma criatura pode recuperar seu Vigor normalmente enquanto possui uma reserva temporária.
 
-A cura não
-é convertida automaticamente
-em Pontos de
-Vida Temporários quando
-a criatura possui
-seu Vigor máximo.
+A cura não é convertida automaticamente em Pontos de Vida Temporários quando a criatura possui seu Vigor máximo.
 
-Regras específicas podem
-permitir a recuperação
-ou modificação de
-uma reserva temporária.
+Regras específicas podem permitir a recuperação ou modificação de uma reserva temporária.
 
 ### 19.7. Interação com a Concentração
 
-A absorção de
-dano por Pontos
-de Vida Temporários
-não constitui uma
-redução do dano
-final sofrido.
+A absorção de dano por Pontos de Vida Temporários não constitui uma redução do dano final sofrido.
 
-Quando uma criatura
-que mantém Concentração
-sofre dano final
-superior a zero,
-deve realizar o
-teste correspondente, mesmo
-quando todo o
-dano for absorvido
-pela reserva temporária.
+Quando uma criatura que mantém Concentração sofre dano final superior a zero, deve realizar o teste correspondente, mesmo quando todo o dano for absorvido pela reserva temporária.
 
-A CD do
-teste considera o
-dano final antes
-de sua distribuição
-entre os Pontos
-de Vida Temporários
-e o Vigor.
+A CD do teste considera o dano final antes de sua distribuição entre os Pontos de Vida Temporários e o Vigor.
 
-As regras completas
-estão disponíveis no
-Capítulo 5,
-subseção 5.2.3.1.
+As regras completas estão disponíveis no Capítulo 5, subseção 5.2.3.1.
 
 ### 19.8. Interação com Morrendo
 
-A concessão de
-Pontos de Vida
-Temporários não recupera
-o Vigor de
-uma criatura na
-condição Morrendo.
+A concessão de Pontos de Vida Temporários não recupera o Vigor de uma criatura na condição Morrendo.
 
-Essa concessão também
-não estabiliza automaticamente
-a criatura nem
-encerra a condição.
+Essa concessão também não estabiliza automaticamente a criatura nem encerra a condição.
 
-Uma criatura na
-condição Morrendo que
-sofra dano final
-superior a zero
-recebe os fracassos
-correspondentes, mesmo quando
-todo o dano
-for absorvido pelos
-Pontos de Vida
-Temporários.
+Uma criatura na condição Morrendo que sofra dano final superior a zero recebe os fracassos correspondentes, mesmo quando todo o dano for absorvido pelos Pontos de Vida Temporários.
 
-A quantidade de
-fracassos é determinada
-pelas regras da
-condição Morrendo.
+A quantidade de fracassos é determinada pelas regras da condição Morrendo.
 
-A absorção pela
-reserva temporária não
-constitui uma redução
-do dano final
-para essa finalidade.
+A absorção pela reserva temporária não constitui uma redução do dano final para essa finalidade.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-seção 1.
+As regras completas estão disponíveis no Capítulo 6, seção 1.
 
 ### 19.9. Encerramento da Reserva
 
-Uma reserva de
-Pontos de Vida
-Temporários é encerrada
-quando:
+Uma reserva de Pontos de Vida Temporários é encerrada quando:
 
 - Sua quantidade é integralmente consumida.
 - Sua duração termina.
@@ -3587,62 +2585,27 @@ quando:
 - A criatura conclui um Descanso Longo, quando aplicável.
 - Uma regra específica determina seu encerramento.
 
-O encerramento da
-reserva não reduz
-automaticamente o Vigor
-da criatura.
+O encerramento da reserva não reduz automaticamente o Vigor da criatura.
 
 ### 19.10. Regras Específicas
 
-Habilidades, magias, itens
-e outros efeitos
-podem estabelecer exceções
-às regras gerais
-de Pontos de
-Vida Temporários.
+Habilidades, magias, itens e outros efeitos podem estabelecer exceções às regras gerais de Pontos de Vida Temporários.
 
-Uma exceção modifica
-somente os aspectos
-explicitamente estabelecidos por
-sua descrição.
+Uma exceção modifica somente os aspectos explicitamente estabelecidos por sua descrição.
 
-As demais regras
-permanecem aplicáveis.
+As demais regras permanecem aplicáveis.
 
 ### 19.11. Interação com Morte Instantânea
 
-Os Pontos de
-Vida Temporários são
-considerados na determinação
-do dano excedente
-utilizado para verificar
-a morte instantânea
-por dano massivo.
+Os Pontos de Vida Temporários são considerados na determinação do dano excedente utilizado para verificar a morte instantânea por dano massivo.
 
-A quantidade de
-dano absorvida pela
-reserva temporária não
-integra o dano
-excedente.
+A quantidade de dano absorvida pela reserva temporária não integra o dano excedente.
 
-Essa regra é
-diferente da determinação
-dos fracassos provocados
-por dano enquanto
-Morrendo.
+Essa regra é diferente da determinação dos fracassos provocados por dano enquanto Morrendo.
 
-Os fracassos consideram
-o dano final
-antes da absorção
-pelos Pontos de
-Vida Temporários.
+Os fracassos consideram o dano final antes da absorção pelos Pontos de Vida Temporários.
 
-A morte instantânea
-considera o dano
-excedente após essa
-absorção e a
-aplicação do dano
-ao Vigor.
+A morte instantânea considera o dano excedente após essa absorção e a aplicação do dano ao Vigor.
 
 | Mecânica | Valor Considerado |
 |---|---|
@@ -3650,36 +2613,17 @@ ao Vigor.
 | Fracassos enquanto Morrendo | Dano final antes da absorção |
 | Morte instantânea | Dano excedente após absorção e aplicação ao Vigor |
 
-As regras completas
-de morte instantânea
-estão disponíveis no
-Capítulo 6,
-subseção 1.12.
+As regras completas de morte instantânea estão disponíveis no Capítulo 6, subseção 1.12.
 
 ---
 
 ## 20. Morte Instantânea por Dano Massivo
 
-Uma criatura pode
-morrer instantaneamente quando
-o dano excedente
-de uma ocorrência
-for igual ou
-superior ao seu
-Vigor máximo.
+Uma criatura pode morrer instantaneamente quando o dano excedente de uma ocorrência for igual ou superior ao seu Vigor máximo.
 
-O dano excedente
-é determinado após
-a absorção pelos
-Pontos de Vida
-Temporários e a
-redução do Vigor
-atual a 0.
+O dano excedente é determinado após a absorção pelos Pontos de Vida Temporários e a redução do Vigor atual a 0.
 
-A morte instantânea
-possui prioridade sobre
-a aplicação da
-condição Morrendo.
+A morte instantânea possui prioridade sobre a aplicação da condição Morrendo.
 
 ### 20.1. Fórmula
 
@@ -3701,10 +2645,7 @@ Morte Instantânea:
 - A ocorrência inicial que provoca Morrendo não concede automaticamente fracassos.
 - Regras específicas podem estabelecer exceções.
 
-As regras completas
-estão disponíveis no
-Capítulo 6,
-subseção 1.12.
+As regras completas estão disponíveis no Capítulo 6, subseção 1.12.
 
 ---
 

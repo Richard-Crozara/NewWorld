@@ -120,10 +120,7 @@ O resultado deve ser sempre arredondado para baixo, inclusive quando negativo.
 
 #### Convenção Geral de Fórmulas
 
-Sempre que uma fórmula mencionar diretamente um atributo
-(Força, Destreza, Constituição, Inteligência, Sabedoria ou
-Carisma), deverá ser utilizado seu modificador, e não seu
-valor total.
+Sempre que uma fórmula mencionar diretamente um atributo (Força, Destreza, Constituição, Inteligência, Sabedoria ou Carisma), deverá ser utilizado seu modificador, e não seu valor total.
 
 Exemplo:
 
@@ -133,31 +130,23 @@ Sua rolagem de Iniciativa será:
 
 1d20 + Destreza = 1d20 + 4
 
-Essa convenção é válida para todos os capítulos e apêndices
-do sistema.
+Essa convenção é válida para todos os capítulos e apêndices do sistema.
 
-A tabela apresentada possui finalidade de referência e não
-estabelece um limite máximo para os atributos.
+A tabela apresentada possui finalidade de referência e não estabelece um limite máximo para os atributos.
 
 #### Limite dos Atributos
 
 O limite natural de cada atributo é de 20 pontos.
 
-A progressão convencional de um personagem não pode
-elevar seus atributos acima desse valor.
+A progressão convencional de um personagem não pode elevar seus atributos acima desse valor.
 
-Entretanto, habilidades especiais, artefatos e outros
-efeitos podem permitir que esse limite seja ultrapassado,
-conforme suas respectivas descrições.
+Entretanto, habilidades especiais, artefatos e outros efeitos podem permitir que esse limite seja ultrapassado, conforme suas respectivas descrições.
 
-Nesses casos, o modificador do atributo continua sendo
-calculado utilizando a fórmula padrão.
+Nesses casos, o modificador do atributo continua sendo calculado utilizando a fórmula padrão.
 
 ### Bônus de Proficiência
 
-O Bônus de Proficiência representa o treinamento e a
-experiência adquiridos pelo personagem ao longo de sua
-progressão.
+O Bônus de Proficiência representa o treinamento e a experiência adquiridos pelo personagem ao longo de sua progressão.
 
 Sua aplicação depende do tipo de rolagem realizada.
 
@@ -174,15 +163,11 @@ Sua aplicação depende do tipo de rolagem realizada.
 
 #### Especialização
 
-Quando uma característica ou habilidade conceder
-Especialização, o Bônus de Proficiência será duplicado
-nos testes correspondentes.
+Quando uma característica ou habilidade conceder Especialização, o Bônus de Proficiência será duplicado nos testes correspondentes.
 
 #### Exceções
 
-Habilidades e características específicas podem modificar
-a aplicação do Bônus de Proficiência, conforme suas
-respectivas descrições.
+Habilidades e características específicas podem modificar a aplicação do Bônus de Proficiência, conforme suas respectivas descrições.
 
 
 ---
@@ -229,14 +214,9 @@ Após realizar todas as escolhas, registre:
 
 ### Afinidade Elemental
 
-Cada personagem nasce
-com apenas uma afinidade
-elemental.
+Cada personagem nasce com apenas uma afinidade elemental.
 
-Durante a criação de
-personagens, os jogadores
-podem selecionar um
-dos seguintes elementos:
+Durante a criação de personagens, os jogadores podem selecionar um dos seguintes elementos:
 
 | Elemento Principal | Elemento Derivado |
 |---|---|
@@ -247,28 +227,13 @@ dos seguintes elementos:
 | Luz | Cura |
 | Escuridão | Indisponível |
 
-Os elementos derivados
-Etéreo e Umbra são
-extremamente raros e
-não estão disponíveis
-para seleção pelos
-jogadores.
+Os elementos derivados Etéreo e Umbra são extremamente raros e não estão disponíveis para seleção pelos jogadores.
 
-A relação entre elementos
-principais e derivados
-não concede automaticamente
-domínio sobre ambos.
+A relação entre elementos principais e derivados não concede automaticamente domínio sobre ambos.
 
-A utilização de itens
-mágicos de outros
-elementos não modifica
-a afinidade natural
-do personagem.
+A utilização de itens mágicos de outros elementos não modifica a afinidade natural do personagem.
 
-As regras completas de
-identidade e afinidade
-elemental estão disponíveis
-no Capítulo 5 — Magia.
+As regras completas de identidade e afinidade elemental estão disponíveis no Capítulo 5 — Magia.
 
 ---
 
