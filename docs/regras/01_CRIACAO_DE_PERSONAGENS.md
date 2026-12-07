@@ -83,11 +83,146 @@ Representa presença, liderança, persuasão e força da personalidade.
 
 A forma de distribuição dos atributos será definida pelo Mestre antes do início da campanha.
 
-Alguns métodos comuns incluem:
+O New World possui três métodos convencionais de distribuição de atributos:
 
 - Compra por pontos;
 - Valores fixos;
 - Rolagem de dados.
+
+O método escolhido deverá ser utilizado por todos os jogadores da campanha, salvo autorização do Mestre.
+
+#### Compra por Pontos
+
+Nesse método, todos os seis atributos começam com valor 8, e o jogador recebe 27 pontos para distribuir entre eles.
+
+O custo para adquirir cada valor de atributo é determinado pela tabela abaixo.
+
+| Valor do Atributo | Custo Total |
+|---:|---:|
+| 8 | 0 |
+| 9 | 1 |
+| 10 | 2 |
+| 11 | 3 |
+| 12 | 4 |
+| 13 | 5 |
+| 14 | 7 |
+| 15 | 9 |
+
+O custo apresentado na tabela representa a quantidade total de pontos necessária para adquirir determinado valor, e não o custo adicional de cada aumento.
+
+O jogador pode distribuir os pontos livremente entre seus atributos, respeitando as seguintes limitações:
+
+- O valor mínimo adquirido por esse método é 8.
+- O valor máximo adquirido por esse método é 15.
+- O custo total dos seis atributos não pode ultrapassar 27 pontos.
+- Pontos não utilizados não podem ser armazenados para utilização futura.
+
+Os limites apresentados são aplicados antes dos bônus raciais e de outras características que modifiquem os atributos iniciais.
+
+##### Exemplo de Compra por Pontos
+
+Um jogador decide distribuir seus atributos da seguinte maneira:
+
+| Atributo | Valor Inicial | Custo |
+|---|---:|---:|
+| Força | 15 | 9 |
+| Destreza | 14 | 7 |
+| Constituição | 13 | 5 |
+| Inteligência | 12 | 4 |
+| Sabedoria | 10 | 2 |
+| Carisma | 8 | 0 |
+| **Total** | | **27** |
+
+Nesse exemplo, todos os 27 pontos disponíveis foram utilizados.
+
+#### Valores Fixos
+
+Nesse método, o jogador recebe seis valores previamente estabelecidos:
+
+- 15;
+- 14;
+- 13;
+- 12;
+- 10;
+- 8.
+
+O jogador deverá distribuir esses valores livremente entre os seis atributos do personagem.
+
+Cada valor deverá ser utilizado exatamente uma vez, e cada atributo deverá receber um único valor.
+
+Os valores não podem ser divididos, combinados ou substituídos, salvo autorização do Mestre.
+
+##### Exemplo de Valores Fixos
+
+Um personagem voltado para agilidade e furtividade poderia distribuir seus atributos da seguinte maneira:
+
+| Atributo | Valor Inicial |
+|---|---:|
+| Força | 8 |
+| Destreza | 15 |
+| Constituição | 13 |
+| Inteligência | 14 |
+| Sabedoria | 12 |
+| Carisma | 10 |
+
+Após a distribuição, são aplicados os bônus raciais e outras características pertinentes.
+
+#### Rolagem de Dados
+
+Nesse método, os valores iniciais dos atributos são determinados por rolagens de dados.
+
+Para gerar cada valor:
+
+1. Role quatro dados de seis faces (4d6).
+2. Descarte o dado que apresentar o menor resultado.
+3. Some os resultados dos três dados restantes.
+4. Registre o valor obtido.
+
+Esse procedimento deverá ser realizado seis vezes.
+
+Após obter os seis valores, o jogador poderá distribuí-los livremente entre os atributos do personagem.
+
+Cada resultado registrado deverá ser utilizado exatamente uma vez, mesmo quando dois ou mais resultados possuírem o mesmo valor.
+
+O menor resultado possível de uma rolagem é 3, enquanto o maior resultado possível é 18.
+
+Resultados desfavoráveis não concedem automaticamente o direito de realizar novas rolagens.
+
+Novas rolagens, substituições de resultados ou critérios especiais deverão ser autorizados pelo Mestre.
+
+##### Exemplo de Rolagem de Dados
+
+Um jogador realiza uma rolagem de 4d6 e obtém os seguintes resultados:
+
+6, 5, 4 e 2.
+
+O menor resultado, correspondente ao dado de valor 2, é descartado.
+
+Os três resultados restantes são somados:
+
+6 + 5 + 4 = 15
+
+O valor 15 é registrado como um dos seis valores disponíveis para distribuição.
+
+#### Métodos Personalizados
+
+O Mestre pode estabelecer métodos personalizados de distribuição de atributos conforme as características, propostas e necessidades da campanha.
+
+Esses métodos podem modificar os valores iniciais, a quantidade de pontos disponíveis, os custos de aquisição ou os procedimentos de rolagem.
+
+As alterações deverão ser comunicadas aos jogadores antes da distribuição dos atributos.
+
+A utilização de um método personalizado não permite ultrapassar automaticamente o limite natural dos atributos.
+
+#### Aplicação dos Bônus Iniciais
+
+Independentemente do método escolhido, os valores obtidos durante a distribuição representam os valores iniciais dos atributos antes da aplicação dos bônus raciais e de outras características pertinentes.
+
+Após concluir a distribuição, o jogador deverá aplicar os bônus concedidos pelas características do personagem.
+
+Os valores resultantes deverão respeitar o limite natural dos atributos, salvo quando uma regra específica permitir ultrapassá-lo.
+
+Os modificadores dos atributos serão calculados utilizando seus valores totais após a aplicação dos bônus correspondentes.
 
 ### Valor e Modificador dos Atributos
 
