@@ -797,6 +797,118 @@ Os aumentos concedidos pela progressão deverão ser aplicados conforme as regra
 
 Características e habilidades específicas podem estabelecer procedimentos próprios de aumento ou recuperação de recursos durante a progressão de nível.
 
+### Recálculo Retroativo dos Recursos
+
+Alterações permanentes nos modificadores dos atributos utilizados para determinar o Vigor e a Mana máximos do personagem deverão ser consideradas retroativamente.
+
+O recálculo deverá respeitar os atributos, dados, modificadores e demais características utilizados pelas respectivas regras de progressão do personagem.
+
+#### Alterações Permanentes de Atributos
+
+Quando uma alteração permanente modificar o valor do modificador de um atributo responsável pelo cálculo de determinado recurso, todos os níveis aos quais esse modificador se aplica deverão ser considerados no recálculo.
+
+Essa regra é aplicável tanto aos aumentos quanto às reduções permanentes dos modificadores.
+
+Alterações no valor de um atributo que não modifiquem seu modificador não provocam automaticamente alterações nos recursos máximos.
+
+#### Preservação dos Resultados Anteriores
+
+O recálculo retroativo não modifica os resultados dos dados utilizados anteriormente para determinar os recursos do personagem.
+
+Os resultados obtidos durante a criação e a progressão do personagem deverão ser preservados.
+
+Não deverão ser realizadas novas rolagens para substituir os resultados anteriores.
+
+Somente as parcelas afetadas pela alteração permanente do modificador deverão ser recalculadas.
+
+#### Cálculo do Ajuste Retroativo
+
+Quando um mesmo modificador for aplicado uma vez por nível, o ajuste retroativo poderá ser determinado multiplicando a diferença entre o novo modificador e o modificador anterior pela quantidade de níveis aos quais essa alteração se aplica.
+
+Ajuste Retroativo = Níveis Aplicáveis × (Novo Modificador − Modificador Anterior)
+
+O cálculo deverá respeitar eventuais limitações, valores mínimos e regras específicas da progressão do personagem.
+
+Quando a alteração ocorrer durante uma subida de nível, os níveis anteriores deverão ser recalculados, enquanto o novo nível deverá utilizar diretamente o modificador atualizado.
+
+O aumento correspondente ao novo nível não deverá ser contabilizado duas vezes.
+
+##### Exemplo de Aumento Retroativo de Vigor
+
+Um personagem de nível 8 utiliza Constituição para determinar seu Vigor máximo.
+
+Sua Constituição é permanentemente aumentada de 14 para 16, modificando seu modificador de +2 para +3.
+
+Considerando que o modificador de Constituição seja aplicado uma vez em cada nível, o ajuste será:
+
+8 × (3 − 2) = 8
+
+O personagem recebe 8 pontos adicionais de Vigor máximo, sem realizar novas rolagens de seus dados de Vida.
+
+##### Exemplo de Aumento Retroativo de Mana
+
+Um personagem de nível 10 utiliza determinado atributo para calcular sua Mana máxima.
+
+O modificador desse atributo é permanentemente aumentado de +3 para +4.
+
+Considerando que esse modificador seja aplicado uma vez em cada nível, o ajuste será:
+
+10 × (4 − 3) = 10
+
+O personagem recebe 10 Pontos de Mana adicionais em sua Mana máxima, sem realizar novas rolagens de seus dados de Mana.
+
+#### Aumento dos Recursos Atuais
+
+Quando o recálculo retroativo aumentar o valor máximo de um recurso, seu valor atual também será aumentado pela mesma quantidade de pontos.
+
+Esse aumento não recupera os pontos anteriormente perdidos ou consumidos.
+
+A aplicação deverá respeitar as regras de Aumento de Recursos durante a Progressão, incluindo a interação com a condição Morrendo.
+
+#### Redução dos Recursos Máximos
+
+Quando uma alteração permanente reduzir o modificador responsável pelo cálculo de determinado recurso, seu valor máximo deverá ser recalculado utilizando o novo modificador.
+
+O valor atual do recurso permanecerá inalterado, desde que não ultrapasse seu novo valor máximo.
+
+Caso o valor atual ultrapasse o novo máximo, deverá ser reduzido até esse limite.
+
+A redução do recurso máximo não constitui uma ocorrência de dano ou consumo de Mana.
+
+Essa redução não provoca automaticamente Testes de Concentração ou falhas em Testes de Sobrevivência.
+
+##### Exemplo de Redução Retroativa
+
+Um personagem de nível 10 possui 50 pontos de Vigor atuais e 80 pontos de Vigor máximos.
+
+Uma alteração permanente reduz seu modificador de Constituição de +3 para +2.
+
+Considerando que esse modificador seja aplicado uma vez em cada nível, o ajuste será:
+
+10 × (2 − 3) = −10
+
+Seu Vigor máximo passa de 80 para 70.
+
+Como seu Vigor atual não ultrapassa o novo máximo, permanece igual a 50.
+
+Caso possuísse 75 pontos de Vigor atuais antes da redução, seu Vigor atual seria limitado a 70.
+
+#### Alterações Temporárias de Atributos
+
+Alterações temporárias nos atributos ou em seus modificadores não provocam automaticamente o recálculo retroativo do Vigor ou da Mana máximos.
+
+Essa regra inclui alterações temporárias provenientes de magias, habilidades, transformações, condições, equipamentos e Artefatos.
+
+Uma característica poderá modificar temporariamente os recursos atuais ou máximos quando esse benefício estiver expressamente estabelecido em sua descrição.
+
+Nesses casos, deverão ser respeitadas as regras específicas de aplicação, duração e encerramento do efeito.
+
+#### Regras Específicas
+
+O recálculo retroativo não substitui as regras individuais de progressão das classes ou de outras características do personagem.
+
+Regras específicas poderão estabelecer exceções quanto aos atributos utilizados, aos níveis considerados e à forma de aplicação dos ajustes.
+
 ### Evolução Narrativa
 
 Nem toda evolução está ligada ao nível.
