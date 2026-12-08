@@ -781,6 +781,54 @@ Durante a progressão de nível, o personagem poderá receber aumentos em seus r
 
 Os dados, modificadores e valores utilizados para determinar esses aumentos deverão respeitar as respectivas regras de progressão.
 
+#### Escolha do Método de Progressão dos Recursos
+
+Quando as regras de progressão de um recurso permitirem escolher entre a rolagem de um dado e a utilização de um valor fixo, o jogador poderá decidir qual método utilizar a cada progressão de nível.
+
+A escolha será independente para cada recurso, permitindo que o jogador utilize a rolagem para determinar o aumento de Vigor e o valor fixo para determinar o aumento de Mana, ou vice-versa.
+
+O método utilizado em uma progressão não obriga o jogador a utilizar o mesmo método nas progressões seguintes.
+
+##### Confirmação da Escolha
+
+A escolha do método deverá ser realizada antes da rolagem do dado correspondente.
+
+Uma vez confirmada, a escolha será definitiva para aquele recurso naquele nível.
+
+Caso o jogador escolha realizar uma rolagem, deverá aceitar o resultado obtido, independentemente de ser superior, igual ou inferior ao valor fixo disponível.
+
+Não será permitido realizar novas rolagens para substituir resultados desfavoráveis, nem substituir o resultado obtido pelo valor fixo.
+
+Da mesma forma, após confirmar a utilização do valor fixo, o jogador não poderá substituí-lo por uma rolagem.
+
+##### Preservação dos Resultados
+
+O método escolhido e o resultado utilizado para determinar o aumento de cada recurso deverão ser registrados individualmente para cada nível.
+
+Os resultados deverão ser preservados para eventuais recálculos retroativos, respeitando as regras de Recálculo Retroativo dos Recursos.
+
+A aplicação do limite mínimo de aumento por nível não modifica o resultado original da rolagem nem permite a realização de uma nova rolagem.
+
+##### Exemplo de Aplicação
+
+Um personagem possui um Dado de Vida de 1d8, com valor fixo igual a 5, e um Dado de Mana de 1d10, com valor fixo igual a 6.
+
+Durante sua progressão, o jogador escolhe realizar a rolagem para determinar o aumento de Vigor e utilizar o valor fixo para determinar o aumento de Mana.
+
+Ao rolar seu Dado de Vida, obtém um resultado igual a 2.
+
+Mesmo sendo inferior ao valor fixo disponível, o resultado deverá ser utilizado no cálculo do aumento de Vigor.
+
+Para determinar o aumento de Mana, será utilizado o valor fixo igual a 6.
+
+Os modificadores correspondentes e o limite mínimo de aumento deverão ser aplicados normalmente.
+
+Na progressão seguinte, o jogador poderá escolher novamente o método utilizado para cada recurso.
+
+##### Regras Específicas
+
+Características e habilidades específicas poderão estabelecer métodos obrigatórios de progressão ou permitir novas rolagens quando essa possibilidade estiver expressamente prevista em suas descrições.
+
 #### Aumento Mínimo por Nível
 
 Quando as regras de progressão do personagem concederem um aumento de Vigor ou Mana, a quantidade mínima concedida será de 1 ponto do recurso correspondente.
