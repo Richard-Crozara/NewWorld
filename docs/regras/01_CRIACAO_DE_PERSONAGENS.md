@@ -759,6 +759,36 @@ A correção de um erro não será considerada uma nova oportunidade de escolha 
 
 Os resultados válidos anteriormente obtidos deverão ser preservados.
 
+###### Substituição de Escolhas Inválidas
+
+Caso uma escolha anteriormente confirmada deixe de cumprir os requisitos necessários antes da conclusão da progressão, o Mestre poderá autorizar sua substituição.
+
+A nova escolha deverá respeitar os requisitos, as limitações e as opções disponíveis da característica responsável por conceder o benefício.
+
+A substituição será aplicável exclusivamente à escolha que se tornou inválida, não permitindo modificar outras escolhas anteriormente confirmadas ou resultados válidos de rolagens.
+
+A redução da utilidade de uma escolha, a mudança de preferência do jogador ou o arrependimento pela decisão tomada não serão considerados motivos suficientes para sua substituição.
+
+Caso não existam outras opções válidas, deverão ser aplicadas as regras específicas da característica responsável por conceder o benefício.
+
+No caso de escolhas de proficiência, deverão ser respeitadas as regras de Acúmulo de Proficiências, incluindo as limitações estabelecidas para a ausência de opções disponíveis.
+
+A nova escolha, após confirmada, estará sujeita às mesmas regras de preservação aplicáveis à escolha original.
+
+###### Exemplo de Substituição de Escolha Inválida
+
+Durante uma progressão de nível, um personagem escolhe adquirir proficiência em uma perícia na qual ainda não é proficiente.
+
+Antes da conclusão da progressão, o procedimento é interrompido.
+
+Durante esse intervalo, o personagem recebe proficiência na mesma perícia por meio de outra característica permanente.
+
+Ao retomar a progressão, a escolha anteriormente confirmada deixa de ser válida, pois o personagem já possui a proficiência correspondente.
+
+Mediante autorização do Mestre, o jogador poderá selecionar outra perícia válida entre as opções originalmente disponíveis para aquela escolha.
+
+As demais escolhas confirmadas e os resultados das rolagens anteriormente realizadas permanecerão inalterados.
+
 ###### Exemplo de Interrupção e Retomada
 
 Um personagem de nível 8 inicia sua progressão para o nível 9.
