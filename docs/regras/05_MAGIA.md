@@ -56,6 +56,10 @@ Chamados de Pontos de Mana (PM), esses valores representam o quanto um indivídu
 
 Quando a mana se esgota, o silêncio toma o lugar do poder.
 
+Os aumentos de Mana máxima concedidos pela progressão de nível também aumentam a Mana atual do personagem pela mesma quantidade de pontos, preservando os Pontos de Mana anteriormente consumidos.
+
+A aplicação desses aumentos deverá respeitar as regras de Aumento de Recursos durante a Progressão, estabelecidas no Capítulo 1.
+
 E nesse momento, apenas aqueles que dominam outras formas de combate permanecem de pé.
 
 ---
