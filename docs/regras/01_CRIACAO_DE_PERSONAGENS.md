@@ -725,6 +725,32 @@ Durante a progressão de nível, o personagem poderá receber aumentos em seus r
 
 Os dados, modificadores e valores utilizados para determinar esses aumentos deverão respeitar as respectivas regras de progressão.
 
+#### Aumento Mínimo por Nível
+
+Quando as regras de progressão do personagem concederem um aumento de Vigor ou Mana, a quantidade mínima concedida será de 1 ponto do recurso correspondente.
+
+O limite mínimo deverá ser aplicado após a soma do resultado do dado ou valor fixo de progressão com o modificador do atributo correspondente.
+
+Caso o resultado final seja igual ou inferior a 0, o personagem receberá 1 ponto do recurso correspondente.
+
+Essa regra também se aplica ao cálculo dos recursos iniciais do personagem no 1º nível.
+
+O limite mínimo não concede recursos cuja progressão não esteja prevista nas características do personagem.
+
+##### Exemplo de Aumento Mínimo
+
+Um personagem possui um Dado de Vida de 1d8 e um modificador de Constituição igual a −2.
+
+Ao subir de nível, obtém um resultado igual a 1 em seu Dado de Vida.
+
+O cálculo inicial será:
+
+1 + (−2) = −1
+
+Como o resultado é inferior ao limite mínimo estabelecido, o personagem receberá 1 ponto de Vigor.
+
+O mesmo procedimento deverá ser utilizado para a Mana, respeitando o dado e o atributo correspondentes à progressão do personagem.
+
 #### Aumento do Vigor
 
 Quando a progressão de nível aumentar o Vigor máximo do personagem, seu Vigor atual será aumentado pela mesma quantidade de pontos.
@@ -832,6 +858,32 @@ O cálculo deverá respeitar eventuais limitações, valores mínimos e regras e
 Quando a alteração ocorrer durante uma subida de nível, os níveis anteriores deverão ser recalculados, enquanto o novo nível deverá utilizar diretamente o modificador atualizado.
 
 O aumento correspondente ao novo nível não deverá ser contabilizado duas vezes.
+
+##### Interação com o Aumento Mínimo por Nível
+
+O recálculo retroativo deverá respeitar o limite mínimo de 1 ponto por nível aplicável à progressão do recurso correspondente.
+
+Quando o limite mínimo interferir no cálculo de um ou mais níveis, as contribuições desses níveis deverão ser recalculadas individualmente.
+
+O resultado original do dado ou o valor fixo utilizado em cada nível deverá ser preservado, substituindo-se apenas o modificador anterior pelo modificador atualizado.
+
+O ajuste retroativo corresponderá à diferença entre a contribuição recalculada e a contribuição anteriormente contabilizada.
+
+A multiplicação direta da diferença entre os modificadores pela quantidade de níveis somente poderá ser utilizada quando o limite mínimo e outras regras específicas não interferirem no resultado.
+
+###### Exemplo de Recálculo com Aumento Mínimo
+
+Um personagem obteve um resultado igual a 1 em seu Dado de Vida durante uma subida de nível, possuindo naquele momento um modificador de Constituição igual a −2.
+
+Como o resultado inicial era inferior ao limite mínimo, recebeu 1 ponto de Vigor.
+
+Posteriormente, seu modificador de Constituição foi permanentemente aumentado para −1.
+
+O novo cálculo continua apresentando um resultado inferior ao limite mínimo. Portanto, a contribuição desse nível permanece igual a 1 ponto de Vigor.
+
+Caso seu modificador de Constituição seja posteriormente aumentado para +1, a contribuição desse nível passará a ser igual a 2 pontos de Vigor.
+
+Nesse caso, o ajuste retroativo correspondente será de 1 ponto de Vigor.
 
 ##### Exemplo de Aumento Retroativo de Vigor
 
