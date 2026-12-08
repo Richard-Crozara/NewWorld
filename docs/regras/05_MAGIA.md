@@ -60,6 +60,14 @@ Os aumentos de Mana máxima concedidos pela progressão de nível também aument
 
 A aplicação desses aumentos deverá respeitar as regras de Aumento de Recursos durante a Progressão, estabelecidas no Capítulo 1.
 
+Alterações permanentes no modificador do atributo responsável pelo cálculo da Mana máxima deverão ser consideradas retroativamente, respeitando os níveis aplicáveis e as regras de progressão do personagem.
+
+Os resultados dos dados de Mana anteriormente utilizados deverão ser preservados.
+
+Alterações temporárias de atributos não provocam automaticamente esse recálculo, salvo quando uma regra específica determinar expressamente o contrário.
+
+As regras completas estão disponíveis no Capítulo 1, na subseção Recálculo Retroativo dos Recursos.
+
 E nesse momento, apenas aqueles que dominam outras formas de combate permanecem de pé.
 
 ---
