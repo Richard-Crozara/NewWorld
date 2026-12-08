@@ -59,7 +59,7 @@ Como um Atirador, você adquire as seguintes características de classe.
 
 - **Dado de Vida:** 1d8 por nível de Atirador.
 - **Pontos de Vida no 1º nível:** 8 + seu modificador de Constituição.
-- **Pontos de Vida nos níveis seguintes:** 1d8 (ou 5) + seu modificador de Constituição por nível de Ladino após o 1º.
+- **Pontos de Vida nos níveis seguintes:** 1d8 (ou 5) + seu modificador de Constituição por nível de Atirador após o 1º.
 
 ### 2.2. Pontos de Mana
 
