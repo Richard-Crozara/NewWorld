@@ -354,9 +354,10 @@ Armas com Acuidade podem utilizar Destreza no lugar de Força.
 | 13–16 | +5 |
 | 17–20 | +6 |
 
-- Determinado pelo nível total do personagem.
+- Determinado pelo nível total efetivo do personagem.
 - Progressão universal para todas as classes.
-- Atualizado automaticamente conforme a progressão do personagem.
+- Atualizado automaticamente após a conclusão da progressão de nível, conforme a tabela.
+- O cumprimento dos requisitos de progressão não modifica o bônus antes da conclusão da evolução.
 - Proficiências concedidas por múltiplas fontes não acumulam o bônus.
 - A Especialização duplica o bônus nos testes correspondentes.
 - Regras específicas podem estabelecer exceções.
