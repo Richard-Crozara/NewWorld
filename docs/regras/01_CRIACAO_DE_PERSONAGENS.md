@@ -915,11 +915,13 @@ O personagem recebe 10 Pontos de Mana adicionais em sua Mana máxima, sem realiz
 
 #### Aumento dos Recursos Atuais
 
-Quando o recálculo retroativo aumentar o valor máximo de um recurso, seu valor atual também será aumentado pela mesma quantidade de pontos.
+Quando um aprimoramento permanente de atributo aumentar o valor máximo de um recurso por meio do recálculo retroativo, seu valor atual também será aumentado pela mesma quantidade de pontos.
 
-Esse aumento não recupera os pontos anteriormente perdidos ou consumidos.
+Esse aumento representa a aquisição de novos pontos do recurso correspondente, não constituindo uma recuperação dos pontos anteriormente perdidos ou consumidos.
 
 A aplicação deverá respeitar as regras de Aumento de Recursos durante a Progressão, incluindo a interação com a condição Morrendo.
+
+A restauração de atributos anteriormente reduzidos deverá respeitar as regras específicas de Restauração de Atributos Reduzidos.
 
 #### Redução dos Recursos Máximos
 
@@ -948,6 +950,46 @@ Seu Vigor máximo passa de 80 para 70.
 Como seu Vigor atual não ultrapassa o novo máximo, permanece igual a 50.
 
 Caso possuísse 75 pontos de Vigor atuais antes da redução, seu Vigor atual seria limitado a 70.
+
+#### Restauração de Atributos Reduzidos
+
+A restauração de um atributo anteriormente reduzido de forma permanente não será considerada um novo aprimoramento permanente para fins de aumento dos recursos atuais.
+
+Quando a restauração aumentar o modificador responsável pelo cálculo de determinado recurso, seu valor máximo deverá ser recalculado normalmente.
+
+Entretanto, o valor atual do recurso permanecerá inalterado.
+
+A restauração de um atributo não recupera automaticamente os pontos de Vigor anteriormente perdidos ou os Pontos de Mana anteriormente consumidos.
+
+Reduções e restaurações sucessivas de atributos não deverão conceder aumentos cumulativos aos recursos atuais.
+
+##### Restauração Parcial e Total
+
+A regra de restauração será aplicável tanto à recuperação parcial quanto à recuperação total de um atributo anteriormente reduzido.
+
+Quando uma mesma alteração restaurar pontos de atributo anteriormente perdidos e também conceder um novo aprimoramento permanente, as duas parcelas deverão ser consideradas separadamente.
+
+Somente o aumento do recurso máximo correspondente ao novo aprimoramento permanente poderá aumentar o recurso atual.
+
+##### Exemplo de Restauração de Atributo
+
+Um personagem de nível 10 possui Constituição 16, modificador de Constituição igual a +3 e 30 pontos de Vigor atuais de um máximo de 80.
+
+Uma maldição reduz permanentemente sua Constituição para 14, alterando seu modificador para +2.
+
+Considerando que o modificador seja aplicado uma vez por nível e que o limite mínimo não interfira no cálculo, seu Vigor máximo será reduzido em 10 pontos.
+
+O personagem passa a possuir 30 pontos de Vigor atuais de um máximo de 70.
+
+Posteriormente, a maldição é removida e sua Constituição retorna ao valor 16.
+
+Seu Vigor máximo retorna ao valor 80, enquanto seu Vigor atual permanece igual a 30.
+
+##### Regras Específicas
+
+Magias, habilidades, Artefatos e outras características que restaurem atributos poderão recuperar Vigor ou Mana quando essa recuperação estiver expressamente estabelecida em suas descrições.
+
+Essa recuperação deverá respeitar as regras e limitações do efeito responsável por concedê-la.
 
 #### Alterações Temporárias de Atributos
 
