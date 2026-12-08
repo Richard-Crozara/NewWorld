@@ -546,7 +546,9 @@ A quantidade de experiência concedida será determinada pelo Mestre, consideran
 
 A experiência adquirida é acumulativa e não é consumida quando o personagem sobe de nível.
 
-O nível do personagem é determinado pela quantidade total de experiência acumulada, conforme a tabela de progressão.
+A quantidade total de experiência acumulada determina a elegibilidade do personagem para a progressão de nível, conforme a tabela de progressão.
+
+O nível efetivo do personagem somente será atualizado após a conclusão da progressão e a autorização do Mestre, conforme as regras de Aplicação da Progressão de Nível.
 
 ##### Tabela de Progressão de Experiência
 
