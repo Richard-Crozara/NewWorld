@@ -2,6 +2,7 @@
 
 ## Índice
 
+- [Características Raciais Compartilhadas](#características-raciais-compartilhadas)
 - [Humano](#humano)
 - [Anão](#anão)
 - [Meio-Anão](#meio-anão)
@@ -12,6 +13,52 @@
 - [Meio-Bestial](#meio-bestial)
 - [Ciborgue](#ciborgue)
 - [Modelos Ciborgues](#modelos-ciborgues)
+
+---
+
+## Características Raciais Compartilhadas
+
+Algumas características podem ser concedidas por diferentes raças, linhagens ou modelos tecnológicos.
+
+Quando essas características possuírem a mesma natureza e funcionamento, deverão respeitar as regras gerais estabelecidas nesta seção, salvo quando suas descrições determinarem expressamente um funcionamento diferente.
+
+### Visão no Escuro
+
+A Visão no Escuro permite que uma criatura enxergue em ambientes com pouca ou nenhuma iluminação dentro do alcance estabelecido pela característica responsável por concedê-la.
+
+O alcance convencional da Visão no Escuro é de 18 metros, salvo quando uma regra específica determinar outro valor.
+
+#### Funcionamento
+
+Dentro do alcance da Visão no Escuro:
+
+- A criatura enxerga na penumbra como se estivesse sob luz plena.
+- A criatura enxerga na escuridão como se estivesse na penumbra.
+- Na escuridão, a criatura não consegue distinguir cores, percebendo o ambiente apenas em tons de cinza.
+
+A Visão no Escuro não transforma a iluminação real do ambiente, modificando apenas a maneira como a criatura o percebe.
+
+#### Acúmulo de Fontes
+
+Quando uma criatura possuir Visão no Escuro concedida por múltiplas fontes, seus alcances não serão somados.
+
+Caso as fontes concedam alcances diferentes, deverá ser utilizado o maior alcance disponível.
+
+#### Limitações
+
+A Visão no Escuro não permite enxergar através de obstáculos sólidos, detectar automaticamente criaturas Invisíveis ou identificar criaturas Escondidas sem respeitar as regras de percepção correspondentes.
+
+A característica não permite enxergar automaticamente através de escuridão mágica.
+
+#### Origem da Característica
+
+A Visão no Escuro poderá possuir origem biológica, tecnológica, mágica ou sobrenatural.
+
+Sua origem não modifica seu funcionamento convencional, salvo quando uma regra específica estabelecer expressamente benefícios ou limitações adicionais.
+
+#### Regras Específicas
+
+Magias, habilidades, equipamentos, implantes tecnológicos e Artefatos poderão conceder formas aprimoradas de Visão no Escuro, incluindo alcances superiores ou capacidades adicionais, conforme suas respectivas descrições.
 
 ---
 
@@ -99,7 +146,7 @@ Seu deslocamento não é reduzido por armadura pesada.
 
 ### Visão no Escuro
 
-Enxerga até 18 metros na penumbra como luz plena e no escuro como penumbra, apenas em tons de cinza.
+Possui Visão no Escuro com alcance de 18 metros, conforme as regras de Características Raciais Compartilhadas deste capítulo.
 
 ### Resiliência Anã
 
@@ -167,7 +214,7 @@ Sua natureza diplomática os torna mediadores eficazes.
 
 ### Visão no Escuro
 
-Até 18 metros, apenas em tons de cinza na escuridão total.
+Possui Visão no Escuro com alcance de 18 metros, conforme as regras de Características Raciais Compartilhadas deste capítulo.
 
 ### Determinação Mista
 
@@ -221,7 +268,7 @@ Aventureiros élficos buscam explorar o mundo, exercitar habilidades marciais e 
 
 ### Visão no Escuro
 
-Enxerga até 18 metros na penumbra como luz plena e no escuro como penumbra, apenas em tons de cinza.
+Possui Visão no Escuro com alcance de 18 metros, conforme as regras de Características Raciais Compartilhadas deste capítulo.
 
 ### Sentidos Aguçados
 
@@ -276,7 +323,7 @@ Podem atuar como caçadores, diplomatas, artistas ou viajantes, guiados pela sed
 
 ### Visão no Escuro
 
-Até 18 metros, apenas em tons de cinza na escuridão total.
+Possui Visão no Escuro com alcance de 18 metros, conforme as regras de Características Raciais Compartilhadas deste capítulo.
 
 ### Ancestral Feérico
 
@@ -330,7 +377,7 @@ Inicialmente agressivos, aprenderam a coexistir com outras raças, formando alia
 
 ### Visão no Escuro
 
-Até 18 metros.
+Possui Visão no Escuro com alcance de 18 metros, conforme as regras de Características Raciais Compartilhadas deste capítulo.
 
 ### Habilidades Animais
 
@@ -382,7 +429,7 @@ Ambas as raças recebem todas as habilidades da linhagem escolhida, além de seu
 
 ### Bestial Canino
 
-**Sentidos Aguçados:** visão no escuro até 18 metros.
+**Sentidos Aguçados:** concede Visão no Escuro com alcance de 18 metros, conforme as regras de Características Raciais Compartilhadas deste capítulo.
 
 **Presas Afiadas:** ataque natural de 1d6 de dano perfurante.
 
@@ -683,7 +730,7 @@ Escolha o tipo de dano:
 
 **Mobilidade Aprimorada:** +1 em Destreza.
 
-**Visão Noturna:** enxerga até 18 metros na escuridão como penumbra.
+**Visão Noturna:** concede Visão no Escuro com alcance de 18 metros por meio de aprimoramentos tecnológicos, conforme as regras de Características Raciais Compartilhadas deste capítulo.
 
 **Sentidos de Batedor:** proficiência em Percepção.
 
