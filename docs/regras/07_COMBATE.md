@@ -3054,6 +3054,139 @@ Magias, habilidades, características raciais, equipamentos, implantes tecnológ
 
 Essas regras prevalecerão sobre as regras gerais somente nos aspectos expressamente modificados por suas descrições.
 
+### 23.10. Fontes de Iluminação
+
+Fontes naturais, artificiais, tecnológicas e mágicas poderão modificar as condições de iluminação de uma região.
+
+Cada fonte luminosa deverá possuir características próprias que determinem seu alcance, formato de propagação, duração e eventuais requisitos de funcionamento.
+
+#### 23.10.1. Alcance da Iluminação
+
+Uma fonte luminosa poderá produzir uma região de Luz Plena e uma região adicional de Penumbra.
+
+O alcance da Luz Plena corresponde à distância máxima, medida a partir da fonte luminosa, dentro da qual a iluminação é considerada plena.
+
+O alcance adicional de Penumbra corresponde à distância que a iluminação se estende além do limite da região de Luz Plena.
+
+Uma fonte luminosa poderá produzir apenas Luz Plena ou apenas Penumbra, conforme suas características específicas.
+
+Regiões que estejam fora do alcance da fonte luminosa não terão suas condições de iluminação modificadas por ela.
+
+##### Exemplo de Alcance
+
+Uma tocha que produza Luz Plena em um raio de 6 metros e Penumbra por 6 metros adicionais iluminará o ambiente da seguinte maneira:
+
+| Distância da Fonte | Iluminação Produzida |
+|---|---|
+| Até 6 metros | Luz Plena |
+| Acima de 6 até 12 metros | Penumbra |
+| Acima de 12 metros | Nenhuma iluminação produzida pela fonte |
+
+As condições de iluminação além do alcance da tocha dependerão das demais fontes luminosas e das características do ambiente.
+
+#### 23.10.2. Sobreposição de Fontes Luminosas
+
+Quando múltiplas fontes luminosas iluminarem uma mesma região, deverá prevalecer a categoria de iluminação mais intensa disponível naquela região.
+
+A sobreposição de fontes luminosas não aumenta automaticamente seus alcances nem transforma regiões de Penumbra em regiões de Luz Plena.
+
+Cada fonte deverá ter seu alcance e sua região de iluminação determinados individualmente.
+
+| Iluminação da Primeira Fonte | Iluminação da Segunda Fonte | Iluminação Resultante |
+|---|---|---|
+| Penumbra | Penumbra | Penumbra |
+| Luz Plena | Penumbra | Luz Plena |
+| Luz Plena | Luz Plena | Luz Plena |
+
+As condições naturais de iluminação do ambiente também deverão ser consideradas na determinação da iluminação resultante.
+
+Regras específicas poderão permitir que determinadas fontes luminosas combinem suas intensidades ou produzam efeitos adicionais quando utilizadas conjuntamente.
+
+#### 23.10.3. Propagação da Iluminação
+
+A iluminação produzida por uma fonte luminosa deverá respeitar seu formato de propagação e os obstáculos existentes no ambiente.
+
+Paredes, superfícies opacas e outros obstáculos capazes de bloquear a passagem da luz poderão impedir total ou parcialmente sua propagação.
+
+O Mestre deverá determinar a iluminação resultante considerando a posição da fonte, as características dos obstáculos e a configuração do ambiente.
+
+A iluminação de uma região não elimina automaticamente obstáculos que impeçam uma criatura de enxergar seus elementos.
+
+#### 23.10.4. Formatos de Iluminação
+
+Uma fonte luminosa poderá produzir iluminação em diferentes formatos, conforme suas características.
+
+Entre os formatos convencionais estão:
+
+- **Radial:** a iluminação se propaga ao redor da fonte luminosa.
+- **Direcional:** a iluminação se propaga em uma direção determinada, podendo assumir o formato de um cone ou outro formato especificado.
+
+Os alcances de Luz Plena e Penumbra deverão respeitar os limites do formato de propagação da fonte.
+
+#### 23.10.5. Fontes Luminosas Móveis
+
+Quando uma fonte luminosa se deslocar, suas regiões de iluminação acompanharão sua posição.
+
+Quando uma fonte luminosa direcional tiver sua orientação modificada, suas regiões de iluminação acompanharão a nova orientação.
+
+As condições de iluminação das regiões afetadas deverão ser atualizadas conforme a posição e a orientação atuais da fonte luminosa.
+
+A movimentação de uma fonte luminosa não modifica automaticamente seu alcance, sua intensidade ou sua duração.
+
+#### 23.10.6. Extinção e Interrupção da Iluminação
+
+Quando uma fonte luminosa for apagada, desativada, destruída ou deixar de cumprir seus requisitos de funcionamento, a iluminação produzida por ela será encerrada imediatamente, salvo quando uma regra específica determinar outro funcionamento.
+
+As regiões anteriormente iluminadas deverão ter suas condições de iluminação determinadas novamente, considerando as demais fontes luminosas e as características do ambiente.
+
+O encerramento de uma fonte luminosa não encerra automaticamente a iluminação produzida por outras fontes.
+
+#### 23.10.7. Fontes Luminosas Mágicas
+
+Fontes luminosas produzidas por magias, habilidades, equipamentos encantados ou Artefatos deverão respeitar os alcances, formatos, durações e demais propriedades estabelecidos em suas respectivas descrições.
+
+A origem mágica de uma fonte luminosa não permite automaticamente que ela atravesse obstáculos ou dissipe efeitos de Escuridão Mágica.
+
+A interação entre fontes luminosas e efeitos de Escuridão Mágica deverá respeitar as regras específicas dos efeitos envolvidos.
+
+#### 23.10.8. Interação com Capacidades Visuais
+
+Após a determinação da iluminação resultante de uma região, deverão ser consideradas individualmente as capacidades visuais de cada criatura que a observa.
+
+A Visão no Escuro e outras capacidades sensoriais não modificam automaticamente o alcance ou a intensidade das fontes luminosas.
+
+Uma criatura poderá perceber uma região de maneira diferente de outra criatura, mesmo quando ambas estiverem expostas às mesmas condições reais de iluminação.
+
+#### 23.10.9. Exemplos de Aplicação
+
+##### Sobreposição de Penumbra
+
+Duas tochas iluminam parcialmente uma mesma região, mas nenhuma delas produz Luz Plena naquela região.
+
+A iluminação resultante permanece sendo Penumbra.
+
+##### Sobreposição de Luz Plena e Penumbra
+
+Uma região iluminada pela Penumbra de uma tocha também recebe Luz Plena produzida por uma lanterna.
+
+A iluminação resultante será Luz Plena.
+
+Caso a lanterna seja apagada, a região voltará a ser considerada Penumbra enquanto permanecer iluminada pela tocha.
+
+##### Fonte Luminosa Bloqueada
+
+Uma tocha está posicionada próxima a uma parede opaca.
+
+Embora uma região localizada atrás da parede esteja dentro do alcance nominal da tocha, a parede impede a propagação direta da luz até aquela região.
+
+A iluminação do outro lado da parede dependerá das demais fontes luminosas e das características do ambiente.
+
+#### 23.10.10. Regras Específicas
+
+Os alcances, formatos, durações, combustíveis, fontes de energia e requisitos de funcionamento dos equipamentos luminosos deverão respeitar suas respectivas descrições.
+
+Magias, habilidades, características raciais, equipamentos e Artefatos poderão modificar as regras convencionais de propagação e sobreposição da iluminação nos aspectos expressamente estabelecidos por suas descrições.
+
 ## Navegação
 
 - [Índice Geral](../INDICE.md)
