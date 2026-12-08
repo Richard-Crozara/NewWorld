@@ -36,6 +36,7 @@ Este apêndice reúne as principais mecânicas do sistema para consulta rápida 
 - [28. Morrendo e Testes de Sobrevivência](#28-morrendo-e-testes-de-sobrevivência)
 - [29. Dano Não Letal](#29-dano-não-letal)
 - [30. Captura e Rendição](#30-captura-e-rendição)
+- [31. Iluminação, Visibilidade e Percepção](#31-iluminação-visibilidade-e-percepção)
 
 ---
 
@@ -2187,6 +2188,50 @@ Essas situações podem coexistir.
 A captura e a rendição não constituem condições universais independentes.
 
 As regras completas estão disponíveis no Capítulo 7, seção 22.
+
+---
+
+## 31. Iluminação, Visibilidade e Percepção
+
+### 31.1. Categorias de Iluminação
+
+| Iluminação | Visão convencional | Visão no Escuro |
+|---|---|---|
+| Luz Plena | Normal | Normal |
+| Penumbra | Desvantagem na Percepção visual | Normal |
+| Escuridão | Percepção visual impossível | Desvantagem na Percepção visual |
+
+Os benefícios da Visão no Escuro são aplicáveis somente dentro do alcance da característica.
+
+Na Escuridão, a Visão no Escuro convencional permite enxergar apenas em tons de cinza.
+
+### 31.2. Visibilidade e Ataques
+
+- Não enxergar o alvo: desvantagem no ataque.
+- Não ser enxergado pelo alvo: vantagem no ataque.
+- Ambas as situações simultaneamente: aplicação das regras gerais de cancelamento de vantagem e desvantagem.
+- Atacar uma localização incorreta: falha automática.
+- Penumbra: não impõe desvantagem automática nos ataques.
+- Conhecer a localização do alvo não equivale a enxergá-lo.
+- Características que exijam expressamente enxergar o alvo não poderão ser utilizadas quando esse requisito não for cumprido.
+
+### 31.3. Percepção Passiva
+
+- Desvantagem na Percepção visual: penalidade de -5 na Percepção Passiva correspondente.
+- Percepção visual impossível: não permite detectar visualmente o elemento observado.
+- Outros sentidos: não sofrem penalidades automáticas decorrentes da iluminação.
+- Vantagem e desvantagem simultâneas: aplicação das regras gerais de cancelamento.
+
+### 31.4. Limitações Gerais
+
+- A visibilidade é determinada individualmente para cada criatura.
+- A Escuridão não aplica automaticamente a condição Cego.
+- A Penumbra e a Escuridão não tornam uma criatura automaticamente escondida.
+- A iluminação não concede automaticamente vantagem em testes de Furtividade.
+- A Visão no Escuro não garante a capacidade de enxergar através de Escuridão Mágica.
+- Regras específicas poderão modificar o funcionamento convencional dessas mecânicas.
+
+As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítulo 2, na seção Características Raciais Compartilhadas.
 
 ---
 
