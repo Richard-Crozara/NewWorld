@@ -281,8 +281,6 @@ Nesses casos, o modificador do atributo continua sendo calculado utilizando a f�
 
 ### Bônus de Proficiência
 
-### Bônus de Proficiência
-
 O Bônus de Proficiência representa o treinamento e a experiência adquiridos pelo personagem ao longo de sua progressão.
 
 #### Progressão do Bônus de Proficiência
