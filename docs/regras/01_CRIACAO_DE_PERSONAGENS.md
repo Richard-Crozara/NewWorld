@@ -731,13 +731,49 @@ Após a conclusão de cada nível, os valores e características atualizados dev
 
 Nenhum benefício intermediário deverá ser ignorado ou contabilizado mais de uma vez.
 
-##### Interrupção da Progressão Sequencial
+##### Interrupção e Retomada da Progressão
 
-Caso a progressão de múltiplos níveis seja interrompida, o personagem permanecerá no último nível cuja progressão tenha sido integralmente concluída.
+Caso uma progressão de nível seja interrompida antes de sua conclusão, o personagem permanecerá no último nível cuja progressão tenha sido integralmente concluída.
 
-Os benefícios de níveis cuja progressão ainda não tenha sido concluída não produzirão efeitos.
+Essa regra será aplicável tanto à progressão de um único nível quanto à progressão sequencial de múltiplos níveis.
 
-O personagem poderá continuar sua progressão posteriormente, desde que cumpra os requisitos correspondentes e receba a autorização do Mestre.
+As escolhas já confirmadas, os métodos de progressão selecionados e os resultados das rolagens realizadas deverão ser registrados e preservados.
+
+A interrupção da progressão não permitirá descartar resultados desfavoráveis, realizar novas rolagens ou modificar escolhas anteriormente confirmadas.
+
+As escolhas que ainda não tenham sido confirmadas poderão ser realizadas normalmente durante a retomada da progressão.
+
+Os benefícios do nível em preparação não produzirão efeitos até que sua progressão seja integralmente concluída.
+
+O personagem poderá retomar sua progressão posteriormente, desde que continue cumprindo os requisitos correspondentes e receba a autorização do Mestre.
+
+A retomada deverá considerar as escolhas e os resultados anteriormente registrados, utilizando os valores atuais da ficha para realizar os cálculos necessários.
+
+A experiência acumulada não será perdida ou consumida em decorrência da interrupção.
+
+###### Correção de Erros
+
+O Mestre poderá autorizar a correção de erros comprovados de cálculo, interpretação ou registro durante a progressão.
+
+A correção de um erro não será considerada uma nova oportunidade de escolha ou rolagem.
+
+Os resultados válidos anteriormente obtidos deverão ser preservados.
+
+###### Exemplo de Interrupção e Retomada
+
+Um personagem de nível 8 inicia sua progressão para o nível 9.
+
+O jogador escolhe realizar uma rolagem para determinar o aumento de Vigor e obtém um resultado igual a 2.
+
+Antes de concluir a atualização da ficha, a progressão é interrompida devido ao encerramento da sessão.
+
+O personagem permanece no nível 8, sem receber os benefícios do nível 9.
+
+Na sessão seguinte, o jogador retoma a progressão utilizando o resultado igual a 2 anteriormente obtido.
+
+Não será permitido realizar uma nova rolagem ou substituir esse resultado pelo valor fixo.
+
+Após concluir as escolhas restantes, realizar os cálculos necessários e receber a autorização do Mestre, o personagem passa a possuir efetivamente o nível 9.
 
 ##### Intervalos entre Progressões
 
