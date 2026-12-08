@@ -299,7 +299,9 @@ Todas as classes utilizam a mesma progressão universal.
 | 13–16 | +5 |
 | 17–20 | +6 |
 
-O Bônus de Proficiência é atualizado automaticamente quando o personagem atinge um nível correspondente a um novo valor da tabela.
+O Bônus de Proficiência é atualizado automaticamente após a conclusão da progressão para um nível correspondente a um novo valor da tabela.
+
+O cumprimento dos requisitos de progressão, por si só, não modifica o Bônus de Proficiência. Sua atualização deverá respeitar as regras de Aplicação da Progressão de Nível.
 
 Essa atualização modifica todos os cálculos que utilizam o Bônus de Proficiência do personagem, respeitando as regras de aplicação de cada cálculo.
 
