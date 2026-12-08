@@ -719,6 +719,84 @@ Não é necessário realizar um descanso para concluir essa progressão.
 
 Características, habilidades e acontecimentos narrativos específicos podem estabelecer procedimentos próprios de evolução, conforme suas respectivas descrições.
 
+### Aumento de Recursos durante a Progressão
+
+Durante a progressão de nível, o personagem poderá receber aumentos em seus recursos máximos, conforme as regras de sua classe e das demais características pertinentes.
+
+Os dados, modificadores e valores utilizados para determinar esses aumentos deverão respeitar as respectivas regras de progressão.
+
+#### Aumento do Vigor
+
+Quando a progressão de nível aumentar o Vigor máximo do personagem, seu Vigor atual será aumentado pela mesma quantidade de pontos.
+
+Esse aumento representa a aquisição de novos pontos de Vigor, não constituindo uma recuperação dos pontos anteriormente perdidos.
+
+A quantidade de pontos de Vigor que faltavam para atingir o valor máximo será preservada.
+
+##### Exemplo de Aumento do Vigor
+
+Um personagem possui 20 pontos de Vigor atuais e 60 pontos de Vigor máximos.
+
+Ao subir de nível, recebe um aumento de 10 pontos de Vigor conforme suas regras de progressão.
+
+Seu Vigor máximo passa de 60 para 70, enquanto seu Vigor atual passa de 20 para 30.
+
+O personagem continua possuindo 40 pontos de Vigor faltantes.
+
+#### Aumento da Mana
+
+Quando a progressão de nível aumentar a Mana máxima do personagem, sua Mana atual será aumentada pela mesma quantidade de pontos.
+
+Esse aumento representa a aquisição de novos Pontos de Mana, não constituindo uma recuperação dos pontos anteriormente consumidos.
+
+A quantidade de Pontos de Mana que faltavam para atingir o valor máximo será preservada.
+
+##### Exemplo de Aumento da Mana
+
+Um personagem possui 15 Pontos de Mana atuais e 40 Pontos de Mana máximos.
+
+Ao subir de nível, recebe um aumento de 6 Pontos de Mana conforme suas regras de progressão.
+
+Sua Mana máxima passa de 40 para 46, enquanto sua Mana atual passa de 15 para 21.
+
+O personagem continua possuindo 25 Pontos de Mana faltantes.
+
+#### Personagens com Recursos Completos
+
+Caso o personagem possua determinado recurso em seu valor máximo antes da progressão, esse recurso permanecerá completo após a aplicação do aumento correspondente.
+
+#### Interação com a Condição Morrendo
+
+Caso o personagem esteja com 0 pontos de Vigor e sob a condição Morrendo, o aumento de Vigor concedido pela progressão de nível será aplicado exclusivamente ao seu Vigor máximo.
+
+Seu Vigor atual permanecerá igual a 0.
+
+A progressão de nível não estabiliza o personagem, não encerra a condição Morrendo e não modifica os resultados acumulados de seus Testes de Sobrevivência.
+
+A recuperação deverá ocorrer conforme as regras estabelecidas no Capítulo 6.
+
+Essa limitação não impede o aumento da Mana atual concedido pela progressão.
+
+#### Limitações da Progressão
+
+A progressão de nível não equivale à realização de um Descanso Curto ou Descanso Longo.
+
+Salvo quando uma regra específica determinar expressamente o contrário, a progressão de nível não:
+
+- Recupera pontos de Vigor anteriormente perdidos;
+- Recupera Pontos de Mana anteriormente consumidos;
+- Restaura utilizações de habilidades anteriormente consumidas;
+- Remove condições negativas;
+- Remove níveis de Exaustão;
+- Concede Pontos de Vida Temporários;
+- Reinicia limites de utilização de habilidades.
+
+Os aumentos concedidos pela progressão deverão ser aplicados conforme as regras de cada recurso.
+
+#### Regras Específicas
+
+Características e habilidades específicas podem estabelecer procedimentos próprios de aumento ou recuperação de recursos durante a progressão de nível.
+
 ### Evolução Narrativa
 
 Nem toda evolução está ligada ao nível.
