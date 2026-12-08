@@ -90,6 +90,12 @@ Os resultados dos dados de Mana anteriormente utilizados deverão ser preservado
 
 Alterações temporárias de atributos não provocam automaticamente esse recálculo, salvo quando uma regra específica determinar expressamente o contrário.
 
+A restauração de um atributo anteriormente reduzido poderá restabelecer a Mana máxima do personagem, mas não aumentará automaticamente sua Mana atual.
+
+Quando uma alteração combinar a restauração de um atributo com um novo aprimoramento permanente, somente a parcela do aumento da Mana máxima correspondente ao novo aprimoramento poderá aumentar a Mana atual.
+
+A recuperação de Pontos de Mana por meio da restauração de atributos somente ocorrerá quando estiver expressamente prevista nas regras do efeito responsável.
+
 As regras completas estão disponíveis no Capítulo 1, na subseção Recálculo Retroativo dos Recursos.
 
 #### 1.1.5. Recuperação de Mana
