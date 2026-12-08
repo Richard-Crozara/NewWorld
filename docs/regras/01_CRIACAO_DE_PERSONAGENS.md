@@ -961,6 +961,70 @@ O recálculo retroativo não substitui as regras individuais de progressão das 
 
 Regras específicas poderão estabelecer exceções quanto aos atributos utilizados, aos níveis considerados e à forma de aplicação dos ajustes.
 
+### Limite de Progressão de Nível
+
+O nível 20 representa o limite convencional de progressão dos personagens no sistema New World.
+
+As regras gerais de progressão de nível, características de classe e benefícios associados aos níveis foram estabelecidas considerando a progressão convencional do 1º ao 20º nível.
+
+#### Personagens de Nível 20
+
+Ao alcançar o nível 20, o personagem terá atingido o limite convencional de progressão de nível.
+
+Isso não impede sua participação em novas aventuras, o desenvolvimento de suas habilidades ou a aquisição de novas características por outros meios previstos pelo sistema.
+
+O personagem poderá continuar evoluindo por meio de acontecimentos narrativos, recompensas, aprimoramentos de magias, desenvolvimento de técnicas, Artefatos, Contratos Espirituais e outras possibilidades autorizadas pelo Mestre.
+
+Esses benefícios deverão respeitar suas respectivas regras e limitações.
+
+#### Acúmulo de Experiência após o Nível 20
+
+Personagens que utilizem um método de progressão baseado em experiência poderão continuar acumulando Pontos de Experiência após alcançarem o nível 20.
+
+A experiência acumulada não será descartada nem limitada à quantidade necessária para alcançar o nível 20.
+
+Entretanto, ultrapassar essa quantidade de experiência não concede automaticamente novos níveis ou benefícios associados à progressão de nível.
+
+##### Exemplo de Acúmulo de Experiência
+
+Um personagem alcança o nível 20 após acumular 355.000 Pontos de Experiência.
+
+Durante suas aventuras seguintes, recebe outros 45.000 Pontos de Experiência, totalizando 400.000.
+
+O personagem permanece no nível 20, mantendo toda a experiência acumulada registrada em sua ficha.
+
+#### Progressão Além do Nível 20
+
+O Mestre poderá autorizar a progressão além do nível 20 mediante a utilização de regras específicas de progressão avançada.
+
+Essas regras deverão estabelecer os requisitos, benefícios, limitações e métodos de progressão aplicáveis aos níveis superiores.
+
+Na ausência dessas regras, o personagem permanecerá limitado ao nível 20.
+
+A progressão além do nível 20 não implica automaticamente:
+
+- Aumento do Vigor máximo;
+- Aumento da Mana máxima;
+- Aumento do Bônus de Proficiência;
+- Aprimoramento de atributos;
+- Aquisição de novas habilidades de classe;
+- Acesso a novos Círculos de Magia;
+- Aumento dos limites de utilização de habilidades.
+
+A concessão desses benefícios dependerá das regras específicas de progressão avançada.
+
+#### Independência da Evolução Narrativa
+
+O limite convencional de progressão de nível não estabelece um limite absoluto para o desenvolvimento narrativo dos personagens.
+
+Benefícios concedidos independentemente da progressão de nível poderão continuar sendo adquiridos após o nível 20, respeitando suas respectivas regras, requisitos e limitações.
+
+#### Regras Específicas
+
+Campanhas que utilizem regras próprias de progressão avançada deverão estabelecer expressamente as alterações aplicáveis aos níveis superiores ao limite convencional.
+
+A autorização de uma progressão avançada não modifica automaticamente as regras de progressão convencional dos demais personagens ou campanhas.
+
 ### Evolução Narrativa
 
 Nem toda evolução está ligada ao nível.
