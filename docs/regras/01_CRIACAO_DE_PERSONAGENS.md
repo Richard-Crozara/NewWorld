@@ -707,6 +707,58 @@ Enquanto a progressão não for concluída, o personagem continuará utilizando 
 
 A aplicação da progressão não modifica retroativamente rolagens, ações ou acontecimentos já resolvidos.
 
+#### Progressão de Múltiplos Níveis
+
+Quando um personagem cumprir os requisitos necessários para alcançar mais de um nível, o Mestre poderá autorizar progressões consecutivas em uma mesma oportunidade.
+
+Cada nível deverá ser calculado, conferido e concluído individualmente, seguindo a ordem crescente dos níveis.
+
+A progressão para o nível seguinte somente deverá ser iniciada após a conclusão da progressão anterior.
+
+##### Procedimento de Progressão Sequencial
+
+Para cada nível alcançado, o jogador deverá:
+
+1. Identificar os benefícios correspondentes ao novo nível.
+2. Realizar as rolagens ou utilizar os valores fixos de progressão dos recursos, conforme as regras de sua classe.
+3. Realizar as escolhas de habilidades, proficiências, especializações, atributos e demais características disponíveis naquele nível.
+4. Aplicar os aprimoramentos de atributos e realizar os recálculos retroativos necessários, sem contabilizar aumentos duplicados.
+5. Atualizar os recursos e demais características dependentes das alterações realizadas.
+6. Conferir a ficha do personagem.
+7. Concluir a progressão mediante autorização do Mestre.
+
+Após a conclusão de cada nível, os valores e características atualizados deverão ser utilizados como referência para a progressão seguinte.
+
+Nenhum benefício intermediário deverá ser ignorado ou contabilizado mais de uma vez.
+
+##### Interrupção da Progressão Sequencial
+
+Caso a progressão de múltiplos níveis seja interrompida, o personagem permanecerá no último nível cuja progressão tenha sido integralmente concluída.
+
+Os benefícios de níveis cuja progressão ainda não tenha sido concluída não produzirão efeitos.
+
+O personagem poderá continuar sua progressão posteriormente, desde que cumpra os requisitos correspondentes e receba a autorização do Mestre.
+
+##### Intervalos entre Progressões
+
+Não será necessário realizar descansos, participar de novas sessões ou aguardar a passagem de tempo narrativo entre progressões consecutivas.
+
+A conclusão de um nível não recupera automaticamente recursos consumidos, remove condições ou reinicia utilizações de habilidades, salvo quando uma regra específica determinar expressamente o contrário.
+
+A progressão sequencial deverá respeitar o limite convencional de nível e as demais regras de progressão do personagem.
+
+##### Exemplo de Progressão Sequencial
+
+Um personagem de nível 8 recebe experiência suficiente para alcançar o nível 10.
+
+Mediante autorização do Mestre, o jogador realiza os cálculos, escolhas e atualizações correspondentes ao nível 9.
+
+Após conferir a ficha e concluir essa progressão, o personagem passa a possuir efetivamente o nível 9.
+
+Em seguida, o jogador inicia a progressão para o nível 10, utilizando os valores e características resultantes da progressão anterior.
+
+Caso a atualização para o nível 10 seja interrompida, o personagem permanecerá no nível 9 até que a nova progressão seja concluída.
+
 #### Exemplo de Aplicação
 
 Um personagem de nível 8 recebe experiência suficiente para alcançar o nível 9 durante um combate.
