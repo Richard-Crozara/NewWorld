@@ -645,6 +645,80 @@ Os critérios utilizados deverão ser comunicados aos jogadores.
 
 A utilização de um método personalizado não modifica automaticamente os benefícios concedidos pela progressão de cada classe.
 
+### Aplicação da Progressão de Nível
+
+O cumprimento dos requisitos de progressão torna o personagem elegível para alcançar um novo nível, mas não aplica automaticamente os benefícios correspondentes.
+
+A aplicação da progressão deverá ocorrer mediante autorização do Mestre, em um momento apropriado para a atualização da ficha do personagem.
+
+#### Momento da Progressão
+
+A progressão de nível deverá ocorrer preferencialmente em momentos que não prejudiquem o andamento da sessão.
+
+Alguns momentos apropriados incluem:
+
+- Encerramento de um combate;
+- Intervalos durante a sessão;
+- Períodos de exploração sem acontecimentos imediatos;
+- Descansos;
+- Encerramento da sessão.
+
+A realização de um Descanso Curto ou Descanso Longo não constitui um requisito obrigatório para a progressão de nível.
+
+O personagem poderá permanecer elegível para evoluir até que exista uma oportunidade apropriada para concluir sua progressão.
+
+#### Progressão Durante o Combate
+
+A progressão de nível durante o combate é permitida mediante autorização do Mestre.
+
+Sempre que possível, o jogador deverá realizar os cálculos, escolhas e atualizações necessárias sem interromper o andamento do combate ou prejudicar a atuação dos demais participantes.
+
+Caso a atualização da ficha não possa ser concluída em um momento apropriado, a aplicação da progressão poderá ser adiada.
+
+O Mestre também poderá autorizar a progressão durante o combate em razão de acontecimentos narrativos relevantes.
+
+#### Atualização da Ficha
+
+A progressão de nível deverá considerar todos os benefícios e alterações correspondentes ao novo nível do personagem.
+
+Essas alterações podem incluir:
+
+- Atualização do nível;
+- Atualização do Bônus de Proficiência;
+- Aumento dos recursos máximos;
+- Aquisição ou aprimoramento de habilidades;
+- Aprimoramento de atributos;
+- Aquisição de novas proficiências ou especializações;
+- Acesso a novos Círculos de Magia;
+- Aquisição ou aprimoramento de magias;
+- Atualização dos cálculos dependentes das características modificadas.
+
+Os benefícios deverão respeitar as regras de progressão da classe e das demais características do personagem.
+
+#### Conclusão da Progressão
+
+Os benefícios correspondentes ao novo nível passam a produzir efeitos após a conclusão da atualização da ficha e a autorização do Mestre para sua aplicação.
+
+Enquanto a progressão não for concluída, o personagem continuará utilizando os atributos, recursos, habilidades e demais características de seu nível atual.
+
+A aplicação da progressão não modifica retroativamente rolagens, ações ou acontecimentos já resolvidos.
+
+#### Exemplo de Aplicação
+
+Um personagem de nível 8 recebe experiência suficiente para alcançar o nível 9 durante um combate.
+
+O personagem torna-se elegível para evoluir, mas continua utilizando as características do nível 8 enquanto sua progressão não for concluída.
+
+Durante um intervalo da sessão, o jogador realiza os cálculos necessários, atualiza seus recursos, registra suas novas habilidades e modifica seu Bônus de Proficiência de +3 para +4.
+
+Após concluir a atualização e receber a autorização do Mestre, o personagem passa a utilizar as características do nível 9.
+
+Não é necessário realizar um descanso para concluir essa progressão.
+
+#### Regras Específicas
+
+Características, habilidades e acontecimentos narrativos específicos podem estabelecer procedimentos próprios de evolução, conforme suas respectivas descrições.
+
 ### Evolução Narrativa
 
 Nem toda evolução está ligada ao nível.
