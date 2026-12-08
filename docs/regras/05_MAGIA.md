@@ -70,6 +70,12 @@ O aumento será determinado pela rolagem do Dado de Mana correspondente ou pela 
 
 Não existe um Dado de Mana ou atributo universal aplicável a todas as classes.
 
+O aumento de Mana concedido por nível será de, no mínimo, 1 Ponto de Mana, independentemente do resultado do dado ou valor fixo somado ao modificador correspondente.
+
+Esse limite também deverá ser respeitado no cálculo da Mana inicial e durante os recálculos retroativos.
+
+A aplicação do limite mínimo deverá seguir as regras de Aumento Mínimo por Nível estabelecidas no Capítulo 1.
+
 #### 1.1.3. Aumento da Mana Atual
 
 Os aumentos de Mana máxima concedidos pela progressão de nível também aumentam a Mana atual do personagem pela mesma quantidade de pontos, preservando os Pontos de Mana anteriormente consumidos.
