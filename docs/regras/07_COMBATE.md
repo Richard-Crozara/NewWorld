@@ -30,6 +30,7 @@ Durante um combate, os participantes agem em uma ordem definida pela iniciativa,
 - [20. Morte Instantânea por Dano Massivo](#20-morte-instantânea-por-dano-massivo)
 - [21. Dano Não Letal](#21-dano-não-letal)
 - [22. Captura e Rendição](#22-captura-e-rendição)
+- [23. Iluminação, Visibilidade e Percepção](#23-iluminação-visibilidade-e-percepção)
 
 ---
 
@@ -2890,6 +2891,168 @@ Caso seja necessário impedir que uma criatura rendida volte a atacar ou tente f
 Magias, habilidades, equipamentos e outros efeitos podem estabelecer formas específicas de incapacitação, captura, contenção ou rendição.
 
 Essas regras prevalecem sobre as regras gerais somente nos aspectos explicitamente modificados por suas descrições.
+
+---
+
+## 23. Iluminação, Visibilidade e Percepção
+
+As condições de iluminação de um ambiente influenciam a capacidade das criaturas de perceber seus arredores, identificar ameaças e realizar ações que dependam da visão.
+
+As regras de iluminação e visibilidade são aplicáveis tanto durante o combate quanto durante a exploração.
+
+O Mestre deverá determinar as condições de iluminação de cada região do ambiente, considerando as fontes luminosas existentes, os obstáculos e as características do local.
+
+### 23.1. Categorias de Iluminação
+
+A iluminação convencional é dividida em três categorias: Luz Plena, Penumbra e Escuridão.
+
+#### 23.1.1. Luz Plena
+
+A Luz Plena permite que criaturas com capacidade visual convencional enxerguem normalmente.
+
+Essa categoria de iluminação não impõe penalidades aos testes de Percepção ou às jogadas de ataque.
+
+A existência de Luz Plena não elimina outras limitações visuais, como obstáculos, condições universais ou efeitos específicos.
+
+#### 23.1.2. Penumbra
+
+A Penumbra representa ambientes com iluminação insuficiente para uma percepção visual plenamente eficiente.
+
+Uma criatura que perceba determinada região como Penumbra possui desvantagem nos testes de Sabedoria (Percepção) que dependam da visão daquela região.
+
+A Penumbra não impõe automaticamente desvantagem nas jogadas de ataque.
+
+Testes de Percepção que dependam exclusivamente de outros sentidos não sofrem penalidades decorrentes da Penumbra.
+
+#### 23.1.3. Escuridão
+
+A Escuridão representa ambientes nos quais a iluminação é insuficiente para permitir a percepção visual convencional.
+
+Uma criatura sem capacidade especial de enxergar na Escuridão não consegue perceber visualmente criaturas, objetos ou outros elementos localizados na região afetada.
+
+Testes que dependam exclusivamente da percepção visual desses elementos não poderão ser realizados com sucesso.
+
+A criatura ainda poderá utilizar outros sentidos disponíveis, respeitando suas limitações e as circunstâncias determinadas pelo Mestre.
+
+A Escuridão não aplica automaticamente a condição Cego à criatura, pois a impossibilidade de enxergar depende da região observada e das capacidades visuais do observador.
+
+### 23.2. Visão no Escuro
+
+Criaturas que possuam Visão no Escuro deverão respeitar as regras estabelecidas no Capítulo 2, na seção Características Raciais Compartilhadas.
+
+Dentro do alcance da característica, a criatura percebe a Penumbra como Luz Plena e a Escuridão como Penumbra.
+
+Na Escuridão, a criatura não consegue distinguir cores por meio da Visão no Escuro convencional.
+
+Como a Escuridão é percebida como Penumbra, os testes de Percepção que dependam da visão continuam sujeitos à desvantagem.
+
+Fora do alcance da característica, deverão ser consideradas as condições reais de iluminação e as demais capacidades sensoriais da criatura.
+
+A Visão no Escuro não modifica a iluminação real do ambiente.
+
+### 23.3. Visibilidade Individual
+
+A capacidade de enxergar deverá ser determinada individualmente para cada criatura, considerando o elemento observado, a iluminação da região correspondente, a distância, os obstáculos e as capacidades sensoriais disponíveis.
+
+Uma criatura poderá enxergar outra sem necessariamente ser enxergada por ela.
+
+A impossibilidade de enxergar determinada criatura não significa que sua presença ou localização sejam automaticamente desconhecidas.
+
+Sons, movimentos e outros indícios poderão permitir que sua presença ou localização sejam percebidas, conforme as regras de Percepção e as circunstâncias determinadas pelo Mestre.
+
+Conhecer a localização de uma criatura não equivale a enxergá-la.
+
+### 23.4. Interação com o Combate
+
+Quando uma criatura realizar um ataque contra um alvo que não consegue enxergar, possuirá desvantagem na jogada de ataque.
+
+Quando o alvo não conseguir enxergar o atacante, este possuirá vantagem na jogada de ataque.
+
+Caso ambas as situações ocorram simultaneamente, a vantagem e a desvantagem deverão ser resolvidas conforme as regras gerais de Vantagem e Desvantagem.
+
+A iluminação, por si só, não modifica a Classe de Armadura das criaturas.
+
+#### 23.4.1. Localização do Alvo
+
+Uma criatura poderá tentar atacar um alvo que não consegue enxergar quando for capaz de determinar ou estimar sua localização e quando o ataque utilizado permitir essa tentativa.
+
+Caso o ataque seja direcionado a uma localização incorreta, falhará automaticamente, independentemente do resultado da jogada de ataque.
+
+Os custos, recursos e utilizações empregados na tentativa serão consumidos normalmente.
+
+Conhecer corretamente a localização do alvo não elimina a desvantagem decorrente da impossibilidade de enxergá-lo.
+
+#### 23.4.2. Requisitos de Visibilidade
+
+Magias, habilidades, ataques e outras características que exijam expressamente que a criatura enxergue seu alvo não poderão ser utilizados contra alvos que ela não consiga enxergar.
+
+Conhecer a localização do alvo por outros meios não será suficiente para cumprir esse requisito, salvo quando uma regra específica determinar expressamente o contrário.
+
+### 23.5. Percepção Passiva
+
+Quando uma condição de iluminação impuser desvantagem em um teste de Percepção visual, a Percepção Passiva correspondente sofrerá uma penalidade de -5, conforme as regras gerais de Vantagem e Desvantagem.
+
+Caso existam simultaneamente fontes de vantagem e desvantagem aplicáveis à mesma percepção, deverão ser utilizadas as regras gerais de cancelamento.
+
+Quando a percepção visual for impossível, a Percepção Passiva não permitirá detectar visualmente o elemento observado, independentemente de seu valor.
+
+A Percepção Passiva baseada em outros sentidos não sofrerá penalidades automáticas decorrentes da iluminação.
+
+### 23.6. Iluminação e Furtividade
+
+A Penumbra e a Escuridão poderão favorecer tentativas de ocultação, conforme as circunstâncias do ambiente e as características da criatura.
+
+Entretanto, permanecer em uma região de Penumbra ou Escuridão não torna uma criatura automaticamente escondida.
+
+A possibilidade de detectar uma criatura deverá considerar individualmente as capacidades sensoriais de cada observador.
+
+A iluminação não concede automaticamente vantagem em testes de Furtividade, salvo quando uma regra específica determinar expressamente esse benefício.
+
+### 23.7. Escuridão Mágica
+
+Efeitos mágicos poderão produzir regiões de Escuridão com propriedades específicas.
+
+A Visão no Escuro convencional não garante a capacidade de enxergar através dessas regiões.
+
+As possibilidades de percepção visual, as limitações das fontes luminosas e a interação com outras capacidades deverão respeitar a descrição do efeito responsável pela Escuridão Mágica.
+
+### 23.8. Exemplos de Aplicação
+
+#### 23.8.1. Combate na Penumbra
+
+Duas criaturas com visão convencional combatem em uma região de Penumbra.
+
+Ambas possuem desvantagem nos testes de Percepção que dependam da visão, mas não recebem desvantagem automática em suas jogadas de ataque.
+
+#### 23.8.2. Combate na Escuridão
+
+Duas criaturas sem Visão no Escuro combatem em uma região de Escuridão e não conseguem enxergar uma à outra.
+
+Ao realizar um ataque contra a localização correta do alvo, o atacante possui desvantagem por não enxergá-lo e vantagem por não ser enxergado por ele.
+
+Essas condições se anulam, conforme as regras gerais de Vantagem e Desvantagem.
+
+#### 23.8.3. Combate com Visão no Escuro
+
+Uma criatura com Visão no Escuro enfrenta uma criatura com visão convencional em uma região de Escuridão não mágica.
+
+Considerando que ambas estejam dentro do alcance da Visão no Escuro e que não existam outros impedimentos visuais, a primeira criatura consegue enxergar a segunda, mas não é enxergada por ela.
+
+A criatura com Visão no Escuro possui vantagem em seus ataques, enquanto a criatura com visão convencional possui desvantagem em seus ataques contra a primeira.
+
+#### 23.8.4. Percepção Passiva na Penumbra
+
+Uma criatura possui Percepção Passiva igual a 15 e observa uma região percebida como Penumbra.
+
+Na ausência de outras fontes de vantagem ou desvantagem, sua Percepção Passiva visual será igual a 10.
+
+Sua capacidade de perceber sons não será automaticamente reduzida pela iluminação.
+
+### 23.9. Regras Específicas
+
+Magias, habilidades, características raciais, equipamentos, implantes tecnológicos e Artefatos poderão modificar as regras convencionais de iluminação, visibilidade e percepção.
+
+Essas regras prevalecerão sobre as regras gerais somente nos aspectos expressamente modificados por suas descrições.
 
 ## Navegação
 
