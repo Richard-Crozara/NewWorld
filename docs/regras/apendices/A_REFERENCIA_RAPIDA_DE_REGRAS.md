@@ -2231,6 +2231,32 @@ Na Escuridão, a Visão no Escuro convencional permite enxergar apenas em tons d
 - A Visão no Escuro não garante a capacidade de enxergar através de Escuridão Mágica.
 - Regras específicas poderão modificar o funcionamento convencional dessas mecânicas.
 
+### 31.5. Fontes de Iluminação
+
+- Cada fonte luminosa possui alcance, formato de propagação, duração e requisitos próprios.
+- Uma fonte poderá produzir Luz Plena, Penumbra ou ambas.
+- O alcance adicional de Penumbra é medido a partir do limite da região de Luz Plena.
+- Fontes luminosas sobrepostas não acumulam automaticamente seus alcances ou intensidades.
+- Na sobreposição, prevalece a categoria de iluminação mais intensa disponível.
+- Obstáculos poderão impedir total ou parcialmente a propagação da luz.
+- Fontes luminosas poderão possuir formatos radiais, direcionais ou outros formatos específicos.
+- A iluminação acompanha a posição e a orientação da fonte luminosa.
+- A extinção de uma fonte encerra imediatamente a iluminação produzida por ela, salvo regra específica.
+- A iluminação resultante deverá considerar as demais fontes luminosas e as características do ambiente.
+- Capacidades visuais são aplicadas individualmente após a determinação da iluminação resultante.
+- Fontes luminosas mágicas não dissipam automaticamente efeitos de Escuridão Mágica.
+- Regras específicas poderão modificar o funcionamento convencional dessas mecânicas.
+
+#### Exemplo de Alcance
+
+| Distância de uma Tocha | Iluminação Produzida |
+|---|---|
+| Até 6 metros | Luz Plena |
+| Acima de 6 até 12 metros | Penumbra |
+| Acima de 12 metros | Nenhuma iluminação produzida pela fonte |
+
+Neste exemplo, a tocha possui alcance de Luz Plena de 6 metros e alcance adicional de Penumbra de 6 metros.
+
 As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítulo 2, na seção Características Raciais Compartilhadas.
 
 ---
