@@ -50,15 +50,33 @@ Chamados de Pontos de Mana (PM), esses valores representam o quanto um indivídu
 
 ### 1.1. Progressão de Mana
 
-- **No 1º nível:** 1d10 + modificador de Inteligência.
-- **A cada nível:** rola novamente 1d10 (ou 6) + Inteligência.
-- **Recuperação:** descanso longo ou eventos narrativos.
+A quantidade de Pontos de Mana de um personagem é determinada pelas regras de progressão de sua classe.
 
-Quando a mana se esgota, o silêncio toma o lugar do poder.
+Cada classe estabelece seu próprio Dado de Mana, o atributo responsável pelo cálculo desse recurso e os valores utilizados durante a progressão de nível.
+
+Os dados e atributos correspondentes a cada classe estão apresentados no Capítulo 3, enquanto suas regras específicas de progressão estão disponíveis nos respectivos arquivos individuais.
+
+#### 1.1.1. Pontos de Mana no 1º Nível
+
+No 1º nível, a Mana máxima do personagem será determinada pelo valor máximo do Dado de Mana de sua classe, acrescido do modificador do atributo correspondente.
+
+Não será necessário realizar uma rolagem do Dado de Mana no 1º nível, salvo quando uma regra específica determinar expressamente o contrário.
+
+#### 1.1.2. Pontos de Mana nos Níveis Seguintes
+
+A cada novo nível, o personagem receberá um aumento de Mana máxima conforme as regras de progressão de sua classe.
+
+O aumento será determinado pela rolagem do Dado de Mana correspondente ou pela utilização do valor fixo estabelecido pela classe, acrescido do modificador do atributo responsável pelo cálculo desse recurso.
+
+Não existe um Dado de Mana ou atributo universal aplicável a todas as classes.
+
+#### 1.1.3. Aumento da Mana Atual
 
 Os aumentos de Mana máxima concedidos pela progressão de nível também aumentam a Mana atual do personagem pela mesma quantidade de pontos, preservando os Pontos de Mana anteriormente consumidos.
 
 A aplicação desses aumentos deverá respeitar as regras de Aumento de Recursos durante a Progressão, estabelecidas no Capítulo 1.
+
+#### 1.1.4. Recálculo Retroativo da Mana
 
 Alterações permanentes no modificador do atributo responsável pelo cálculo da Mana máxima deverão ser consideradas retroativamente, respeitando os níveis aplicáveis e as regras de progressão do personagem.
 
@@ -67,6 +85,14 @@ Os resultados dos dados de Mana anteriormente utilizados deverão ser preservado
 Alterações temporárias de atributos não provocam automaticamente esse recálculo, salvo quando uma regra específica determinar expressamente o contrário.
 
 As regras completas estão disponíveis no Capítulo 1, na subseção Recálculo Retroativo dos Recursos.
+
+#### 1.1.5. Recuperação de Mana
+
+Os Pontos de Mana podem ser recuperados por meio de Descansos Longos, eventos narrativos ou outras características e efeitos que concedam expressamente essa recuperação.
+
+A recuperação deverá respeitar as regras e limitações do efeito responsável por concedê-la.
+
+Quando a mana se esgota, o silêncio toma o lugar do poder.
 
 E nesse momento, apenas aqueles que dominam outras formas de combate permanecem de pé.
 
