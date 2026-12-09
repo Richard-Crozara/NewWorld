@@ -410,6 +410,47 @@ O dano original nunca pode ser inferior a zero.
 
 Regras específicas podem estabelecer exceções.
 
+### Ataques Naturais
+
+- São ataques físicos corpo a corpo.
+- Possuem alcance convencional de 1,5 metro.
+- Ataques naturais raciais concedem proficiência automática.
+- Utilizam o atributo determinado pela descrição da característica.
+- Quando permitirem Força ou Destreza, o atributo deverá ser escolhido antes da jogada de ataque.
+- Utilizam o mesmo atributo na jogada de ataque e no cálculo do dano.
+- Não acrescentam automaticamente o Bônus de Proficiência ao dano.
+- São considerados não mágicos por padrão.
+- Não consomem Mana nem possuem limite de utilizações por descanso, salvo regra específica.
+- São compatíveis com Ataque Extra e ataques de oportunidade, respeitando seus requisitos.
+- Não concedem ataques adicionais automaticamente.
+
+**Ataque = 1d20 + Modificador do Atributo Aplicável + BP**
+
+**Dano = Dados de Dano Base + Modificador do Atributo Aplicável + Bônus e Dados Adicionais Aplicáveis**
+
+#### Ataques Naturais Raciais
+
+| Característica | Atributo | Dano Base |
+|---|---|---|
+| Presas Afiadas | Força | 1d6 perfurante |
+| Garras Afiadas | Força ou Destreza | 1d4 perfurante |
+| Garras Poderosas | Força | 1d6 perfurante |
+| Mordida Afiada | Força | 1d4 perfurante |
+| Mordida Venenosa | Força ou Destreza | 1d4 perfurante + 1d4 veneno |
+
+Quando existirem múltiplos componentes de dano, o modificador do atributo será acrescentado somente ao componente físico principal, salvo regra específica.
+
+#### Interação com Ataques Desarmados
+
+- Ataques naturais são compatíveis com características aplicáveis a ataques desarmados.
+- Fórmulas raciais e fórmulas alternativas de dano desarmado não são somadas automaticamente.
+- A fórmula deverá ser escolhida antes da jogada de ataque.
+- Componentes exclusivos da fórmula substituída não serão preservados automaticamente.
+- Ataques naturais não equivalem automaticamente a empunhar uma arma.
+- Um mesmo ataque natural não satisfaz simultaneamente requisitos de ataques desarmados e ataques com armas empunhadas.
+
+As regras completas estão disponíveis no Capítulo 2, na seção Características Raciais Compartilhadas.
+
 ### Alcance dos Ataques Físicos
 
 | Tipo de Ataque | Alcance Padrão |
@@ -417,7 +458,7 @@ Regras específicas podem estabelecer exceções.
 | Ataque desarmado | 1,5 metro |
 | Arma corpo a corpo | 1,5 metro |
 | Arma com a propriedade Alcance | 3 metros |
-| Ataque natural | Conforme descrição |
+| Ataque natural | 1,5 metro, salvo regra específica |
 | Habilidade especial | Conforme descrição |
 
 #### Ataques à Distância
