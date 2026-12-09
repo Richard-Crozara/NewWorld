@@ -464,7 +464,13 @@ Sua mobilidade permite atravessar ambientes urbanos e obstáculos com facilidade
 - Seu deslocamento não é reduzido ao atravessar superfícies estreitas ou instáveis.
 - Quando realizar um salto com corrida, a distância do salto aumenta em metros iguais ao seu modificador de Destreza.
 
-Além disso, quedas de até 6 metros não causam dano em você, desde que esteja consciente e não incapacitado.
+Além disso, quedas cuja altura efetiva seja igual ou inferior a 6 metros não causam dano em você, desde que esteja consciente e não esteja Incapacitado.
+
+Esse benefício constitui uma proteção de anulação condicional do dano de queda, não uma redução da altura efetiva.
+
+A característica poderá funcionar conjuntamente com proteções que reduzam a altura efetiva da queda, respeitando as regras de interação entre proteções contra quedas estabelecidas no Capítulo 7.
+
+Caso a altura efetiva ultrapasse 6 metros, essa característica não reduzirá nem anulará o dano de queda.
 
 ### Furtividade Suprema
 
