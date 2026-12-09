@@ -2285,6 +2285,35 @@ O Mestre poderá autorizar soluções sensoriais alternativas propostas pelos jo
 
 Características específicas poderão modificar as regras convencionais de percepção sensorial.
 
+### 31.7. Capacidades Sensoriais Especiais
+
+- Respeitam seus próprios alcances, requisitos e limitações.
+- Poderão substituir a visão convencional quando suas descrições estabelecerem expressamente essa possibilidade.
+- Não permitem automaticamente obter informações exclusivamente visuais.
+- Não revelam automaticamente criaturas escondidas.
+- Não concedem automaticamente os benefícios de outras capacidades sensoriais.
+
+#### 31.7.1. Ecolocalização dos Bestiais Marinhos
+
+| Propriedade | Funcionamento |
+|---|---|
+| Alcance | 18 metros |
+| Ambiente | Aquático |
+| Funcionamento convencional | Passivo |
+| Consumo de Mana | Nenhum |
+| Dependência de iluminação | Nenhuma |
+| Substituição da visão em combate | Sim, dentro de suas limitações |
+| Detecção de criaturas Invisíveis | Possível |
+| Detecção de criaturas escondidas | Regras convencionais de Percepção e Furtividade |
+| Distinção de cores | Não |
+| Propagação através de obstáculos | Depende da possibilidade de propagação dos sinais |
+
+A Ecolocalização não concede automaticamente vantagem em testes de Percepção nem permite ignorar cobertura.
+
+Impedimentos à emissão, propagação ou recepção dos sinais suspendem sua utilização.
+
+As regras completas da Ecolocalização estão disponíveis no Capítulo 2, na seção Bestial Marinho.
+
 As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítulo 2, na seção Características Raciais Compartilhadas.
 
 ---
