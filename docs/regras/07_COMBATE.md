@@ -31,6 +31,7 @@ Durante um combate, os participantes agem em uma ordem definida pela iniciativa,
 - [21. Dano Não Letal](#21-dano-não-letal)
 - [22. Captura e Rendição](#22-captura-e-rendição)
 - [23. Iluminação, Visibilidade e Percepção](#23-iluminação-visibilidade-e-percepção)
+- [24. Quedas e Aterrissagem](#24-quedas-e-aterrissagem)
 
 ---
 
@@ -3362,6 +3363,193 @@ As regras completas dessa característica estão disponíveis no Capítulo 2, na
 A existência de uma capacidade sensorial especial não concede automaticamente os benefícios de outras capacidades sensoriais.
 
 Cada característica deverá respeitar suas próprias regras, prevalecendo sobre as regras gerais somente nos aspectos expressamente modificados por sua descrição.
+
+---
+
+## 24. Quedas e Aterrissagem
+
+Quando uma criatura cair de determinada altura, poderá sofrer dano e outras consequências decorrentes de sua aterrissagem.
+
+As regras de queda são aplicáveis tanto durante o combate quanto durante a exploração, independentemente de a queda ser voluntária ou involuntária.
+
+### 24.1. Altura Real e Altura Efetiva
+
+A altura real corresponde à distância vertical efetivamente percorrida pela criatura durante a queda até sua aterrissagem.
+
+A altura efetiva corresponde à altura considerada para fins de cálculo do dano de queda, após a aplicação das características que modifiquem esse valor.
+
+Na ausência de modificadores específicos, a altura efetiva será igual à altura real da queda.
+
+A altura efetiva nunca poderá assumir um valor negativo.
+
+Características que reduzam a altura efetiva não modificam automaticamente a distância realmente percorrida pela criatura.
+
+### 24.2. Cálculo do Dano de Queda
+
+Uma criatura sofre 1d6 de dano de Impacto para cada 3 metros completos de altura efetiva da queda, até o limite máximo de 20d6.
+
+Frações inferiores a 3 metros não concedem dados adicionais de dano.
+
+A quantidade de dados deverá ser determinada pela seguinte fórmula:
+
+**Quantidade de Dados = mínimo entre 20 e o resultado de (Altura Efetiva ÷ 3), arredondado para baixo**
+
+**Dano de Queda = Quantidade de Dados × d6**
+
+Quedas com altura efetiva inferior a 3 metros não causam dano de queda convencional.
+
+#### 24.2.1. Tabela de Dano de Queda
+
+| Altura Efetiva | Dano de Queda |
+|---|---|
+| Inferior a 3 metros | Nenhum |
+| 3 metros | 1d6 |
+| 6 metros | 2d6 |
+| 9 metros | 3d6 |
+| 12 metros | 4d6 |
+| 15 metros | 5d6 |
+| 18 metros | 6d6 |
+| 24 metros | 8d6 |
+| 30 metros | 10d6 |
+| 45 metros | 15d6 |
+| 60 metros ou mais | 20d6 |
+
+#### 24.2.2. Limite Máximo de Dano
+
+O dano convencional de uma única queda está limitado a 20d6, independentemente de sua altura efetiva ultrapassar 60 metros.
+
+Esse limite corresponde à quantidade máxima de dados do dano base de queda, não ao valor máximo do dano final após a aplicação de modificadores, vulnerabilidades ou efeitos específicos.
+
+Regras específicas poderão estabelecer consequências adicionais ou modificar o limite convencional de dano de queda.
+
+### 24.3. Natureza do Dano de Queda
+
+O dano de queda é considerado dano de Impacto e não exige uma jogada de ataque.
+
+Por não resultar de uma jogada de ataque, o dano convencional de queda não está sujeito às regras de acerto crítico.
+
+O modificador de atributo e o Bônus de Proficiência não são acrescentados automaticamente ao dano de queda.
+
+A queda também não exige automaticamente um teste de resistência ou um teste de atributo.
+
+Magias, habilidades e outras características poderão estabelecer testes ou procedimentos específicos para evitar ou reduzir suas consequências.
+
+### 24.4. Ordem de Resolução da Queda
+
+A resolução de uma queda deverá respeitar a seguinte sequência:
+
+1. Verificar efeitos capazes de impedir ou interromper a queda.
+2. Determinar a altura real efetivamente percorrida até a aterrissagem.
+3. Verificar características que modifiquem a altura considerada para o cálculo do dano.
+4. Determinar a altura efetiva da queda.
+5. Calcular a quantidade de dados de dano, respeitando o limite convencional.
+6. Realizar a rolagem do dano de queda.
+7. Aplicar as reduções, resistências, vulnerabilidades, imunidades e demais modificadores, respeitando a ordem geral de resolução de dano.
+8. Aplicar o dano final e suas consequências conforme as regras gerais.
+9. Resolver as consequências da aterrissagem.
+
+Caso uma característica impeça completamente a queda, não haverá dano de queda decorrente do evento impedido.
+
+Caso uma característica interrompa a queda após seu início, suas consequências deverão respeitar o funcionamento específico da característica utilizada.
+
+### 24.5. Aterrissagem
+
+Quando uma criatura sofrer dano final de queda superior a zero, receberá a condição Caído como consequência convencional de sua aterrissagem, salvo quando uma regra específica determinar outro funcionamento.
+
+Quando o dano final de queda for igual a zero, a queda não aplicará automaticamente a condição Caído.
+
+A ausência de dano de queda não remove uma condição Caído previamente existente nem permite ignorar outras condições ou efeitos que impeçam a criatura de permanecer de pé.
+
+A aterrissagem também deverá respeitar as características da superfície, as limitações físicas da criatura e os efeitos específicos presentes no ambiente.
+
+#### 24.5.1. Interação com Pontos de Vida Temporários
+
+A determinação da aplicação convencional da condição Caído deverá considerar o dano final da queda antes de sua absorção por Pontos de Vida Temporários.
+
+A absorção integral do dano por Pontos de Vida Temporários não impede automaticamente a aplicação da condição Caído.
+
+#### 24.5.2. Aterrissagem Controlada
+
+Características específicas poderão permitir que uma criatura controle sua aterrissagem, reduza a altura efetiva da queda ou evite a aplicação da condição Caído.
+
+Essas características deverão respeitar seus próprios requisitos e limitações.
+
+Saltar com Destreza, concedida aos Bestiais Felinos e aos Meio-Bestiais da linhagem Felina, permite reduzir a altura efetiva da queda em 6 metros, conforme as regras estabelecidas no Capítulo 2.
+
+### 24.6. Interação com as Regras de Dano
+
+O dano de queda deverá respeitar as regras gerais de resolução de dano, incluindo:
+
+- Reduções de dano aplicáveis.
+- Resistência a dano de Impacto.
+- Vulnerabilidade a dano de Impacto.
+- Imunidade a dano de Impacto.
+- Pontos de Vida Temporários.
+- Testes de Concentração.
+- Condição Morrendo.
+- Morte Instantânea por Dano Massivo.
+
+A ausência de uma jogada de ataque não impede a aplicação dessas regras quando seus respectivos requisitos forem cumpridos.
+
+Uma criatura que esteja sob a condição Morrendo e sofra dano de queda deverá respeitar as consequências convencionais de receber dano enquanto estiver nessa condição.
+
+### 24.7. Superfícies e Danos Independentes
+
+A superfície sobre a qual uma criatura aterrissa poderá possuir características capazes de modificar as consequências da queda.
+
+O Mestre deverá considerar as propriedades do ambiente e os efeitos específicos envolvidos.
+
+Superfícies perigosas, obstáculos e outros elementos poderão produzir danos ou consequências independentes do dano convencional de queda.
+
+Características que reduzam a altura efetiva ou o dano de queda não reduzem automaticamente esses danos independentes.
+
+A existência de danos adicionais deverá respeitar as regras dos respectivos efeitos, não sendo uma consequência obrigatória de toda queda.
+
+### 24.8. Exemplos de Aplicação
+
+#### 24.8.1. Queda Convencional
+
+Uma criatura sofre uma queda de 12 metros e não possui características que modifiquem sua altura efetiva.
+
+A quantidade de dados de dano será igual a 4d6 de Impacto.
+
+Caso o dano final seja superior a zero, a criatura receberá a condição Caído após a aterrissagem.
+
+#### 24.8.2. Queda com Altura Fracionada
+
+Uma criatura sofre uma queda de 8 metros.
+
+Como existem apenas dois intervalos completos de 3 metros, o dano de queda será igual a 2d6 de Impacto.
+
+Os 2 metros restantes não concedem dados adicionais de dano.
+
+#### 24.8.3. Queda de um Bestial Felino
+
+Um Bestial Felino sofre uma queda de 18 metros e cumpre os requisitos da característica Saltar com Destreza.
+
+Sua altura efetiva será igual a 12 metros.
+
+O dano de queda será igual a 4d6 de Impacto, em vez dos 6d6 que seriam aplicados convencionalmente.
+
+#### 24.8.4. Limite Máximo de Dano
+
+Uma criatura sofre uma queda de 90 metros e não possui características de proteção contra quedas.
+
+Embora a altura efetiva corresponda a 30 intervalos completos de 3 metros, o dano convencional permanecerá limitado a 20d6 de Impacto.
+
+#### 24.8.5. Absorção por Pontos de Vida Temporários
+
+Uma criatura sofre uma queda cujo dano final é igual a 8 pontos de Impacto.
+
+A criatura possui 10 Pontos de Vida Temporários, que absorvem integralmente o dano recebido.
+
+Embora seu Vigor atual não seja reduzido, a criatura receberá a condição Caído, salvo quando uma regra específica impedir essa consequência.
+
+### 24.9. Regras Específicas
+
+Características raciais, habilidades de classe, magias, equipamentos, implantes tecnológicos e Artefatos poderão impedir quedas, modificar sua altura efetiva, reduzir seus danos ou alterar as consequências da aterrissagem.
+
+Essas regras prevalecerão sobre as regras gerais somente nos aspectos expressamente modificados por suas descrições.
 
 ## Navegação
 
