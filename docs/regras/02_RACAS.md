@@ -468,7 +468,55 @@ Ambas as raças recebem todas as habilidades da linhagem escolhida, além de seu
 
 **Natação Aprimorada:** sua velocidade de natação é igual à sua velocidade terrestre.
 
-**Ecolocalização:** em ambientes aquáticos, você pode usar a ecolocalização para detectar criaturas nas proximidades, mesmo se estiverem escondidas.
+**Ecolocalização:** em ambientes aquáticos, você possui uma capacidade sensorial especial com alcance de 18 metros, permitindo perceber criaturas, objetos e obstáculos por meio da emissão e recepção de sinais sonoros, independentemente das condições de iluminação.
+
+#### Funcionamento da Ecolocalização
+
+A Ecolocalização funciona como uma capacidade sensorial passiva, não exigindo o consumo de Mana, ações, ações bônus ou reações para sua utilização convencional.
+
+Dentro de seu alcance, permite perceber a localização, a movimentação e a forma geral de criaturas, objetos e obstáculos detectáveis.
+
+A Ecolocalização não depende da visão convencional e poderá funcionar em regiões de Penumbra, Escuridão ou Escuridão Mágica, desde que não existam impedimentos à emissão, propagação ou recepção dos sinais necessários.
+
+#### Detecção de Criaturas
+
+A Ecolocalização permite detectar criaturas que não possam ser percebidas pela visão convencional, incluindo criaturas Invisíveis.
+
+Entretanto, a característica não revela automaticamente criaturas escondidas.
+
+Quando uma criatura tentar evitar sua detecção, deverão ser utilizadas as regras convencionais de Percepção e Furtividade, considerando a Ecolocalização como uma capacidade sensorial aplicável.
+
+A Ecolocalização não concede automaticamente vantagem em testes de Percepção.
+
+A realização de testes ativos de Percepção deverá respeitar as regras gerais de utilização desses testes.
+
+#### Interação com o Combate
+
+Para fins de combate, uma criatura adequadamente percebida pela Ecolocalização será considerada visível para o personagem que a detectou por meio dessa característica.
+
+O personagem não sofrerá as penalidades decorrentes da impossibilidade de enxergar convencionalmente um alvo que esteja sendo adequadamente percebido pela Ecolocalização.
+
+Da mesma forma, uma criatura detectada pela Ecolocalização não receberá vantagem em seus ataques contra o personagem exclusivamente por não poder ser enxergada convencionalmente por ele.
+
+A Ecolocalização não elimina outras fontes de vantagem ou desvantagem, nem modifica as regras de cobertura, alcance ou demais requisitos dos ataques.
+
+Características que exijam enxergar um alvo poderão considerar a Ecolocalização como uma forma válida de percepção, desde que não dependam especificamente de informações visuais que essa capacidade seja incapaz de fornecer.
+
+#### Limitações da Ecolocalização
+
+- Seu alcance máximo convencional é de 18 metros.
+- Seu funcionamento está limitado a ambientes aquáticos, nos quais os sinais necessários possam se propagar adequadamente.
+- Não permite distinguir cores ou outras informações exclusivamente visuais.
+- Não permite detectar automaticamente criaturas escondidas.
+- Não permite perceber automaticamente através de paredes, superfícies sólidas ou outros obstáculos que impeçam a propagação dos sinais.
+- Não permite ignorar cobertura ou outros impedimentos físicos.
+- Efeitos que impeçam a emissão, propagação ou recepção dos sinais suspendem sua utilização enquanto o impedimento permanecer.
+
+A precisão das informações obtidas deverá respeitar as capacidades da Ecolocalização e as circunstâncias determinadas pelo Mestre.
+
+#### Regras Específicas
+
+Magias, habilidades, equipamentos, implantes tecnológicos e Artefatos poderão modificar o alcance, as limitações ou o funcionamento da Ecolocalização, conforme suas respectivas descrições.
 
 ---
 
