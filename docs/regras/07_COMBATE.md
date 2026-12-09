@@ -3325,6 +3325,44 @@ Características raciais, habilidades de classe, magias, equipamentos, implantes
 
 Essas características deverão respeitar suas respectivas descrições, prevalecendo sobre as regras gerais somente nos aspectos expressamente modificados.
 
+### 23.12. Capacidades Sensoriais Especiais
+
+Determinadas criaturas poderão possuir capacidades sensoriais especiais que permitam perceber o ambiente de maneiras diferentes dos sentidos convencionais.
+
+Essas capacidades deverão respeitar seus próprios alcances, requisitos, limitações e condições de funcionamento.
+
+#### 23.12.1. Substituição da Visão Convencional
+
+Uma capacidade sensorial especial poderá substituir a visão convencional para fins mecânicos quando sua descrição estabelecer expressamente essa possibilidade.
+
+Nesses casos, criaturas e objetos adequadamente percebidos por meio da capacidade serão considerados visíveis para seu observador, dentro dos limites estabelecidos pela característica.
+
+Essa substituição não significa que o observador seja capaz de obter todas as informações normalmente fornecidas pela visão convencional.
+
+Características que dependam de informações exclusivamente visuais deverão respeitar as limitações da capacidade sensorial utilizada.
+
+#### 23.12.2. Interação com a Furtividade
+
+A existência de uma capacidade sensorial especial não garante automaticamente a detecção de criaturas escondidas.
+
+Quando aplicáveis, deverão ser utilizadas as regras de Percepção e Furtividade, considerando as propriedades da capacidade sensorial e as circunstâncias do ambiente.
+
+Uma capacidade sensorial especial somente ignorará essas regras quando sua descrição estabelecer expressamente esse benefício.
+
+#### 23.12.3. Ecolocalização
+
+A Ecolocalização dos Bestiais Marinhos constitui uma capacidade sensorial especial que permite perceber o ambiente aquático independentemente da iluminação.
+
+Dentro de seu alcance e respeitando suas limitações, poderá substituir a visão convencional para fins de combate.
+
+As regras completas dessa característica estão disponíveis no Capítulo 2, na seção Bestial Marinho.
+
+#### 23.12.4. Regras Específicas
+
+A existência de uma capacidade sensorial especial não concede automaticamente os benefícios de outras capacidades sensoriais.
+
+Cada característica deverá respeitar suas próprias regras, prevalecendo sobre as regras gerais somente nos aspectos expressamente modificados por sua descrição.
+
 ## Navegação
 
 - [Índice Geral](../INDICE.md)
