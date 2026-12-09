@@ -37,6 +37,7 @@ Este apêndice reúne as principais mecânicas do sistema para consulta rápida 
 - [29. Dano Não Letal](#29-dano-não-letal)
 - [30. Captura e Rendição](#30-captura-e-rendição)
 - [31. Iluminação, Visibilidade e Percepção](#31-iluminação-visibilidade-e-percepção)
+- [32. Quedas e Aterrissagem](#32-quedas-e-aterrissagem)
 
 ---
 
@@ -2356,6 +2357,82 @@ Impedimentos à emissão, propagação ou recepção dos sinais suspendem sua ut
 As regras completas da Ecolocalização estão disponíveis no Capítulo 2, na seção Bestial Marinho.
 
 As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítulo 2, na seção Características Raciais Compartilhadas.
+
+---
+
+## 32. Quedas e Aterrissagem
+
+### 32.1. Altura Real e Altura Efetiva
+
+- Altura real: distância vertical efetivamente percorrida durante a queda.
+- Altura efetiva: altura considerada para o cálculo do dano após modificadores específicos.
+- Na ausência de modificadores, ambas possuem o mesmo valor.
+- A altura efetiva nunca poderá ser inferior a zero.
+
+### 32.2. Dano de Queda
+
+- 1d6 de dano de Impacto para cada 3 metros completos de altura efetiva.
+- Limite convencional de 20d6 por queda.
+- Frações inferiores a 3 metros não concedem dados adicionais.
+- Altura efetiva inferior a 3 metros não causa dano de queda convencional.
+- Não exige jogada de ataque.
+- Não possui acerto crítico convencional.
+- Não acrescenta automaticamente modificadores de atributo ou Bônus de Proficiência.
+
+**Quantidade de Dados = mínimo entre 20 e o resultado de (Altura Efetiva ÷ 3), arredondado para baixo**
+
+| Altura Efetiva | Dano |
+|---|---|
+| Inferior a 3 metros | Nenhum |
+| 3 metros | 1d6 |
+| 6 metros | 2d6 |
+| 9 metros | 3d6 |
+| 12 metros | 4d6 |
+| 18 metros | 6d6 |
+| 30 metros | 10d6 |
+| 45 metros | 15d6 |
+| 60 metros ou mais | 20d6 |
+
+### 32.3. Ordem de Resolução
+
+1. Verificar efeitos capazes de impedir ou interromper a queda.
+2. Determinar a altura real.
+3. Aplicar modificadores da altura efetiva.
+4. Calcular a quantidade de dados.
+5. Realizar a rolagem de dano.
+6. Aplicar modificadores conforme a ordem geral de resolução de dano.
+7. Aplicar o dano final e suas consequências.
+8. Resolver a aterrissagem.
+
+### 32.4. Aterrissagem
+
+- Dano final de queda superior a zero: aplica convencionalmente a condição Caído.
+- Dano final de queda igual a zero: não aplica automaticamente Caído.
+- A absorção por Pontos de Vida Temporários não impede automaticamente Caído.
+- A ausência de dano não remove condições Caído provenientes de outras fontes.
+- Características específicas poderão modificar as consequências da aterrissagem.
+
+### 32.5. Interação com Outras Mecânicas
+
+O dano de queda respeita as regras gerais de redução de dano, resistência, vulnerabilidade, imunidade, Pontos de Vida Temporários, Concentração, Morrendo e Morte Instantânea por Dano Massivo.
+
+O limite de 20d6 corresponde ao dano base de queda, antes da aplicação dos modificadores de dano.
+
+Danos independentes provenientes de superfícies perigosas ou outros efeitos não são automaticamente reduzidos por características de proteção contra quedas.
+
+### 32.6. Saltar com Destreza
+
+Bestiais Felinos e Meio-Bestiais da linhagem Felina poderão reduzir em 6 metros a altura efetiva da queda, desde que cumpram os requisitos da característica.
+
+**Altura Efetiva = máximo entre 0 e (Altura Real - 6 metros)**
+
+A característica não modifica a distância realmente percorrida durante a queda.
+
+### 32.7. Regras Específicas
+
+Características específicas poderão impedir quedas, modificar sua altura efetiva, reduzir seus danos ou alterar as consequências da aterrissagem.
+
+As regras completas estão disponíveis no Capítulo 7, seção 24.
 
 ---
 
