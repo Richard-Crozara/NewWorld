@@ -507,7 +507,67 @@ Esse ataque respeita as regras de Ataques Naturais estabelecidas na seção Cara
 
 **Rastreamento:** proficiência em Sobrevivência.
 
-**Instinto de Matilha:** +1 em ataques quando a 5 metros de um aliado com a mesma habilidade.
+**Instinto de Matilha:** você recebe um bônus de +1 nas jogadas de ataque enquanto estiver a até 5 metros de pelo menos um aliado que também possua esta característica e que não esteja Incapacitado.
+
+#### Funcionamento do Instinto de Matilha
+
+O Instinto de Matilha funciona como uma característica passiva, não exigindo o consumo de Mana, ações, ações bônus ou reações para sua utilização.
+
+O benefício é aplicável às jogadas de ataque físico e mágico, independentemente do atributo utilizado ou da modalidade de ataque.
+
+O bônus não é acrescentado às jogadas de dano, aos testes de atributo, aos testes de resistência ou à Classe de Dificuldade de magias e habilidades.
+
+Magias e habilidades que não exijam uma jogada de ataque não recebem esse benefício.
+
+#### Requisitos de Ativação
+
+Para receber o benefício do Instinto de Matilha, o personagem deverá possuir pelo menos um aliado que cumpra simultaneamente os seguintes requisitos:
+
+- Possuir a característica Instinto de Matilha.
+- Estar a uma distância igual ou inferior a 5 metros do personagem.
+- Não estar sob a condição Incapacitado.
+
+A distância deverá ser medida entre o personagem e o aliado, independentemente da localização do alvo do ataque.
+
+Os requisitos deverão ser verificados no momento de cada jogada de ataque.
+
+O benefício será aplicado ou removido imediatamente conforme as condições necessárias sejam cumpridas ou deixem de ser cumpridas.
+
+Alterações posteriores à resolução de uma jogada de ataque não modificarão retroativamente seu resultado.
+
+#### Acúmulo de Benefícios
+
+O bônus concedido pelo Instinto de Matilha não é acumulativo.
+
+Independentemente da quantidade de aliados que cumpram os requisitos da característica, o bônus máximo concedido pelo Instinto de Matilha será de +1 nas jogadas de ataque.
+
+O benefício poderá coexistir com outros bônus de natureza distinta, respeitando as regras gerais de acúmulo de efeitos.
+
+#### Reciprocidade do Benefício
+
+Criaturas que possuam Instinto de Matilha poderão conceder o benefício umas às outras, desde que cumpram individualmente os requisitos da característica.
+
+Bestiais Caninos e Meio-Bestiais da linhagem Canina possuem a mesma característica para fins de aplicação do Instinto de Matilha.
+
+Não é necessário que os personagens pertençam à mesma raça, classe ou campanha de origem, desde que sejam aliados e cumpram os requisitos estabelecidos.
+
+#### Exemplo de Aplicação
+
+Um Bestial Canino possui Força 16, modificador de Força +3 e Bônus de Proficiência +2.
+
+Ao realizar um ataque com suas Presas Afiadas enquanto estiver a 4 metros de um aliado que cumpra os requisitos do Instinto de Matilha, utilizará a seguinte fórmula:
+
+**Ataque = 1d20 + 3 + 2 + 1**
+
+**Dano = 1d6 + 3 perfurante**
+
+Caso existam outros aliados válidos dentro do alcance, o bônus permanecerá igual a +1.
+
+Caso todos os aliados válidos saiam do alcance ou deixem de cumprir os requisitos, o personagem perderá imediatamente o benefício.
+
+#### Regras Específicas
+
+Magias, habilidades, equipamentos e Artefatos poderão modificar o funcionamento do Instinto de Matilha quando suas descrições estabelecerem expressamente essa possibilidade.
 
 ---
 
