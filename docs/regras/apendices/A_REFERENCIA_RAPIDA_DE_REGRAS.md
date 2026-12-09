@@ -2257,6 +2257,34 @@ Na Escuridão, a Visão no Escuro convencional permite enxergar apenas em tons d
 
 Neste exemplo, a tocha possui alcance de Luz Plena de 6 metros e alcance adicional de Penumbra de 6 metros.
 
+### 31.6. Percepção por Diferentes Sentidos
+
+- O Mestre determina quais sentidos são capazes de fornecer a informação procurada.
+- Vantagens e desvantagens sensoriais são aplicadas somente aos testes nos quais os respectivos sentidos sejam relevantes.
+- Vantagens e desvantagens relacionadas a sentidos diferentes não se anulam automaticamente.
+- Quando múltiplos sentidos forem igualmente capazes de fornecer a mesma informação, utiliza-se o sentido mais favorável.
+- A utilização de múltiplos sentidos não concede automaticamente testes adicionais para obter a mesma informação.
+- Informações distintas ou complementares poderão exigir testes separados, conforme determinação do Mestre.
+- Os jogadores poderão propor utilizações alternativas de seus sentidos, mediante justificativa coerente e autorização do Mestre.
+- A existência de vantagem em determinado sentido não garante sua aplicabilidade ao teste.
+- As informações obtidas deverão respeitar as capacidades e limitações do sentido utilizado.
+- Perceber a presença ou localização de uma criatura por meios não visuais não equivale a enxergá-la.
+
+#### 31.6.1. Percepção Passiva Sensorial
+
+- Vantagem aplicável ao sentido utilizado: +5 na Percepção Passiva correspondente.
+- Desvantagem aplicável ao sentido utilizado: -5 na Percepção Passiva correspondente.
+- Vantagem e desvantagem aplicáveis ao mesmo teste: utilização das regras gerais de cancelamento.
+- Múltiplos sentidos igualmente aplicáveis: utiliza-se o valor mais favorável.
+- Os valores de Percepção Passiva de diferentes sentidos não são somados.
+- Sentidos incapazes de fornecer a informação procurada não são considerados.
+
+#### 31.6.2. Criatividade e Regras Específicas
+
+O Mestre poderá autorizar soluções sensoriais alternativas propostas pelos jogadores, desde que respeitem a coerência narrativa, as capacidades do personagem e as características do ambiente.
+
+Características específicas poderão modificar as regras convencionais de percepção sensorial.
+
 As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítulo 2, na seção Características Raciais Compartilhadas.
 
 ---
