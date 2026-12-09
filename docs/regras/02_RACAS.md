@@ -60,6 +60,76 @@ Sua origem não modifica seu funcionamento convencional, salvo quando uma regra 
 
 Magias, habilidades, equipamentos, implantes tecnológicos e Artefatos poderão conceder formas aprimoradas de Visão no Escuro, incluindo alcances superiores ou capacidades adicionais, conforme suas respectivas descrições.
 
+### Ataques Naturais
+
+Ataques naturais são ataques realizados por meio de características físicas próprias de uma criatura, como garras, presas, mordidas e outras estruturas corporais capazes de causar dano.
+
+#### Características Gerais
+
+Os ataques naturais concedidos por características raciais são considerados ataques físicos corpo a corpo e possuem alcance convencional de 1,5 metro, salvo quando uma regra específica estabelecer outro alcance.
+
+Uma criatura possui automaticamente proficiência com os ataques naturais concedidos por suas características raciais.
+
+A utilização convencional de ataques naturais não consome Mana e não possui limite de utilizações por descanso, salvo quando sua descrição estabelecer expressamente alguma limitação.
+
+#### Jogada de Ataque
+
+A jogada de ataque natural deverá utilizar a seguinte fórmula:
+
+**Ataque Natural = 1d20 + Modificador do Atributo Aplicável + BP**
+
+O atributo aplicável será determinado pela descrição do ataque natural.
+
+Quando a característica permitir utilizar Força ou Destreza, o personagem deverá escolher qual atributo utilizar antes de realizar a jogada de ataque.
+
+O atributo escolhido deverá ser utilizado tanto na jogada de ataque quanto no cálculo do dano correspondente.
+
+#### Cálculo do Dano
+
+O dano de um ataque natural deverá utilizar a seguinte fórmula:
+
+**Dano Natural = Dados de Dano Base + Modificador do Atributo Aplicável + Bônus e Dados Adicionais Aplicáveis**
+
+O Bônus de Proficiência não será acrescentado automaticamente ao dano.
+
+Quando o ataque natural possuir componentes de dano de diferentes tipos, o modificador do atributo será acrescentado somente ao componente físico principal, salvo quando uma regra específica estabelecer outro funcionamento.
+
+Ataques naturais são considerados não mágicos por padrão.
+
+As regras convencionais de acerto crítico, resistência, vulnerabilidade, imunidade e redução de dano deverão ser aplicadas normalmente.
+
+#### Economia de Ações
+
+Ataques naturais poderão ser utilizados como parte da ação de Ataque, substituindo um dos ataques que a criatura esteja autorizada a realizar.
+
+Características como Ataque Extra permitem utilizar ataques naturais em qualquer um dos ataques concedidos, respeitando os demais requisitos aplicáveis.
+
+A existência de múltiplos ataques naturais não concede automaticamente ataques adicionais, ações bônus ou reações.
+
+Ataques naturais também poderão ser utilizados em ataques de oportunidade e outras características que permitam ataques corpo a corpo, desde que seus respectivos requisitos sejam cumpridos.
+
+#### Interação com Ataques Desarmados
+
+Ataques naturais poderão ser considerados ataques desarmados para fins de habilidades e características compatíveis com essa modalidade de combate.
+
+Quando uma característica de classe conceder uma fórmula alternativa de dano desarmado, o personagem poderá utilizar a fórmula racial do ataque natural ou a fórmula concedida pela classe, respeitando as propriedades da fórmula escolhida.
+
+Os dados de dano das duas fórmulas não serão somados automaticamente.
+
+A escolha deverá ser realizada antes da jogada de ataque.
+
+Componentes de dano adicionais que integrem exclusivamente a fórmula racial não serão preservados quando essa fórmula for substituída pela fórmula de dano desarmado da classe, salvo quando uma regra específica permitir sua manutenção.
+
+A utilização de um ataque natural não equivale automaticamente a empunhar uma arma.
+
+Um mesmo ataque natural não poderá satisfazer simultaneamente requisitos que exijam a realização de um ataque desarmado e de um ataque com arma empunhada.
+
+#### Regras Específicas
+
+Características raciais, habilidades de classe, magias, equipamentos e Artefatos poderão modificar os ataques naturais, incluindo seus atributos aplicáveis, alcance, dano e demais propriedades.
+
+Essas regras prevalecerão sobre as regras gerais somente nos aspectos expressamente modificados por suas descrições.
+
 ---
 
 ## Humano
@@ -431,7 +501,9 @@ Ambas as raças recebem todas as habilidades da linhagem escolhida, além de seu
 
 **Sentidos Aguçados:** concede Visão no Escuro com alcance de 18 metros, conforme as regras de Características Raciais Compartilhadas deste capítulo.
 
-**Presas Afiadas:** ataque natural de 1d6 de dano perfurante.
+**Presas Afiadas:** você possui um ataque natural corpo a corpo com alcance de 1,5 metro, que causa 1d6 de dano perfurante e utiliza Força como atributo aplicável à jogada de ataque e ao dano.
+
+Esse ataque respeita as regras de Ataques Naturais estabelecidas na seção Características Raciais Compartilhadas deste capítulo.
 
 **Rastreamento:** proficiência em Sobrevivência.
 
@@ -448,7 +520,9 @@ Ambas as raças recebem todas as habilidades da linhagem escolhida, além de seu
 
 **Gatuno:** vantagem em Furtividade.
 
-**Garras Afiadas:** 1d4 de dano perfurante.
+**Garras Afiadas:** você possui um ataque natural corpo a corpo com alcance de 1,5 metro, que causa 1d4 de dano perfurante e permite utilizar Força ou Destreza como atributo aplicável à jogada de ataque e ao dano.
+
+Esse ataque respeita as regras de Ataques Naturais estabelecidas na seção Características Raciais Compartilhadas deste capítulo.
 
 **Saltar com Destreza:** você consegue evitar quedas de lugares altos.
 
@@ -532,7 +606,9 @@ Magias, habilidades, equipamentos, implantes tecnológicos e Artefatos poderão 
 
 **Força Poderosa:** +1 em Força.
 
-**Garras Poderosas:** 1d6 de dano perfurante.
+**Garras Poderosas:** você possui um ataque natural corpo a corpo com alcance de 1,5 metro, que causa 1d6 de dano perfurante e utiliza Força como atributo aplicável à jogada de ataque e ao dano.
+
+Esse ataque respeita as regras de Ataques Naturais estabelecidas na seção Características Raciais Compartilhadas deste capítulo.
 
 ---
 
@@ -570,7 +646,9 @@ Essa habilidade não causa dano e pode ser utilizada uma vez por turno, sem limi
 
 ### Bestial Roedor
 
-**Mordida Afiada:** 1d4 de dano perfurante.
+**Mordida Afiada:** você possui um ataque natural corpo a corpo com alcance de 1,5 metro, que causa 1d4 de dano perfurante e utiliza Força como atributo aplicável à jogada de ataque e ao dano.
+
+Esse ataque respeita as regras de Ataques Naturais estabelecidas na seção Características Raciais Compartilhadas deste capítulo.
 
 **Habilidade Escavadora:** proficiência em Atletismo para escavação.
 
@@ -588,10 +666,20 @@ Essa habilidade não causa dano e pode ser utilizada uma vez por turno, sem limi
 
 **Deslizamento Sutil:** vantagem em Furtividade.
 
-**Mordida Venenosa:**
+**Mordida Venenosa:** você possui um ataque natural corpo a corpo com alcance de 1,5 metro, que permite utilizar Força ou Destreza como atributo aplicável à jogada de ataque e ao dano.
 
-- 1d4 de dano perfurante.
+Ao acertar o ataque, causa:
+
+- 1d4 de dano perfurante + modificador do atributo utilizado.
 - 1d4 de dano de veneno.
+
+Ambos os componentes de dano integram o mesmo ataque.
+
+O modificador do atributo utilizado será acrescentado somente ao componente de dano perfurante.
+
+Em caso de acerto crítico, os dados de dano perfurante e de veneno serão duplicados, conforme as regras convencionais de acerto crítico.
+
+Esse ataque respeita as regras de Ataques Naturais estabelecidas na seção Características Raciais Compartilhadas deste capítulo.
 
 ---
 
