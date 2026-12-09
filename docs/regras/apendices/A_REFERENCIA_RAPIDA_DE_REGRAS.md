@@ -2434,6 +2434,58 @@ Características específicas poderão impedir quedas, modificar sua altura efet
 
 As regras completas estão disponíveis no Capítulo 7, seção 24.
 
+### 32.8. Interação entre Proteções contra Quedas
+
+Proteções de naturezas distintas poderão funcionar conjuntamente, desde que seus requisitos individuais sejam cumpridos.
+
+#### 32.8.1. Categorias e Ordem de Aplicação
+
+1. Prevenção ou interrupção da queda.
+2. Determinação da altura real.
+3. Redução da altura efetiva.
+4. Anulação condicional do dano.
+5. Cálculo e rolagem do dano, quando não anulado.
+6. Redução de dano e demais modificadores.
+7. Aplicação do dano final e suas consequências.
+8. Resolução da aterrissagem.
+
+#### 32.8.2. Acúmulo de Proteções
+
+- Proteções de naturezas distintas poderão funcionar conjuntamente.
+- Proteções equivalentes respeitam as regras gerais de acúmulo de efeitos.
+- Reduções equivalentes da altura efetiva não são somadas automaticamente.
+- Entre reduções equivalentes não cumulativas, aplica-se a mais favorável entre aquelas cujos requisitos sejam cumpridos.
+- Os requisitos, custos e limitações individuais de cada proteção permanecem aplicáveis.
+
+#### 32.8.3. Anulação Condicional do Dano
+
+Proteções que anulem o dano de quedas até determinada altura consideram a altura efetiva, salvo quando especificarem expressamente a altura real.
+
+Caso o limite seja ultrapassado, a proteção não será aplicada.
+
+O limite de anulação não constitui uma redução adicional da altura efetiva.
+
+#### 32.8.4. Combinação entre Bestial Felino e Ladino
+
+- Saltar com Destreza: reduz a altura efetiva em 6 metros.
+- Proteção do Ladino: anula o dano quando a altura efetiva for igual ou inferior a 6 metros.
+- Ambas as características poderão funcionar conjuntamente.
+
+| Altura Real | Altura Efetiva | Dano Base Resultante |
+|---|---|---|
+| 6 metros | 0 metros | Nenhum |
+| 9 metros | 3 metros | Nenhum |
+| 12 metros | 6 metros | Nenhum |
+| 15 metros | 9 metros | 3d6 |
+| 18 metros | 12 metros | 4d6 |
+| 30 metros | 24 metros | 8d6 |
+
+Os exemplos pressupõem que o personagem cumpra os requisitos de ambas as características.
+
+A combinação não concede uma redução de 12 metros à altura efetiva.
+
+As regras completas estão disponíveis no Capítulo 7, seção 24.10.
+
 ---
 
 ## Observações de Documentação
