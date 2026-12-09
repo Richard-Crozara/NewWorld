@@ -3187,6 +3187,144 @@ Os alcances, formatos, durações, combustíveis, fontes de energia e requisitos
 
 Magias, habilidades, características raciais, equipamentos e Artefatos poderão modificar as regras convencionais de propagação e sobreposição da iluminação nos aspectos expressamente estabelecidos por suas descrições.
 
+### 23.11. Percepção por Diferentes Sentidos
+
+A capacidade de uma criatura perceber seu ambiente não depende exclusivamente da visão. Diferentes sentidos poderão ser utilizados para identificar criaturas, objetos, acontecimentos e outras informações disponíveis no ambiente.
+
+A utilização de cada sentido deverá respeitar as capacidades sensoriais da criatura, as características do ambiente e a natureza da informação procurada.
+
+#### 23.11.1. Determinação do Sentido Relevante
+
+Ao solicitar um teste de Sabedoria (Percepção), o Mestre deverá considerar quais sentidos são capazes de fornecer a informação procurada.
+
+Entre os sentidos convencionais estão:
+
+- **Visão:** permite perceber formas, cores, movimentos e outras informações visuais.
+- **Audição:** permite perceber sons, vozes, movimentos audíveis e outras informações sonoras.
+- **Olfato:** permite perceber odores, rastros olfativos e outras informações identificáveis pelo cheiro.
+- **Tato:** permite perceber texturas, temperaturas, vibrações e outras informações identificáveis pelo contato físico.
+- **Paladar:** permite perceber sabores e outras informações identificáveis por meio da degustação.
+
+Criaturas poderão possuir capacidades sensoriais adicionais, conforme suas características específicas.
+
+A existência de determinado sentido não garante que ele seja capaz de fornecer qualquer informação procurada.
+
+#### 23.11.2. Vantagens e Desvantagens Sensoriais
+
+As vantagens e desvantagens relacionadas a determinado sentido deverão ser aplicadas somente quando esse sentido for relevante para a percepção da informação procurada.
+
+Uma desvantagem relacionada à visão não anula automaticamente uma vantagem relacionada à audição ou ao olfato.
+
+Da mesma forma, uma vantagem relacionada à audição ou ao olfato não elimina uma desvantagem em um teste que dependa exclusivamente da visão.
+
+Quando existirem múltiplas fontes de vantagem e desvantagem aplicáveis ao mesmo teste, deverão ser utilizadas as regras gerais de Vantagem e Desvantagem.
+
+#### 23.11.3. Utilização de Múltiplos Sentidos
+
+Quando diferentes sentidos forem igualmente capazes de fornecer a mesma informação, deverá ser utilizado o sentido que apresente as condições mais favoráveis para a realização do teste.
+
+A utilização simultânea de múltiplos sentidos não concede automaticamente vantagem adicional nem permite realizar múltiplos testes independentes para obter a mesma informação.
+
+Quando diferentes sentidos forem necessários para obter informações distintas ou complementares, o Mestre poderá solicitar testes separados, conforme a natureza das informações procuradas.
+
+A quantidade de sentidos disponíveis não determina automaticamente a quantidade de testes que uma criatura poderá realizar.
+
+#### 23.11.4. Criatividade na Utilização dos Sentidos
+
+Os jogadores poderão propor maneiras alternativas de utilizar as capacidades sensoriais de seus personagens para perceber o ambiente e superar suas limitações.
+
+Quando um jogador apresentar uma justificativa coerente para a utilização de determinado sentido, o Mestre poderá autorizar sua aplicação ao teste de Percepção, mesmo quando outro sentido tenha sido inicialmente considerado.
+
+A proposta deverá respeitar as capacidades do personagem, as características do ambiente e a possibilidade de obter a informação desejada por meio do sentido apresentado.
+
+Quando a utilização alternativa for autorizada, deverão ser aplicadas as vantagens, desvantagens e demais modificadores correspondentes ao sentido utilizado.
+
+A criatividade dos jogadores deverá ser incentivada, permitindo soluções alternativas que respeitem a coerência narrativa e mecânica do sistema.
+
+A existência de vantagem em determinado sentido, por si só, não constitui justificativa suficiente para sua utilização.
+
+#### 23.11.5. Limitações das Informações Sensoriais
+
+As informações obtidas por meio de um sentido deverão respeitar as capacidades e limitações desse sentido.
+
+Perceber a presença de uma criatura não significa necessariamente identificar sua localização exata, sua aparência ou outras características.
+
+A audição poderá permitir identificar a direção aproximada de um som, enquanto o olfato poderá permitir reconhecer a presença de determinado odor ou acompanhar um rastro.
+
+A precisão das informações obtidas dependerá das capacidades sensoriais da criatura, das circunstâncias do ambiente e do resultado do teste, quando aplicável.
+
+Perceber uma criatura por meios não visuais não equivale a enxergá-la e não elimina automaticamente as penalidades ou limitações decorrentes da ausência de visibilidade.
+
+Características que exijam expressamente enxergar determinado alvo deverão continuar respeitando esse requisito, salvo quando uma regra específica estabelecer o contrário.
+
+#### 23.11.6. Percepção Passiva por Diferentes Sentidos
+
+A Percepção Passiva de uma criatura possui um valor base, sobre o qual deverão ser aplicados os modificadores circunstanciais relacionados ao sentido relevante.
+
+Quando uma criatura possuir vantagem em determinada forma de percepção, sua Percepção Passiva correspondente receberá um bônus de +5.
+
+Quando possuir desvantagem, sua Percepção Passiva correspondente sofrerá uma penalidade de -5.
+
+Esses modificadores deverão respeitar as regras gerais de Vantagem e Desvantagem.
+
+Quando múltiplos sentidos forem igualmente capazes de fornecer a mesma informação, deverá ser considerado o valor de Percepção Passiva mais favorável entre os sentidos aplicáveis.
+
+Os valores de Percepção Passiva relacionados a diferentes sentidos não serão somados.
+
+Quando determinado sentido não for capaz de fornecer a informação procurada, seu valor de Percepção Passiva não deverá ser considerado para aquela finalidade.
+
+#### 23.11.7. Exemplos de Aplicação
+
+##### Percepção Auditiva na Penumbra
+
+Um Meio-Bestial tenta identificar a presença de uma criatura escondida em uma região de Penumbra.
+
+Embora possua desvantagem na Percepção visual, o personagem possui vantagem em testes de Percepção relacionados à audição.
+
+Caso existam sons capazes de revelar a presença da criatura escondida, o Mestre poderá permitir que o personagem utilize sua audição, realizando um único teste de Percepção com vantagem.
+
+A desvantagem visual não será aplicada ao teste auditivo.
+
+##### Utilização Criativa do Olfato
+
+Um Meio-Bestial encontra uma porta fechada e deseja descobrir se existe uma criatura do outro lado.
+
+O jogador propõe utilizar seu olfato para identificar odores provenientes da região atrás da porta.
+
+Caso o Mestre determine que os odores podem alcançar o personagem e fornecer a informação procurada, poderá autorizar um teste de Percepção baseado no olfato.
+
+O sucesso no teste poderá revelar a presença de uma criatura, mas não necessariamente sua localização exata ou aparência.
+
+##### Limitação do Sentido Utilizado
+
+Um Meio-Bestial tenta identificar a cor de um símbolo localizado em uma região de Penumbra.
+
+Como a informação procurada depende da visão, suas vantagens relacionadas à audição e ao olfato não serão aplicáveis.
+
+O personagem deverá respeitar as limitações de sua capacidade visual.
+
+##### Percepção Passiva Sensorial
+
+Um Meio-Bestial possui Percepção Passiva base igual a 15 e vantagem em testes de Percepção relacionados à audição e ao olfato.
+
+Considerando que o personagem não possua Visão no Escuro nem outros modificadores aplicáveis, seus valores circunstanciais serão:
+
+| Sentido | Luz Plena | Penumbra | Escuridão |
+|---|---|---|---|
+| Visão | 15 | 10 | Percepção visual impossível |
+| Audição | 20 | 20 | 20 |
+| Olfato | 20 | 20 | 20 |
+
+Os valores apresentados pressupõem que não existam outros impedimentos sensoriais.
+
+Quando uma informação puder ser obtida igualmente pela visão ou pela audição, deverá ser considerado o valor mais favorável entre esses sentidos.
+
+#### 23.11.8. Regras Específicas
+
+Características raciais, habilidades de classe, magias, equipamentos, implantes tecnológicos e Artefatos poderão conceder capacidades sensoriais especiais ou modificar o funcionamento convencional dos sentidos.
+
+Essas características deverão respeitar suas respectivas descrições, prevalecendo sobre as regras gerais somente nos aspectos expressamente modificados.
+
 ## Navegação
 
 - [Índice Geral](../INDICE.md)
