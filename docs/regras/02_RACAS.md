@@ -584,7 +584,79 @@ Magias, habilidades, equipamentos e Artefatos poderão modificar o funcionamento
 
 Esse ataque respeita as regras de Ataques Naturais estabelecidas na seção Características Raciais Compartilhadas deste capítulo.
 
-**Saltar com Destreza:** você consegue evitar quedas de lugares altos.
+**Saltar com Destreza:** quando sofrer uma queda, você poderá considerar sua altura como sendo 6 metros menor para fins de cálculo do dano de queda, desde que esteja consciente, não esteja Incapacitado e possua liberdade física suficiente para controlar sua aterrissagem.
+
+#### Funcionamento de Saltar com Destreza
+
+Saltar com Destreza funciona como uma característica passiva, não exigindo testes, consumo de Mana, ações, ações bônus ou reações para sua utilização.
+
+A característica poderá ser aplicada tanto em quedas voluntárias quanto involuntárias, desde que seus requisitos sejam cumpridos.
+
+A redução deverá ser aplicada à altura considerada para o cálculo do dano de queda, respeitando a seguinte fórmula:
+
+**Altura Efetiva = máximo entre 0 e (Altura Real da Queda - 6 metros)**
+
+A altura efetiva nunca poderá assumir um valor negativo.
+
+A redução não modifica a distância realmente percorrida pelo personagem durante a queda.
+
+#### Requisitos de Aplicação
+
+Para receber os benefícios de Saltar com Destreza, o personagem deverá cumprir simultaneamente os seguintes requisitos no momento da aterrissagem:
+
+- Estar consciente.
+- Não estar sob a condição Incapacitado.
+- Possuir liberdade física suficiente para controlar sua aterrissagem.
+
+Quando algum desses requisitos não for cumprido, a característica não será aplicada.
+
+O Mestre deverá determinar se as circunstâncias da queda permitem que o personagem controle adequadamente sua aterrissagem.
+
+#### Aterrissagem Controlada
+
+Quando Saltar com Destreza for aplicável e o personagem não sofrer dano de queda, poderá aterrissar de pé, sem receber a condição Caído como consequência convencional daquela queda.
+
+Caso o personagem sofra dano de queda, deverão ser utilizadas as regras gerais de aterrissagem.
+
+A característica não remove condições Caído provenientes de outras fontes nem permite ignorar efeitos específicos que impeçam o personagem de permanecer de pé.
+
+#### Limitações
+
+Saltar com Destreza não concede imunidade universal ao dano de queda.
+
+A característica também não:
+
+- Aumenta a distância máxima dos saltos do personagem.
+- Modifica seu deslocamento convencional.
+- Reduz a distância realmente percorrida durante uma queda.
+- Concede capacidade de voo ou de planar.
+- Reduz automaticamente danos provenientes de obstáculos, superfícies perigosas ou outros efeitos independentes do dano de queda.
+- Concede ataques, ações ou movimentos adicionais.
+
+A característica não possui limite convencional de utilizações por descanso.
+
+#### Exemplos de Aplicação
+
+| Altura Real da Queda | Altura Efetiva para o Dano |
+|---|---|
+| 3 metros | 0 metros |
+| 6 metros | 0 metros |
+| 9 metros | 3 metros |
+| 12 metros | 6 metros |
+| 18 metros | 12 metros |
+| 30 metros | 24 metros |
+
+Um Bestial Felino que salte voluntariamente de uma altura de 6 metros, cumprindo os requisitos de Saltar com Destreza, considerará a altura efetiva da queda igual a 0 metros e não sofrerá dano de queda.
+
+Um Bestial Felino que sofra uma queda de 18 metros considerará a altura efetiva igual a 12 metros para fins de cálculo do dano, desde que cumpra os requisitos da característica.
+
+Caso esteja Incapacitado no momento da aterrissagem, deverá considerar a altura real da queda, sem receber os benefícios de Saltar com Destreza.
+
+#### Regras Específicas
+
+Magias, habilidades, equipamentos e Artefatos poderão modificar as regras de queda e aterrissagem, conforme suas respectivas descrições.
+
+Essas características deverão respeitar as regras gerais de acúmulo de efeitos, salvo quando permitirem expressamente outro funcionamento.
 
 ---
 
