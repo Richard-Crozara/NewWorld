@@ -3551,6 +3551,120 @@ Características raciais, habilidades de classe, magias, equipamentos, implantes
 
 Essas regras prevalecerão sobre as regras gerais somente nos aspectos expressamente modificados por suas descrições.
 
+### 24.10. Interação entre Proteções contra Quedas
+
+Uma criatura poderá possuir múltiplas características capazes de impedir quedas, modificar sua altura efetiva, anular seus danos ou reduzir o dano recebido.
+
+Essas características poderão funcionar conjuntamente quando possuírem naturezas distintas, desde que seus respectivos requisitos e limitações sejam respeitados.
+
+#### 24.10.1. Categorias de Proteção
+
+As proteções contra quedas poderão ser classificadas nas seguintes categorias:
+
+- **Prevenção ou Interrupção da Queda:** impede o início da queda ou interrompe sua ocorrência.
+- **Redução da Altura Efetiva:** modifica a altura considerada para o cálculo do dano de queda.
+- **Anulação Condicional do Dano:** impede o dano de queda quando determinados requisitos forem cumpridos.
+- **Redução do Dano Recebido:** modifica o dano de queda durante sua resolução, conforme as regras gerais de dano.
+
+Uma mesma característica poderá possuir benefícios pertencentes a diferentes categorias, conforme sua descrição.
+
+#### 24.10.2. Ordem de Aplicação das Proteções
+
+Quando múltiplas proteções contra quedas forem aplicáveis ao mesmo evento, deverá ser respeitada a seguinte sequência:
+
+1. Verificar características capazes de impedir ou interromper a queda.
+2. Determinar a altura real efetivamente percorrida.
+3. Aplicar as características que modifiquem a altura efetiva.
+4. Verificar características de anulação condicional do dano.
+5. Caso o dano não tenha sido anulado, calcular e realizar a rolagem dos dados de dano.
+6. Aplicar as reduções de dano e demais modificadores, respeitando a ordem geral de resolução de dano.
+7. Aplicar o dano final e suas consequências.
+8. Resolver a aterrissagem.
+
+Caso uma característica anule completamente o dano de queda antes de sua rolagem, não será necessário realizar a rolagem dos dados correspondentes.
+
+A anulação do dano não impede automaticamente consequências independentes da queda.
+
+#### 24.10.3. Acúmulo de Proteções
+
+Proteções de naturezas distintas poderão funcionar conjuntamente, desde que seus requisitos individuais sejam cumpridos.
+
+Proteções equivalentes deverão respeitar as regras gerais de acúmulo de efeitos.
+
+A existência de múltiplas fontes de redução da altura efetiva não permite somar automaticamente reduções equivalentes.
+
+Quando reduções equivalentes não forem cumulativas, deverá ser aplicada somente a redução mais favorável entre aquelas cujos requisitos sejam cumpridos.
+
+Reduções de dano deverão respeitar suas próprias regras de acúmulo e resolução.
+
+A combinação de diferentes proteções não elimina seus custos, requisitos ou limitações individuais.
+
+#### 24.10.4. Anulação Condicional do Dano
+
+Quando uma característica de anulação do dano de queda estabelecer uma altura máxima para sua aplicação, deverá ser considerada a altura efetiva da queda, salvo quando sua descrição determinar expressamente a utilização da altura real.
+
+A redução da altura efetiva poderá, portanto, permitir que uma criatura cumpra os requisitos de outra característica de proteção contra quedas.
+
+Quando a altura efetiva ultrapassar o limite estabelecido pela característica de anulação, essa característica não será aplicada.
+
+O limite de altura de uma característica de anulação não constitui uma redução adicional da altura efetiva.
+
+#### 24.10.5. Interação entre Saltar com Destreza e a Proteção do Ladino
+
+Saltar com Destreza, concedida aos Bestiais Felinos e aos Meio-Bestiais da linhagem Felina, reduz em 6 metros a altura efetiva da queda.
+
+A característica de proteção contra quedas do Ladino permite anular o dano quando a altura efetiva da queda for igual ou inferior a 6 metros, desde que seus requisitos sejam cumpridos.
+
+Como essas características possuem naturezas distintas, seus benefícios poderão funcionar conjuntamente.
+
+Um personagem que possua ambas as características poderá anular o dano de uma queda de até 12 metros de altura real, desde que cumpra simultaneamente os requisitos das duas proteções.
+
+Essa combinação não concede uma redução de 12 metros à altura efetiva.
+
+Caso a altura efetiva permaneça superior a 6 metros após a aplicação de Saltar com Destreza, a proteção do Ladino não será aplicada, mas a redução concedida pela característica racial permanecerá válida.
+
+#### 24.10.6. Exemplos de Aplicação
+
+##### Queda de 12 Metros
+
+Um Bestial Felino da classe Ladino possui ambas as características de proteção contra quedas e cumpre todos os seus requisitos.
+
+Ao sofrer uma queda de 12 metros, Saltar com Destreza reduz sua altura efetiva para 6 metros.
+
+Como a altura efetiva não ultrapassa o limite da proteção do Ladino, o dano de queda será completamente anulado.
+
+##### Queda de 15 Metros
+
+O mesmo personagem sofre uma queda de 15 metros.
+
+Saltar com Destreza reduz sua altura efetiva para 9 metros.
+
+Como a altura efetiva ultrapassa o limite de 6 metros da proteção do Ladino, essa característica não será aplicada.
+
+O personagem sofrerá 3d6 de dano de Impacto, antes da aplicação dos demais modificadores de dano.
+
+##### Requisitos Individuais
+
+Um personagem possui ambas as características, mas não consegue controlar fisicamente sua aterrissagem.
+
+Caso permaneça consciente e não esteja Incapacitado, poderá receber o benefício da proteção do Ladino, desde que a altura efetiva da queda seja igual ou inferior a 6 metros.
+
+Entretanto, não receberá a redução de altura concedida por Saltar com Destreza enquanto não cumprir os requisitos dessa característica.
+
+#### 24.10.7. Aterrissagem após a Aplicação das Proteções
+
+Após a aplicação de todas as proteções e a resolução do dano de queda, deverão ser utilizadas as regras gerais de aterrissagem.
+
+Quando o dano final de queda for igual a zero, a queda não aplicará automaticamente a condição Caído.
+
+A ausência de dano não remove condições Caído provenientes de outras fontes nem impede consequências independentes da aterrissagem.
+
+#### 24.10.8. Regras Específicas
+
+Características raciais, habilidades de classe, magias, equipamentos, implantes tecnológicos e Artefatos poderão estabelecer exceções às regras convencionais de interação entre proteções contra quedas.
+
+Essas exceções deverão respeitar os aspectos expressamente modificados por suas respectivas descrições.
+
 ## Navegação
 
 - [Índice Geral](../INDICE.md)
