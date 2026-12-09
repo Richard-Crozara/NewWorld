@@ -309,6 +309,22 @@ Seus ataques desarmados causam dano contundente conforme a tabela abaixo:
 
 Seus ataques desarmados contam como armas corpo a corpo.
 
+#### Interação com Ataques Naturais
+
+Personagens que possuam ataques naturais poderão utilizá-los como ataques desarmados para fins das características compatíveis com o Estilo Desarmado.
+
+Ao realizar um ataque natural, o personagem poderá utilizar sua fórmula racial de dano ou a fórmula de dano desarmado concedida por Golpe Marcial.
+
+Caso utilize a fórmula de Golpe Marcial, deverá aplicar o dado de dano correspondente ao seu nível de Lutador e o tipo de dano contundente estabelecido pela característica.
+
+Os dados de dano racial e os dados de Golpe Marcial não serão somados automaticamente.
+
+Componentes adicionais exclusivos da fórmula racial também não serão acrescentados à fórmula de Golpe Marcial, salvo quando uma regra específica estabelecer essa possibilidade.
+
+A escolha deverá ser realizada antes da jogada de ataque, respeitando as regras de Ataques Naturais estabelecidas no Capítulo 2.
+
+Independentemente da fórmula escolhida, o ataque poderá ativar características compatíveis com ataques desarmados, desde que seus demais requisitos sejam cumpridos.
+
 ### Controle Preciso
 
 Uma vez por turno, quando acertar um ataque desarmado, pode escolher:
@@ -358,6 +374,12 @@ Você alterna entre combate armado e corporal com fluidez.
 ### Transição Fluida
 
 Se realizar ao menos um ataque desarmado e um ataque com arma no mesmo turno, recebe +2 na CA até o início do próximo turno.
+
+Ataques naturais poderão satisfazer o requisito de ataque desarmado desta característica.
+
+Entretanto, um ataque natural não poderá satisfazer simultaneamente os requisitos de ataque desarmado e ataque com arma.
+
+Para receber o benefício de Transição Fluida, o personagem deverá realizar ataques distintos, sendo pelo menos um ataque desarmado ou natural e pelo menos um ataque realizado com uma arma empunhada.
 
 ### Controle Adaptável
 
