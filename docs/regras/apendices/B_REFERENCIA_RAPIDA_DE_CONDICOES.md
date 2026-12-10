@@ -555,7 +555,7 @@ As regras completas estão disponíveis no Capítulo 5 — Magia.
 ## 9. Congelado
 
 - Fica Restringido.
-- Sofre Vulnerabilidade a dano de Impacto.
+- Sofre Vulnerabilidade a dano Contundente.
 - Pode tentar se libertar através de um teste de Força.
 
 ---
