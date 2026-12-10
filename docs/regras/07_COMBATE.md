@@ -3440,17 +3440,28 @@ A resolução de uma queda deverá respeitar a seguinte sequência:
 
 1. Verificar efeitos capazes de impedir ou interromper a queda.
 2. Determinar a altura real efetivamente percorrida até a aterrissagem.
-3. Verificar características que modifiquem a altura considerada para o cálculo do dano.
+3. Aplicar as características que modifiquem a altura considerada para o cálculo do dano.
 4. Determinar a altura efetiva da queda.
-5. Calcular a quantidade de dados de dano, respeitando o limite convencional.
-6. Realizar a rolagem do dano de queda.
-7. Aplicar as reduções, resistências, vulnerabilidades, imunidades e demais modificadores, respeitando a ordem geral de resolução de dano.
-8. Aplicar o dano final e suas consequências conforme as regras gerais.
-9. Resolver as consequências da aterrissagem.
+5. Verificar características de anulação condicional do dano de queda.
+6. Calcular a quantidade de dados de dano, respeitando o limite convencional, caso o dano não tenha sido anulado.
+7. Realizar a rolagem do dano de queda, quando necessária.
+8. Aplicar as reduções, resistências, vulnerabilidades, imunidades e demais modificadores, respeitando a ordem geral de resolução de dano.
+9. Aplicar o dano final e suas consequências conforme as regras gerais.
+10. Resolver as consequências da aterrissagem.
 
 Caso uma característica impeça completamente a queda, não haverá dano de queda decorrente do evento impedido.
 
 Caso uma característica interrompa a queda após seu início, suas consequências deverão respeitar o funcionamento específico da característica utilizada.
+
+Caso o dano de queda seja completamente anulado antes de sua rolagem, as etapas de cálculo dos dados, rolagem, modificação e aplicação do dano de queda serão dispensadas.
+
+Quando a altura efetiva for inferior a 3 metros, não será necessário realizar uma rolagem de dano de queda convencional.
+
+A ausência de dano de queda não dispensa a resolução das consequências da aterrissagem quando esta ocorrer.
+
+Danos e consequências independentes da queda deverão respeitar as regras dos respectivos efeitos.
+
+As regras de interação entre múltiplas proteções contra quedas estão disponíveis na seção 24.10.
 
 ### 24.5. Aterrissagem
 
@@ -3570,18 +3581,13 @@ Uma mesma característica poderá possuir benefícios pertencentes a diferentes 
 
 #### 24.10.2. Ordem de Aplicação das Proteções
 
-Quando múltiplas proteções contra quedas forem aplicáveis ao mesmo evento, deverá ser respeitada a seguinte sequência:
+Quando múltiplas proteções contra quedas forem aplicáveis ao mesmo evento, deverá ser respeitada a sequência universal de resolução estabelecida na seção 24.4.
 
-1. Verificar características capazes de impedir ou interromper a queda.
-2. Determinar a altura real efetivamente percorrida.
-3. Aplicar as características que modifiquem a altura efetiva.
-4. Verificar características de anulação condicional do dano.
-5. Caso o dano não tenha sido anulado, calcular e realizar a rolagem dos dados de dano.
-6. Aplicar as reduções de dano e demais modificadores, respeitando a ordem geral de resolução de dano.
-7. Aplicar o dano final e suas consequências.
-8. Resolver a aterrissagem.
+Cada proteção deverá ser aplicada na etapa correspondente à natureza de seus benefícios, respeitando seus requisitos, custos e limitações individuais.
 
-Caso uma característica anule completamente o dano de queda antes de sua rolagem, não será necessário realizar a rolagem dos dados correspondentes.
+Características que modifiquem a altura efetiva deverão ser resolvidas antes das características de anulação condicional do dano.
+
+Caso uma característica anule completamente o dano de queda antes de sua rolagem, deverão ser respeitados os procedimentos estabelecidos na seção 24.4.
 
 A anulação do dano não impede automaticamente consequências independentes da queda.
 
