@@ -412,10 +412,40 @@ O catálogo inicial completo está disponível no Capítulo 6.
 
 ## 6. Cego
 
+- Não consegue enxergar por meio da visão convencional.
 - Falha automaticamente em testes que dependam necessariamente da visão, incluindo Testes de Resistência quando aplicável.
 - Seus ataques possuem Desvantagem.
 - Ataques contra ele possuem Vantagem.
 - Não pode utilizar habilidades que exijam enxergar o alvo.
+
+### 6.1. Capacidades Sensoriais Especiais
+
+Capacidades sensoriais especiais independentes da visão convencional não são automaticamente impedidas pela condição Cego.
+
+Quando uma capacidade permitir expressamente substituir a visão convencional:
+
+- Ataques contra alvos adequadamente percebidos não sofrem a Desvantagem decorrente da condição Cego.
+- Ataques de criaturas adequadamente percebidas não recebem a Vantagem decorrente da condição Cego.
+- Testes e habilidades poderão ser utilizados quando seus requisitos de percepção forem atendidos pela capacidade sensorial.
+- Informações exclusivamente visuais permanecem inacessíveis quando não puderem ser fornecidas pela capacidade sensorial.
+
+A condição Cego permanece ativa.
+
+Vantagens, Desvantagens e restrições provenientes de outras fontes continuam aplicáveis.
+
+### 6.2. Visão no Escuro
+
+- Depende da visão convencional.
+- Não permite ignorar os efeitos da condição Cego.
+
+### 6.3. Ecolocalização
+
+- Constitui uma capacidade sensorial independente da visão convencional.
+- Poderá neutralizar as penalidades correspondentes da condição Cego.
+- Deve respeitar seus requisitos ambientais, alcance e demais limitações.
+- Não remove a condição Cego.
+
+As regras completas estão disponíveis no Capítulo 6, seção 11, e no Capítulo 7, seção 23.12.
 
 ---
 
