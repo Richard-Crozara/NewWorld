@@ -2398,11 +2398,21 @@ As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítu
 1. Verificar efeitos capazes de impedir ou interromper a queda.
 2. Determinar a altura real.
 3. Aplicar modificadores da altura efetiva.
-4. Calcular a quantidade de dados.
-5. Realizar a rolagem de dano.
-6. Aplicar modificadores conforme a ordem geral de resolução de dano.
-7. Aplicar o dano final e suas consequências.
-8. Resolver a aterrissagem.
+4. Determinar a altura efetiva.
+5. Verificar a anulação condicional do dano.
+6. Calcular a quantidade de dados, caso o dano não tenha sido anulado.
+7. Realizar a rolagem de dano, quando necessária.
+8. Aplicar modificadores conforme a ordem geral de resolução de dano.
+9. Aplicar o dano final e suas consequências.
+10. Resolver a aterrissagem.
+
+Quando o dano de queda for previamente anulado, as etapas de cálculo, rolagem, modificação e aplicação do dano de queda serão dispensadas.
+
+Alturas efetivas inferiores a 3 metros não exigem rolagem de dano de queda convencional.
+
+A ausência de dano não dispensa a resolução da aterrissagem quando esta ocorrer.
+
+As regras completas de resolução das quedas estão disponíveis no Capítulo 7, seção 24.4.
 
 ### 32.4. Aterrissagem
 
@@ -2440,14 +2450,18 @@ Proteções de naturezas distintas poderão funcionar conjuntamente, desde que s
 
 #### 32.8.1. Categorias e Ordem de Aplicação
 
-1. Prevenção ou interrupção da queda.
-2. Determinação da altura real.
-3. Redução da altura efetiva.
-4. Anulação condicional do dano.
-5. Cálculo e rolagem do dano, quando não anulado.
-6. Redução de dano e demais modificadores.
-7. Aplicação do dano final e suas consequências.
-8. Resolução da aterrissagem.
+As proteções contra quedas são classificadas nas seguintes categorias:
+
+- **Prevenção ou Interrupção da Queda:** impede ou interrompe a ocorrência da queda.
+- **Redução da Altura Efetiva:** modifica a altura considerada para o cálculo do dano.
+- **Anulação Condicional do Dano:** impede o dano de queda quando seus requisitos forem cumpridos.
+- **Redução do Dano Recebido:** modifica o dano durante sua resolução.
+
+Cada proteção deverá ser aplicada na etapa correspondente da sequência estabelecida na seção 32.3.
+
+A redução da altura efetiva deverá ocorrer antes da verificação da anulação condicional do dano.
+
+Os requisitos, custos e limitações individuais das proteções permanecem aplicáveis.
 
 #### 32.8.2. Acúmulo de Proteções
 
