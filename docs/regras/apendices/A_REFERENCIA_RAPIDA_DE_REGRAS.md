@@ -2371,7 +2371,7 @@ As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítu
 
 ### 32.2. Dano de Queda
 
-- 1d6 de dano de Impacto para cada 3 metros completos de altura efetiva.
+- 1d6 de dano Contundente para cada 3 metros completos de altura efetiva.
 - Limite convencional de 20d6 por queda.
 - Frações inferiores a 3 metros não concedem dados adicionais.
 - Altura efetiva inferior a 3 metros não causa dano de queda convencional.
@@ -2425,6 +2425,12 @@ As regras completas de resolução das quedas estão disponíveis no Capítulo 7
 ### 32.5. Interação com Outras Mecânicas
 
 O dano de queda respeita as regras gerais de redução de dano, resistência, vulnerabilidade, imunidade, Pontos de Vida Temporários, Concentração, Morrendo e Morte Instantânea por Dano Massivo.
+
+O dano convencional de queda é do tipo Contundente, mas não constitui um ataque.
+
+Resistências, Vulnerabilidades e Imunidades a dano Contundente são aplicáveis às quedas, desde que suas descrições não estabeleçam restrições incompatíveis com a origem desse dano.
+
+Proteções restritas ao dano proveniente de ataques não são aplicáveis ao dano convencional de queda.
 
 O limite de 20d6 corresponde ao dano base de queda, antes da aplicação dos modificadores de dano.
 
