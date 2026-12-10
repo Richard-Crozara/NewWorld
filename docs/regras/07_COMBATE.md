@@ -3386,7 +3386,7 @@ Características que reduzam a altura efetiva não modificam automaticamente a d
 
 ### 24.2. Cálculo do Dano de Queda
 
-Uma criatura sofre 1d6 de dano de Impacto para cada 3 metros completos de altura efetiva da queda, até o limite máximo de 20d6.
+Uma criatura sofre 1d6 de dano Contundente para cada 3 metros completos de altura efetiva da queda, até o limite máximo de 20d6.
 
 Frações inferiores a 3 metros não concedem dados adicionais de dano.
 
@@ -3424,7 +3424,17 @@ Regras específicas poderão estabelecer consequências adicionais ou modificar 
 
 ### 24.3. Natureza do Dano de Queda
 
-O dano de queda é considerado dano de Impacto e não exige uma jogada de ataque.
+O dano de queda é considerado dano Contundente e não exige uma jogada de ataque.
+
+O dano Contundente representa danos físicos produzidos por golpes, impactos, colisões e outras formas de aplicação de força física sem natureza predominantemente cortante ou perfurante.
+
+A origem do dano e seu tipo constituem propriedades distintas.
+
+Resistências, Vulnerabilidades, Imunidades e outras características relacionadas ao dano Contundente poderão estabelecer restrições quanto à sua origem.
+
+Uma característica que conceda Resistência a dano Contundente sem restrições adicionais será aplicável ao dano de queda.
+
+Entretanto, uma característica que conceda Resistência exclusivamente ao dano Contundente proveniente de ataques não será aplicável ao dano convencional de queda.
 
 Por não resultar de uma jogada de ataque, o dano convencional de queda não está sujeito às regras de acerto crítico.
 
@@ -3492,9 +3502,9 @@ Saltar com Destreza, concedida aos Bestiais Felinos e aos Meio-Bestiais da linha
 O dano de queda deverá respeitar as regras gerais de resolução de dano, incluindo:
 
 - Reduções de dano aplicáveis.
-- Resistência a dano de Impacto.
-- Vulnerabilidade a dano de Impacto.
-- Imunidade a dano de Impacto.
+- Resistência a dano Contundente.
+- Vulnerabilidade a dano Contundente.
+- Imunidade a dano Contundente.
 - Pontos de Vida Temporários.
 - Testes de Concentração.
 - Condição Morrendo.
@@ -3522,7 +3532,7 @@ A existência de danos adicionais deverá respeitar as regras dos respectivos ef
 
 Uma criatura sofre uma queda de 12 metros e não possui características que modifiquem sua altura efetiva.
 
-A quantidade de dados de dano será igual a 4d6 de Impacto.
+A quantidade de dados de dano será igual a 4d6 de dano Contundente.
 
 Caso o dano final seja superior a zero, a criatura receberá a condição Caído após a aterrissagem.
 
@@ -3530,7 +3540,7 @@ Caso o dano final seja superior a zero, a criatura receberá a condição Caído
 
 Uma criatura sofre uma queda de 8 metros.
 
-Como existem apenas dois intervalos completos de 3 metros, o dano de queda será igual a 2d6 de Impacto.
+Como existem apenas dois intervalos completos de 3 metros, o dano de queda será igual a 2d6 de dano Contundente.
 
 Os 2 metros restantes não concedem dados adicionais de dano.
 
@@ -3540,17 +3550,17 @@ Um Bestial Felino sofre uma queda de 18 metros e cumpre os requisitos da caracte
 
 Sua altura efetiva será igual a 12 metros.
 
-O dano de queda será igual a 4d6 de Impacto, em vez dos 6d6 que seriam aplicados convencionalmente.
+O dano de queda será igual a 4d6 de dano Contundente, em vez dos 6d6 que seriam aplicados convencionalmente.
 
 #### 24.8.4. Limite Máximo de Dano
 
 Uma criatura sofre uma queda de 90 metros e não possui características de proteção contra quedas.
 
-Embora a altura efetiva corresponda a 30 intervalos completos de 3 metros, o dano convencional permanecerá limitado a 20d6 de Impacto.
+Embora a altura efetiva corresponda a 30 intervalos completos de 3 metros, o dano convencional permanecerá limitado a 20d6 de dano Contundente.
 
 #### 24.8.5. Absorção por Pontos de Vida Temporários
 
-Uma criatura sofre uma queda cujo dano final é igual a 8 pontos de Impacto.
+Uma criatura sofre uma queda cujo dano final é igual a 8 pontos de dano Contundente.
 
 A criatura possui 10 Pontos de Vida Temporários, que absorvem integralmente o dano recebido.
 
@@ -3647,7 +3657,7 @@ Saltar com Destreza reduz sua altura efetiva para 9 metros.
 
 Como a altura efetiva ultrapassa o limite de 6 metros da proteção do Ladino, essa característica não será aplicada.
 
-O personagem sofrerá 3d6 de dano de Impacto, antes da aplicação dos demais modificadores de dano.
+O personagem sofrerá 3d6 de dano de dano Contundente, antes da aplicação dos demais modificadores de dano.
 
 ##### Requisitos Individuais
 
