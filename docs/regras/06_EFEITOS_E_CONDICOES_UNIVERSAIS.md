@@ -2272,7 +2272,7 @@ Regras específicas prevalecem sobre as regras gerais.
 
 ## 11. Cego
 
-Uma criatura Cega não consegue enxergar o ambiente ao seu redor.
+Uma criatura Cega não consegue enxergar o ambiente ao seu redor por meio da visão convencional.
 
 Enquanto estiver Cega:
 
@@ -2280,6 +2280,43 @@ Enquanto estiver Cega:
 - Ataques realizados por ela possuem Desvantagem.
 - Ataques contra ela possuem Vantagem.
 - Não pode utilizar habilidades que exijam enxergar o alvo.
+
+### 11.1. Interação com Capacidades Sensoriais Especiais
+
+A condição Cego não impede automaticamente a utilização de capacidades sensoriais especiais que sejam independentes da visão convencional.
+
+Quando uma capacidade sensorial especial permitir expressamente a substituição da visão convencional, criaturas e objetos adequadamente percebidos por meio dessa capacidade serão considerados visíveis para seu observador, dentro dos limites estabelecidos pela característica.
+
+Nessas circunstâncias:
+
+- A criatura Cega não sofre a Desvantagem decorrente da condição Cego ao realizar ataques contra alvos adequadamente percebidos.
+- Ataques realizados contra a criatura Cega não recebem a Vantagem decorrente dessa condição quando ela perceber adequadamente seus atacantes.
+- A criatura poderá realizar testes cuja necessidade de percepção possa ser atendida pela capacidade sensorial utilizada.
+- A criatura poderá utilizar habilidades que exijam enxergar um alvo adequadamente percebido, desde que não dependam de informações exclusivamente visuais que a capacidade seja incapaz de fornecer.
+
+Essas exceções não removem a condição Cego e não neutralizam Vantagens, Desvantagens ou restrições provenientes de outras fontes.
+
+Criaturas e objetos que não sejam adequadamente percebidos continuarão sujeitos às consequências convencionais da ausência de visão.
+
+Testes e habilidades que dependam necessariamente de informações exclusivamente visuais continuarão sujeitos às limitações da condição Cego.
+
+### 11.2. Interação com a Visão no Escuro
+
+A Visão no Escuro modifica a capacidade de enxergar em ambientes com iluminação reduzida ou ausente, mas não constitui uma capacidade sensorial independente da visão.
+
+Consequentemente, a Visão no Escuro não permite ignorar os efeitos da condição Cego.
+
+### 11.3. Interação com a Ecolocalização
+
+A Ecolocalização dos Bestiais Marinhos constitui uma capacidade sensorial especial independente da visão convencional.
+
+Uma criatura Cega que possua Ecolocalização poderá utilizar essa característica para substituir a visão convencional, desde que seus requisitos ambientais, alcance e demais limitações sejam respeitados.
+
+A Ecolocalização não permite obter informações exclusivamente visuais que estejam além das capacidades dessa característica.
+
+As regras completas de Ecolocalização estão disponíveis no Capítulo 2, na seção Bestial Marinho.
+
+As regras gerais de capacidades sensoriais especiais estão disponíveis no Capítulo 7, seção 23.12.
 
 ---
 
