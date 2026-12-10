@@ -2984,7 +2984,7 @@ A criatura fica presa por gelo ou temperaturas extremas.
 Enquanto estiver Congelada:
 
 - Fica Restringida.
-- Sofre Vulnerabilidade a dano de Impacto.
+- Sofre Vulnerabilidade a dano de Contundente.
 - Pode tentar se libertar realizando um teste de Força contra a CD da habilidade.
 
 Caso o gelo seja destruído, a condição termina imediatamente.
