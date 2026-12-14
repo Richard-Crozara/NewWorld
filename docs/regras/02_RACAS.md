@@ -684,6 +684,12 @@ Dentro de seu alcance, permite perceber a localização, a movimentação e a fo
 
 A Ecolocalização não depende da visão convencional e poderá funcionar em regiões de Penumbra, Escuridão ou Escuridão Mágica, desde que não existam impedimentos à emissão, propagação ou recepção dos sinais necessários.
 
+A Ecolocalização dos Bestiais Marinhos depende da capacidade de emitir sinais sonoros e perceber seus retornos por meio da audição.
+
+A condição Surdo impede a utilização dessa característica enquanto permanecer ativa, salvo quando uma regra específica permitir expressamente seu funcionamento independentemente da audição.
+
+Quando a condição Surdo terminar, a Ecolocalização voltará a funcionar automaticamente, desde que seus demais requisitos sejam cumpridos.
+
 #### Detecção de Criaturas
 
 A Ecolocalização permite detectar criaturas que não possam ser percebidas pela visão convencional, incluindo criaturas Invisíveis.
@@ -717,6 +723,7 @@ Características que exijam enxergar um alvo poderão considerar a Ecolocalizaç
 - Não permite perceber automaticamente através de paredes, superfícies sólidas ou outros obstáculos que impeçam a propagação dos sinais.
 - Não permite ignorar cobertura ou outros impedimentos físicos.
 - Efeitos que impeçam a emissão, propagação ou recepção dos sinais suspendem sua utilização enquanto o impedimento permanecer.
+- A condição Surdo suspende sua utilização, salvo quando uma regra específica determinar outro funcionamento.
 
 A precisão das informações obtidas deverá respeitar as capacidades da Ecolocalização e as circunstâncias determinadas pelo Mestre.
 
