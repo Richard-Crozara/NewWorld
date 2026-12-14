@@ -1201,7 +1201,7 @@ Vulnerabilidades aplicáveis permanecem válidas.
 
 - Falha automaticamente em testes que dependam necessariamente da audição, incluindo Testes de Resistência quando aplicável.
 - Não percebe criaturas apenas pelo som.
-- É imune a efeitos exclusivamente sonoros.
+- É imune a efeitos ou consequências que dependam necessariamente da percepção auditiva.
 
 ### 27.1. Capacidades Sensoriais Especiais
 
@@ -1218,6 +1218,18 @@ Vulnerabilidades aplicáveis permanecem válidas.
 - Regras específicas poderão estabelecer exceções à dependência da audição.
 
 As regras completas estão disponíveis no Capítulo 6, seção 12, e no Capítulo 2, na seção Bestial Marinho.
+
+### 27.3. Imunidade a Efeitos Dependentes da Audição
+
+- A imunidade aplica-se somente às consequências que dependam necessariamente da percepção auditiva.
+- A utilização de sons, vozes ou músicas não concede automaticamente imunidade contra todas as consequências de um efeito.
+- Danos físicos, ondas de choque e vibrações independentes da audição continuam aplicáveis normalmente.
+- Efeitos com múltiplas consequências deverão ter sua dependência auditiva avaliada individualmente.
+- A imunidade a uma consequência não concede automaticamente imunidade às demais consequências do mesmo efeito.
+- Quando a dependência auditiva não estiver expressamente estabelecida, caberá ao Mestre determiná-la conforme o funcionamento do efeito.
+- Regras específicas poderão estabelecer exceções.
+
+As regras completas estão disponíveis no Capítulo 6, seção 12.3.
 
 ---
 
