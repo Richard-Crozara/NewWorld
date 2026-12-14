@@ -1771,9 +1771,13 @@ As regras completas de Sustentação estão disponíveis no Capítulo 5 — Magi
 
 ## 24. Descanso Curto
 
+Um Descanso Curto possui duração mínima convencional de 1 hora.
+
 Permite recuperar habilidades que indiquem "por descanso curto".
 
-O Mestre determina o tempo necessário conforme a situação da campanha.
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer durações diferentes para a realização de um Descanso Curto.
+
+O Mestre poderá estabelecer uma duração diferente como regra personalizada da campanha.
 
 ### Recuperação de Exaustão
 
@@ -1784,6 +1788,12 @@ Habilidades e efeitos específicos podem estabelecer exceções.
 ---
 
 ## 25. Descanso Longo
+
+Um Descanso Longo possui duração mínima convencional de 8 horas.
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer durações diferentes para a realização de um Descanso Longo.
+
+O Mestre poderá estabelecer uma duração diferente como regra personalizada da campanha.
 
 Recupera completamente:
 
