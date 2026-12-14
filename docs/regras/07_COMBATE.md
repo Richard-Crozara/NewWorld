@@ -3660,7 +3660,7 @@ Saltar com Destreza reduz sua altura efetiva para 9 metros.
 
 Como a altura efetiva ultrapassa o limite de 6 metros da proteção do Ladino, essa característica não será aplicada.
 
-O personagem sofrerá 3d6 de dano de dano Contundente, antes da aplicação dos demais modificadores de dano.
+O personagem sofrerá 3d6 de dano Contundente, antes da aplicação dos demais modificadores de dano.
 
 ##### Requisitos Individuais
 
