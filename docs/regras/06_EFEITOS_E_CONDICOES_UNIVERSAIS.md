@@ -2330,6 +2330,28 @@ Enquanto estiver Surda:
 - Não pode perceber criaturas apenas pelo som.
 - Torna-se imune a efeitos baseados exclusivamente em voz ou música.
 
+### 12.1. Interação com Capacidades Sensoriais Especiais
+
+A condição Surdo impede a utilização de capacidades sensoriais especiais que dependam necessariamente da audição.
+
+Capacidades sensoriais independentes da audição não são automaticamente impedidas por essa condição.
+
+Características específicas poderão estabelecer exceções, permitindo sua utilização mesmo enquanto a criatura estiver Surda.
+
+### 12.2. Interação com a Ecolocalização
+
+A Ecolocalização dos Bestiais Marinhos depende da audição para a recepção dos sinais sonoros necessários ao seu funcionamento.
+
+Enquanto estiver Surda, a criatura não poderá utilizar essa característica nem receber seus benefícios sensoriais.
+
+Caso a criatura também esteja sob a condição Cego, a Ecolocalização suspensa não poderá neutralizar as penalidades decorrentes da ausência de visão convencional.
+
+A condição Surdo não remove permanentemente a característica racial.
+
+Quando a condição terminar, a Ecolocalização voltará a funcionar automaticamente, sem exigir ações, consumo de Mana ou testes adicionais, desde que seus demais requisitos sejam cumpridos.
+
+As regras completas da Ecolocalização estão disponíveis no Capítulo 2, na seção Bestial Marinho.
+
 ---
 
 ## 13. Amedrontado
