@@ -1203,6 +1203,22 @@ Vulnerabilidades aplicáveis permanecem válidas.
 - Não percebe criaturas apenas pelo som.
 - É imune a efeitos exclusivamente sonoros.
 
+### 27.1. Capacidades Sensoriais Especiais
+
+- Impede capacidades sensoriais que dependam necessariamente da audição.
+- Não impede automaticamente capacidades sensoriais independentes da audição.
+- Regras específicas poderão estabelecer exceções.
+
+### 27.2. Ecolocalização
+
+- A condição Surdo suspende a Ecolocalização dos Bestiais Marinhos.
+- Enquanto estiver suspensa, a característica não concede seus benefícios sensoriais.
+- Não permite neutralizar as penalidades da condição Cego enquanto estiver suspensa.
+- Volta a funcionar automaticamente quando a condição Surdo terminar, desde que seus demais requisitos sejam cumpridos.
+- Regras específicas poderão estabelecer exceções à dependência da audição.
+
+As regras completas estão disponíveis no Capítulo 6, seção 12, e no Capítulo 2, na seção Bestial Marinho.
+
 ---
 
 ## 28. Regras Gerais
