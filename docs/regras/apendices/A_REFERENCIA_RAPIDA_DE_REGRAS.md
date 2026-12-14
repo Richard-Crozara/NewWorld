@@ -1779,6 +1779,37 @@ Características raciais, habilidades, magias, Artefatos e demais regras especí
 
 O Mestre poderá estabelecer uma duração diferente como regra personalizada da campanha.
 
+### Requisitos e Atividades Permitidas
+
+Um Descanso Curto representa um período de repouso e recuperação física e mental.
+
+A criatura não precisa dormir nem permanecer completamente imóvel durante esse período.
+
+São consideradas atividades compatíveis com um Descanso Curto:
+
+- Sentar ou deitar.
+- Dormir.
+- Comer e beber.
+- Conversar tranquilamente.
+- Ler.
+- Meditar.
+- Organizar equipamentos sem esforço significativo.
+- Realizar pequenos curativos.
+- Permanecer em vigilância passiva.
+- Realizar atividades expressamente permitidas por características, habilidades ou outras regras específicas.
+
+Não são consideradas atividades compatíveis com um Descanso Curto:
+
+- Participar de combates.
+- Realizar treinamentos físicos intensos.
+- Viajar ou marchar.
+- Executar trabalhos fisicamente exaustivos.
+- Realizar outras atividades que impeçam o repouso e a recuperação física ou mental.
+
+O Mestre determina se atividades não previstas expressamente são compatíveis com o descanso, considerando o esforço necessário e as circunstâncias em que são realizadas.
+
+Regras específicas poderão estabelecer exceções aos requisitos convencionais de um Descanso Curto.
+
 ### Recuperação de Exaustão
 
 Um Descanso Curto não remove automaticamente níveis de Exaustão.
@@ -1794,6 +1825,38 @@ Um Descanso Longo possui duração mínima convencional de 8 horas.
 Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer durações diferentes para a realização de um Descanso Longo.
 
 O Mestre poderá estabelecer uma duração diferente como regra personalizada da campanha.
+
+### Requisitos e Atividades Permitidas
+
+Um Descanso Longo representa um período prolongado de repouso e recuperação física e mental.
+
+Durante o período convencional de 8 horas de um Descanso Longo, a criatura deverá cumprir os seguintes requisitos:
+
+- Dormir durante pelo menos 6 horas.
+- Realizar, no máximo, 2 horas de atividades leves.
+- Não realizar atividades incompatíveis com o repouso e a recuperação.
+
+As atividades leves permitidas durante um Descanso Curto também são permitidas durante um Descanso Longo, respeitando seus respectivos requisitos de duração.
+
+A criatura poderá dividir o período destinado às atividades leves em diferentes momentos do descanso.
+
+A vigilância passiva é considerada uma atividade leve e poderá ser realizada durante o período destinado a essas atividades.
+
+Combates, treinamentos intensos, viagens, marchas e demais atividades extenuantes não são considerados atividades compatíveis com um Descanso Longo.
+
+O Mestre determina se atividades não previstas expressamente são compatíveis com o descanso.
+
+#### Características e Regras Específicas
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão modificar os requisitos de sono, repouso e atividades permitidas durante um Descanso Longo.
+
+Uma característica que substitua ou reduza a necessidade de sono não reduz automaticamente a duração total necessária para concluir um Descanso Longo.
+
+A duração total somente será modificada quando uma regra específica estabelecer essa alteração.
+
+Características e habilidades que permitam expressamente a realização de determinadas atividades durante um descanso deverão respeitar suas próprias regras.
+
+### Recuperação de Recursos
 
 Recupera completamente:
 
