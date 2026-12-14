@@ -2328,7 +2328,7 @@ Enquanto estiver Surda:
 
 - Falha automaticamente em testes que dependam necessariamente da audição, incluindo Testes de Resistência quando aplicável.
 - Não pode perceber criaturas apenas pelo som.
-- Torna-se imune a efeitos baseados exclusivamente em voz ou música.
+- Torna-se imune a efeitos ou consequências que dependam necessariamente da percepção auditiva.
 
 ### 12.1. Interação com Capacidades Sensoriais Especiais
 
@@ -2351,6 +2351,40 @@ A condição Surdo não remove permanentemente a característica racial.
 Quando a condição terminar, a Ecolocalização voltará a funcionar automaticamente, sem exigir ações, consumo de Mana ou testes adicionais, desde que seus demais requisitos sejam cumpridos.
 
 As regras completas da Ecolocalização estão disponíveis no Capítulo 2, na seção Bestial Marinho.
+
+### 12.3. Imunidade a Efeitos Dependentes da Audição
+
+A imunidade concedida pela condição Surdo aplica-se exclusivamente aos efeitos e consequências que dependam necessariamente da percepção auditiva da criatura.
+
+A utilização de sons, vozes, músicas ou frequências sonoras como meio de produção ou propagação de um efeito não concede automaticamente imunidade contra suas consequências.
+
+Uma criatura Surda permanece suscetível a danos físicos, ondas de choque, vibrações e demais efeitos cujo funcionamento seja independente de sua capacidade de ouvir.
+
+#### 12.3.1. Efeitos com Múltiplas Consequências
+
+Quando uma magia, habilidade ou outro efeito produzir múltiplas consequências, a dependência da percepção auditiva deverá ser avaliada individualmente para cada consequência.
+
+A condição Surdo impedirá somente as consequências que dependam necessariamente da audição.
+
+As demais consequências deverão ser resolvidas normalmente, respeitando suas respectivas regras de aplicação, Testes de Resistência, reduções de dano, Resistências, Vulnerabilidades e Imunidades.
+
+A imunidade a uma consequência não concede automaticamente imunidade às demais consequências do mesmo efeito.
+
+#### 12.3.2. Exemplos de Aplicação
+
+Uma criatura Surda será imune a uma música hipnótica cujo funcionamento dependa necessariamente de sua capacidade de ouvir a música.
+
+Uma onda sonora que produza danos físicos independentemente da percepção auditiva poderá afetar normalmente uma criatura Surda.
+
+Caso uma habilidade produza simultaneamente dano físico por meio de uma onda de choque e um efeito de medo dependente da audição, a criatura Surda será imune ao efeito de medo, mas permanecerá suscetível ao dano físico.
+
+#### 12.3.3. Determinação da Dependência Auditiva
+
+A dependência da percepção auditiva deverá ser determinada conforme a descrição e o funcionamento do efeito.
+
+Quando essa dependência não estiver expressamente estabelecida, caberá ao Mestre avaliar se a consequência necessita da capacidade de ouvir ou se funciona independentemente dela.
+
+Regras específicas poderão estabelecer exceções à imunidade concedida pela condição Surdo.
 
 ---
 
