@@ -2229,10 +2229,13 @@ Vantagem, bônus numéricos e acertos críticos não permitem ultrapassar o alca
 | Ataque desarmado | 1,5 metro |
 | Arma corpo a corpo convencional | 1,5 metro |
 | Arma com a propriedade Alcance | 3 metros |
-| Ataque natural | Conforme sua descrição |
+| Ataque natural racial | 1,5 metro, salvo regra específica |
+| Outros ataques naturais | Conforme sua descrição |
 | Habilidade especial | Conforme sua descrição |
 
 Uma arma pode atingir alvos em qualquer distância dentro de seu alcance, salvo quando possuir uma restrição específica.
+
+As regras completas dos ataques naturais raciais estão disponíveis no Capítulo 2, na seção Características Raciais Compartilhadas.
 
 #### 17.12.2. Ataques à Distância
 
