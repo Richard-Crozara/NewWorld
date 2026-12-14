@@ -414,7 +414,8 @@ Regras específicas podem estabelecer exceções.
 ### Ataques Naturais
 
 - São ataques físicos corpo a corpo.
-- Possuem alcance convencional de 1,5 metro.
+- Ataques naturais raciais possuem alcance convencional de 1,5 metro, salvo regra específica.
+- Ataques naturais provenientes de outras fontes possuem alcance determinado por suas respectivas descrições.
 - Ataques naturais raciais concedem proficiência automática.
 - Utilizam o atributo determinado pela descrição da característica.
 - Quando permitirem Força ou Destreza, o atributo deverá ser escolhido antes da jogada de ataque.
@@ -459,7 +460,8 @@ As regras completas estão disponíveis no Capítulo 2, na seção Característi
 | Ataque desarmado | 1,5 metro |
 | Arma corpo a corpo | 1,5 metro |
 | Arma com a propriedade Alcance | 3 metros |
-| Ataque natural | 1,5 metro, salvo regra específica |
+| Ataque natural racial | 1,5 metro, salvo regra específica |
+| Outros ataques naturais | Conforme sua descrição |
 | Habilidade especial | Conforme descrição |
 
 #### Ataques à Distância
