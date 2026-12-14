@@ -2344,6 +2344,7 @@ Características específicas poderão modificar as regras convencionais de perc
 | Funcionamento convencional | Passivo |
 | Consumo de Mana | Nenhum |
 | Dependência de iluminação | Nenhuma |
+| Dependência da audição | Sim |
 | Substituição da visão em combate | Sim, dentro de suas limitações |
 | Detecção de criaturas Invisíveis | Possível |
 | Detecção de criaturas escondidas | Regras convencionais de Percepção e Furtividade |
@@ -2353,6 +2354,12 @@ Características específicas poderão modificar as regras convencionais de perc
 A Ecolocalização não concede automaticamente vantagem em testes de Percepção nem permite ignorar cobertura.
 
 Impedimentos à emissão, propagação ou recepção dos sinais suspendem sua utilização.
+
+A condição Surdo suspende a Ecolocalização dos Bestiais Marinhos enquanto permanecer ativa.
+
+Quando a condição terminar, a característica voltará a funcionar automaticamente, desde que seus demais requisitos sejam cumpridos.
+
+Regras específicas poderão permitir a utilização de capacidades de Ecolocalização independentes da audição.
 
 As regras completas da Ecolocalização estão disponíveis no Capítulo 2, na seção Bestial Marinho.
 
