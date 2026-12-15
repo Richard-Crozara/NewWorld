@@ -1810,6 +1810,22 @@ O Mestre determina se atividades não previstas expressamente são compatíveis 
 
 Regras específicas poderão estabelecer exceções aos requisitos convencionais de um Descanso Curto.
 
+### Interrupção do Descanso Curto
+
+Um Descanso Curto exige um período contínuo de repouso, respeitando sua duração mínima e seus demais requisitos.
+
+A realização de uma atividade incompatível com o descanso invalida todo o progresso acumulado.
+
+Após o encerramento da atividade incompatível, a criatura deverá iniciar um novo Descanso Curto para receber seus benefícios.
+
+Atividades permitidas durante um Descanso Curto não são consideradas interrupções.
+
+A interrupção é avaliada individualmente para cada criatura. A interrupção do descanso de uma criatura não invalida automaticamente o descanso das demais.
+
+Um Descanso Curto incompleto não concede automaticamente benefícios parciais.
+
+Características, habilidades e demais regras específicas poderão estabelecer exceções às regras de interrupção do Descanso Curto.
+
 ### Recuperação de Exaustão
 
 Um Descanso Curto não remove automaticamente níveis de Exaustão.
@@ -1855,6 +1871,58 @@ Uma característica que substitua ou reduza a necessidade de sono não reduz aut
 A duração total somente será modificada quando uma regra específica estabelecer essa alteração.
 
 Características e habilidades que permitam expressamente a realização de determinadas atividades durante um descanso deverão respeitar suas próprias regras.
+
+### Interrupção e Retomada do Descanso Longo
+
+A realização de uma atividade incompatível com um Descanso Longo suspende temporariamente seu progresso.
+
+Diferentemente de um Descanso Curto, um Descanso Longo poderá ser retomado após interrupções, desde que a duração total acumulada dessas interrupções seja inferior a 1 hora.
+
+#### Contabilização das Interrupções
+
+Todas as interrupções ocorridas durante um mesmo Descanso Longo são acumuladas.
+
+O tempo transcorrido durante uma interrupção não é contabilizado como tempo efetivo de descanso.
+
+A retomada do descanso não reinicia a contagem das interrupções acumuladas.
+
+Atividades permitidas durante um Descanso Longo não são consideradas interrupções.
+
+#### Retomada do Descanso
+
+Caso a duração total acumulada das interrupções seja inferior a 1 hora, a criatura poderá retomar o Descanso Longo, preservando o progresso anteriormente acumulado.
+
+A criatura deverá completar integralmente a duração mínima e os demais requisitos de sono, repouso e atividades permitidas.
+
+#### Invalidação do Descanso
+
+Caso a duração total acumulada das interrupções seja igual ou superior a 1 hora, todo o progresso do Descanso Longo será invalidado.
+
+Após o encerramento da atividade incompatível, a criatura deverá iniciar um novo Descanso Longo.
+
+O início de um novo Descanso Longo estabelece uma nova contagem de tempo efetivo de descanso e de interrupções acumuladas.
+
+Um Descanso Longo incompleto não concede automaticamente benefícios parciais.
+
+#### Interrupções Individuais
+
+A interrupção é avaliada individualmente para cada criatura.
+
+A interrupção do descanso de uma criatura não suspende nem invalida automaticamente o descanso das demais.
+
+Cada criatura deverá cumprir individualmente os requisitos necessários para concluir seu descanso.
+
+#### Exemplos de Aplicação
+
+Uma criatura que tenha completado 7 horas de descanso e seja interrompida durante 5 minutos poderá retomar o descanso, preservando as 7 horas anteriormente acumuladas.
+
+Uma criatura que tenha sofrido três interrupções de 15, 20 e 25 minutos durante um mesmo Descanso Longo terá acumulado 1 hora de interrupções, invalidando todo o progresso desse descanso.
+
+#### Regras Específicas
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer exceções às regras de interrupção e retomada dos descansos.
+
+A recuperação natural de criaturas estabilizadas segue suas próprias regras de suspensão e retomada, independentemente das regras convencionais de Descanso Curto e Descanso Longo.
 
 ### Recuperação de Recursos
 
