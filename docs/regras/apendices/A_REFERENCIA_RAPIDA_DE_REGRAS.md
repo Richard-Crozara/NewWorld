@@ -1773,8 +1773,6 @@ As regras completas de Sustentação estão disponíveis no Capítulo 5 — Magi
 
 Um Descanso Curto possui duração mínima convencional de 1 hora.
 
-Permite recuperar habilidades que indiquem "por descanso curto".
-
 Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer durações diferentes para a realização de um Descanso Curto.
 
 O Mestre poderá estabelecer uma duração diferente como regra personalizada da campanha.
@@ -1825,6 +1823,26 @@ A interrupção é avaliada individualmente para cada criatura. A interrupção 
 Um Descanso Curto incompleto não concede automaticamente benefícios parciais.
 
 Características, habilidades e demais regras específicas poderão estabelecer exceções às regras de interrupção do Descanso Curto.
+
+### Recuperação de Recursos
+
+Ao concluir validamente um Descanso Curto, a criatura recupera os usos e recursos de características raciais, habilidades e demais efeitos cuja descrição estabeleça recuperação por Descanso Curto.
+
+A recuperação respeita os limites máximos e as regras específicas de cada recurso.
+
+Um Descanso Curto não recupera naturalmente:
+
+- Pontos de Vigor.
+- Pontos de Mana.
+- Habilidades recuperáveis exclusivamente por Descanso Longo.
+- Munições e itens consumíveis.
+- Cargas de equipamentos e Artefatos que não estabeleçam recuperação por Descanso Curto.
+
+Características, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer métodos adicionais de recuperação.
+
+Os benefícios convencionais são concedidos somente após a conclusão válida do Descanso Curto.
+
+Efeitos e habilidades que estabeleçam expressamente recuperações durante o descanso seguem suas próprias regras.
 
 ### Recuperação de Exaustão
 
@@ -1926,14 +1944,55 @@ A recuperação natural de criaturas estabilizadas segue suas próprias regras d
 
 ### Recuperação de Recursos
 
-Recupera completamente:
+Ao concluir validamente um Descanso Longo, a criatura recebe os seguintes benefícios convencionais:
 
-- Pontos de Vida;
-- Pontos de Mana;
-- Habilidades limitadas por descanso longo;
-- Reações e recursos semelhantes.
+- Recupera seus Pontos de Vigor até o máximo atual.
+- Recupera seus Pontos de Mana até o máximo atual.
+- Recupera os usos e recursos de características e habilidades recuperáveis por Descanso Curto.
+- Recupera os usos e recursos de características e habilidades recuperáveis por Descanso Longo.
+- Recupera a disponibilidade de sua Reação, respeitando as condições e demais efeitos que impeçam sua utilização.
 
-Também remove efeitos temporários, conforme descrito nas condições.
+#### Limites da Recuperação
+
+A recuperação de recursos respeita seus valores máximos atuais e as regras específicas de cada recurso.
+
+Um Descanso Longo não restaura automaticamente valores máximos reduzidos por condições, maldições, alterações de atributos ou outros efeitos.
+
+A recuperação de usos de habilidades não concede usos adicionais além de seus respectivos limites.
+
+A recuperação de recursos normalmente recuperáveis por Descanso Curto não representa a conclusão de um Descanso Curto adicional.
+
+#### Condições e Efeitos Temporários
+
+A conclusão de um Descanso Longo não remove automaticamente todas as condições e efeitos existentes sobre a criatura.
+
+Cada condição ou efeito respeita suas próprias regras de duração, encerramento e remoção.
+
+Condições e efeitos cuja duração termine após a conclusão de um Descanso Longo são encerrados nesse momento, respeitando suas regras específicas.
+
+Pontos de Vida Temporários restantes expiram ao concluir um Descanso Longo, salvo quando sua fonte estabelecer uma regra diferente.
+
+A recuperação de Exaustão segue seus próprios requisitos.
+
+#### Equipamentos, Consumíveis e Artefatos
+
+Um Descanso Longo não recupera automaticamente munições, itens consumíveis, cargas de equipamentos ou recursos de Artefatos.
+
+Esses recursos somente são recuperados quando suas próprias regras ou outros efeitos específicos autorizarem essa recuperação.
+
+#### Momento da Recuperação
+
+Os benefícios convencionais são concedidos somente após a conclusão válida do Descanso Longo.
+
+Descansos incompletos, suspensos ou invalidados não concedem automaticamente benefícios parciais.
+
+Efeitos e habilidades que estabeleçam expressamente recuperações durante o descanso seguem suas próprias regras.
+
+#### Regras Específicas
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão modificar os benefícios e os métodos de recuperação dos descansos.
+
+As regras específicas prevalecem sobre as regras convencionais quando estabelecerem expressamente uma exceção.
 
 ### Recuperação de Exaustão
 
