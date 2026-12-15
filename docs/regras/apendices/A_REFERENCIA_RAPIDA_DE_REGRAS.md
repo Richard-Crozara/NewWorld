@@ -1850,6 +1850,20 @@ Um Descanso Curto não remove automaticamente níveis de Exaustão.
 
 Habilidades e efeitos específicos podem estabelecer exceções.
 
+### Frequência e Limitações
+
+Não existe um limite convencional para a quantidade de Descansos Curtos que uma criatura poderá realizar.
+
+Cada Descanso Curto deverá cumprir integralmente seus próprios requisitos de duração, repouso e atividades permitidas.
+
+O tempo utilizado para concluir um Descanso Curto não poderá ser reutilizado para concluir outro Descanso Curto.
+
+A realização de um Descanso Curto não altera o intervalo necessário entre as conclusões dos Descansos Longos.
+
+O Mestre determina se as circunstâncias narrativas permitem que a criatura realize um descanso.
+
+Características, habilidades e demais regras específicas poderão estabelecer limitações ou exceções à frequência dos Descansos Curtos.
+
 ---
 
 ## 25. Descanso Longo
@@ -2015,6 +2029,48 @@ A recuperação não pode reduzir a Exaustão abaixo do nível 0.
 Regras específicas podem estabelecer outros métodos ou quantidades de recuperação.
 
 As regras completas de Exaustão estão disponíveis no Capítulo 6.
+
+### Frequência e Limitações
+
+Uma criatura somente poderá concluir validamente um novo Descanso Longo após terem transcorrido pelo menos 24 horas desde a conclusão válida de seu Descanso Longo anterior.
+
+#### Contabilização do Intervalo
+
+O intervalo é contabilizado utilizando o tempo narrativo do RPG, independentemente do tempo transcorrido no mundo real.
+
+A criatura poderá iniciar um novo Descanso Longo antes de completar o intervalo de 24 horas, desde que sua conclusão respeite esse intervalo e todos os demais requisitos do descanso.
+
+Descansos incompletos, suspensos ou invalidados não reiniciam a contagem do intervalo.
+
+A realização de Descansos Curtos também não altera essa contagem.
+
+Caso a criatura não possua um Descanso Longo anterior registrado em seu histórico narrativo, não será necessário cumprir um intervalo prévio para concluir seu primeiro Descanso Longo.
+
+#### Repouso Durante o Intervalo
+
+A limitação de frequência dos Descansos Longos não impede que a criatura durma, medite ou permaneça em repouso durante o intervalo.
+
+Esses períodos não concedem automaticamente os benefícios convencionais de um novo Descanso Longo.
+
+A recuperação de recursos por características, habilidades, magias, eventos narrativos e demais efeitos específicos permanece independente dessa limitação, respeitando suas próprias regras.
+
+#### Aplicação Individual
+
+O intervalo entre as conclusões dos Descansos Longos é contabilizado individualmente para cada criatura.
+
+Criaturas pertencentes ao mesmo grupo poderão possuir momentos diferentes de disponibilidade para concluir um novo Descanso Longo.
+
+#### Independência dos Requisitos
+
+A duração mínima do Descanso Longo, seus requisitos de sono e repouso e o intervalo entre suas conclusões são propriedades independentes.
+
+Uma regra específica que modifique uma dessas propriedades não modifica automaticamente as demais.
+
+#### Regras Específicas
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer exceções à frequência convencional dos Descansos Longos.
+
+O Mestre poderá estabelecer uma frequência diferente como regra personalizada da campanha.
 
 ---
 
