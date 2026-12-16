@@ -809,8 +809,180 @@ Exemplos:
 - Esconder-se.
 - Correr.
 - Desengajar.
+- Preparar uma ação.
 
 Cada personagem normalmente possui apenas uma ação por turno.
+
+### 4.1. Ação Preparar
+
+A Ação Preparar permite que uma criatura reserve uma atividade para executá-la posteriormente em resposta a um acontecimento previamente declarado.
+
+A preparação consome uma Ação durante o próprio turno da criatura, enquanto sua execução consome uma Reação.
+
+#### 4.1.1. Declaração da Preparação
+
+Ao utilizar a Ação Preparar, a criatura deverá declarar:
+
+- A atividade que pretende executar.
+- O acontecimento que servirá como gatilho.
+- O alvo, objeto ou critério de seleção, quando aplicável.
+
+O gatilho deverá ser objetivo, identificável e perceptível pela criatura.
+
+O alvo não precisa ser individualmente identificado durante a preparação, desde que seu critério de seleção seja suficientemente claro.
+
+A criatura deverá possuir os requisitos necessários para preparar a atividade escolhida.
+
+#### 4.1.2. Atividades Preparáveis
+
+Uma criatura poderá preparar atividades que normalmente possam ser realizadas mediante uma Ação, respeitando seus requisitos e limitações.
+
+São exemplos:
+
+- Realizar um ataque físico.
+- Conjurar uma magia de Ação.
+- Utilizar uma habilidade de Ação.
+- Utilizar um item consumível.
+- Ajudar uma criatura.
+- Interagir com um objeto.
+
+A criatura também poderá utilizar a Ação Preparar para reservar um deslocamento, conforme as regras específicas de deslocamento preparado.
+
+Ações Bônus e Reações não poderão ser reservadas como atividades preparadas, salvo regra específica.
+
+Uma criatura não poderá utilizar a Ação Preparar para preparar outra Ação Preparar.
+
+#### 4.1.3. Ativação do Gatilho
+
+Quando o gatilho declarado ocorrer, a criatura poderá utilizar sua Reação para executar a atividade preparada.
+
+A execução ocorre imediatamente após o acontecimento que constitui o gatilho, respeitando a ordem de resolução e as janelas de ativação estabelecidas nas regras de Reação.
+
+A criatura poderá optar por não executar a atividade e aguardar uma nova ocorrência do mesmo gatilho enquanto a preparação permanecer válida.
+
+Caso a criatura não possua uma Reação disponível, não poderá executar a atividade preparada naquele momento.
+
+A atividade preparada somente poderá ser executada uma vez.
+
+#### 4.1.4. Validação da Execução
+
+Os requisitos aplicáveis à atividade deverão ser novamente verificados no momento de sua execução.
+
+A criatura deverá respeitar o alcance, a acessibilidade do alvo, a disponibilidade de equipamentos, as condições existentes e os demais requisitos específicos.
+
+Recursos validamente consumidos durante a preparação não deverão ser cobrados novamente.
+
+Caso os requisitos não sejam satisfeitos, a atividade não poderá ser executada.
+
+A preparação poderá permanecer válida enquanto existir a possibilidade de executar a atividade em uma ocorrência posterior do gatilho, respeitando seu prazo de validade.
+
+#### 4.1.5. Ataques Preparados
+
+Uma criatura que prepare um ataque físico poderá realizar um único ataque ao executar a atividade preparada.
+
+Ataque Extra e demais características que concedam ataques adicionais durante a Ação de Ataque não aumentam convencionalmente a quantidade de ataques preparados.
+
+Características específicas poderão modificar essa limitação quando permitirem expressamente ataques adicionais durante a execução de uma atividade preparada.
+
+O ataque preparado respeita as regras convencionais de ataque, alcance, proficiência, dano, Acerto Crítico e demais modificadores aplicáveis.
+
+A preparação não permite ignorar os requisitos de munição, recarga ou utilização da arma.
+
+#### 4.1.6. Deslocamento Preparado
+
+Uma criatura poderá utilizar sua Ação para preparar um deslocamento em resposta a um gatilho previamente declarado.
+
+Ao executar o deslocamento preparado mediante sua Reação, a criatura poderá mover-se até seu deslocamento máximo atual.
+
+O deslocamento máximo deverá ser determinado no momento da execução, considerando as condições e modificadores existentes.
+
+Esse deslocamento é independente do deslocamento convencional disponível durante o turno e segue as regras de movimentação concedida.
+
+O deslocamento preparado não permite ignorar impedimentos físicos, condições que impossibilitem o movimento ou efeitos que estabeleçam deslocamento igual a 0.
+
+A movimentação voluntária realizada mediante um deslocamento preparado permanece sujeita às regras convencionais de Ataques de Oportunidade.
+
+Uma criatura não poderá combinar automaticamente um deslocamento preparado com um ataque preparado utilizando a mesma preparação.
+
+#### 4.1.7. Magias Preparadas
+
+Uma criatura que prepare uma magia deverá consumir sua Ação e pagar integralmente o custo inicial de Mana durante a preparação.
+
+A magia permanecerá preparada mediante Concentração, mesmo quando sua manifestação normalmente não exigir Concentração.
+
+A magia não produzirá seus efeitos nem iniciará sua duração antes de ser liberada.
+
+A liberação exige uma Reação e não consome novamente o custo inicial de Mana.
+
+A perda da Concentração encerra imediatamente a preparação.
+
+As regras completas de preparação de magias estão disponíveis no Capítulo 5, na subseção 16.1.
+
+#### 4.1.8. Consumo de Recursos
+
+Salvo regra específica, os recursos relacionados à Ação Preparar são consumidos nos seguintes momentos:
+
+| Recurso | Momento de consumo |
+| --- | --- |
+| Ação | Preparação |
+| Reação | Execução |
+| Custo inicial de Mana de uma magia | Preparação |
+| Munições | Execução |
+| Itens consumíveis | Execução |
+| Usos limitados de habilidades não mágicas | Execução |
+
+A preparação não concede recursos adicionais nem permite ignorar os custos específicos da atividade escolhida.
+
+A perda ou o cancelamento da preparação não devolve recursos anteriormente consumidos.
+
+#### 4.1.9. Duração e Encerramento
+
+Uma atividade preparada permanece disponível até o início do próximo turno da criatura, salvo quando for encerrada anteriormente.
+
+A preparação será encerrada quando:
+
+- A atividade preparada for executada.
+- O próximo turno da criatura começar.
+- A criatura cancelar voluntariamente a preparação.
+- A criatura ficar Incapacitada.
+- A criatura perder definitivamente os requisitos necessários para executar a atividade.
+- Uma regra específica determinar seu encerramento.
+
+O cancelamento voluntário da preparação não exige Ação, Ação Bônus ou Reação.
+
+O encerramento da preparação não devolve a Ação utilizada para estabelecê-la.
+
+A preparação não poderá ser acumulada ou transferida para turnos posteriores.
+
+#### 4.1.10. Interação com Gatilhos e Atividades em Andamento
+
+A execução de uma atividade preparada deverá respeitar a padronização dos gatilhos estabelecida nas regras de Reação.
+
+Uma atividade preparada não poderá modificar retroativamente acontecimentos já resolvidos.
+
+Quando a execução de uma atividade preparada alterar os requisitos necessários para a continuidade de outra atividade em andamento, esses requisitos deverão ser reavaliados antes de prosseguir.
+
+A execução de uma atividade preparada não interrompe automaticamente outra atividade, salvo quando suas consequências ou regras específicas determinarem essa interrupção.
+
+#### 4.1.11. Exemplos de Aplicação
+
+Uma criatura poderá preparar um ataque para executá-lo quando um inimigo atravessar determinada porta.
+
+Quando o inimigo atravessar a porta, a criatura poderá utilizar sua Reação para realizar o ataque, desde que cumpra seus requisitos.
+
+Uma criatura que possua Ataque Extra poderá realizar somente um ataque ao executar um ataque preparado, salvo regra específica.
+
+Uma criatura poderá preparar um deslocamento para atravessar uma ponte quando um aliado acionar o mecanismo responsável por baixá-la.
+
+Caso uma criatura utilize sua Reação para realizar uma Esquiva antes da ocorrência do gatilho, não poderá executar sua atividade preparada enquanto não possuir outra Reação disponível.
+
+Caso o gatilho não ocorra antes do início do próximo turno da criatura, a preparação será encerrada sem devolver os recursos anteriormente consumidos.
+
+#### 4.1.12. Regras Específicas
+
+Características raciais, habilidades de classe, magias, equipamentos, implantes tecnológicos e Artefatos poderão modificar os custos, requisitos, duração e demais limitações da Ação Preparar.
+
+As regras específicas prevalecem sobre as regras convencionais nos aspectos expressamente modificados por suas descrições.
 
 ---
 
