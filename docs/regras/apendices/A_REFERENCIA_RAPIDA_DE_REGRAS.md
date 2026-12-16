@@ -250,6 +250,73 @@ Algumas das ações mais comuns são:
 - Correr;
 - Preparar uma ação.
 
+### Ação Preparar
+
+Permite reservar uma atividade para executá-la posteriormente em resposta a um gatilho previamente declarado.
+
+| Propriedade | Regra convencional |
+| --- | --- |
+| Custo da preparação | Ação |
+| Custo da execução | Reação |
+| Gatilho | Objetivo, identificável e perceptível |
+| Validade | Até o início do próximo turno próprio |
+| Quantidade de execuções | Uma |
+| Ataques preparados | Um único ataque |
+| Deslocamento preparado | Até o deslocamento máximo atual |
+
+#### Preparação e Execução
+
+- Declare a atividade, o gatilho e o alvo ou critério de seleção, quando aplicável.
+- Utilize uma Ação para estabelecer a preparação.
+- Aguarde a ocorrência do gatilho.
+- Verifique os requisitos da atividade no momento da execução.
+- Utilize uma Reação para executar a atividade preparada.
+
+A criatura poderá ignorar uma ocorrência do gatilho e aguardar outra enquanto a preparação permanecer válida.
+
+Ataque Extra não aumenta convencionalmente a quantidade de ataques preparados.
+
+O deslocamento preparado é independente do deslocamento convencional e permanece sujeito às regras de movimentação concedida.
+
+#### Preparação de Magias
+
+- Consome o custo inicial de Mana durante a preparação.
+- Exige Concentração durante a espera.
+- Respeita as regras de substituição da Concentração.
+- Não produz efeitos antes da liberação.
+- Exige uma Reação para liberar a magia.
+- Não cobra novamente o custo inicial de Mana durante a liberação.
+- Inicia a duração da magia somente após sua manifestação.
+- Não devolve Mana caso a preparação seja cancelada ou expire.
+
+#### Consumo de Recursos
+
+| Recurso | Momento de consumo |
+| --- | --- |
+| Ação | Preparação |
+| Reação | Execução |
+| Custo inicial de Mana de uma magia | Preparação |
+| Munições | Execução |
+| Itens consumíveis | Execução |
+| Usos limitados de habilidades não mágicas | Execução |
+
+#### Encerramento da Preparação
+
+A preparação é encerrada quando:
+
+- A atividade for executada.
+- O próximo turno da criatura começar.
+- A criatura cancelar voluntariamente a preparação.
+- A criatura ficar Incapacitada.
+- A criatura perder definitivamente os requisitos da atividade.
+- A criatura perder a Concentração necessária para manter uma magia preparada.
+
+Recursos anteriormente consumidos não são devolvidos.
+
+Regras específicas poderão modificar os custos, requisitos e limitações da Ação Preparar.
+
+As regras completas estão disponíveis no Capítulo 7, na subseção 4.1, e no Capítulo 5, na subseção 16.1.
+
 ---
 
 ## 6. Ação Bônus
