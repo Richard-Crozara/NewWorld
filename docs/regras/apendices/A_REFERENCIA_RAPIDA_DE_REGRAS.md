@@ -321,16 +321,80 @@ Ataques errados ou completamente evitados por Esquiva não prosseguem para a res
 
 ## 8. Interação Livre
 
-Uma vez por turno, o personagem pode realizar uma pequena interação sem gastar ação.
+Cada criatura possui convencionalmente uma Interação Livre com objetos durante seu próprio turno.
 
-### Exemplos
+- Não consome Ação, Ação Bônus ou Reação.
+- Sua disponibilidade é recuperada no início do próprio turno.
+- Não poderá ser acumulada para turnos posteriores.
+- Não poderá ser utilizada fora do próprio turno, salvo regra específica.
+- Respeita o alcance, a acessibilidade dos objetos e as limitações físicas da criatura.
 
-- Sacar uma arma;
-- Guardar uma arma;
-- Abrir uma porta;
-- Pegar um objeto próximo;
-- Acionar uma alavanca;
+### Interações Simples
+
+São exemplos de Interações Livres:
+
+- Sacar uma arma.
+- Guardar uma arma.
+- Abrir ou fechar uma porta destrancada.
+- Pegar um objeto próximo e acessível.
+- Retirar uma poção do cinto.
+- Acionar uma alavanca simples.
+- Entregar um objeto a uma criatura próxima.
+
+Cada atividade representa uma interação distinta, salvo regra específica.
+
+### Interações Adicionais e Complexas
+
+Após utilizar sua Interação Livre, a criatura poderá gastar uma Ação para realizar outra interação simples.
+
+A utilização de uma Ação Bônus ou Reação para interagir com objetos depende de uma regra específica.
+
+Interações complexas poderão exigir uma Ação, testes apropriados ou períodos adicionais de tempo.
+
+### Atividades Incidentais
+
+Atividades incidentais não consomem Ação, Ação Bônus, Reação ou Interação Livre em circunstâncias convencionais.
+
+São exemplos:
+
 - Falar brevemente.
+- Alertar verbalmente uma criatura próxima.
+- Realizar um gesto simples.
+- Soltar voluntariamente um objeto.
+- Encerrar voluntariamente a concentração, conforme suas regras específicas.
+
+Essas atividades respeitam o tempo narrativo disponível, as condições da criatura e as circunstâncias da situação.
+
+Soltar um objeto não equivale a guardá-lo, entregá-lo, arremessá-lo ou utilizá-lo.
+
+### Custos Convencionais
+
+| Atividade | Custo convencional |
+| --- | --- |
+| Primeira interação simples do turno | Interação Livre |
+| Interação simples adicional | Ação |
+| Sacar uma arma acessível | Interação Livre ou Ação |
+| Guardar uma arma | Interação Livre ou Ação |
+| Soltar uma arma | Nenhum |
+| Retirar uma poção acessível | Interação Livre ou Ação |
+| Consumir uma poção | Ação |
+| Falar brevemente | Nenhum |
+| Interação complexa | Conforme seus requisitos |
+| Recarregar uma arma | Conforme a arma |
+| Colocar ou remover armaduras e escudos | Conforme o equipamento |
+
+Regras específicas poderão modificar esses custos.
+
+### Limitações Gerais
+
+- Criaturas Incapacitadas não poderão realizar Interações Livres.
+- Atividades incidentais respeitam as limitações específicas das condições.
+- Pegar um objeto não equivale automaticamente à sua utilização.
+- Sacar e guardar armas são interações distintas.
+- Fora do combate, as interações poderão ser administradas narrativamente pelo Mestre.
+- Características e habilidades específicas poderão modificar os custos e a disponibilidade das interações.
+
+As regras completas estão disponíveis no Capítulo 7, na seção 7.
 
 ---
 
