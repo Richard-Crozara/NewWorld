@@ -2760,7 +2760,7 @@ As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítu
 
 ### 32.3. Ordem de Resolução
 
-1. Verificar efeitos capazes de impedir ou interromper a queda.
+1. Verificar efeitos capazes de impedir, interromper ou controlar a descida, identificando os trechos percorridos em queda descontrolada.
 2. Determinar a altura real.
 3. Aplicar modificadores da altura efetiva.
 4. Determinar a altura efetiva.
@@ -2824,6 +2824,7 @@ Proteções de naturezas distintas poderão funcionar conjuntamente, desde que s
 As proteções contra quedas são classificadas nas seguintes categorias:
 
 - **Prevenção ou Interrupção da Queda:** impede ou interrompe a ocorrência da queda.
+- **Controle da Descida:** exclui os trechos percorridos em descida controlada da contabilização da altura utilizada para determinar o dano de queda.
 - **Redução da Altura Efetiva:** modifica a altura considerada para o cálculo do dano.
 - **Anulação Condicional do Dano:** impede o dano de queda quando seus requisitos forem cumpridos.
 - **Redução do Dano Recebido:** modifica o dano durante sua resolução.
@@ -2870,6 +2871,40 @@ Os exemplos pressupõem que o personagem cumpra os requisitos de ambas as caract
 A combinação não concede uma redução de 12 metros à altura efetiva.
 
 As regras completas estão disponíveis no Capítulo 7, seção 24.10.
+
+### 32.9. Planagem e Controle da Descida
+
+A planagem permite controlar a descida de uma criatura, respeitando os requisitos da característica que possibilita sua utilização.
+
+- Não equivale automaticamente ao voo convencional.
+- Não permite ganhar altitude por conta própria ou permanecer suspenso no ar.
+- Trechos percorridos em planagem controlada não são contabilizados para determinar o dano de queda.
+- Trechos de queda descontrolada pertencentes ao mesmo evento são contabilizados conjuntamente.
+- A retomada da planagem não elimina alturas de queda descontrolada anteriormente acumuladas.
+- Outras proteções contra quedas poderão ser aplicadas posteriormente.
+- O deslocamento horizontal voluntário permanece sujeito às regras de Ataques de Oportunidade.
+- Colisões e superfícies perigosas produzem suas consequências independentemente da proteção contra quedas.
+
+#### 32.9.1. Voo Leve dos Bestiais Avianos
+
+| Propriedade | Regra |
+| --- | --- |
+| Tipo | Característica passiva |
+| Proporção | Até 5 metros horizontais para cada 3 metros de descida |
+| Custo de ação | Nenhum |
+| Custo de Mana | Nenhum |
+| Consumo de deslocamento convencional | Não |
+| Requisitos | Consciência, ausência de Incapacitado, liberdade física e espaço suficiente |
+| Dano durante planagem controlada | Nenhum |
+| Dano durante queda descontrolada | Conforme as regras universais de queda |
+
+**Distância Horizontal Máxima = Altura Percorrida em Planagem × 5 ÷ 3**
+
+A proporção é contínua e o deslocamento concedido não poderá ser acumulado para utilização posterior.
+
+A aterrissagem controlada não aplica automaticamente a condição Caído, respeitando as regras gerais de resolução de quedas.
+
+As regras completas estão disponíveis no Capítulo 2, na característica Voo Leve, e no Capítulo 7, na seção 24.11.
 
 ---
 
