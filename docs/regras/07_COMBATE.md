@@ -3451,7 +3451,7 @@ Magias, habilidades e outras características poderão estabelecer testes ou pro
 
 A resolução de uma queda deverá respeitar a seguinte sequência:
 
-1. Verificar efeitos capazes de impedir ou interromper a queda.
+1. Verificar efeitos capazes de impedir, interromper ou controlar a descida, identificando os trechos percorridos em queda descontrolada.
 2. Determinar a altura real efetivamente percorrida até a aterrissagem.
 3. Aplicar as características que modifiquem a altura considerada para o cálculo do dano.
 4. Determinar a altura efetiva da queda.
@@ -3586,6 +3586,7 @@ Essas características poderão funcionar conjuntamente quando possuírem nature
 As proteções contra quedas poderão ser classificadas nas seguintes categorias:
 
 - **Prevenção ou Interrupção da Queda:** impede o início da queda ou interrompe sua ocorrência.
+- **Controle da Descida:** permite percorrer determinados trechos de descida de maneira controlada, excluindo esses trechos da contabilização da altura utilizada para determinar o dano de queda, conforme os requisitos da característica.
 - **Redução da Altura Efetiva:** modifica a altura considerada para o cálculo do dano de queda.
 - **Anulação Condicional do Dano:** impede o dano de queda quando determinados requisitos forem cumpridos.
 - **Redução do Dano Recebido:** modifica o dano de queda durante sua resolução, conforme as regras gerais de dano.
@@ -3683,6 +3684,120 @@ A ausência de dano não remove condições Caído provenientes de outras fontes
 Características raciais, habilidades de classe, magias, equipamentos, implantes tecnológicos e Artefatos poderão estabelecer exceções às regras convencionais de interação entre proteções contra quedas.
 
 Essas exceções deverão respeitar os aspectos expressamente modificados por suas respectivas descrições.
+
+### 24.11. Planagem e Controle da Descida
+
+Determinadas características raciais, habilidades, magias, equipamentos e Artefatos permitem que uma criatura controle sua descida por meio de planagem.
+
+A planagem representa uma modalidade de deslocamento aéreo descendente e não equivale necessariamente à capacidade de voo convencional.
+
+#### 24.11.1. Deslocamento Durante a Planagem
+
+O deslocamento horizontal disponível durante uma planagem é determinado pela proporção estabelecida na característica que permite sua utilização.
+
+Voo Leve, concedida aos Bestiais Avianos e aos Meio-Bestiais da linhagem Aviana, permite percorrer horizontalmente até 5 metros para cada 3 metros de descida vertical.
+
+A distância horizontal máxima é calculada pela seguinte fórmula:
+
+**Distância Horizontal Máxima = Altura Percorrida em Planagem × 5 ÷ 3**
+
+A proporção é contínua e não exige intervalos completos de descida.
+
+A criatura poderá percorrer uma distância horizontal inferior ao máximo disponível.
+
+O deslocamento horizontal concedido pela planagem não poderá ser acumulado para utilização posterior.
+
+Obstáculos físicos e demais limitações ambientais deverão ser respeitados durante toda a trajetória.
+
+#### 24.11.2. Requisitos e Limitações
+
+A utilização da planagem depende dos requisitos estabelecidos pela característica que permite sua realização.
+
+Salvo regra específica, a planagem não permite:
+
+- Ganhar altitude por conta própria.
+- Permanecer suspenso no ar.
+- Realizar deslocamento aéreo sem descida vertical.
+- Atravessar obstáculos físicos.
+- Ignorar efeitos que impeçam essa modalidade de deslocamento.
+
+Os custos de utilização, requisitos físicos e demais limitações são determinados pela descrição da característica.
+
+O Mestre poderá exigir testes em circunstâncias adversas que dificultem o controle da descida.
+
+#### 24.11.3. Planagem e Dano de Queda
+
+Trechos percorridos em planagem controlada não são contabilizados na altura utilizada para determinar o dano de queda.
+
+A altura real total da descida deverá permanecer distinguível da altura percorrida em queda descontrolada.
+
+Quando uma criatura alternar entre planagem controlada e queda descontrolada antes da aterrissagem, deverão ser contabilizados conjuntamente todos os trechos percorridos em queda descontrolada durante o mesmo evento.
+
+A soma dessas alturas será utilizada como base para a aplicação das demais proteções contra quedas e para a determinação da altura efetiva.
+
+A retomada da planagem não elimina automaticamente os trechos de queda descontrolada anteriormente acumulados.
+
+#### 24.11.4. Interrupção e Retomada da Planagem
+
+Caso a criatura deixe de cumprir os requisitos necessários para planar, sua planagem será interrompida.
+
+Enquanto permanecer em descida sem controle, a criatura estará sujeita às regras convencionais de queda.
+
+A criatura poderá retomar a planagem caso volte a cumprir seus requisitos e ainda possua condições físicas e ambientais suficientes para sua realização.
+
+A interrupção ou retomada da planagem não reinicia a contabilização dos trechos de queda descontrolada pertencentes ao mesmo evento.
+
+#### 24.11.5. Aterrissagem
+
+Uma criatura que mantenha sua planagem controlada até alcançar uma superfície adequada poderá realizar uma aterrissagem controlada.
+
+Trechos percorridos em planagem controlada não produzem dano de queda.
+
+Caso existam trechos de queda descontrolada acumulados, seus danos deverão ser resolvidos conforme as regras universais de queda.
+
+A aplicação automática da condição Caído seguirá as regras gerais de aterrissagem e dependerá do dano final de queda.
+
+A planagem não remove condições Caído provenientes de outras fontes.
+
+Colisões, superfícies perigosas e demais consequências independentes deverão ser resolvidas separadamente.
+
+#### 24.11.6. Interação com o Combate
+
+O deslocamento horizontal controlado voluntariamente durante uma planagem é considerado deslocamento voluntário para fins das regras de combate.
+
+Esse deslocamento permanece sujeito às regras convencionais de Ataques de Oportunidade.
+
+Trechos percorridos em queda descontrolada não são considerados deslocamento voluntário.
+
+A planagem não concede ações, ataques, reações ou turnos adicionais.
+
+Os custos de utilização e o consumo de deslocamento convencional seguem a descrição da característica que permite planar.
+
+#### 24.11.7. Interação com Outras Proteções contra Quedas
+
+A planagem controlada é aplicada antes das proteções que modificam a altura efetiva ou anulam condicionalmente o dano de queda.
+
+Após a identificação e a soma dos trechos percorridos em queda descontrolada, poderão ser aplicadas as demais proteções compatíveis.
+
+Características de redução da altura efetiva e de anulação condicional do dano continuam respeitando seus requisitos e limitações individuais.
+
+Uma característica que permita planar não concede imunidade geral a dano Contundente.
+
+#### 24.11.8. Exemplos de Aplicação
+
+Uma criatura que percorra 12 metros de descida inteiramente em planagem controlada poderá deslocar-se horizontalmente até 20 metros e aterrissar sem sofrer dano de queda, desde que cumpra os requisitos de Voo Leve.
+
+Uma criatura que percorra 6 metros em planagem controlada e posteriormente caia descontroladamente por outros 6 metros terá uma altura de queda descontrolada de 6 metros, resultando em 2d6 de dano Contundente antes da aplicação das demais proteções e modificadores.
+
+Uma criatura que percorra 2 metros em queda descontrolada, retome sua planagem e posteriormente percorra outros 4 metros em queda descontrolada acumulará 6 metros de queda descontrolada, resultando em 2d6 de dano Contundente antes da aplicação das demais proteções e modificadores.
+
+Um Bestial Aviano da classe Ladino poderá aplicar sua proteção de classe aos trechos acumulados de queda descontrolada, desde que cumpra os requisitos dessa proteção.
+
+#### 24.11.9. Regras Específicas
+
+Características raciais, habilidades de classe, magias, equipamentos, implantes tecnológicos e Artefatos poderão estabelecer proporções, custos, requisitos e limitações diferentes para suas respectivas modalidades de planagem.
+
+As regras específicas prevalecem sobre as regras convencionais nos aspectos expressamente modificados por suas descrições.
 
 ## Navegação
 
