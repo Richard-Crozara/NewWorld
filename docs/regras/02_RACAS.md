@@ -694,7 +694,37 @@ Essas características deverão respeitar as regras gerais de acúmulo de efeito
 
 ### Bestial Aviano
 
-**Voo Leve:** pode planar 5 metros para cada 3 metros de queda.
+**Voo Leve:** você pode utilizar suas asas para controlar sua descida e realizar uma planagem, deslocando-se horizontalmente até 5 metros para cada 3 metros de descida vertical.
+
+A proporção de deslocamento é contínua e não exige que a criatura percorra intervalos completos de 3 metros.
+
+Esta característica é passiva e não exige Ação, Ação Bônus, Reação, consumo de Mana ou testes em circunstâncias convencionais.
+
+Para utilizar Voo Leve, você deverá:
+
+- Estar consciente.
+- Não estar Incapacitado.
+- Possuir liberdade física para utilizar suas asas.
+- Possuir espaço suficiente para realizar a planagem.
+- Não estar submetido a efeitos que impeçam essa modalidade de deslocamento.
+
+O deslocamento horizontal concedido por Voo Leve não consome seu deslocamento convencional.
+
+Esta característica não permite ganhar altitude por conta própria, permanecer suspenso no ar ou realizar voo convencional.
+
+O deslocamento concedido pela planagem somente poderá ser utilizado durante uma descida real e não poderá ser acumulado para utilização posterior.
+
+Trechos percorridos em planagem controlada não são contabilizados para determinar o dano de queda.
+
+Caso você perca a capacidade de planar, os trechos percorridos em queda descontrolada serão contabilizados conforme as regras universais de queda.
+
+Uma planagem controlada até uma superfície adequada permite aterrissar sem sofrer dano proveniente da planagem e sem receber automaticamente a condição Caído.
+
+Obstáculos, superfícies perigosas e demais efeitos independentes continuam produzindo suas consequências normalmente.
+
+O Mestre poderá exigir testes para realizar ou manter a planagem em circunstâncias adversas.
+
+As regras completas de planagem, interrupção e aterrissagem estão disponíveis no Capítulo 7, na seção 24.
 
 **Visão Aguçada:** vantagem em testes de Percepção visual.
 
