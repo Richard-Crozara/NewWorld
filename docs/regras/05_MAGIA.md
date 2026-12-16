@@ -713,6 +713,14 @@ Caso a nova conjuração seja interrompida ou cancelada antes da substituição,
 
 As regras de interrupção durante a substituição estão disponíveis na subseção 17.5.6.3.
 
+A preparação de uma magia mediante a Ação Preparar também exige Concentração, mesmo quando a magia preparada normalmente não possui esse requisito.
+
+Uma Concentração anterior somente será encerrada quando a nova preparação mágica for validamente estabelecida, após a verificação dos requisitos e recursos necessários.
+
+A preparação de uma magia não permite manter uma Concentração anterior suspensa para retomá-la posteriormente.
+
+As regras de preparação de magias estão disponíveis na subseção 16.1.
+
 #### 5.3.4. Regras Específicas
 
 Habilidades, magias e outros efeitos podem estabelecer requisitos específicos de manutenção ou encerramento da Concentração.
@@ -1092,6 +1100,93 @@ Salvo indicação contrária, uma criatura pode conjurar apenas uma magia utiliz
 Magias lançadas como ação bônus ou reação devem possuir impacto reduzido, custo adequado ou limitações específicas.
 
 Nenhuma magia pode conceder ações completas adicionais, exceto quando uma característica de classe ou habilidade específica permitir expressamente.
+
+### 16.1. Preparação de Magias
+
+Uma criatura poderá utilizar a Ação Preparar para preparar uma magia cuja conjuração convencional exija uma Ação.
+
+A preparação permite reservar a manifestação da magia para um momento posterior, mediante um gatilho previamente declarado.
+
+#### 16.1.1. Requisitos e Consumo de Mana
+
+Ao preparar uma magia, a criatura deverá cumprir seus requisitos de conjuração, gastar sua Ação e consumir integralmente o custo inicial de Mana.
+
+A preparação deverá respeitar as limitações de frequência de conjuração aplicáveis ao turno em que for realizada.
+
+A magia preparada ainda não produz seus efeitos sobre criaturas, objetos ou áreas.
+
+Sua duração somente começa a ser contabilizada quando a magia for efetivamente liberada.
+
+#### 16.1.2. Concentração Durante a Preparação
+
+Toda magia preparada exige Concentração durante o período de espera, mesmo quando sua manifestação normalmente não exige Concentração.
+
+A preparação ocupa a disponibilidade convencional de Concentração da criatura.
+
+Caso a criatura esteja mantendo outra Concentração, esta será encerrada quando a nova preparação for validamente estabelecida, respeitando as regras de substituição da Concentração.
+
+Uma tentativa inválida de preparação não encerra automaticamente uma Concentração anterior.
+
+Durante a espera, a criatura deverá respeitar todos os requisitos e testes convencionais de manutenção da Concentração.
+
+A perda da Concentração encerra imediatamente a preparação da magia.
+
+#### 16.1.3. Liberação da Magia
+
+Quando o gatilho declarado ocorrer, a criatura poderá utilizar sua Reação para liberar a magia preparada.
+
+Os requisitos aplicáveis à manifestação deverão ser novamente verificados, incluindo alcance, alvo, visibilidade e demais limitações específicas.
+
+A Mana inicialmente consumida durante a preparação não deverá ser cobrada novamente.
+
+A preparação e a liberação constituem etapas de uma mesma conjuração, não sendo consideradas duas conjurações independentes.
+
+A liberação da magia não exige uma nova Ação.
+
+A preparação não permite ignorar as limitações de frequência, utilização ou manifestação estabelecidas pelas regras gerais ou específicas da magia.
+
+#### 16.1.4. Concentração Após a Liberação
+
+Caso a magia liberada não exija Concentração, a Concentração utilizada durante sua preparação será encerrada.
+
+Caso a magia liberada exija Concentração, a Concentração utilizada durante a preparação será mantida sobre o efeito manifestado, sem exigir uma nova substituição.
+
+Magias sustentadas passam a seguir suas regras específicas de sustentação após a manifestação.
+
+Os custos de sustentação e demais custos posteriores à manifestação não são substituídos pelo pagamento inicial realizado durante a preparação.
+
+Manifestações sujeitas ao limite de efeitos maiores deverão respeitar suas respectivas regras de criação, substituição e manutenção.
+
+#### 16.1.5. Cancelamento e Expiração
+
+A preparação de uma magia será encerrada quando:
+
+- A magia for liberada.
+- O próximo turno da criatura começar.
+- A criatura cancelar voluntariamente a preparação.
+- A criatura perder a Concentração.
+- A criatura ficar Incapacitada.
+- A criatura perder definitivamente os requisitos necessários para liberar a magia.
+
+O encerramento da preparação sem a liberação da magia não devolve a Ação ou a Mana anteriormente consumidas.
+
+A expiração da preparação não permite recuperar uma Concentração anterior que tenha sido encerrada para estabelecer a preparação.
+
+#### 16.1.6. Exemplos de Aplicação
+
+Uma criatura poderá preparar uma magia de custo inicial de 5 PM para liberá-la quando um inimigo atravessar determinada passagem.
+
+A criatura consome os 5 PM durante a preparação e utiliza sua Reação para liberar a magia quando o gatilho ocorrer, sem pagar novamente seu custo inicial.
+
+Caso o gatilho não ocorra antes do início de seu próximo turno, a preparação será encerrada e os 5 PM consumidos não serão devolvidos.
+
+Caso a criatura perca a Concentração antes de liberar a magia, a preparação será encerrada sem produzir seus efeitos.
+
+#### 16.1.7. Regras Específicas
+
+Características raciais, habilidades de classe, magias, equipamentos e Artefatos poderão estabelecer exceções aos custos, requisitos e limitações da preparação de magias.
+
+As regras completas da Ação Preparar estão disponíveis no Capítulo 7, na subseção 4.1.
 
 ---
 
