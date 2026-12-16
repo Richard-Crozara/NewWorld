@@ -351,7 +351,39 @@ Proficiência em Percepção.
 
 ### Transe
 
-Medita por 4 horas, obtendo os mesmos benefícios de 8 horas de sono humano.
+Você pode substituir o sono convencional por um estado de meditação denominado Transe.
+
+Ao completar 4 horas válidas de Transe, você poderá concluir um Descanso Longo, desde que cumpra os demais requisitos aplicáveis.
+
+#### Consciência e Percepção
+
+Durante o Transe, você permanece consciente e pode perceber acontecimentos ao seu redor.
+
+Você poderá utilizar sua Percepção Passiva e realizar vigilância passiva sem interromper a meditação.
+
+O Transe não concede automaticamente Vantagem ou Desvantagem em testes de Percepção, nem imunidade à condição Inconsciente.
+
+Você poderá encerrar voluntariamente o Transe a qualquer momento.
+
+#### Atividades e Interrupções
+
+O tempo obrigatório de Transe deverá corresponder ao tempo efetivamente utilizado em meditação.
+
+Conversas ativas, investigações, deslocamentos, utilização de habilidades, conjuração de magias e demais atividades incompatíveis com a meditação suspendem a contabilização do tempo de Transe.
+
+Atividades leves permitidas durante um Descanso Longo não invalidam automaticamente o descanso, mas não são contabilizadas nas 4 horas obrigatórias de Transe quando realizadas fora desse estado.
+
+Atividades incompatíveis com um Descanso Longo seguem as regras convencionais de interrupção, retomada e invalidação dos descansos.
+
+#### Recuperação e Frequência
+
+A conclusão válida de um Descanso Longo por meio do Transe concede os mesmos benefícios de um Descanso Longo convencional.
+
+Esta característica modifica a duração mínima do Descanso Longo e substitui seu requisito de sono, mas não altera o intervalo mínimo de 24 horas entre suas conclusões.
+
+Os demais requisitos e limitações dos descansos permanecem aplicáveis.
+
+As regras gerais de descanso estão disponíveis no Apêndice A, nas seções 24 e 25.
 
 ### Idiomas
 
@@ -959,9 +991,39 @@ Essa habilidade concede proficiência nos testes em que sua aplicação for pert
 
 ### Manutenção Autônoma
 
-Em vez de dormir, você entra em modo de economia por 4 horas, permanecendo consciente.
+Você pode substituir o sono convencional por um estado de economia de energia destinado à manutenção de seus sistemas.
 
-Após esse período, recebe os mesmos benefícios de um descanso longo comum.
+Ao completar 4 horas válidas de Manutenção Autônoma, você poderá concluir um Descanso Longo, desde que cumpra os demais requisitos aplicáveis.
+
+#### Consciência e Percepção
+
+Durante a Manutenção Autônoma, você permanece consciente e pode perceber acontecimentos ao seu redor.
+
+Você poderá utilizar sua Percepção Passiva e realizar vigilância passiva sem interromper o modo de economia.
+
+A Manutenção Autônoma não concede automaticamente Vantagem ou Desvantagem em testes de Percepção, nem imunidade à condição Inconsciente.
+
+Você poderá sair voluntariamente do modo de economia a qualquer momento.
+
+#### Atividades e Interrupções
+
+O tempo obrigatório de Manutenção Autônoma deverá corresponder ao tempo efetivamente utilizado no modo de economia.
+
+Conversas ativas, investigações, deslocamentos, utilização de habilidades, conjuração de magias e demais atividades incompatíveis com a manutenção suspendem a contabilização do tempo de Manutenção Autônoma.
+
+Atividades leves permitidas durante um Descanso Longo não invalidam automaticamente o descanso, mas não são contabilizadas nas 4 horas obrigatórias de Manutenção Autônoma quando realizadas fora desse estado.
+
+Atividades incompatíveis com um Descanso Longo seguem as regras convencionais de interrupção, retomada e invalidação dos descansos.
+
+#### Recuperação e Frequência
+
+A conclusão válida de um Descanso Longo por meio da Manutenção Autônoma concede os mesmos benefícios de um Descanso Longo convencional.
+
+Esta característica modifica a duração mínima do Descanso Longo e substitui seu requisito de sono, mas não altera o intervalo mínimo de 24 horas entre suas conclusões.
+
+Os demais requisitos e limitações dos descansos permanecem aplicáveis.
+
+As regras gerais de descanso estão disponíveis no Apêndice A, nas seções 24 e 25.
 
 ### Idiomas
 
