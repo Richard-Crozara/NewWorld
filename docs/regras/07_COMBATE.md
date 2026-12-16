@@ -922,17 +922,146 @@ O personagem deve respeitar todos os requisitos, custos, limites e condições d
 
 ## 7. Interação Livre
 
-Uma vez por turno, o personagem pode interagir gratuitamente com um objeto simples.
+Uma criatura pode realizar uma Interação Livre com objetos durante seu próprio turno, sem consumir sua Ação, Ação Bônus ou Reação.
 
-Exemplos:
+A Interação Livre representa uma atividade simples de manipulação de objetos que não exige esforço significativo, tempo prolongado ou execução complexa.
 
-- Sacar uma arma.
+### 7.1. Disponibilidade e Recuperação
+
+Cada criatura possui convencionalmente uma Interação Livre por turno próprio.
+
+A disponibilidade da Interação Livre é recuperada no início do próprio turno.
+
+Interações Livres não utilizadas não poderão ser acumuladas para turnos posteriores.
+
+Salvo regra específica, a Interação Livre não poderá ser utilizada fora do próprio turno.
+
+### 7.2. Interações Simples
+
+São exemplos de atividades que poderão ser realizadas mediante uma Interação Livre:
+
+- Sacar uma arma acessível.
 - Guardar uma arma.
-- Abrir uma porta.
-- Pegar um objeto próximo.
-- Acionar uma alavanca.
+- Abrir ou fechar uma porta destrancada.
+- Pegar um objeto próximo e acessível.
+- Retirar um objeto pequeno de um compartimento acessível.
+- Retirar uma poção do cinto.
+- Acionar uma alavanca simples.
+- Entregar um objeto a uma criatura próxima.
 
-Caso tente realizar várias interações complexas, o Mestre poderá exigir o uso da Ação.
+Cada atividade representa uma interação distinta, salvo quando uma regra específica estabelecer o contrário.
+
+A realização de uma interação deverá respeitar o alcance, a acessibilidade do objeto, a disponibilidade das mãos e as demais limitações físicas da criatura.
+
+### 7.3. Interações Adicionais
+
+Após utilizar sua Interação Livre, a criatura poderá gastar uma Ação disponível para realizar outra interação simples.
+
+Uma Ação Bônus ou Reação somente poderá ser utilizada para interagir com objetos quando uma característica, habilidade ou outra regra específica permitir essa utilização.
+
+A realização de interações adicionais não recupera a disponibilidade da Interação Livre.
+
+### 7.4. Atividades Incidentais
+
+Atividades incidentais são comportamentos simples que, em circunstâncias convencionais, não consomem Ação, Ação Bônus, Reação ou Interação Livre.
+
+São exemplos de atividades incidentais:
+
+- Falar brevemente.
+- Alertar verbalmente uma criatura próxima.
+- Realizar um gesto simples.
+- Soltar voluntariamente um objeto que esteja segurando.
+- Encerrar voluntariamente a concentração, conforme suas regras específicas.
+
+Atividades incidentais não possuem um limite numérico convencional, mas deverão respeitar o tempo narrativo disponível, as condições da criatura e as circunstâncias da situação.
+
+O Mestre poderá limitar atividades incidentais cuja quantidade, duração ou complexidade seja incompatível com o tempo disponível.
+
+A comunicação breve não permite realizar discursos prolongados ou transmitir quantidades excessivas de informações durante um turno.
+
+Soltar um objeto não equivale a guardá-lo, entregá-lo, arremessá-lo ou utilizá-lo.
+
+O objeto solto permanece sujeito às consequências físicas e narrativas do ambiente.
+
+A classificação de uma atividade como incidental não modifica os requisitos ou momentos de utilização estabelecidos por suas regras específicas.
+
+### 7.5. Interações Complexas
+
+Atividades que exijam esforço significativo, precisão, manipulação complexa ou tempo prolongado não são consideradas Interações Livres.
+
+São exemplos de interações complexas:
+
+- Abrir uma fechadura utilizando ferramentas.
+- Arrombar uma porta.
+- Desarmar uma armadilha.
+- Procurar um objeto em um compartimento de difícil acesso.
+- Operar um mecanismo complexo.
+
+Essas atividades poderão exigir uma Ação, testes apropriados ou períodos adicionais de tempo, conforme suas regras específicas e a determinação do Mestre.
+
+O gasto de uma Ação não garante automaticamente a conclusão de uma atividade complexa.
+
+### 7.6. Interação e Utilização de Objetos
+
+Pegar, sacar, guardar ou retirar um objeto de um compartimento não equivale automaticamente à sua utilização.
+
+A utilização de armas, equipamentos, consumíveis, ferramentas e demais objetos deverá respeitar seus próprios custos, requisitos e limitações.
+
+Retirar uma poção de um compartimento acessível poderá consumir uma Interação Livre, enquanto consumi-la exige convencionalmente uma Ação, salvo regra específica.
+
+A recarga de armas, a colocação ou remoção de armaduras e escudos e a operação de equipamentos especiais seguem suas respectivas regras.
+
+### 7.7. Troca de Armas e Equipamentos
+
+Sacar e guardar armas são consideradas interações distintas, salvo regra específica.
+
+Uma criatura que utilize sua Interação Livre para guardar uma arma deverá gastar uma Ação ou utilizar uma característica específica caso deseje sacar outra arma durante o mesmo turno.
+
+Alternativamente, a criatura poderá soltar voluntariamente a arma que estiver segurando como atividade incidental e utilizar sua Interação Livre para sacar outra arma acessível.
+
+A arma solta não será automaticamente armazenada no inventário da criatura e permanecerá sujeita às consequências narrativas de sua localização.
+
+A troca de armas e equipamentos deverá respeitar a disponibilidade das mãos e os requisitos de utilização de cada objeto.
+
+### 7.8. Interação com Condições e Impedimentos
+
+A Interação Livre e as atividades incidentais não permitem ignorar condições, impedimentos físicos ou limitações mentais.
+
+Uma criatura Incapacitada não poderá realizar Interações Livres.
+
+A possibilidade de realizar atividades incidentais dependerá das limitações específicas das condições que afetam a criatura.
+
+Uma criatura que não possua liberdade física suficiente para manipular determinado objeto não poderá realizar essa interação.
+
+Objetos fora do alcance ou inacessíveis exigem que a criatura supere previamente esses impedimentos.
+
+A ausência de visão não impede automaticamente todas as interações com objetos, desde que a criatura possua meios suficientes para localizá-los e manipulá-los.
+
+### 7.9. Interações Fora do Combate
+
+Fora do combate, as interações simples e atividades incidentais poderão ser administradas narrativamente pelo Mestre, sem a necessidade de contabilizar individualmente a disponibilidade de Interações Livres.
+
+Em situações que envolvam pressão temporal, perigos imediatos ou disputas entre criaturas, o Mestre poderá utilizar as limitações convencionais da economia de ações para organizar a resolução dessas atividades.
+
+Os custos, requisitos e tempos de utilização específicos dos objetos permanecem aplicáveis fora do combate.
+
+### 7.10. Exemplos de Aplicação
+
+Uma criatura poderá alertar verbalmente um aliado, sacar uma arma utilizando sua Interação Livre e realizar um ataque utilizando sua Ação durante o mesmo turno.
+
+Uma criatura que utilize sua Interação Livre para abrir uma porta poderá gastar sua Ação para realizar outra interação simples, como pegar um objeto acessível.
+
+Uma criatura que utilize sua Interação Livre para guardar uma espada deverá gastar uma Ação para sacar um arco durante o mesmo turno, salvo regra específica.
+
+Uma criatura poderá soltar uma espada como atividade incidental, sacar um arco utilizando sua Interação Livre e realizar um ataque utilizando sua Ação, desde que cumpra os requisitos de utilização do arco.
+
+Uma criatura poderá retirar uma poção acessível utilizando sua Interação Livre e consumi-la utilizando sua Ação, salvo quando uma regra específica estabelecer custos diferentes.
+
+### 7.11. Regras Específicas
+
+Características raciais, habilidades de classe, magias, equipamentos, implantes tecnológicos e Artefatos poderão modificar a quantidade, os custos, os requisitos e os momentos de utilização das interações.
+
+As regras específicas prevalecem sobre as regras convencionais nos aspectos expressamente modificados por suas descrições.
 
 ---
 
