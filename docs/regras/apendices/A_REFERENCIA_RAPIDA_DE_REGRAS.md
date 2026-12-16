@@ -1864,6 +1864,16 @@ O Mestre determina se as circunstâncias narrativas permitem que a criatura real
 
 Características, habilidades e demais regras específicas poderão estabelecer limitações ou exceções à frequência dos Descansos Curtos.
 
+### Interação com Outras Modalidades de Descanso
+
+Uma criatura somente poderá realizar uma modalidade de descanso por vez.
+
+Um Descanso Curto em andamento poderá ser convertido em um Descanso Longo, desde que os requisitos de conversão sejam cumpridos e seus benefícios convencionais ainda não tenham sido recebidos.
+
+O período utilizado para concluir um Descanso Curto não poderá ser reutilizado para concluir um Descanso Longo.
+
+As regras completas de interação e conversão entre modalidades de descanso estão disponíveis na seção 25 deste apêndice.
+
 ---
 
 ## 25. Descanso Longo
@@ -2071,6 +2081,70 @@ Uma regra específica que modifique uma dessas propriedades não modifica automa
 Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer exceções à frequência convencional dos Descansos Longos.
 
 O Mestre poderá estabelecer uma frequência diferente como regra personalizada da campanha.
+
+### Interação entre Modalidades de Descanso
+
+Uma criatura somente poderá realizar uma modalidade de descanso por vez.
+
+Um mesmo período de repouso não poderá ser utilizado para concluir simultaneamente um Descanso Curto e um Descanso Longo.
+
+A recuperação de habilidades normalmente recuperáveis por Descanso Curto ao concluir um Descanso Longo não representa a conclusão de um descanso adicional.
+
+#### Conversão de Descanso Curto em Descanso Longo
+
+Uma criatura poderá converter um Descanso Curto em andamento em um Descanso Longo, desde que:
+
+- O Descanso Curto não tenha sido concluído.
+- O Descanso Curto não tenha sido invalidado.
+- Seus benefícios convencionais ainda não tenham sido recebidos.
+- O período de repouso acumulado seja compatível com os requisitos do Descanso Longo.
+
+O tempo de repouso válido anteriormente acumulado poderá ser aproveitado na nova modalidade.
+
+A criatura deverá cumprir integralmente os requisitos restantes de duração, sono, atividades permitidas e frequência do Descanso Longo.
+
+A conversão não concede automaticamente os benefícios do Descanso Curto.
+
+#### Conversão de Descanso Longo em Descanso Curto
+
+Uma criatura poderá converter um Descanso Longo em andamento em um Descanso Curto, desde que:
+
+- O Descanso Longo não tenha sido concluído.
+- O Descanso Longo não tenha sido invalidado.
+- Seus benefícios convencionais ainda não tenham sido recebidos.
+- A criatura tenha cumprido um período contínuo de repouso imediatamente anterior à conversão, suficiente para satisfazer a duração mínima e os demais requisitos do Descanso Curto.
+
+Períodos de repouso separados por atividades incompatíveis com o Descanso Curto não poderão ser somados para cumprir seus requisitos.
+
+Ao concluir o Descanso Curto resultante da conversão, a criatura recebe somente os benefícios correspondentes a essa modalidade.
+
+#### Preservação das Interrupções
+
+A conversão entre modalidades não permite recuperar o progresso de um descanso invalidado.
+
+Interrupções anteriormente acumuladas não poderão ser eliminadas por conversões sucessivas entre modalidades.
+
+O progresso aproveitado deverá respeitar as regras de interrupção e os demais requisitos da modalidade resultante.
+
+A conversão não poderá ser utilizada para contornar as limitações de frequência dos descansos.
+
+#### Descansos Concluídos
+
+Após a conclusão válida de um descanso, seu período de repouso não poderá ser reutilizado para concluir outro descanso.
+
+Caso a criatura deseje realizar um novo descanso, deverá iniciar uma nova contagem de tempo e cumprir integralmente seus respectivos requisitos.
+
+#### Exemplos de Aplicação
+
+Uma criatura que tenha realizado 30 minutos de atividades leves durante um Descanso Curto poderá convertê-lo em um Descanso Longo, aproveitando esse período como parte do tempo permitido para atividades leves.
+
+Uma criatura que tenha realizado 3 horas contínuas de repouso durante um Descanso Longo poderá convertê-lo em um Descanso Curto e receber somente os benefícios dessa modalidade.
+
+Uma criatura que tenha concluído um Descanso Curto de 1 hora deverá iniciar uma nova contagem de 8 horas caso deseje realizar um Descanso Longo, respeitando os demais requisitos convencionais.
+
+#### Regras Específicas
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer exceções às regras de interação e conversão entre modalidades de descanso.
 
 ---
 
