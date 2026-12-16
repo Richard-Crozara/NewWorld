@@ -1914,6 +1914,32 @@ A duração total somente será modificada quando uma regra específica estabele
 
 Características e habilidades que permitam expressamente a realização de determinadas atividades durante um descanso deverão respeitar suas próprias regras.
 
+#### Características Raciais de Sono e Repouso
+
+Determinadas características raciais modificam a duração mínima e os requisitos de sono dos Descansos Longos.
+
+| Raça | Duração mínima | Requisito obrigatório |
+| --- | --- | --- |
+| Raças convencionais | 8 horas | Pelo menos 6 horas de sono |
+| Elfo | 4 horas | 4 horas de Transe |
+| Ciborgue | 4 horas | 4 horas de Manutenção Autônoma |
+
+Elfos e Ciborgues permanecem conscientes durante suas respectivas atividades de repouso, podendo utilizar Percepção Passiva e realizar vigilância passiva.
+
+Atividades incompatíveis com o Transe ou com a Manutenção Autônoma suspendem a contabilização do tempo obrigatório dessas características.
+
+Atividades leves realizadas fora desses estados não são contabilizadas nas 4 horas obrigatórias e permanecem sujeitas às limitações gerais de atividades leves durante um Descanso Longo.
+
+As regras convencionais de interrupção, retomada e invalidação dos Descansos Longos permanecem aplicáveis.
+
+A redução da duração mínima e a substituição do sono não modificam o intervalo mínimo de 24 horas entre as conclusões dos Descansos Longos.
+
+A conclusão válida de um Descanso Longo por meio dessas características concede os mesmos benefícios convencionais de recuperação.
+
+A imunidade a magias de sono não dispensa, por si só, a necessidade de sono natural.
+
+As regras completas de Transe e Manutenção Autônoma estão disponíveis no Capítulo 2, nas respectivas características raciais.
+
 ### Interrupção e Retomada do Descanso Longo
 
 A realização de uma atividade incompatível com um Descanso Longo suspende temporariamente seu progresso.
