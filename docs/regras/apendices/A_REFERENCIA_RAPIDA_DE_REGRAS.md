@@ -1955,6 +1955,26 @@ Um Descanso Curto incompleto não concede automaticamente benefícios parciais.
 
 Características, habilidades e demais regras específicas poderão estabelecer exceções às regras de interrupção do Descanso Curto.
 
+### Elegibilidade e Conclusão do Descanso Curto
+
+O cumprimento da duração mínima e dos demais requisitos de um Descanso Curto torna a criatura elegível para sua conclusão.
+
+A elegibilidade não representa a conclusão automática do descanso nem concede antecipadamente seus benefícios.
+
+A criatura poderá continuar repousando após atingir a duração mínima, mantendo o Descanso Curto em andamento.
+
+A conclusão deverá ser confirmada pelo jogador ou estabelecida pelo Mestre durante a resolução narrativa do descanso, desde que todos os requisitos sejam satisfeitos.
+
+Ao concluir validamente o descanso, a criatura recebe seus benefícios convencionais e encerra o período de repouso contabilizado para essa modalidade.
+
+Enquanto não for concluído, o descanso permanece sujeito às regras de interrupção, invalidação e conversão entre modalidades, mesmo quando a criatura já estiver elegível para sua conclusão.
+
+A elegibilidade não permite preservar automaticamente os benefícios de um descanso posteriormente invalidado.
+
+Um mesmo descanso somente poderá conceder seus benefícios convencionais uma vez.
+
+Características e regras específicas poderão estabelecer momentos diferentes de recuperação ou conclusão.
+
 ### Recuperação de Recursos
 
 Ao concluir validamente um Descanso Curto, a criatura recupera os usos e recursos de características raciais, habilidades e demais efeitos cuja descrição estabeleça recuperação por Descanso Curto.
@@ -2122,6 +2142,55 @@ Uma criatura que tenha sofrido três interrupções de 15, 20 e 25 minutos duran
 Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer exceções às regras de interrupção e retomada dos descansos.
 
 A recuperação natural de criaturas estabilizadas segue suas próprias regras de suspensão e retomada, independentemente das regras convencionais de Descanso Curto e Descanso Longo.
+
+### Elegibilidade e Conclusão do Descanso Longo
+
+O cumprimento de todos os requisitos de um Descanso Longo torna a criatura elegível para sua conclusão.
+
+Para tornar-se elegível, a criatura deverá satisfazer:
+
+- A duração mínima aplicável ao descanso.
+- Os requisitos de sono, repouso ou atividades raciais equivalentes.
+- As limitações relativas às atividades permitidas.
+- As regras de interrupção e retomada.
+- O intervalo mínimo aplicável entre as conclusões dos Descansos Longos.
+- Os demais requisitos específicos existentes.
+
+#### Conclusão Voluntária
+
+A elegibilidade não representa a conclusão automática do Descanso Longo nem concede antecipadamente seus benefícios.
+
+A criatura poderá continuar repousando após tornar-se elegível, mantendo o descanso em andamento.
+
+A conclusão deverá ser confirmada pelo jogador ou estabelecida pelo Mestre durante a resolução narrativa do descanso, desde que todos os requisitos sejam satisfeitos.
+
+Ao concluir validamente o descanso, a criatura recebe seus benefícios convencionais e encerra o período de repouso contabilizado para essa modalidade.
+
+O intervalo necessário para concluir um novo Descanso Longo começa a ser contabilizado a partir da conclusão efetiva do descanso anterior, e não do momento em que a criatura se tornou elegível.
+
+#### Interrupções Após a Elegibilidade
+
+Enquanto não for concluído, o Descanso Longo permanece sujeito às regras de interrupção, retomada e invalidação.
+
+A elegibilidade não impede que interrupções posteriores suspendam ou invalidem o descanso.
+
+Caso o descanso seja suspenso, sua conclusão somente poderá ocorrer após sua retomada válida e a verificação dos requisitos aplicáveis.
+
+Caso o descanso seja invalidado, sua elegibilidade será perdida e nenhum benefício convencional será concedido.
+
+#### Interação com Outras Modalidades de Descanso
+
+Um Descanso Longo elegível para conclusão ainda poderá ser convertido em um Descanso Curto, desde que não tenha sido concluído e sejam satisfeitos os requisitos de conversão entre modalidades.
+
+A elegibilidade não autoriza a reutilização de períodos de repouso anteriormente utilizados para concluir outros descansos.
+
+Um mesmo descanso somente poderá conceder seus benefícios convencionais uma vez.
+
+#### Características e Regras Específicas
+
+As características raciais que modifiquem a duração ou os requisitos de um Descanso Longo também deverão respeitar a distinção entre elegibilidade e conclusão efetiva.
+
+Características e regras específicas poderão estabelecer exceções aos requisitos, momentos de recuperação e formas de conclusão dos descansos.
 
 ### Recuperação de Recursos
 
