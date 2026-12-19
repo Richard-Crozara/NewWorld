@@ -1109,9 +1109,23 @@ A preparação permite reservar a manifestação da magia para um momento poster
 
 #### 16.1.1. Requisitos e Consumo de Mana
 
-Ao preparar uma magia, a criatura deverá cumprir seus requisitos de conjuração, gastar sua Ação e consumir integralmente o custo inicial de Mana.
+Os requisitos de uma magia preparada são divididos entre os requisitos necessários para estabelecer sua preparação e aqueles necessários para sua manifestação.
+
+Para preparar uma magia, a criatura deverá:
+
+- Conhecer a magia e possuir acesso à sua utilização.
+- Possuir uma Ação disponível.
+- Possuir Mana suficiente para pagar integralmente seu custo inicial.
+- Possuir capacidade de estabelecer Concentração.
+- Cumprir os demais requisitos específicos aplicáveis à preparação.
+
+Ao estabelecer validamente a preparação, a criatura deverá gastar sua Ação e consumir integralmente o custo inicial de Mana.
 
 A preparação deverá respeitar as limitações de frequência de conjuração aplicáveis ao turno em que for realizada.
+
+Os requisitos de alcance, visibilidade, acessibilidade e validade do alvo relacionados à manifestação da magia não precisam ser satisfeitos durante a preparação, salvo regra específica.
+
+O alvo poderá ser definido mediante um critério de seleção previamente declarado, sem necessidade de identificação individual durante a preparação.
 
 A magia preparada ainda não produz seus efeitos sobre criaturas, objetos ou áreas.
 
@@ -1135,7 +1149,23 @@ A perda da Concentração encerra imediatamente a preparação da magia.
 
 Quando o gatilho declarado ocorrer, a criatura poderá utilizar sua Reação para liberar a magia preparada.
 
-Os requisitos aplicáveis à manifestação deverão ser novamente verificados, incluindo alcance, alvo, visibilidade e demais limitações específicas.
+No momento da liberação, a criatura deverá:
+
+- Possuir acesso à utilização da magia preparada.
+- Estar mantendo a Concentração necessária à preparação.
+- Identificar a ocorrência do gatilho previamente declarado.
+- Possuir uma Reação disponível.
+- Respeitar os requisitos de alcance, visibilidade e acessibilidade aplicáveis à manifestação.
+- Selecionar um alvo, objeto ou área válidos, conforme a descrição da magia e os critérios previamente declarados.
+- Cumprir os demais requisitos específicos aplicáveis à manifestação.
+
+Os requisitos relacionados à manifestação deverão ser verificados no momento da liberação, mesmo quando não eram satisfeitos durante a preparação.
+
+Caso algum requisito de manifestação não seja satisfeito, a magia não poderá ser liberada naquele momento.
+
+A preparação poderá permanecer válida para uma ocorrência posterior do gatilho, desde que sejam mantidos seus requisitos de continuidade e respeitado seu prazo de validade.
+
+Uma tentativa inválida de liberação não consome a Reação nem devolve a Mana anteriormente consumida.
 
 A Mana inicialmente consumida durante a preparação não deverá ser cobrada novamente.
 
