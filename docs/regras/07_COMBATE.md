@@ -831,7 +831,15 @@ O gatilho deverá ser objetivo, identificável e perceptível pela criatura.
 
 O alvo não precisa ser individualmente identificado durante a preparação, desde que seu critério de seleção seja suficientemente claro.
 
-A criatura deverá possuir os requisitos necessários para preparar a atividade escolhida.
+A criatura deverá possuir os requisitos necessários para estabelecer a preparação da atividade escolhida.
+
+Os requisitos necessários para preparar uma atividade são distintos daqueles relacionados à sua execução.
+
+Os requisitos de alcance, visibilidade, acessibilidade e validade do alvo relacionados exclusivamente à execução não precisam ser satisfeitos durante a preparação.
+
+A criatura deverá possuir os recursos, equipamentos, conhecimentos e demais requisitos necessários para estabelecer validamente a preparação, conforme a natureza da atividade escolhida.
+
+Regras específicas poderão exigir que determinados requisitos sejam satisfeitos tanto durante a preparação quanto durante a execução.
 
 #### 4.1.2. Atividades Preparáveis
 
@@ -866,15 +874,23 @@ A atividade preparada somente poderá ser executada uma vez.
 
 #### 4.1.4. Validação da Execução
 
-Os requisitos aplicáveis à atividade deverão ser novamente verificados no momento de sua execução.
+No momento da execução, deverão ser verificados todos os requisitos aplicáveis à realização da atividade preparada.
 
-A criatura deverá respeitar o alcance, a acessibilidade do alvo, a disponibilidade de equipamentos, as condições existentes e os demais requisitos específicos.
+A criatura deverá respeitar o alcance, a visibilidade, a acessibilidade e a validade do alvo, a disponibilidade de equipamentos, as condições existentes e os demais requisitos específicos.
+
+Os requisitos relacionados exclusivamente à execução deverão ser satisfeitos nesse momento, mesmo quando não eram satisfeitos durante a preparação.
+
+Os requisitos estabelecidos durante a preparação que precisem permanecer válidos também deverão ser verificados.
 
 Recursos validamente consumidos durante a preparação não deverão ser cobrados novamente.
 
-Caso os requisitos não sejam satisfeitos, a atividade não poderá ser executada.
+Caso os requisitos não sejam satisfeitos, a atividade não poderá ser executada naquele momento.
 
-A preparação poderá permanecer válida enquanto existir a possibilidade de executar a atividade em uma ocorrência posterior do gatilho, respeitando seu prazo de validade.
+Uma tentativa inválida de execução não consome a Reação nem devolve os recursos anteriormente consumidos.
+
+A preparação poderá permanecer válida enquanto existir a possibilidade de executar a atividade em uma ocorrência posterior do gatilho, respeitando seus requisitos de continuidade e seu prazo de validade.
+
+As regras específicas de validação dos requisitos de magias preparadas estão disponíveis no Capítulo 5, na subseção 16.1.
 
 #### 4.1.5. Ataques Preparados
 
