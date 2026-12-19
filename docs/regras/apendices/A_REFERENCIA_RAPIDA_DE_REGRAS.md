@@ -267,10 +267,15 @@ Permite reservar uma atividade para executá-la posteriormente em resposta a um 
 #### Preparação e Execução
 
 - Declare a atividade, o gatilho e o alvo ou critério de seleção, quando aplicável.
-- Utilize uma Ação para estabelecer a preparação.
+- Verifique os requisitos necessários para estabelecer a preparação.
+- Utilize uma Ação e consuma os recursos exigidos durante a preparação.
 - Aguarde a ocorrência do gatilho.
-- Verifique os requisitos da atividade no momento da execução.
-- Utilize uma Reação para executar a atividade preparada.
+- Verifique os requisitos aplicáveis à execução e à continuidade da preparação.
+- Utilize uma Reação para executar validamente a atividade preparada.
+
+Os requisitos de alcance, visibilidade, acessibilidade e validade do alvo relacionados exclusivamente à execução não precisam ser satisfeitos durante a preparação.
+
+Uma tentativa inválida de execução não consome a Reação nem devolve os recursos anteriormente consumidos.
 
 A criatura poderá ignorar uma ocorrência do gatilho e aguardar outra enquanto a preparação permanecer válida.
 
@@ -288,6 +293,25 @@ O deslocamento preparado é independente do deslocamento convencional e permanec
 - Não cobra novamente o custo inicial de Mana durante a liberação.
 - Inicia a duração da magia somente após sua manifestação.
 - Não devolve Mana caso a preparação seja cancelada ou expire.
+
+##### Requisitos por Etapa
+
+| Requisito | Preparação | Liberação |
+| --- | --- | --- |
+| Conhecimento e acesso à magia | Sim | Sim |
+| Ação disponível | Sim | Não |
+| Mana inicial suficiente | Sim | Não |
+| Capacidade de estabelecer Concentração | Sim | Não |
+| Concentração mantida | Não | Sim |
+| Alcance da manifestação | Não | Sim |
+| Visibilidade exigida pela magia | Não | Sim |
+| Acessibilidade e validade do alvo | Não | Sim |
+| Ocorrência do gatilho | Não | Sim |
+| Reação disponível | Não | Sim |
+
+Regras específicas poderão exigir a validação de determinados requisitos em ambas as etapas.
+
+A impossibilidade temporária de liberar a magia não encerra automaticamente sua preparação, desde que sejam mantidos seus requisitos de continuidade e respeitado seu prazo de validade.
 
 #### Consumo de Recursos
 
