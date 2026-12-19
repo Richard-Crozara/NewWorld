@@ -2860,10 +2860,26 @@ As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítu
 
 ### 32.1. Altura Real e Altura Efetiva
 
-- Altura real: distância vertical efetivamente percorrida durante a queda.
-- Altura efetiva: altura considerada para o cálculo do dano após modificadores específicos.
-- Na ausência de modificadores, ambas possuem o mesmo valor.
+| Tipo de Altura | Definição |
+| --- | --- |
+| Altura Real | Distância vertical total efetivamente percorrida durante a descida |
+| Altura Controlada | Soma dos trechos controlados excluídos da contabilização do dano de queda |
+| Altura Descontrolada | Soma dos trechos percorridos em queda descontrolada |
+| Altura Efetiva | Altura descontrolada após a aplicação dos modificadores de altura |
+
+**Altura Descontrolada = Altura Real − Altura Controlada**
+
+Quando existirem apenas modificadores de redução de altura:
+
+**Altura Efetiva = máximo entre 0 e (Altura Descontrolada − Reduções de Altura Aplicáveis)**
+
+- Na ausência de trechos controlados, a altura descontrolada será igual à altura real.
+- Na ausência de modificadores adicionais, a altura efetiva será igual à altura descontrolada.
 - A altura efetiva nunca poderá ser inferior a zero.
+- As reduções de altura respeitam as regras de interação entre proteções contra quedas.
+- Os modificadores da altura efetiva não alteram automaticamente a distância realmente percorrida.
+
+As regras completas estão disponíveis no Capítulo 7, na subseção 24.1.
 
 ### 32.2. Dano de Queda
 
@@ -2891,9 +2907,9 @@ As regras completas estão disponíveis no Capítulo 7, seção 23, e no Capítu
 
 ### 32.3. Ordem de Resolução
 
-1. Verificar efeitos capazes de impedir, interromper ou controlar a descida, identificando os trechos percorridos em queda descontrolada.
-2. Determinar a altura real.
-3. Aplicar modificadores da altura efetiva.
+1. Verificar efeitos capazes de impedir, interromper ou controlar a descida.
+2. Determinar a altura real, a altura controlada e a altura descontrolada.
+3. Aplicar os modificadores de altura sobre a altura descontrolada.
 4. Determinar a altura efetiva.
 5. Verificar a anulação condicional do dano.
 6. Calcular a quantidade de dados, caso o dano não tenha sido anulado.
