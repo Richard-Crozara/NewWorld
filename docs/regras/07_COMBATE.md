@@ -3678,15 +3678,43 @@ As regras de queda são aplicáveis tanto durante o combate quanto durante a exp
 
 ### 24.1. Altura Real e Altura Efetiva
 
-A altura real corresponde à distância vertical efetivamente percorrida pela criatura durante a queda até sua aterrissagem.
+A resolução das quedas distingue quatro valores de altura.
 
-A altura efetiva corresponde à altura considerada para fins de cálculo do dano de queda, após a aplicação das características que modifiquem esse valor.
+#### 24.1.1. Altura Real
 
-Na ausência de modificadores específicos, a altura efetiva será igual à altura real da queda.
+A altura real corresponde à distância vertical total efetivamente percorrida pela criatura durante o evento de descida até sua aterrissagem, incluindo os trechos controlados e descontrolados.
+
+#### 24.1.2. Altura Controlada
+
+A altura controlada corresponde à soma dos trechos de descida percorridos sob os efeitos de características que permitam excluir esses trechos da contabilização do dano de queda, como a planagem controlada.
+
+A altura controlada não modifica a distância vertical realmente percorrida pela criatura.
+
+#### 24.1.3. Altura Descontrolada
+
+A altura descontrolada corresponde à soma dos trechos percorridos em queda descontrolada durante o mesmo evento.
+
+**Altura Descontrolada = Altura Real − Altura Controlada**
+
+Na ausência de trechos controlados, a altura descontrolada será igual à altura real.
+
+A altura descontrolada constitui a base para a aplicação das demais características que modifiquem a altura utilizada no cálculo do dano de queda.
+
+#### 24.1.4. Altura Efetiva
+
+A altura efetiva corresponde à altura considerada para fins de cálculo do dano de queda, após a aplicação dos modificadores de altura sobre a altura descontrolada.
+
+Na ausência de modificadores adicionais, a altura efetiva será igual à altura descontrolada.
+
+Quando existirem apenas modificadores de redução de altura, será utilizada a seguinte fórmula:
+
+**Altura Efetiva = máximo entre 0 e (Altura Descontrolada − Reduções de Altura Aplicáveis)**
 
 A altura efetiva nunca poderá assumir um valor negativo.
 
 Características que reduzam a altura efetiva não modificam automaticamente a distância realmente percorrida pela criatura.
+
+As reduções de altura deverão respeitar as regras de interação entre proteções contra quedas estabelecidas na seção 24.10.
 
 ### 24.2. Cálculo do Dano de Queda
 
@@ -3752,9 +3780,9 @@ Magias, habilidades e outras características poderão estabelecer testes ou pro
 
 A resolução de uma queda deverá respeitar a seguinte sequência:
 
-1. Verificar efeitos capazes de impedir, interromper ou controlar a descida, identificando os trechos percorridos em queda descontrolada.
-2. Determinar a altura real efetivamente percorrida até a aterrissagem.
-3. Aplicar as características que modifiquem a altura considerada para o cálculo do dano.
+1. Verificar efeitos capazes de impedir, interromper ou controlar a descida.
+2. Determinar a altura real efetivamente percorrida até a aterrissagem, identificando a altura controlada e a altura descontrolada.
+3. Aplicar sobre a altura descontrolada as características que modifiquem a altura considerada para o cálculo do dano.
 4. Determinar a altura efetiva da queda.
 5. Verificar características de anulação condicional do dano de queda.
 6. Calcular a quantidade de dados de dano, respeitando o limite convencional, caso o dano não tenha sido anulado.
