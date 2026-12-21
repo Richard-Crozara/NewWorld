@@ -32,6 +32,7 @@ Durante um combate, os participantes agem em uma ordem definida pela iniciativa,
 - [22. Captura e Rendição](#22-captura-e-rendição)
 - [23. Iluminação, Visibilidade e Percepção](#23-iluminação-visibilidade-e-percepção)
 - [24. Quedas e Aterrissagem](#24-quedas-e-aterrissagem)
+- [25. Descansos e Recuperação](#25-descansos-e-recuperação)
 
 ---
 
@@ -4143,6 +4144,480 @@ Um Bestial Aviano da classe Ladino poderá aplicar sua proteção de classe aos 
 Características raciais, habilidades de classe, magias, equipamentos, implantes tecnológicos e Artefatos poderão estabelecer proporções, custos, requisitos e limitações diferentes para suas respectivas modalidades de planagem.
 
 As regras específicas prevalecem sobre as regras convencionais nos aspectos expressamente modificados por suas descrições.
+
+## 25. Descansos e Recuperação
+
+### 25.1. Regras Gerais dos Descansos
+
+Os descansos representam períodos de repouso e recuperação física e mental. Uma criatura somente poderá realizar uma modalidade de descanso por vez.
+
+O Mestre determina se as circunstâncias narrativas permitem que a criatura realize um descanso. A interrupção e os requisitos são avaliados individualmente para cada criatura.
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer durações diferentes para os descansos. O Mestre poderá estabelecer durações diferentes como regra personalizada da campanha.
+
+### 25.2. Descanso Curto
+
+Um Descanso Curto possui duração mínima convencional de 1 hora.
+
+#### 25.2.1. Requisitos e Atividades Permitidas
+
+Um Descanso Curto representa um período de repouso e recuperação física e mental.
+
+A criatura não precisa dormir nem permanecer completamente imóvel durante esse período.
+
+São consideradas atividades compatíveis com um Descanso Curto:
+
+- Sentar ou deitar.
+- Dormir.
+- Comer e beber.
+- Conversar tranquilamente.
+- Ler.
+- Meditar.
+- Organizar equipamentos sem esforço significativo.
+- Realizar pequenos curativos.
+- Permanecer em vigilância passiva.
+- Realizar atividades expressamente permitidas por características, habilidades ou outras regras específicas.
+
+Não são consideradas atividades compatíveis com um Descanso Curto:
+
+- Participar de combates.
+- Realizar treinamentos físicos intensos.
+- Viajar ou marchar.
+- Executar trabalhos fisicamente exaustivos.
+- Realizar outras atividades que impeçam o repouso e a recuperação física ou mental.
+
+O Mestre determina se atividades não previstas expressamente são compatíveis com o descanso, considerando o esforço necessário e as circunstâncias em que são realizadas.
+
+Regras específicas poderão estabelecer exceções aos requisitos convencionais de um Descanso Curto.
+
+#### 25.2.2. Interrupção do Descanso Curto
+
+Um Descanso Curto exige um período contínuo de repouso, respeitando sua duração mínima e seus demais requisitos.
+
+A realização de uma atividade incompatível com o descanso invalida todo o progresso acumulado.
+
+Após o encerramento da atividade incompatível, a criatura deverá iniciar um novo Descanso Curto para receber seus benefícios.
+
+Atividades permitidas durante um Descanso Curto não são consideradas interrupções.
+
+A interrupção é avaliada individualmente para cada criatura. A interrupção do descanso de uma criatura não invalida automaticamente o descanso das demais.
+
+Um Descanso Curto incompleto não concede automaticamente benefícios parciais.
+
+Características, habilidades e demais regras específicas poderão estabelecer exceções às regras de interrupção do Descanso Curto.
+
+### 25.3. Descanso Longo
+
+Um Descanso Longo possui duração mínima convencional de 8 horas.
+
+#### 25.3.1. Requisitos e Atividades Permitidas
+
+Um Descanso Longo representa um período prolongado de repouso e recuperação física e mental.
+
+Durante o período convencional de 8 horas de um Descanso Longo, a criatura deverá cumprir os seguintes requisitos:
+
+- Dormir durante pelo menos 6 horas.
+- Realizar, no máximo, 2 horas de atividades leves.
+- Não realizar atividades incompatíveis com o repouso e a recuperação.
+
+As atividades leves permitidas durante um Descanso Curto (seção 25.2.1) também são permitidas durante um Descanso Longo, respeitando seus respectivos requisitos de duração.
+
+A criatura poderá dividir o período destinado às atividades leves em diferentes momentos do descanso.
+
+Somente 2 horas de atividades leves poderão ser contabilizadas como tempo efetivo de um Descanso Longo convencional. O tempo excedente de atividades leves permitidas não contribui para a duração do descanso, mas não constitui automaticamente uma interrupção incompatível. O descanso poderá permanecer em andamento, sujeito aos demais requisitos de conclusão.
+
+A vigilância passiva é considerada uma atividade leve e poderá ser realizada durante o período destinado a essas atividades.
+
+Combates, treinamentos intensos, viagens, marchas e demais atividades extenuantes não são considerados atividades compatíveis com um Descanso Longo.
+
+O Mestre determina se atividades não previstas expressamente são compatíveis com o descanso.
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão modificar os requisitos de sono, repouso e atividades permitidas durante um Descanso Longo.
+
+Uma característica que substitua ou reduza a necessidade de sono não reduz automaticamente a duração total necessária para concluir um Descanso Longo.
+
+A duração total somente será modificada quando uma regra específica estabelecer essa alteração.
+
+Características e habilidades que permitam expressamente a realização de determinadas atividades durante um descanso deverão respeitar suas próprias regras.
+
+#### 25.3.2. Interrupção e Retomada
+
+A realização de uma atividade incompatível com um Descanso Longo suspende temporariamente seu progresso.
+
+Diferentemente de um Descanso Curto, um Descanso Longo poderá ser retomado após interrupções, desde que a duração total acumulada dessas interrupções seja inferior a 1 hora.
+
+#### 25.3.3. Contabilização das Interrupções
+
+Todas as interrupções ocorridas durante um mesmo Descanso Longo são acumuladas.
+
+O tempo transcorrido durante uma interrupção não é contabilizado como tempo efetivo de descanso.
+
+A retomada do descanso não reinicia a contagem das interrupções acumuladas.
+
+Atividades permitidas durante um Descanso Longo não são consideradas interrupções.
+
+#### 25.3.4. Retomada do Descanso
+
+Caso a duração total acumulada das interrupções seja inferior a 1 hora, a criatura poderá retomar o Descanso Longo, preservando o progresso anteriormente acumulado.
+
+A criatura deverá completar integralmente a duração mínima e os demais requisitos de sono, repouso e atividades permitidas.
+
+#### 25.3.5. Invalidação do Descanso
+
+Caso a duração total acumulada das interrupções seja igual ou superior a 1 hora, todo o progresso do Descanso Longo será invalidado.
+
+Após o encerramento da atividade incompatível, a criatura deverá iniciar um novo Descanso Longo.
+
+O início de um novo Descanso Longo estabelece uma nova contagem de tempo efetivo de descanso e de interrupções acumuladas.
+
+Um Descanso Longo incompleto não concede automaticamente benefícios parciais.
+
+#### 25.3.6. Interrupções Individuais
+
+A interrupção é avaliada individualmente para cada criatura.
+
+A interrupção do descanso de uma criatura não suspende nem invalida automaticamente o descanso das demais.
+
+Cada criatura deverá cumprir individualmente os requisitos necessários para concluir seu descanso.
+
+### 25.4. Interação entre Modalidades de Descanso
+
+Uma criatura somente poderá realizar uma modalidade de descanso por vez.
+
+Um mesmo período de repouso não poderá ser utilizado para concluir simultaneamente um Descanso Curto e um Descanso Longo.
+
+A recuperação de habilidades normalmente recuperáveis por Descanso Curto ao concluir um Descanso Longo não representa a conclusão de um descanso adicional.
+
+#### 25.4.1. Conversão de Descanso Curto em Descanso Longo
+
+Uma criatura poderá converter um Descanso Curto em andamento em um Descanso Longo, desde que:
+
+- O Descanso Curto não tenha sido concluído.
+- O Descanso Curto não tenha sido invalidado.
+- Seus benefícios convencionais ainda não tenham sido recebidos.
+- O período de repouso acumulado seja compatível com os requisitos do Descanso Longo.
+
+O tempo de repouso válido anteriormente acumulado poderá ser aproveitado na nova modalidade.
+
+A criatura deverá cumprir integralmente os requisitos restantes de duração, sono, atividades permitidas e frequência do Descanso Longo.
+
+A conversão não concede automaticamente os benefícios do Descanso Curto.
+
+#### 25.4.2. Conversão de Descanso Longo em Descanso Curto
+
+Uma criatura poderá converter um Descanso Longo em andamento em um Descanso Curto, desde que:
+
+- O Descanso Longo não tenha sido concluído.
+- O Descanso Longo não tenha sido invalidado.
+- Seus benefícios convencionais ainda não tenham sido recebidos.
+- A criatura tenha cumprido um período contínuo de repouso imediatamente anterior à conversão, suficiente para satisfazer a duração mínima e os demais requisitos do Descanso Curto.
+
+Períodos de repouso separados por atividades incompatíveis com o Descanso Curto não poderão ser somados para cumprir seus requisitos.
+
+Ao concluir o Descanso Curto resultante da conversão, a criatura recebe somente os benefícios correspondentes a essa modalidade.
+
+#### 25.4.3. Preservação das Interrupções
+
+A conversão entre modalidades não permite recuperar o progresso de um descanso invalidado.
+
+Interrupções anteriormente acumuladas não poderão ser eliminadas por conversões sucessivas entre modalidades.
+
+O progresso aproveitado deverá respeitar as regras de interrupção e os demais requisitos da modalidade resultante.
+
+A conversão não poderá ser utilizada para contornar as limitações de frequência dos descansos.
+
+#### 25.4.4. Descansos Concluídos
+
+Após a conclusão válida de um descanso, seu período de repouso não poderá ser reutilizado para concluir outro descanso.
+
+Caso a criatura deseje realizar um novo descanso, deverá iniciar uma nova contagem de tempo e cumprir integralmente seus respectivos requisitos.
+
+### 25.5. Características Raciais de Sono e Repouso
+
+Determinadas características raciais modificam a duração mínima e os requisitos de sono dos Descansos Longos.
+
+| Raça | Duração mínima | Requisito obrigatório |
+| --- | --- | --- |
+| Raças convencionais | 8 horas | Pelo menos 6 horas de sono |
+| Elfo | 4 horas | 4 horas de Transe |
+| Ciborgue | 4 horas | 4 horas de Manutenção Autônoma |
+
+Elfos e Ciborgues permanecem conscientes durante suas respectivas atividades de repouso, podendo utilizar Percepção Passiva e realizar vigilância passiva.
+
+Atividades incompatíveis com o Transe ou com a Manutenção Autônoma suspendem a contabilização do tempo obrigatório dessas características.
+
+Atividades leves realizadas fora desses estados não são contabilizadas nas 4 horas obrigatórias e permanecem sujeitas às limitações gerais de atividades leves durante um Descanso Longo.
+
+As regras convencionais de interrupção, retomada e invalidação dos Descansos Longos permanecem aplicáveis.
+
+A redução da duração mínima e a substituição do sono não modificam o intervalo mínimo de 24 horas entre as conclusões dos Descansos Longos.
+
+A conclusão válida de um Descanso Longo por meio dessas características concede os mesmos benefícios convencionais de recuperação.
+
+A imunidade a magias de sono não dispensa, por si só, a necessidade de sono natural.
+
+As regras completas de Transe e Manutenção Autônoma estão disponíveis no Capítulo 2, nas respectivas características raciais.
+
+### 25.6. Recuperação de Recursos e Habilidades
+
+#### 25.6.1. Descanso Curto
+
+Ao concluir validamente um Descanso Curto, a criatura recupera os usos e recursos de características raciais, habilidades e demais efeitos cuja descrição estabeleça recuperação por Descanso Curto.
+
+A recuperação respeita os limites máximos e as regras específicas de cada recurso.
+
+Um Descanso Curto não recupera naturalmente:
+
+- Pontos de Vigor.
+- Pontos de Mana.
+- Habilidades recuperáveis exclusivamente por Descanso Longo.
+- Munições e itens consumíveis.
+- Cargas de equipamentos e Artefatos que não estabeleçam recuperação por Descanso Curto.
+
+Características, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer métodos adicionais de recuperação.
+
+Os benefícios convencionais são concedidos somente após a conclusão válida do Descanso Curto.
+
+Efeitos e habilidades que estabeleçam expressamente recuperações durante o descanso seguem suas próprias regras.
+
+#### 25.6.2. Descanso Longo
+
+Ao concluir validamente um Descanso Longo, a criatura recebe os seguintes benefícios convencionais:
+
+- Recupera seus Pontos de Vigor até o máximo atual.
+- Recupera seus Pontos de Mana até o máximo atual.
+- Recupera os usos e recursos de características e habilidades recuperáveis por Descanso Curto.
+- Recupera os usos e recursos de características e habilidades recuperáveis por Descanso Longo.
+- Recupera a disponibilidade de sua Reação, respeitando as condições e demais efeitos que impeçam sua utilização.
+
+#### 25.6.3. Limites da Recuperação
+
+A recuperação de recursos respeita seus valores máximos atuais e as regras específicas de cada recurso.
+
+Um Descanso Longo não restaura automaticamente valores máximos reduzidos por condições, maldições, alterações de atributos ou outros efeitos.
+
+A recuperação de usos de habilidades não concede usos adicionais além de seus respectivos limites.
+
+A recuperação de recursos normalmente recuperáveis por Descanso Curto não representa a conclusão de um Descanso Curto adicional.
+
+#### 25.6.4. Condições e Efeitos Temporários
+
+A conclusão de um Descanso Longo não remove automaticamente todas as condições e efeitos existentes sobre a criatura.
+
+Cada condição ou efeito respeita suas próprias regras de duração, encerramento e remoção.
+
+Condições e efeitos cuja duração termine após a conclusão de um Descanso Longo são encerrados nesse momento, respeitando suas regras específicas.
+
+Pontos de Vida Temporários restantes expiram ao concluir um Descanso Longo, salvo quando sua fonte estabelecer uma regra diferente.
+
+A recuperação de Exaustão segue seus próprios requisitos.
+
+#### 25.6.5. Equipamentos, Consumíveis e Artefatos
+
+Um Descanso Longo não recupera automaticamente munições, itens consumíveis, cargas de equipamentos ou recursos de Artefatos.
+
+Esses recursos somente são recuperados quando suas próprias regras ou outros efeitos específicos autorizarem essa recuperação.
+
+#### 25.6.6. Momento da Recuperação
+
+Os benefícios convencionais são concedidos somente após a conclusão válida do Descanso Longo.
+
+Descansos incompletos, suspensos ou invalidados não concedem automaticamente benefícios parciais.
+
+Efeitos e habilidades que estabeleçam expressamente recuperações durante o descanso seguem suas próprias regras.
+
+### 25.7. Recuperação de Exaustão
+
+#### 25.7.1. Descanso Curto
+
+Um Descanso Curto não remove automaticamente níveis de Exaustão.
+
+Habilidades e efeitos específicos podem estabelecer exceções.
+
+#### 25.7.2. Descanso Longo
+
+Um Descanso Longo adequado remove 1 nível de Exaustão.
+
+A recuperação natural exige:
+
+- Descanso Longo concluído.
+- Alimentação adequada.
+- Hidratação adequada.
+- Condições ambientais favoráveis à recuperação.
+- Ausência de fatores que impeçam a recuperação natural.
+
+O Mestre determina se as condições do descanso permitem a recuperação da Exaustão.
+
+Um Descanso Longo realizado em condições inadequadas pode recuperar outros recursos sem remover níveis de Exaustão.
+
+A recuperação não pode reduzir a Exaustão abaixo do nível 0.
+
+Regras específicas podem estabelecer outros métodos ou quantidades de recuperação.
+
+As regras completas de Exaustão estão disponíveis no Capítulo 6.
+
+### 25.8. Frequência e Limitações
+
+#### 25.8.1. Descanso Curto
+
+Não existe um limite convencional para a quantidade de Descansos Curtos que uma criatura poderá realizar.
+
+Cada Descanso Curto deverá cumprir integralmente seus próprios requisitos de duração, repouso e atividades permitidas.
+
+O tempo utilizado para concluir um Descanso Curto não poderá ser reutilizado para concluir outro Descanso Curto.
+
+A realização de um Descanso Curto não altera o intervalo necessário entre as conclusões dos Descansos Longos.
+
+O Mestre determina se as circunstâncias narrativas permitem que a criatura realize um descanso.
+
+Características, habilidades e demais regras específicas poderão estabelecer limitações ou exceções à frequência dos Descansos Curtos.
+
+#### 25.8.2. Descanso Longo
+
+Uma criatura somente poderá concluir validamente um novo Descanso Longo após terem transcorrido pelo menos 24 horas desde a conclusão válida de seu Descanso Longo anterior.
+
+#### 25.8.3. Contabilização do Intervalo
+
+O intervalo é contabilizado utilizando o tempo narrativo do RPG, independentemente do tempo transcorrido no mundo real.
+
+A criatura poderá iniciar um novo Descanso Longo antes de completar o intervalo de 24 horas, desde que sua conclusão respeite esse intervalo e todos os demais requisitos do descanso.
+
+Descansos incompletos, suspensos ou invalidados não reiniciam a contagem do intervalo.
+
+A realização de Descansos Curtos também não altera essa contagem.
+
+Caso a criatura não possua um Descanso Longo anterior registrado em seu histórico narrativo, não será necessário cumprir um intervalo prévio para concluir seu primeiro Descanso Longo.
+
+#### 25.8.4. Repouso Durante o Intervalo
+
+A limitação de frequência dos Descansos Longos não impede que a criatura durma, medite ou permaneça em repouso durante o intervalo.
+
+Esses períodos não concedem automaticamente os benefícios convencionais de um novo Descanso Longo.
+
+A recuperação de recursos por características, habilidades, magias, eventos narrativos e demais efeitos específicos permanece independente dessa limitação, respeitando suas próprias regras.
+
+#### 25.8.5. Aplicação Individual
+
+O intervalo entre as conclusões dos Descansos Longos é contabilizado individualmente para cada criatura.
+
+Criaturas pertencentes ao mesmo grupo poderão possuir momentos diferentes de disponibilidade para concluir um novo Descanso Longo.
+
+#### 25.8.6. Independência dos Requisitos
+
+A duração mínima do Descanso Longo, seus requisitos de sono e repouso e o intervalo entre suas conclusões são propriedades independentes.
+
+Uma regra específica que modifique uma dessas propriedades não modifica automaticamente as demais.
+
+#### 25.8.7. Regras Específicas
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer exceções à frequência convencional dos Descansos Longos.
+
+O Mestre poderá estabelecer uma frequência diferente como regra personalizada da campanha.
+
+### 25.9. Elegibilidade e Conclusão
+
+#### 25.9.1. Descanso Curto
+
+O cumprimento da duração mínima e dos demais requisitos de um Descanso Curto torna a criatura elegível para sua conclusão.
+
+A elegibilidade não representa a conclusão automática do descanso nem concede antecipadamente seus benefícios.
+
+A criatura poderá continuar repousando após atingir a duração mínima, mantendo o Descanso Curto em andamento.
+
+A conclusão deverá ser confirmada pelo jogador ou estabelecida pelo Mestre durante a resolução narrativa do descanso, desde que todos os requisitos sejam satisfeitos.
+
+Ao concluir validamente o descanso, a criatura recebe seus benefícios convencionais e encerra o período de repouso contabilizado para essa modalidade.
+
+Enquanto não for concluído, o descanso permanece sujeito às regras de interrupção, invalidação e conversão entre modalidades, mesmo quando a criatura já estiver elegível para sua conclusão.
+
+A elegibilidade não permite preservar automaticamente os benefícios de um descanso posteriormente invalidado.
+
+Um mesmo descanso somente poderá conceder seus benefícios convencionais uma vez.
+
+Características e regras específicas poderão estabelecer momentos diferentes de recuperação ou conclusão.
+
+#### 25.9.2. Descanso Longo
+
+O cumprimento de todos os requisitos de um Descanso Longo torna a criatura elegível para sua conclusão.
+
+Para tornar-se elegível, a criatura deverá satisfazer:
+
+- A duração mínima aplicável ao descanso.
+- Os requisitos de sono, repouso ou atividades raciais equivalentes.
+- As limitações relativas às atividades permitidas.
+- As regras de interrupção e retomada.
+- O intervalo mínimo aplicável entre as conclusões dos Descansos Longos.
+- Os demais requisitos específicos existentes.
+
+#### 25.9.3. Conclusão Voluntária
+
+A elegibilidade não representa a conclusão automática do Descanso Longo nem concede antecipadamente seus benefícios.
+
+A criatura poderá continuar repousando após tornar-se elegível, mantendo o descanso em andamento.
+
+A conclusão deverá ser confirmada pelo jogador ou estabelecida pelo Mestre durante a resolução narrativa do descanso, desde que todos os requisitos sejam satisfeitos.
+
+Ao concluir validamente o descanso, a criatura recebe seus benefícios convencionais e encerra o período de repouso contabilizado para essa modalidade.
+
+O intervalo necessário para concluir um novo Descanso Longo começa a ser contabilizado a partir da conclusão efetiva do descanso anterior, e não do momento em que a criatura se tornou elegível.
+
+#### 25.9.4. Interrupções Após a Elegibilidade
+
+Enquanto não for concluído, o Descanso Longo permanece sujeito às regras de interrupção, retomada e invalidação.
+
+A elegibilidade não impede que interrupções posteriores suspendam ou invalidem o descanso.
+
+Caso o descanso seja suspenso, sua conclusão somente poderá ocorrer após sua retomada válida e a verificação dos requisitos aplicáveis.
+
+Caso o descanso seja invalidado, sua elegibilidade será perdida e nenhum benefício convencional será concedido.
+
+#### 25.9.5. Interação com Outras Modalidades de Descanso
+
+Um Descanso Longo elegível para conclusão ainda poderá ser convertido em um Descanso Curto, desde que não tenha sido concluído e sejam satisfeitos os requisitos de conversão entre modalidades.
+
+A elegibilidade não autoriza a reutilização de períodos de repouso anteriormente utilizados para concluir outros descansos.
+
+Um mesmo descanso somente poderá conceder seus benefícios convencionais uma vez.
+
+#### 25.9.6. Características e Regras Específicas
+
+As características raciais que modifiquem a duração ou os requisitos de um Descanso Longo também deverão respeitar a distinção entre elegibilidade e conclusão efetiva.
+
+Características e regras específicas poderão estabelecer exceções aos requisitos, momentos de recuperação e formas de conclusão dos descansos.
+
+### 25.10. Exemplos de Aplicação
+
+#### 25.10.1. Interrupções
+
+Uma criatura que tenha completado 7 horas de descanso e seja interrompida durante 5 minutos poderá retomar o descanso, preservando as 7 horas anteriormente acumuladas.
+
+Uma criatura que tenha sofrido três interrupções de 15, 20 e 25 minutos durante um mesmo Descanso Longo terá acumulado 1 hora de interrupções, invalidando todo o progresso desse descanso.
+
+#### 25.10.2. Conversão
+
+Uma criatura que tenha realizado 30 minutos de atividades leves durante um Descanso Curto poderá convertê-lo em um Descanso Longo, aproveitando esse período como parte do tempo permitido para atividades leves.
+
+Uma criatura que tenha realizado 3 horas contínuas de repouso durante um Descanso Longo poderá convertê-lo em um Descanso Curto e receber somente os benefícios dessa modalidade.
+
+Uma criatura que tenha concluído um Descanso Curto de 1 hora deverá iniciar uma nova contagem de 8 horas caso deseje realizar um Descanso Longo, respeitando os demais requisitos convencionais.
+
+#### 25.10.3. Atividades Leves Excedentes
+
+Uma criatura que tenha dormido durante 8 horas e realizado posteriormente 3 horas de atividades leves permitidas acumula 10 horas de descanso efetivo. A hora excedente não é contabilizada e não constitui automaticamente uma interrupção incompatível. A conclusão permanece sujeita aos demais requisitos.
+
+### 25.11. Regras Específicas
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer exceções às regras de interrupção e retomada dos descansos.
+
+A recuperação natural de criaturas estabilizadas segue suas próprias regras de suspensão e retomada, independentemente das regras convencionais de Descanso Curto e Descanso Longo.
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão modificar os benefícios e os métodos de recuperação dos descansos.
+
+As regras específicas prevalecem sobre as regras convencionais quando estabelecerem expressamente uma exceção.
+
+Características raciais, habilidades, magias, Artefatos e demais regras específicas poderão estabelecer exceções às regras de interação e conversão entre modalidades de descanso.
+
+---
 
 ## Navegação
 
