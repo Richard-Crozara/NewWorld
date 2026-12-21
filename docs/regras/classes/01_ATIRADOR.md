@@ -627,11 +627,21 @@ Seu estilo combina mobilidade extrema, pressão constante e múltiplos disparos 
 
 Sua velocidade de saque e disparo permite ofensivas rápidas antes que o inimigo consiga reagir.
 
-Quando realizar a ação de Ataque com uma arma de fogo leve ou de uma mão, você pode realizar um disparo adicional.
+Uma vez por turno, ao realizar a Ação de Ataque com uma arma de fogo leve ou de uma mão, você pode realizar um disparo adicional como parte dessa mesma ação.
 
-Todos os ataques realizados dessa forma sofrem –2 na jogada de ataque até o fim do turno.
+A utilização desta habilidade deverá ser declarada antes da primeira jogada de ataque da respectiva Ação de Ataque.
 
-Você pode usar esta habilidade uma vez por turno.
+Ao utilizar Tiro Rápido:
+
+- Todos os ataques realizados como parte dessa Ação de Ataque sofrem uma penalidade de –2 nas jogadas de ataque.
+- A penalidade também se aplica aos ataques adicionais concedidos por outras habilidades que integrem essa mesma ação.
+- A penalidade não se aplica aos ataques realizados fora dessa Ação de Ataque.
+- O disparo adicional exige uma arma de fogo compatível e munição disponível.
+- Cada disparo consome sua própria munição.
+
+O disparo adicional não concede uma nova Ação de Ataque.
+
+Esta habilidade pode ser combinada com outras habilidades que concedam ataques adicionais, desde que todos os requisitos individuais sejam respeitados.
 
 ### Reflexos Rápidos
 
@@ -639,13 +649,27 @@ Você pode usar esta habilidade uma vez por turno.
 
 Você reage instantaneamente a ameaças próximas.
 
-Quando uma criatura entrar em um espaço a até 3 metros de você, ou realizar um ataque corpo a corpo contra você, você pode usar sua reação para realizar um disparo contra ela.
+Quando uma criatura entrar em um espaço a até 3 metros de você ou realizar um ataque corpo a corpo contra você, você pode utilizar sua Reação para realizar um disparo contra essa criatura.
+
+O momento de resolução do disparo depende do gatilho que permitiu a utilização desta habilidade:
+
+- **Entrada no alcance:** o disparo é realizado imediatamente após a criatura entrar em um espaço a até 3 metros de você.
+- **Ataque corpo a corpo:** o disparo é realizado antes da resolução do ataque que desencadeou a Reação.
+
+Caso o disparo reduza a criatura a 0 Pontos de Vida ou aplique um efeito que efetivamente impeça a realização do ataque, o ataque inimigo não será realizado.
 
 Este disparo:
 
-- Ocorre antes do ataque inimigo.
+- Exige uma Reação disponível.
+- Exige uma arma de fogo adequada e pronta para disparar.
+- Exige munição disponível e consome a munição correspondente.
+- Deve respeitar os requisitos convencionais de alcance, visibilidade, acessibilidade e validade do alvo.
 - Não provoca ataques de oportunidade.
 - Não pode utilizar Disparos Especiais.
+
+A utilização desta habilidade não concede uma Reação adicional.
+
+As demais regras universais de Reações e ataques permanecem aplicáveis, salvo as exceções expressamente estabelecidas nesta habilidade.
 
 ### Ciclone de Balas
 
@@ -675,12 +699,33 @@ Após usar esta habilidade, você não pode utilizá-la novamente até o início
 
 Seu combate se torna uma dança contínua entre disparos e deslocamentos.
 
-Sempre que realizar um ataque com arma de fogo no seu turno, você pode mover até 1,5 metro imediatamente após o ataque sem provocar ataques de oportunidade.
+Sempre que realizar um ataque com arma de fogo no seu próprio turno, você pode se mover até 1,5 metro imediatamente após a resolução desse ataque, sem provocar ataques de oportunidade durante esse movimento.
+
+#### Deslocamento
+
+O movimento concedido por esta habilidade:
+
+- Consome o deslocamento disponível do personagem.
+- Não concede deslocamento adicional.
+- Não exige Ação, Ação Bônus, Reação ou Interação Livre.
+- Deve respeitar os custos adicionais de movimentação, incluindo terreno difícil.
+- Não pode ser realizado quando o personagem não possuir deslocamento disponível suficiente.
+- Não permite ignorar condições, obstáculos ou efeitos que impeçam sua movimentação.
+
+A distância indicada representa o limite de movimento permitido após cada ataque, e não uma quantidade adicional de deslocamento.
+
+A habilidade pode ser utilizada após cada ataque válido realizado no próprio turno, desde que o personagem possua deslocamento disponível.
+
+#### Mobilidade e Interações com Armas
 
 Além disso:
 
-- Levantar-se do chão consome apenas 1,5 metro de deslocamento.
-- Sacar ou guardar armas de fogo não consome interação de objeto.
+- Levantar-se da condição Caído consome apenas 1,5 metro de deslocamento.
+- Sacar ou guardar armas de fogo não consome a Interação Livre.
+
+A exceção concedida às interações com armas de fogo não se estende automaticamente à recarga, utilização de consumíveis ou interação com outros objetos.
+
+As demais regras universais de movimentação e interação com objetos permanecem aplicáveis.
 
 ### Pressão Implacável
 
@@ -700,12 +745,44 @@ Enquanto estiver a até 3 metros de uma criatura:
 
 Você alcança o ápice do combate armado em curta distância.
 
-Uma vez por turno, quando usar a ação de Ataque contra criaturas a até 3 metros de você, você pode realizar um ataque adicional.
+#### Ataque Adicional
 
-Além disso:
+Uma vez por turno, quando utilizar a Ação de Ataque contra criaturas a até 3 metros de você, você pode realizar um ataque adicional com uma arma de fogo como parte dessa mesma ação.
 
-- Seus deslocamentos durante Movimento Fluido aumentam para 3 metros.
-- Sempre que reduzir uma criatura a 0 pontos de vida, você pode se mover até metade do seu deslocamento sem provocar ataques de oportunidade.
+O ataque adicional:
+
+- Deve ter como alvo uma criatura a até 3 metros de você.
+- Exige uma arma de fogo adequada e munição disponível.
+- Consome sua própria munição.
+- Não concede uma nova Ação de Ataque.
+
+Este ataque adicional pode ser combinado com Ataque Extra, Tiro Rápido e outras habilidades compatíveis que concedam ataques adicionais.
+
+Cada habilidade deverá respeitar seus próprios requisitos e limites de utilização.
+
+Caso Tiro Rápido seja utilizado na mesma Ação de Ataque, a penalidade de –2 também será aplicada ao ataque adicional concedido por Mestre em Combate Próximo.
+
+#### Movimento Fluido Aprimorado
+
+A distância máxima de movimento permitida após cada ataque pela habilidade Movimento Fluido aumenta de 1,5 metro para 3 metros.
+
+Esse movimento continua consumindo o deslocamento disponível e permanece sujeito às demais regras de Movimento Fluido.
+
+#### Reposicionamento após Eliminação
+
+Uma vez por turno, imediatamente após reduzir uma criatura a 0 Pontos de Vida, você pode se mover até metade do seu deslocamento atual sem provocar ataques de oportunidade.
+
+Esse movimento:
+
+- É adicional e não consome o deslocamento convencional disponível.
+- Não exige Ação, Ação Bônus, Reação ou Interação Livre.
+- Deve respeitar os custos adicionais de movimentação, incluindo terreno difícil.
+- Não permite ignorar condições, obstáculos ou efeitos que impeçam sua movimentação.
+- Não pode ser acumulado ou reservado para utilização posterior.
+
+O limite de uma utilização por turno permanece aplicável independentemente da quantidade de criaturas reduzidas a 0 Pontos de Vida.
+
+Este benefício é independente de Movimento Fluido e pode ser combinado com ele, desde que os requisitos de ambas as habilidades sejam respeitados.
 
 ---
 
