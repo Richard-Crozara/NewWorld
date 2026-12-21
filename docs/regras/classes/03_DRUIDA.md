@@ -139,17 +139,20 @@ Você aprende o mais antigo dos ritos: abandonar sua pele e vestir a das feras.
 
 Ossos se curvam, sentidos se aguçam e por um instante você enxerga o mundo como um lobo, um urso ou um falcão.
 
+#### Ativação
+
 - **Custo:** 3 PM.
-- **Duração:** 5 turnos.
-- **Limite de utilização:** 2 vezes por descanso longo.
+- **Ativação:** Ação Bônus.
+- **Duração:** 5 rodadas.
+- **Limite de utilização:** 2 vezes por Descanso Longo.
 
-Enquanto estiver transformado:
+Você deve possuir Mana suficiente e uma utilização disponível para assumir Forma Selvagem.
 
-- Você recebe 2d8 + seu nível em pontos de vida temporários.
-- Utiliza o deslocamento e os ataques da criatura escolhida.
-- Pode conjurar magias apenas até nível 2.
+A transformação não constitui conjuração de magia e não exige Concentração mágica.
 
-A Forma Selvagem não é disfarce, mas comunhão: o druida não imita o animal, ele se torna um com seu espírito.
+Não é possível ativar novamente Forma Selvagem enquanto já estiver transformado.
+
+Todas as utilizações são recuperadas após a conclusão de um Descanso Longo.
 
 #### Formas de Besta
 
@@ -158,6 +161,120 @@ A Forma Selvagem não é disfarce, mas comunhão: o druida não imita o animal, 
 | 2º | 1/4 | Não pode voar ou nadar | Lobo |
 | 4º | 1/2 | Não pode voar | Crocodilo |
 | 8º | 1 | — | Águia Gigante |
+
+Você somente pode assumir a forma de uma besta que conheça e que possua uma ficha válida, aprovada pelo Mestre.
+
+As limitações de ND e locomoção devem ser respeitadas no momento da transformação.
+
+A transformação não concede ações lendárias, ações de covil ou características exclusivas de criaturas que não possam ser assumidas por esta habilidade.
+
+#### Atributos e Características
+
+Enquanto estiver transformado, você utiliza os seguintes valores da besta escolhida:
+
+- Força.
+- Destreza.
+- Constituição.
+- Classe de Armadura básica.
+- Tamanho.
+- Deslocamentos permitidos.
+- Sentidos.
+- Ataques naturais.
+- Características físicas compatíveis com a transformação.
+
+Você mantém seus próprios valores de:
+
+- Inteligência.
+- Sabedoria.
+- Carisma.
+- Nível.
+- Bônus de proficiência.
+- Proficiências.
+- Pontos de Vida atuais e máximos.
+- Pontos de Mana atuais e máximos.
+- Utilizações disponíveis de habilidades.
+- Níveis de Exaustão.
+
+Os modificadores dos atributos físicos devem ser recalculados utilizando os valores da besta.
+
+Os testes de atributo, perícias e testes de resistência utilizam os atributos atuais da forma, juntamente com as proficiências aplicáveis do Druida.
+
+Os ataques naturais utilizam os dados de dano e as características do ataque da besta, com o bônus de ataque recalculado utilizando o atributo apropriado e o bônus de proficiência do Druida.
+
+A transformação não recalcula os Pontos de Vida ou Pontos de Mana máximos do personagem.
+
+As habilidades de classe, raciais e demais características do personagem permanecem disponíveis quando forem compatíveis com sua forma atual e seus respectivos requisitos.
+
+#### Pontos de Vida Temporários
+
+Ao assumir Forma Selvagem, você recebe:
+
+**PV temporários = 2d8 + nível de Druida.**
+
+Esses Pontos de Vida temporários seguem as regras universais de absorção de dano e não se acumulam com outras fontes de Pontos de Vida temporários.
+
+A perda de todos os Pontos de Vida temporários não encerra automaticamente a transformação.
+
+O dano excedente é aplicado normalmente aos Pontos de Vida reais do personagem.
+
+A transformação não restaura Pontos de Vida reais.
+
+Os Pontos de Vida temporários restantes concedidos por esta habilidade são removidos quando a transformação termina.
+
+#### Conjuração e Concentração
+
+Como padrão, você não pode conjurar novas magias enquanto estiver em Forma Selvagem.
+
+Entretanto, assumir Forma Selvagem não encerra automaticamente a Concentração em uma magia anteriormente conjurada.
+
+Os testes de Concentração realizados durante a transformação utilizam o modificador atual de Constituição da forma assumida e as proficiências aplicáveis do Druida.
+
+Os custos de sustentação, limites de efeitos persistentes e demais requisitos das magias anteriormente conjuradas permanecem aplicáveis.
+
+As habilidades Magias da Besta e Arquidruida modificam as limitações de conjuração durante a transformação.
+
+#### Equipamentos
+
+Ao assumir Forma Selvagem, escolha individualmente o destino de cada equipamento:
+
+- Cair no chão.
+- Fundir-se à forma assumida.
+- Permanecer equipado, quando fisicamente compatível com a nova forma.
+
+Equipamentos fundidos permanecem indisponíveis e não concedem seus benefícios enquanto estiverem incorporados à transformação, salvo regra específica.
+
+Equipamentos que permanecerem equipados devem respeitar as limitações físicas da forma assumida.
+
+Ao retornar à forma original, os equipamentos fundidos retornam à sua condição anterior.
+
+Equipamentos deixados no chão não retornam automaticamente ao personagem.
+
+A transformação não rompe automaticamente vínculos com Artefatos.
+
+A utilização de suas propriedades permanece sujeita às regras específicas de cada Artefato e à compatibilidade com a forma atual.
+
+#### Efeitos e Condições
+
+Assumir ou encerrar Forma Selvagem não remove automaticamente condições, efeitos persistentes, penalidades ou níveis de Exaustão.
+
+A aplicação ou supressão desses efeitos deve respeitar as características da forma atual e as regras universais correspondentes.
+
+#### Encerramento
+
+A Forma Selvagem termina:
+
+- No início do quinto turno próprio seguinte ao turno de ativação.
+- Quando você fica Inconsciente.
+- Quando você utiliza uma Ação Bônus para retornar voluntariamente à forma original.
+- Quando uma regra específica determinar seu encerramento.
+
+Fora de combate, a duração corresponde a 30 segundos.
+
+Ao encerrar a transformação, seus atributos físicos e demais características substituídas retornam aos valores correspondentes à sua forma original.
+
+Os recursos consumidos, danos sofridos e efeitos ainda aplicáveis permanecem registrados normalmente.
+
+A Forma Selvagem não é disfarce, mas comunhão: o druida não imita o animal, ele se torna um com seu espírito.
 
 ### 2.5. Círculo Druídico
 
@@ -172,6 +289,11 @@ Escolha um dos círculos:
 - **Círculo da Vida:** guardiões da cura e do renascimento.
 - **Círculo das Feras:** caçadores que abraçam o lado selvagem.
 - **Círculo das Tempestades:** arautos do trovão e do vento.
+- **Círculo das Raízes:** protetores do solo e dos territórios naturais.
+
+Você recebe as habilidades do Círculo escolhido nos níveis 2, 6, 14 e 18.
+
+A escolha é permanente, salvo quando uma regra específica de reformulação de personagem permitir sua alteração.
 
 Essa escolha define como a natureza falará através de você.
 
@@ -229,9 +351,27 @@ Você recebe +1 na CA enquanto não estiver usando armadura metálica.
 
 A divisão entre homem e fera quase desaparece.
 
-Enquanto estiver em Forma Selvagem, você pode conjurar magias apenas até o 2º Círculo.
+Enquanto estiver em Forma Selvagem, você pode conjurar magias de até o 2º Círculo.
 
-No nível 20, essa limitação é removida.
+Essa habilidade modifica a restrição de conjuração estabelecida por Forma Selvagem.
+
+Você deve respeitar:
+
+- Seu acesso à magia utilizada.
+- Suas afinidades elementais.
+- Os custos de Mana.
+- Os limites de conjuração por turno.
+- Os requisitos de alcance, percepção e alvos.
+- As regras de Concentração e sustentação.
+- Os requisitos específicos da magia utilizada.
+
+A forma assumida não impede a manifestação natural das magias permitidas por esta habilidade.
+
+Entretanto, requisitos específicos que dependam de equipamentos, objetos ou outras características indisponíveis durante a transformação continuam aplicáveis.
+
+A habilidade não concede acesso automático a novas magias ou Círculos Arcanos.
+
+No nível 20, a habilidade Arquidruida remove a limitação de Círculo durante a transformação.
 
 ### 2.12. Forma Aprimorada
 
@@ -283,7 +423,13 @@ Para cada 10 anos que passarem, seu corpo envelhece apenas 1.
 
 A Forma Selvagem torna-se parte permanente de sua existência.
 
-Você pode utilizá-la ilimitadamente.
+Você pode utilizar Forma Selvagem ilimitadamente, não estando mais sujeito ao limite de utilizações por Descanso Longo.
+
+Essa habilidade remove exclusivamente o limite de utilizações.
+
+O custo de Mana, a Ação Bônus necessária para ativação, a duração, as limitações de forma e as demais regras de Forma Selvagem permanecem aplicáveis.
+
+Você ainda deve encerrar sua transformação atual antes de assumir uma nova Forma Selvagem.
 
 ### 2.18. Arquidruida
 
@@ -291,9 +437,33 @@ Você pode utilizá-la ilimitadamente.
 
 No ápice do caminho, você deixa de ser apenas servo da natureza e se torna sua própria voz.
 
-- Forma Selvagem sem custo de mana.
-- Pode conjurar qualquer magia enquanto transformado.
-- Recebe resistência a dano não mágico.
+#### Transformação Suprema
+
+A utilização de Forma Selvagem deixa de consumir Pontos de Mana.
+
+O limite de utilizações permanece ilimitado, conforme a habilidade Essência Selvagem.
+
+Os requisitos de ativação, duração, encerramento e demais limitações de Forma Selvagem permanecem aplicáveis.
+
+#### Conjuração Suprema
+
+Enquanto estiver em Forma Selvagem, você pode conjurar qualquer magia à qual possua acesso, independentemente de seu Círculo.
+
+Essa habilidade remove a limitação de Círculo estabelecida por Magias da Besta.
+
+Os custos de Mana, afinidades elementais, limites de conjuração, requisitos específicos das magias e regras universais permanecem aplicáveis.
+
+Essa habilidade não concede acesso automático a novas magias ou Círculos Arcanos.
+
+#### Resistência Primordial
+
+Você recebe Resistência a danos de origem não mágica.
+
+Esse benefício permanece ativo tanto em sua forma original quanto em Forma Selvagem.
+
+A Resistência é aplicada individualmente aos componentes de dano de origem não mágica, conforme as regras universais de resolução de dano.
+
+Essa Resistência não se acumula com outras Resistências aplicáveis ao mesmo componente de dano.
 
 ---
 
