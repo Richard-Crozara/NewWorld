@@ -391,7 +391,19 @@ As demais regras de ativação, benefícios, utilização e recuperação da Fú
 
 Sua força ultrapassa limites mortais.
 
-Sempre que o resultado total de um teste de Força for menor que seu valor de Força, você pode usar o valor do atributo no lugar do resultado obtido.
+Sempre que o resultado total de um teste de atributo de Força for menor que seu valor atual de Força, você pode utilizar o valor do atributo no lugar do resultado obtido.
+
+A comparação deve ser realizada após a aplicação dos modificadores pertinentes ao teste.
+
+Essa habilidade também se aplica aos testes de perícia que utilizem Força como atributo associado.
+
+Esta habilidade não se aplica a:
+
+- Jogadas de ataque.
+- Jogadas de dano.
+- Testes de resistência de Força.
+
+A substituição altera o resultado total do teste, não o resultado natural do dado.
 
 ### 3.17. Campeão Primitivo
 
@@ -399,9 +411,13 @@ Sempre que o resultado total de um teste de Força for menor que seu valor de Fo
 
 Você se torna a manifestação máxima da força primal.
 
-Seus valores de Força e Constituição aumentam em 4.
+O limite máximo dos seus atributos de Força e Constituição passa a ser 24.
 
-O máximo desses atributos passa a ser 24.
+Seus valores de Força e Constituição aumentam permanentemente em 4, respeitando esse novo limite.
+
+Os modificadores dos atributos devem ser recalculados após a aplicação desses aumentos.
+
+As características derivadas de Força e Constituição devem ser atualizadas conforme suas respectivas regras universais.
 
 ---
 
@@ -631,22 +647,40 @@ Ao seguir este caminho, sua Fúria torna-se uma comunhão espiritual. Cada totem
 
 Você aprende a se conectar com espíritos naturais através de rituais, marcas tribais e instintos ancestrais.
 
-Durante um descanso curto ou longo, você pode realizar pequenos rituais espirituais para:
+Durante um Descanso Curto ou Descanso Longo, você pode realizar pequenos rituais espirituais para:
 
 - Sentir grandes presenças naturais próximas.
 - Perceber distúrbios na Essência Arcana.
 - Compreender emoções simples de animais.
 - Identificar territórios espiritualmente corrompidos ou protegidos.
 
-Essa habilidade não é considerada magia formal.
+#### Regras dos Rituais
 
-Além disso, você aprende a falar, ler e escrever o idioma Primordial ou Silvestre (à escolha do Mestre).
+- Os rituais são considerados atividades leves durante os descansos.
+- Não exigem o consumo de Pontos de Mana.
+- Não constituem conjuração de magia.
+- Devem respeitar os limites de duração e atividades permitidas pelas regras universais de descanso.
+
+As informações obtidas possuem natureza sensorial, espiritual ou simbólica, não garantindo respostas exatas ou conhecimento completo sobre aquilo que foi percebido.
+
+O Mestre determina as informações disponíveis de acordo com as circunstâncias.
+
+#### Idioma Espiritual
+
+Além disso, você aprende a falar, ler e escrever um dos seguintes idiomas, à sua escolha:
+
+- Primordial.
+- Silvestre.
 
 ### Totem Espiritual
 
 **Nível:** 3º.
 
 Escolha um espírito totêmico. Ele moldará os efeitos da sua Fúria.
+
+A escolha é permanente, salvo quando uma regra específica de reformulação de personagem permitir sua alteração.
+
+Essa escolha é independente das escolhas realizadas posteriormente em Aspecto da Besta e Sintonia Totêmica.
 
 Você recebe os benefícios do totem escolhido enquanto estiver em Fúria.
 
@@ -656,12 +690,14 @@ Seu espírito aprende a atravessar o campo de batalha sem ser contido.
 
 Enquanto estiver em Fúria:
 
-- Ataques de oportunidade contra você possuem desvantagem.
-- Você pode usar Disparada como ação bônus.
+- Ataques de Oportunidade contra você possuem desvantagem.
+- Você pode utilizar Disparada como Ação Bônus.
 
-Além disso, você pode gastar 1 PM para receber:
+Além disso, uma vez durante seu próprio turno, você pode gastar 1 PM para aumentar seu deslocamento em 3 metros até o fim do turno.
 
-- +3 metros de deslocamento até o fim do turno.
+A ativação desse benefício não exige Ação, Ação Bônus, Reação ou Interação Livre.
+
+Esse aumento de deslocamento pode ser combinado com o aumento concedido por Impulso Primordial, respeitando os custos e limites individuais de cada habilidade.
 
 #### 🐺 Totem do Lobo — Caçada em Grupo
 
@@ -669,11 +705,20 @@ Você luta como parte de uma matilha ancestral.
 
 Enquanto estiver em Fúria:
 
-- Aliados possuem vantagem em ataques corpo a corpo contra criaturas a até 1,5 metro de você.
+- Seus aliados possuem vantagem em ataques corpo a corpo contra criaturas a até 1,5 metro de você.
 
-Além disso, você pode gastar 1 PM quando um aliado acertar um ataque contra uma criatura adjacente a você para conceder:
+Além disso, quando um aliado acertar um ataque contra uma criatura a até 1,5 metro de você, você pode gastar 1 PM para adicionar +1d6 de dano ao ataque.
 
-- +1d6 de dano adicional ao ataque.
+O gasto deve ser realizado após a confirmação do acerto, mas antes da resolução do dano.
+
+Esse benefício:
+
+- Não exige Ação, Ação Bônus, Reação ou Interação Livre.
+- Pode ser utilizado apenas uma vez entre o início de um turno próprio e o início do próximo.
+- Recupera sua disponibilidade no início de cada turno próprio.
+- Exige que você esteja em Fúria no momento da ativação.
+
+As utilizações não podem ser acumuladas.
 
 #### 🐻 Totem do Urso — Resistência Absoluta
 
@@ -681,13 +726,28 @@ Seu espírito torna-se uma muralha viva.
 
 Enquanto estiver em Fúria:
 
-- Você recebe resistência a todos os tipos de dano, exceto dano psíquico.
+- Você recebe Resistência a todos os tipos de dano, exceto dano Psíquico.
 
-Além disso, você pode gastar 2 PM ao sofrer dano para reduzir o dano recebido em:
+Além disso, quando estiver prestes a sofrer dano, você pode gastar 2 PM para reduzir o dano recebido em:
 
-- 1d8 + seu modificador de Constituição.
+**Redução = 1d8 + modificador de Constituição.**
 
-Você pode usar essa redução apenas uma vez por turno.
+O valor da redução não pode ser inferior a zero.
+
+Essa redução:
+
+- Não exige Ação, Ação Bônus, Reação ou Interação Livre.
+- Pode ser utilizada apenas uma vez entre o início de um turno próprio e o início do próximo.
+- Recupera sua disponibilidade no início de cada turno próprio.
+- É considerada uma redução numérica geral de dano.
+- É aplicada antes das Resistências, conforme a ordem universal de resolução de dano.
+- Deve respeitar as regras universais de distribuição das reduções entre diferentes componentes de dano.
+
+As Resistências concedidas pelo Totem do Urso não se acumulam com outras Resistências aplicáveis ao mesmo componente de dano.
+
+A exceção ao dano Psíquico limita apenas a Resistência concedida pelo Totem do Urso, não impedindo a aplicação de outras proteções válidas.
+
+Todos os benefícios ativos do Totem Espiritual terminam quando a Fúria é encerrada.
 
 ### Aspecto da Besta
 
@@ -697,6 +757,10 @@ Seu vínculo espiritual começa a alterar seus instintos e capacidades físicas.
 
 Escolha um aspecto animal. Você pode escolher o mesmo animal do seu Totem Espiritual ou outro diferente.
 
+A escolha é permanente, salvo quando uma regra específica de reformulação de personagem permitir sua alteração.
+
+Os benefícios desta habilidade são permanentes e não exigem que você esteja em Fúria.
+
 #### Águia
 
 Sua visão torna-se sobrenaturalmente aguçada.
@@ -704,6 +768,8 @@ Sua visão torna-se sobrenaturalmente aguçada.
 - Você consegue enxergar detalhes a grandes distâncias com extrema precisão.
 - Penumbra não impõe desvantagem em testes de Sabedoria (Percepção).
 - Você possui vantagem em testes de Percepção relacionados à visão.
+
+Esses benefícios não concedem Visão no Escuro e não permitem enxergar através de obstáculos ou ignorar outras limitações visuais não expressamente indicadas.
 
 #### Lobo
 
@@ -713,13 +779,19 @@ Você desenvolve sentidos predatórios.
 - Pode mover-se furtivamente em ritmo normal de viagem.
 - Possui vantagem em testes de Sabedoria (Sobrevivência) para rastreamento.
 
+Esses benefícios não garantem sucesso automático nos testes e não eliminam outros requisitos ou dificuldades aplicáveis ao rastreamento e à furtividade.
+
 #### Urso
 
 Seu corpo manifesta força brutal.
 
 - Sua capacidade de carga dobra.
 - Você possui vantagem em testes de Força para empurrar, erguer, quebrar ou mover objetos.
-- Conta como uma categoria de tamanho maior para determinar peso que consegue carregar ou mover.
+- Você conta como uma categoria de tamanho maior para determinar o peso que consegue carregar ou mover.
+
+O aumento da capacidade de carga e a consideração de uma categoria de tamanho maior não concedem multiplicadores cumulativos para a mesma finalidade quando provenientes desta habilidade.
+
+A consideração de uma categoria de tamanho maior não altera seu tamanho real, espaço ocupado, alcance ou outras características relacionadas ao tamanho da criatura.
 
 ### Andarilho Espiritual
 
@@ -727,12 +799,33 @@ Seu corpo manifesta força brutal.
 
 Você aprende a entrar em profunda sintonia com os espíritos ancestrais.
 
-Uma vez por descanso longo, durante um ritual de 10 minutos, você pode pedir orientação espiritual para obter um dos efeitos abaixo:
+Uma vez por Descanso Longo, você pode realizar um ritual espiritual de 10 minutos para pedir orientação aos espíritos.
+
+#### Efeitos Disponíveis
+
+Ao iniciar o ritual, escolha um dos seguintes efeitos:
 
 - Detectar grandes formas de vida em até 1 quilômetro.
 - Sentir corrupção ou desequilíbrio na Essência Arcana.
 - Identificar perigos naturais próximos.
 - Receber uma visão simbólica ou orientação interpretada pelo Mestre.
+
+#### Regras do Ritual
+
+- O ritual não exige o consumo de Pontos de Mana.
+- Não constitui conjuração de magia.
+- Não exige Concentração mágica.
+- Deve ser concluído para produzir seus efeitos.
+
+As informações obtidas não revelam automaticamente a localização exata, identidade ou características completas das criaturas, presenças ou perigos percebidos.
+
+O Mestre determina a natureza e a precisão das informações disponíveis.
+
+A utilização da habilidade é consumida quando o ritual é concluído.
+
+Caso seja interrompido antes da conclusão, o ritual não produz efeitos e deverá ser reiniciado.
+
+Você recupera a utilização desta habilidade após concluir um Descanso Longo.
 
 Os espíritos raramente respondem de forma direta, preferindo sinais, emoções e imagens simbólicas.
 
@@ -744,31 +837,48 @@ Seu espírito totêmico alcança sua forma mais poderosa.
 
 Escolha um dos benefícios abaixo. Você pode escolher o mesmo animal anteriormente selecionado ou um diferente.
 
+A escolha é permanente, salvo quando uma regra específica de reformulação de personagem permitir sua alteração.
+
 #### Águia
 
 Enquanto estiver em Fúria:
 
-- Você recebe deslocamento de voo igual ao seu deslocamento terrestre.
+- Você recebe deslocamento de voo igual ao seu deslocamento terrestre atual.
 
-Se terminar o turno no ar sem sustentação, começa a cair normalmente.
+Caso termine seu próprio turno no ar sem sustentação, você começa a cair normalmente.
 
-Além disso, você pode gastar 1 PM para:
+Imediatamente antes de iniciar essa queda, você pode gastar 1 PM para manter sua sustentação aérea até o início do próximo turno próprio.
 
-- Manter o voo até o início do próximo turno.
+Esse benefício:
+
+- Não exige Ação, Ação Bônus, Reação ou Interação Livre.
+- Deve ser ativado novamente a cada turno que terminar no ar sem sustentação.
+- Não concede deslocamento adicional.
+- Não permite acumular períodos de sustentação para turnos posteriores.
+
+Quando a Fúria termina, você perde o deslocamento de voo e a sustentação aérea concedidos por esta habilidade.
+
+Caso esteja no ar sem outra forma válida de sustentação, as regras universais de queda são aplicadas normalmente.
 
 #### Lobo
 
-Enquanto estiver em Fúria:
-
-- Uma vez por turno, ao acertar um ataque corpo a corpo, você pode tentar derrubar o alvo.
+Enquanto estiver em Fúria, uma vez durante seu próprio turno, ao acertar um ataque corpo a corpo, você pode tentar derrubar o alvo.
 
 O alvo deve realizar um teste de resistência de Força.
 
 **CD = 8 + bônus de proficiência + modificador de Força.**
 
-Em caso de falha, ele fica Caído.
+Em caso de falha, o alvo recebe a condição Caído.
 
-Além disso, você pode gastar 1 PM para impor desvantagem nesse teste.
+Antes de o alvo realizar o teste de resistência, você pode gastar 1 PM para impor desvantagem nesse teste.
+
+O custo é consumido independentemente do resultado.
+
+A tentativa de derrubar o alvo e a ativação da desvantagem não exigem uma ação adicional.
+
+A utilização é consumida independentemente do sucesso ou da falha do alvo no teste de resistência.
+
+As demais regras universais de condições, testes de resistência e imunidades permanecem aplicáveis.
 
 #### Urso
 
@@ -776,11 +886,24 @@ Sua presença protege seus aliados como um espírito guardião colossal.
 
 Enquanto estiver em Fúria:
 
-- Criaturas hostis possuem desvantagem em ataques contra aliados a até 3 metros de você.
+- Criaturas hostis possuem desvantagem em jogadas de ataque contra seus aliados que estejam a até 3 metros de você.
 
-Além disso, você pode gastar 2 PM como reação quando um aliado próximo sofrer dano para conceder:
+A distância entre a criatura hostil e o Bárbaro não limita esse benefício, desde que o aliado atacado esteja dentro da área de proteção.
 
-- Resistência ao dano daquele ataque até o fim da reação.
+Além disso, quando um ataque acertar um aliado a até 3 metros de você, você pode gastar 2 PM e utilizar sua Reação para conceder Resistência ao dano daquele ataque.
+
+A Reação deve ser utilizada após a confirmação do acerto, mas antes da aplicação do dano ao aliado.
+
+Essa proteção:
+
+- Exige que você esteja em Fúria.
+- Afeta exclusivamente o dano do ataque que desencadeou a Reação.
+- Abrange todos os componentes de dano daquele ataque.
+- Não se acumula com outras Resistências aplicáveis ao mesmo componente de dano.
+- Não concede proteção contra ataques posteriores.
+- Não concede Reações adicionais.
+
+As demais regras universais de Resistência, Reações e resolução de dano permanecem aplicáveis.
 
 ---
 
