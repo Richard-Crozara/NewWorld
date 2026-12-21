@@ -849,6 +849,12 @@ Caso termine seu próprio turno no ar sem sustentação, você começa a cair no
 
 Imediatamente antes de iniciar essa queda, você pode gastar 1 PM para manter sua sustentação aérea até o início do próximo turno próprio.
 
+Ao iniciar seu próximo turno, você permanece no ar e pode utilizar normalmente seu deslocamento de voo, desde que ainda esteja em Fúria e possua capacidade de voar.
+
+O encerramento do período de sustentação não provoca uma queda automática no início desse turno.
+
+Caso termine novamente seu turno no ar sem sustentação, deverá gastar 1 PM para permanecer no ar ou iniciar uma queda, conforme as regras desta habilidade.
+
 Esse benefício:
 
 - Não exige Ação, Ação Bônus, Reação ou Interação Livre.
