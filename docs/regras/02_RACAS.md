@@ -383,7 +383,9 @@ Esta característica modifica a duração mínima do Descanso Longo e substitui 
 
 Os demais requisitos e limitações dos descansos permanecem aplicáveis.
 
-As regras gerais de descanso estão disponíveis no Apêndice A, nas seções 24 e 25.
+As regras gerais de descanso estão disponíveis no [Capítulo 7 — Combate, seção 25](07_COMBATE.md#25-descansos-e-recuperação).
+
+Uma versão resumida dessas regras está disponível nas seções 24 e 25 do Apêndice A.
 
 ### Idiomas
 
@@ -1053,7 +1055,9 @@ Esta característica modifica a duração mínima do Descanso Longo e substitui 
 
 Os demais requisitos e limitações dos descansos permanecem aplicáveis.
 
-As regras gerais de descanso estão disponíveis no Apêndice A, nas seções 24 e 25.
+As regras gerais de descanso estão disponíveis no [Capítulo 7 — Combate, seção 25](07_COMBATE.md#25-descansos-e-recuperação).
+
+Uma versão resumida dessas regras está disponível nas seções 24 e 25 do Apêndice A.
 
 ### Idiomas
 
