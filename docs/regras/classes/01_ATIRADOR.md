@@ -152,13 +152,19 @@ Se o ataque for um acerto crítico, você adiciona um dado adicional da arma ao 
 
 Você aprende a analisar padrões de movimentação e pressionar um alvo específico.
 
-Como ação bônus, você pode gastar 1 PM para marcar uma criatura que possa ver.
+Como Ação Bônus, você pode gastar 1 PM para marcar uma criatura que possa ver.
 
 Enquanto a criatura estiver marcada:
 
-- Seus ataques causam dano extra igual à metade da coluna Dano Extra da classe.
+- Seus ataques que acertarem o alvo causam dano extra igual à metade do resultado dos dados indicados na coluna Dano Extra da classe, arredondado para baixo.
 - Você ignora cobertura leve.
 - Você sabe a posição do alvo enquanto ele estiver dentro do alcance da arma.
+
+Os dados de Dano Extra devem ser rolados novamente a cada ataque válido que acertar o alvo marcado.
+
+Danos secundários que não constituam novos ataques não ativam novamente o dano extra da Marca Tática.
+
+Esta habilidade não exige Concentração e pode ser combinada com Mira Letal do Atirador de Elite.
 
 A marca dura até:
 
@@ -172,19 +178,25 @@ Você só pode possuir uma Marca Tática ativa por vez.
 
 **Nível:** 2º.
 
-Você pode recarregar armas de fogo como ação bônus.
+Você pode recarregar armas de fogo como Ação Bônus.
 
-Além disso, trocar entre armas de fogo leves não exige interação adicional com objeto.
+Além disso, trocar entre armas de fogo leves não consome a Interação Livre.
 
-### 3.5. Mira Letal
+Essa exceção permite guardar a arma de fogo leve atualmente empunhada e sacar outra arma de fogo leve.
+
+As demais regras universais de interação com objetos e utilização de armas permanecem aplicáveis.
+
+### 3.5. Precisão Balística
 
 **Nível:** 3º.
 
 Você aprende a encontrar ângulos impossíveis para seus disparos.
 
-Ataques realizados contra criaturas sob cobertura parcial ignoram o bônus de CA concedido pela cobertura.
+Seus ataques com armas de fogo ignoram o bônus de CA concedido por cobertura leve.
 
-Você não ignora cobertura total.
+Esta habilidade não permite ignorar cobertura média ou total.
+
+Outras habilidades podem conceder benefícios adicionais relacionados à cobertura, conforme suas respectivas descrições.
 
 ### 3.6. Arquétipo de Atirador
 
@@ -360,7 +372,16 @@ A Mana consumida não será recuperada caso o alvo obtenha sucesso no teste de r
 
 Você aprende a disparar contra regiões inteiras do campo de batalha.
 
-Como ação, escolha um ponto dentro do alcance da arma.
+Como Ação, escolha um ponto dentro do alcance da arma.
+
+A utilização de Tiro de Área constitui uma Ação própria e não uma Ação de Ataque.
+
+Consequentemente, esta habilidade:
+
+- Não recebe ataques adicionais concedidos por Ataque Extra.
+- Não pode ser combinada com Tiro Rápido ou outros benefícios exclusivos da Ação de Ataque.
+- Não pode ativar Disparos Especiais.
+- Não constitui uma jogada de ataque individual contra cada criatura afetada.
 
 Todas as criaturas em um raio de 3 metros devem realizar um teste de resistência de Destreza.
 
@@ -402,16 +423,34 @@ Ao realizar um ataque:
 
 Você alcança o ápice do combate balístico.
 
-- Sempre que reduzir uma criatura a 0 pontos de vida, pode realizar imediatamente um ataque adicional contra outro alvo dentro do alcance.
+#### Ataques após Eliminação
+
+Até duas vezes durante seu próprio turno, imediatamente após reduzir uma criatura a 0 Pontos de Vida, você pode realizar um ataque adicional com uma arma de fogo contra outra criatura dentro do alcance da arma.
+
+O ataque adicional:
+
+- Não exige Ação, Ação Bônus ou Reação.
+- Exige uma arma de fogo adequada e munição disponível.
+- Consome sua própria munição.
+- Não concede uma nova Ação de Ataque.
+- Pode utilizar Disparos Especiais, respeitando seus requisitos, custos e limitações.
+
+Caso um ataque concedido por esta habilidade reduza outra criatura a 0 Pontos de Vida, ele poderá desencadear uma nova utilização, desde que o limite de duas utilizações no próprio turno ainda não tenha sido atingido.
+
+As utilizações não podem ser acumuladas ou reservadas para turnos posteriores.
+
+#### Domínio Balístico
+
+Além disso:
+
 - Você ignora penalidades por distância máxima.
-- Seus ataques com armas de fogo ignoram meia cobertura permanentemente.
+- Seus ataques com armas de fogo ignoram cobertura leve permanentemente.
 
 ---
 
 ## 4. Arquétipos de Atirador
 
-Cada Atirador escolhe uma especialização no nível 1 que define seu estilo de combate.
-
+Cada Atirador escolhe uma especialização no 3º nível que define seu estilo de combate.
 ---
 
 ## 4.1. Atirador de Elite
@@ -445,7 +484,9 @@ Sua filosofia é simples:
 
 Você aprende a estabilizar completamente seus disparos antes de atirar.
 
-Se permanecer imóvel durante seu turno, você pode entrar em posição de mira.
+Durante seu próprio turno, caso ainda não tenha se deslocado voluntariamente, você pode declarar que está entrando em posição de mira antes de realizar uma jogada de ataque.
+
+Entrar em posição de mira não exige Ação, Ação Bônus, Reação ou Interação Livre.
 
 Até o início do seu próximo turno, o primeiro ataque à distância que realizar recebe:
 
@@ -500,7 +541,7 @@ Além disso, o alvo deve realizar um teste de resistência de Constituição.
 
 Em caso de falha:
 
-- Fica Atordoado até o início do próximo turno.
+- Fica Atordoado até o início do próximo turno do Atirador.
 
 Uma criatura que seja bem-sucedida neste teste torna-se imune a este efeito até o fim do combate.
 
@@ -519,7 +560,7 @@ Se iniciar seu turno sem ter se movido desde o turno anterior, você recebe até
 Você perde estes benefícios imediatamente se:
 
 - For movido à força.
-- Cair Prone.
+- Receber a condição Caído.
 - Ficar incapacitado.
 
 ### Precisão Extrema
@@ -528,10 +569,14 @@ Você perde estes benefícios imediatamente se:
 
 Quando permanece imóvel, seus disparos tornam-se absurdamente precisos.
 
-Se não se mover durante seu turno:
+Durante seu próprio turno, enquanto não tiver se deslocado voluntariamente, você recebe os seguintes benefícios:
 
 - Seus ataques à distância ampliam sua margem de crítico para 19–20.
 - Ataques contra criaturas sob cobertura média tratam essa cobertura como leve.
+
+Esses benefícios são perdidos imediatamente após qualquer deslocamento voluntário realizado durante o turno.
+
+A perda desses benefícios não altera retroativamente ataques que já tenham sido resolvidos.
 
 Além disso, uma vez por turno, ao errar um ataque à distância, você pode gastar 2 PM para refazer a jogada de ataque.
 
@@ -547,7 +592,7 @@ Uma vez por combate, ao realizar um ataque à distância, você pode declarar um
 
 Esse ataque:
 
-- Transforma automaticamente a jogada em um acerto.
+- Transforma automaticamente a jogada em um acerto, mas não em um acerto crítico. O ataque somente será considerado crítico caso cumpra os requisitos de acerto crítico aplicáveis.
 - Ignora cobertura leve e média.
 - Causa +3d6 de dano adicional.
 
