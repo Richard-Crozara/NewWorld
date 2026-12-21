@@ -372,7 +372,13 @@ A Mana consumida não será recuperada caso o alvo obtenha sucesso no teste de r
 
 Você aprende a disparar contra regiões inteiras do campo de batalha.
 
-Como Ação, escolha um ponto dentro do alcance da arma.
+Como Ação, escolha um ponto dentro do alcance de uma arma de fogo que esteja empunhando e que possa disparar.
+
+A utilização desta habilidade exige o consumo de uma unidade de munição compatível com a arma utilizada, independentemente da quantidade de criaturas afetadas.
+
+Você deve possuir munição disponível e respeitar os requisitos de carregamento e funcionamento da arma.
+
+A munição é consumida no momento da ativação, independentemente do resultado dos testes de resistência.
 
 A utilização de Tiro de Área constitui uma Ação própria e não uma Ação de Ataque.
 
@@ -807,7 +813,17 @@ As demais regras universais de Reações e ataques permanecem aplicáveis, salvo
 
 Você dispara em todas as direções em uma sequência agressiva de tiros.
 
-Como ação, você pode gastar 2 PM para atingir todas as criaturas à sua escolha em um raio de 3 metros ao seu redor.
+Como Ação, você pode gastar 2 PM para atingir todas as criaturas à sua escolha em um raio de 3 metros ao seu redor.
+
+Você deve estar empunhando uma arma de fogo capaz de disparar e possuir munição compatível disponível.
+
+A utilização desta habilidade consome uma unidade de munição, independentemente da quantidade de criaturas afetadas.
+
+Os requisitos de carregamento e funcionamento da arma permanecem aplicáveis.
+
+A Mana e a munição são consumidas no momento da ativação, independentemente do resultado dos testes de resistência.
+
+Ciclone de Balas constitui uma Ação própria, não uma Ação de Ataque, e não permite ativar Disparos Especiais ou benefícios exclusivos da Ação de Ataque.
 
 Cada criatura deve realizar um teste de resistência de Destreza.
 
