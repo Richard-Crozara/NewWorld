@@ -442,15 +442,33 @@ Quanto mais tempo permanece lutando, mais difícil se torna distinguir guerreiro
 
 Quando entra em Fúria, você pode escolher entrar em Frenesi.
 
-Enquanto estiver em Frenesi, recebe os seguintes benefícios:
+Essa escolha deve ser realizada no momento da ativação da Fúria, não sendo possível entrar em Frenesi durante uma Fúria já iniciada.
 
-- Pode realizar um ataque corpo a corpo adicional como ação bônus em cada turno.
-- Seus ataques corpo a corpo causam +1d6 de dano adicional.
+#### Benefícios
+
+Enquanto estiver em Frenesi:
+
+- Você pode realizar um ataque corpo a corpo adicional utilizando uma Ação Bônus durante seu próprio turno.
+- Seus ataques corpo a corpo que acertarem causam +1d6 de dano adicional.
+
+O ataque concedido por Frenesi também recebe o dano adicional desta habilidade.
+
+Esse ataque não constitui uma nova Ação de Ataque e não recebe ataques adicionais concedidos por Ataque Extra.
+
+A utilização do ataque adicional exige uma Ação Bônus disponível, respeitando as regras universais de economia de ações.
+
+#### Duração e Encerramento
+
+O Frenesi permanece ativo enquanto durar a Fúria na qual foi iniciado.
 
 Quando sua Fúria termina, o desgaste extremo cobra um preço:
 
 - Você sofre 1 nível de Exaustão.
-- Você perde 1d6 PM (mínimo 0).
+- Você perde 1d6 PM, até o mínimo de 0 PM.
+
+Essas consequências são aplicadas uma única vez por Frenesi, independentemente do motivo pelo qual a Fúria foi encerrada.
+
+Não possuir Mana suficiente para sofrer integralmente essa perda não impede a ativação do Frenesi.
 
 A Essência Arcana exige mais do corpo do que ele deveria suportar.
 
@@ -460,19 +478,43 @@ A Essência Arcana exige mais do corpo do que ele deveria suportar.
 
 Sua mente torna-se quase inalcançável enquanto está em Fúria.
 
-Enquanto estiver em Fúria:
+#### Imunidades
 
-- Você é imune às condições Amedrontado e Enfeitiçado.
-- Pode gastar 1 PM para ignorar temporariamente um efeito mental até o fim do turno.
+Enquanto estiver em Fúria, você é imune às seguintes condições:
 
-Isso pode incluir:
+- Amedrontado.
+- Enfeitiçado.
 
-- Influência sobrenatural.
-- Controle mental leve.
+As imunidades seguem as regras universais de efeitos e condições.
+
+#### Supressão Mental
+
+Uma vez durante seu próprio turno, enquanto estiver em Fúria, você pode gastar 1 PM para suprimir temporariamente os efeitos de uma influência mental que esteja afetando você.
+
+A ativação desta habilidade não exige Ação, Ação Bônus, Reação ou Interação Livre.
+
+A supressão permanece ativa até o fim do turno ou até o encerramento da Fúria, o que ocorrer primeiro.
+
+Essa habilidade pode afetar:
+
+- Influências sobrenaturais de natureza mental.
+- Controle mental parcial que não retire completamente a autonomia do personagem.
 - Confusão.
 - Penalidades mentais similares.
 
-Sempre a critério do Mestre.
+Esta habilidade não permite ignorar automaticamente:
+
+- Possessão completa.
+- Efeitos que retirem completamente a autonomia do personagem.
+- Inconsciência.
+- Paralisia física.
+- Outras condições que não sejam abrangidas expressamente por esta habilidade.
+
+A supressão não remove permanentemente o efeito, não encerra sua duração e não interrompe sua fonte.
+
+Caso o efeito ainda esteja ativo quando a supressão terminar, seus efeitos voltam a ser aplicados normalmente.
+
+A possibilidade de suprimir efeitos mentais não expressamente definidos pelas regras permanece a critério do Mestre.
 
 Sua Fúria rompe o controle através de pura força de vontade.
 
@@ -482,17 +524,45 @@ Sua Fúria rompe o controle através de pura força de vontade.
 
 Sua Fúria se torna opressiva o suficiente para abalar até criaturas experientes.
 
-Como ação, escolha uma criatura que possa vê-lo a até 9 metros. Ela deve realizar um teste de resistência de Sabedoria.
+#### Intimidação Individual
+
+Como Ação, escolha uma criatura que possa vê-lo e esteja a até 9 metros de você.
+
+A criatura deve realizar um teste de resistência de Sabedoria.
+
+**CD = 8 + bônus de proficiência + modificador de Força.**
+
+#### Intimidação Coletiva
+
+Ao utilizar esta habilidade, você pode gastar 2 PM para substituir a intimidação individual por uma intimidação coletiva.
+
+Escolha quaisquer criaturas hostis que possam vê-lo em um raio de 3 metros centrado em você.
+
+Cada criatura escolhida deve realizar individualmente um teste de resistência de Sabedoria contra a mesma CD.
+
+A intimidação coletiva utiliza a mesma Ação da habilidade, não exigindo uma Ação adicional.
+
+#### Resolução
 
 **Em caso de falha:**
 
-- Fica Amedrontada até o fim do seu próximo turno.
+- A criatura recebe a condição Amedrontado até o fim do próximo turno do Bárbaro.
 
 **Em caso de sucesso:**
 
-- Torna-se imune a esta habilidade por 24 horas.
+- A criatura torna-se imune à Presença Intimidante daquele Bárbaro por 24 horas.
 
-Você pode gastar 2 PM ao usar esta habilidade para afetar todas as criaturas hostis à sua escolha em um raio de 3 metros.
+Essa imunidade abrange tanto a intimidação individual quanto a intimidação coletiva.
+
+Criaturas imunes à condição Amedrontado não são afetadas por esta habilidade.
+
+#### Limitações
+
+A utilização de Presença Intimidante não exige que o Bárbaro esteja em Fúria.
+
+O custo de 2 PM da intimidação coletiva é consumido no momento da ativação, independentemente dos resultados dos testes de resistência.
+
+As demais regras universais de alcance, percepção e condições permanecem aplicáveis.
 
 ### Retaliação
 
@@ -500,14 +570,38 @@ Você pode gastar 2 PM ao usar esta habilidade para afetar todas as criaturas ho
 
 Sua violência reage antes mesmo do pensamento.
 
-Quando uma criatura a até 1,5 metro causar dano a você, você pode usar sua reação para realizar um ataque corpo a corpo contra ela.
+#### Ativação
 
-Se estiver em Fúria, pode gastar 1 PM para escolher um dos efeitos abaixo:
+Quando uma criatura a até 1,5 metro de você causar dano a você, imediatamente após a resolução desse dano, você pode utilizar sua Reação para realizar um ataque corpo a corpo contra ela.
 
-- Receber vantagem na jogada de ataque.
-- Adicionar +1d8 de dano ao ataque.
+O ataque deve respeitar os requisitos de alcance, disponibilidade de arma e demais regras universais aplicáveis.
 
-Você decide após realizar a jogada de ataque.
+Caso o dano recebido deixe você Incapacitado ou impossibilitado de realizar o ataque, Retaliação não poderá ser utilizada.
+
+O ataque concedido por esta habilidade não constitui uma Ação de Ataque e não é considerado um Ataque de Oportunidade.
+
+#### Retaliação Primordial
+
+Enquanto estiver em Fúria, você pode gastar 1 PM para fortalecer o ataque concedido por Retaliação, escolhendo um dos seguintes efeitos:
+
+**Precisão Instintiva**
+
+- Antes de realizar a jogada de ataque, você pode gastar 1 PM para receber vantagem nessa jogada.
+- O custo é consumido independentemente de o ataque acertar ou errar.
+
+**Violência Reativa**
+
+- Após confirmar que o ataque acertou, mas antes de resolver seu dano, você pode gastar 1 PM para causar +1d8 de dano adicional.
+
+#### Limitações
+
+- Apenas um dos efeitos de Retaliação Primordial pode ser utilizado por ataque.
+- A utilização desses efeitos não exige uma ação adicional.
+- Você deve estar em Fúria e possuir Mana suficiente no momento da ativação do efeito escolhido.
+- Retaliação pode ser utilizada fora da Fúria, mas não recebe os benefícios de Retaliação Primordial.
+- Esta habilidade não concede Reações adicionais.
+
+As demais regras universais de ataques, Reações, vantagem e dano permanecem aplicáveis.
 
 ---
 
