@@ -226,48 +226,133 @@ O número de ataques aumenta para:
 
 **Nível:** 9º.
 
-Você aprende a modificar munições através da Essência Arcana.
+Você aprende a modificar munições através da Essência Arcana, conferindo propriedades especiais aos seus disparos.
 
-Ao acertar um ataque, você pode gastar PM para aplicar um dos efeitos abaixo.
+#### Regras Gerais
+
+Os Disparos Especiais modificam ataques realizados com armas de fogo mediante o consumo de Pontos de Mana (PM).
+
+A utilização dos Disparos Especiais deve respeitar as seguintes regras:
+
+- Apenas um Disparo Especial pode ser aplicado a cada ataque válido.
+- Diferentes Disparos Especiais podem ser utilizados durante o mesmo turno, desde que aplicados a ataques distintos.
+- O personagem deve possuir Mana suficiente no momento da ativação.
+- A utilização de um Disparo Especial não exige uma ação adicional, salvo indicação expressa.
+- O momento de ativação e consumo de Mana é determinado pela descrição de cada Disparo Especial.
+- Ataques e danos secundários produzidos por um Disparo Especial não podem ativar outros Disparos Especiais.
+- A utilização de um Disparo Especial não concede uma nova Ação de Ataque.
+- Restrições específicas de outras habilidades devem ser respeitadas.
+
+Quando um Disparo Especial utilizar metade do dano do disparo original, considere o dano calculado antes da aplicação das resistências, vulnerabilidades, imunidades e demais reduções específicas do alvo original.
+
+O dano secundário deverá respeitar individualmente as defesas e modificadores aplicáveis à criatura atingida.
+
+As regras universais de combate, cobertura, alcance, dano e arredondamento permanecem aplicáveis, salvo exceções expressamente estabelecidas.
 
 #### Disparo Perfurante
 
 **Custo:** 1 PM.
 
-O ataque ignora cobertura leve e média.
+**Ativação:** antes da jogada de ataque.
+
+Você concentra Essência Arcana no projétil, aumentando sua capacidade de penetração e permitindo que atravesse múltiplos alvos alinhados.
+
+Ao declarar a utilização deste Disparo Especial, consuma imediatamente seu custo em Mana.
+
+O disparo ignora cobertura leve e média, mas não pode atravessar cobertura total.
+
+Caso o ataque acerte o alvo original, você pode realizar uma segunda jogada de ataque contra outra criatura posicionada atrás dele, na mesma trajetória do projétil.
+
+A segunda criatura deve estar dentro do alcance da arma, considerando a posição original do Atirador.
+
+O segundo ataque:
+
+- Ignora cobertura leve e média.
+- Causa metade do dano do disparo original caso acerte.
+- Mantém os tipos de dano correspondentes ao disparo original.
+- Não consome munição adicional.
+- Não pode ativar outro Disparo Especial.
+- Não permite atingir uma terceira criatura.
+
+Caso o ataque original erre, o efeito de perfuração não será aplicado e a Mana consumida não será recuperada.
 
 #### Disparo Explosivo
 
 **Custo:** 2 PM.
 
-O ataque causa dano em área.
+**Ativação:** após confirmar o acerto do ataque.
 
-Criaturas em até 3 metros do alvo devem realizar um teste de resistência de Destreza.
+Você modifica o projétil através da Essência Arcana, provocando uma explosão no momento do impacto.
+
+O alvo original sofre normalmente o dano do disparo.
+
+Todas as demais criaturas em um raio de 3 metros do ponto de impacto devem realizar um teste de resistência de Destreza.
 
 **CD = 8 + bônus de proficiência + modificador de Destreza.**
 
-Em caso de falha:
+- **Falha:** a criatura sofre metade do dano do disparo original.
+- **Sucesso:** a criatura não sofre dano da explosão.
 
-- Sofrem metade do dano do disparo.
+O alvo original não sofre novamente o dano provocado pela explosão.
+
+A explosão pode atingir criaturas aliadas, inimigas ou neutras, incluindo o próprio Atirador caso esteja dentro da área afetada.
+
+O dano secundário mantém os tipos de dano correspondentes ao disparo original.
+
+As regras universais de cobertura e propagação de efeitos em área permanecem aplicáveis.
+
+O dano causado pela explosão não constitui um novo ataque e não pode ativar outros Disparos Especiais.
 
 #### Ricochete
 
 **Custo:** 3 PM.
 
-Após atingir um alvo, você pode realizar um segundo ataque contra outra criatura a até 6 metros do alvo original.
+**Ativação:** após confirmar o acerto do ataque.
 
-O segundo ataque causa metade do dano total.
+Você manipula a trajetória do projétil através da Essência Arcana, permitindo que ele seja redirecionado após atingir seu alvo original.
+
+Após acertar uma criatura, você pode realizar uma segunda jogada de ataque contra outra criatura localizada a até 6 metros do alvo original.
+
+Diferentemente do Disparo Perfurante, as criaturas não precisam estar alinhadas.
+
+O segundo ataque:
+
+- Causa metade do dano do disparo original caso acerte.
+- Mantém os tipos de dano correspondentes ao disparo original.
+- Não consome munição adicional.
+- Não concede uma nova Ação de Ataque.
+- Não pode ativar outro Disparo Especial.
+
+A trajetória secundária deve respeitar os obstáculos, a cobertura e os demais impedimentos existentes entre o alvo original e a segunda criatura.
+
+Caso o segundo ataque erre, a Mana consumida não será recuperada.
+
+O projétil não pode realizar um terceiro ataque por meio desta habilidade.
 
 #### Disparo Debilitante
 
 **Custo:** 4 PM.
 
-O alvo deve realizar um teste de resistência de Constituição.
+**Ativação:** após confirmar o acerto do ataque.
 
-Em caso de falha, escolha um efeito por 1 turno:
+Você modifica o projétil através da Essência Arcana, comprometendo temporariamente as capacidades ofensivas ou sensoriais da criatura atingida.
 
-- Fica Cego; ou
-- Sofre desvantagem no próximo ataque.
+Além de sofrer normalmente o dano do disparo, o alvo deve realizar um teste de resistência de Constituição.
+
+**CD = 8 + bônus de proficiência + modificador de Destreza.**
+
+Em caso de falha, escolha um dos seguintes efeitos:
+
+- **Cegueira:** o alvo recebe a condição Cego até o início do próximo turno do Atirador.
+- **Debilitação Ofensiva:** o alvo sofre desvantagem na próxima jogada de ataque que realizar até o final do próximo turno dele.
+
+A Debilitação Ofensiva termina imediatamente após ser aplicada à primeira jogada de ataque válida ou quando sua duração máxima for alcançada.
+
+Em caso de sucesso no teste de resistência, nenhum efeito adicional será aplicado.
+
+As imunidades, resistências e demais proteções específicas contra os efeitos escolhidos permanecem aplicáveis.
+
+A Mana consumida não será recuperada caso o alvo obtenha sucesso no teste de resistência.
 
 ### 3.10. Tiro de Área
 
