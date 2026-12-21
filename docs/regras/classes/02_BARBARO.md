@@ -102,49 +102,129 @@ Você começa com o seguinte equipamento, além do equipamento concedido pelo se
 
 Você pode liberar uma força primitiva alimentada pela Essência Arcana.
 
-No seu turno, você pode entrar em Fúria usando uma ação bônus.
+#### Ativação
 
-Enquanto estiver em Fúria, você recebe os seguintes benefícios, desde que não esteja vestindo armadura pesada:
+Durante seu próprio turno, você pode entrar em Fúria utilizando uma Ação Bônus e consumindo um dos usos disponíveis desta habilidade.
+
+Você não pode entrar em Fúria enquanto estiver vestindo armadura pesada.
+
+#### Benefícios
+
+Enquanto estiver em Fúria, você recebe os seguintes benefícios:
 
 - Vantagem em testes de Força e testes de resistência de Força.
-- Bônus nas jogadas de dano de ataques corpo a corpo usando Força, conforme indicado na coluna Dano de Fúria.
-- Resistência a dano de concussão, cortante e perfurante.
+- Bônus nas jogadas de dano de ataques corpo a corpo utilizando Força, conforme indicado na coluna Dano de Fúria.
+- Resistência a dano Contundente, Cortante e Perfurante.
 
-Sua Fúria dura por 1 minuto (10 turnos).
+#### Duração
 
-Ela termina antes disso caso:
+Sua Fúria possui duração máxima de 1 minuto, equivalente a 10 rodadas de combate.
 
-- Você fique inconsciente; ou
-- Passe um turno inteiro sem atacar uma criatura hostil ou sofrer dano.
+A Fúria termina no início do décimo turno seguinte do Bárbaro após sua ativação, caso não tenha sido encerrada antecipadamente.
 
-Você pode encerrar sua Fúria voluntariamente usando uma ação bônus.
+#### Manutenção
+
+Ao final de cada um dos seus turnos, verifique se, desde o final do seu turno anterior, você:
+
+- Realizou pelo menos um ataque contra uma criatura hostil; ou
+- Sofreu dano.
+
+O ataque não precisa acertar seu alvo para satisfazer esse requisito.
+
+Danos sofridos durante os turnos de outras criaturas também satisfazem esse requisito.
+
+No turno de ativação da Fúria, somente os acontecimentos posteriores à sua ativação são considerados.
+
+Caso nenhum dos requisitos seja satisfeito, a Fúria termina.
+
+#### Encerramento Antecipado
+
+A Fúria termina antecipadamente caso:
+
+- Você fique Inconsciente.
+- Você vista uma armadura pesada.
+- Você não satisfaça os requisitos de manutenção.
+- Você decida encerrá-la voluntariamente utilizando uma Ação Bônus.
+
+Características específicas podem modificar os requisitos de manutenção da Fúria, conforme suas respectivas descrições.
+
+#### Usos e Recuperação
 
 O número de vezes que você pode entrar em Fúria está indicado na coluna Fúrias da tabela da classe.
 
-Você recupera todos os usos após terminar um descanso longo.
+Você recupera todos os usos gastos após concluir um Descanso Longo.
 
 ### 3.2. Impulso Primordial
 
 Enquanto estiver em Fúria, você pode gastar Pontos de Mana para ultrapassar seus próprios limites físicos.
 
-Você pode usar apenas um dos efeitos abaixo por turno:
+#### Ativação
+
+Uma vez durante seu próprio turno, você pode escolher um dos efeitos apresentados abaixo e consumir a quantidade correspondente de Mana.
+
+A utilização desta habilidade não exige Ação, Ação Bônus, Reação ou Interação Livre.
+
+Você deve estar em Fúria e possuir Mana suficiente no momento da ativação.
+
+#### Efeitos Disponíveis
 
 | Custo | Efeito |
 |---|---|
 | 1 PM | Recebe +3 metros de deslocamento até o fim do turno. |
-| 1 PM | Causa +1d6 de dano no próximo ataque corpo a corpo que acertar neste turno. |
-| 2 PM | Ignora as condições Amedrontado, Paralisado leve ou uma fonte de desvantagem até o fim do turno. |
-| 2 PM | Recebe resistência a dano mágico até o início do seu próximo turno. |
+| 1 PM | Causa +1d6 de dano adicional no próximo ataque corpo a corpo que acertar neste turno. |
+| 2 PM | Suprime os efeitos da condição Amedrontado ou ignora uma fonte específica de desvantagem até o fim do turno. |
+| 2 PM | Recebe Resistência a danos de origem mágica até o início do seu próximo turno. |
+
+#### Supressão de Efeitos
+
+Ao escolher o efeito de supressão, você deve determinar qual das duas opções será utilizada:
+
+- Suprimir temporariamente os efeitos da condição Amedrontado.
+- Ignorar uma fonte específica de desvantagem.
+
+Suprimir os efeitos de uma condição não remove a condição, não encerra sua duração e não interrompe sua fonte.
+
+Caso a condição ainda esteja ativa quando a supressão terminar, seus efeitos voltam a ser aplicados normalmente.
+
+Ignorar uma fonte de desvantagem não elimina outras fontes de desvantagem aplicáveis à mesma jogada.
+
+Esta habilidade não permite ignorar a condição Paralisado ou outras condições não expressamente indicadas.
+
+#### Resistência a Danos de Origem Mágica
+
+A Resistência concedida por Impulso Primordial é determinada pela origem mágica do dano, independentemente do seu tipo.
+
+Caso um mesmo componente de dano seja abrangido tanto pela Resistência da Fúria quanto pela Resistência de Impulso Primordial, a Resistência será aplicada apenas uma vez.
+
+As demais regras universais de Resistência, Vulnerabilidade, Imunidade e resolução de dano permanecem aplicáveis.
+
+#### Limitações
+
+- Apenas um dos efeitos de Impulso Primordial pode ser ativado por turno próprio.
+- Os efeitos não podem ser acumulados ou reservados para utilização posterior.
+- Os benefícios ativos de Impulso Primordial terminam caso a Fúria seja encerrada.
+- A utilização desta habilidade não constitui conjuração de magia e não exige Concentração.
 
 A Essência Arcana dentro do Bárbaro é violenta e instável, poderosa demais para ser controlada com precisão.
 
 ### 3.3. Limitação Primordial
 
+A natureza instável da Essência Arcana do Bárbaro impede sua manipulação refinada durante a Fúria.
+
+Ao entrar em Fúria, qualquer Concentração mágica mantida pelo Bárbaro é encerrada imediatamente.
+
 Enquanto estiver em Fúria:
 
 - Você não pode conjurar magias.
-- Não pode se concentrar em magias.
-- Não pode utilizar habilidades que exijam concentração mágica, a critério do Mestre.
+- Você não pode preparar a conjuração de magias por meio da Ação Preparar.
+- Você não pode iniciar ou manter Concentração mágica.
+- Você não pode utilizar habilidades que exijam conjuração ou Concentração mágica.
+
+Habilidades de classe que consomem Pontos de Mana, mas não exigem conjuração ou Concentração mágica, permanecem disponíveis, desde que seus respectivos requisitos sejam respeitados.
+
+O consumo de Mana, por si só, não caracteriza a conjuração de uma magia.
+
+As demais regras universais de magia, Concentração e preparação de magias permanecem aplicáveis.
 
 Sua Essência manifesta força bruta, não refinamento arcano.
 
@@ -253,13 +333,39 @@ A quantidade de dados adicionais aumenta conforme a tabela:
 
 Sua Fúria impede que você caia facilmente.
 
-Se você cair para 0 pontos de vida enquanto estiver em Fúria e não morrer imediatamente, pode realizar um teste de resistência de Constituição com CD 10.
+Quando seus Pontos de Vida seriam reduzidos a 0 enquanto estiver em Fúria, desde que o dano recebido não provoque sua morte imediata, você pode realizar um teste de resistência de Constituição.
 
-Em caso de sucesso, você permanece com 1 ponto de vida.
+A CD inicial deste teste é 10.
 
-Cada vez que usar esta característica após a primeira antes de um descanso, a CD aumenta em 5.
+#### Resolução
 
-A CD retorna para 10 após um descanso curto ou longo.
+- **Sucesso:** seus Pontos de Vida são reduzidos a 1, em vez de 0.
+- **Falha:** seus Pontos de Vida são reduzidos a 0 e as regras universais correspondentes são aplicadas normalmente.
+
+Em caso de sucesso, o personagem não chega a possuir 0 Pontos de Vida e, portanto, não recebe os efeitos decorrentes exclusivamente dessa situação.
+
+#### Progressão da CD
+
+Após cada tentativa de utilização de Fúria Implacável, independentemente de sucesso ou falha, a CD da próxima tentativa aumenta em 5.
+
+**CD = 10 + (5 × quantidade de tentativas anteriores desde o último descanso válido).**
+
+| Tentativa | CD |
+|---|---:|
+| 1ª | 10 |
+| 2ª | 15 |
+| 3ª | 20 |
+| 4ª | 25 |
+| 5ª | 30 |
+| 6ª | 35 |
+
+A progressão continua seguindo a mesma fórmula nas tentativas posteriores.
+
+#### Recuperação
+
+A CD retorna ao valor inicial de 10 após a conclusão de um Descanso Curto ou Descanso Longo.
+
+Encerrar ou iniciar uma nova Fúria não restaura a CD desta habilidade.
 
 ### 3.15. Fúria Persistente
 
@@ -267,10 +373,17 @@ A CD retorna para 10 após um descanso curto ou longo.
 
 Sua Fúria torna-se praticamente impossível de interromper.
 
-Sua Fúria só termina antecipadamente se:
+A partir deste nível, você não precisa mais atacar uma criatura hostil ou sofrer dano para manter sua Fúria.
 
-- Você ficar inconsciente; ou
-- Decidir encerrá-la voluntariamente.
+Sua Fúria termina antecipadamente apenas caso:
+
+- Você fique Inconsciente.
+- Você vista uma armadura pesada.
+- Você decida encerrá-la voluntariamente utilizando uma Ação Bônus.
+
+A duração máxima de 1 minuto permanece inalterada.
+
+As demais regras de ativação, benefícios, utilização e recuperação da Fúria continuam aplicáveis.
 
 ### 3.16. Força Indomável
 
