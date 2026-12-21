@@ -167,13 +167,21 @@ Todas as utilizações são recuperadas após a conclusão de um Descanso Longo.
 
 | Nível | ND Máximo | Limitações | Exemplo |
 |---|---|---|---|
-| 2º | 1/4 | Não pode voar ou nadar | Lobo |
-| 4º | 1/2 | Não pode voar | Crocodilo |
+| 2º | 1/4 | Sem deslocamento natural de voo ou natação | Lobo |
+| 4º | 1/2 | Sem deslocamento natural de voo | Crocodilo |
 | 8º | 1 | — | Águia Gigante |
 
 Você somente pode assumir a forma de uma besta que conheça e que possua uma ficha válida, aprovada pelo Mestre.
 
 As limitações de ND e locomoção devem ser respeitadas no momento da transformação.
+
+As limitações de locomoção da tabela referem-se às modalidades de deslocamento naturais presentes na ficha da besta escolhida.
+
+Uma besta que possua uma modalidade de deslocamento proibida pelo nível atual do Druida não pode ser escolhida para a transformação.
+
+A ausência de deslocamento natural de natação não impede que o Druida tente nadar utilizando as regras universais de movimentação, desde que a anatomia da forma assumida permita essa atividade.
+
+A ausência de deslocamento natural de voo não concede capacidade de voar.
 
 A transformação não concede ações lendárias, ações de covil ou características exclusivas de criaturas que não possam ser assumidas por esta habilidade.
 
