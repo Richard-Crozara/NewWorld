@@ -100,10 +100,15 @@ Para o druida, a magia não é controlada, ela é conduzida.
 
 #### Regras de Conjuração
 
-- Você pode conjurar apenas 1 magia por turno.
-- O custo de uma magia é igual ao seu Círculo.
+- Seu atributo de conjuração é Sabedoria.
+- Você pode conjurar apenas 1 magia por turno, salvo exceções expressamente previstas pelas regras.
+- O custo base de uma magia é igual ao seu Círculo, respeitando as regras universais de magia.
 - O Círculo máximo de magia que você pode utilizar depende do seu nível, conforme as regras gerais de magia.
 - Suas magias devem ser coerentes com seu elemento e com os domínios naturais, como vida, clima, animais, crescimento e transformação.
+
+Quando uma magia utilizar o atributo de conjuração para determinar sua Classe de Dificuldade ou seu bônus de ataque mágico, utilize Sabedoria.
+
+Os custos adicionais, reduções de custo, requisitos de conjuração, regras de Concentração e demais limitações seguem o Capítulo 5 — Magia.
 
 Você pode criar novas magias em conjunto com o Mestre, desde que respeitem os limites do sistema e o equilíbrio do jogo.
 
@@ -129,7 +134,11 @@ A natureza o reconhece como parte dela. Animais comuns raramente o veem como ame
 
 Você possui vantagem em testes de Natureza e Sobrevivência.
 
-Bestas e criaturas naturais tendem a não atacá-lo primeiro, a menos que sejam provocadas ou controladas por outra força.
+Bestas e criaturas naturais tendem a não atacá-lo primeiro, a menos que sejam provocadas, controladas por outra força ou possuam motivos próprios para agir de maneira hostil.
+
+Essa predisposição favorável não constitui controle mental, não garante obediência e não impede que essas criaturas ataquem você.
+
+O comportamento das criaturas permanece sujeito às circunstâncias, aos seus instintos e à interpretação do Mestre.
 
 ### 2.4. Forma Selvagem
 
@@ -305,7 +314,20 @@ Sua afinidade com o elemento escolhido se aprofunda.
 
 O fogo o reconhece como irmão, o gelo como reflexo, o raio como extensão do próprio pulso.
 
-Magias do seu elemento passam a custar 1 PM a menos (mínimo 1).
+O custo de conjuração das magias do seu elemento escolhido é reduzido em 1 PM, até o mínimo de 1 PM.
+
+Essa redução:
+
+- É aplicada uma única vez por conjuração.
+- Não reduz separadamente o custo de cada efeito, alvo ou projétil da magia.
+- Não se aplica automaticamente aos custos posteriores de sustentação ou manutenção.
+- Não altera o Círculo da magia.
+
+A redução concedida por esta habilidade pode ser acumulada com a redução de Filho do Clima, do Círculo das Tempestades, quando a magia atender aos requisitos de ambas.
+
+O custo final dessa combinação não pode ser inferior a 1 PM.
+
+A compatibilidade com outras fontes de redução de custo segue as regras universais de magia e as regras específicas das habilidades envolvidas.
 
 A partir daqui, sua magia deixa de ser aprendizado e torna-se instinto.
 
@@ -393,11 +415,50 @@ Seu Círculo lhe concede um novo dom, sinal de que você se tornou uma figura re
 
 Você pode realizar um grande rito ancestral.
 
-Uma vez por descanso longo, você pode:
+Uma vez por Descanso Longo, você pode realizar um ritual natural com duração de 10 minutos.
 
-- Localizar criaturas ou fontes de vida em até 1 km.
-- Purificar água ou solo corrompido.
-- Remover um veneno ou doença simples.
+#### Efeitos Disponíveis
+
+Ao iniciar o ritual, escolha um dos seguintes efeitos:
+
+**Percepção da Vida**
+
+- Localizar criaturas ou fontes de vida em até 1 quilômetro.
+- A percepção fornece informações sobre sua presença e localização aproximada.
+- Não revela automaticamente sua identidade, características ou localização exata.
+
+**Purificação Natural**
+
+- Purificar uma área de solo em um raio de até 3 metros, centrada em um ponto ao seu alcance; ou
+- Purificar até 100 litros de água acessível durante o ritual.
+
+A purificação remove contaminações e corrupções simples compatíveis com a habilidade.
+
+Corrupções sobrenaturais complexas, maldições e efeitos que possuam requisitos específicos de remoção não são automaticamente eliminados.
+
+**Restauração Natural**
+
+- Remover um veneno ou uma doença simples de uma criatura ao seu alcance.
+
+O Druida deve manter contato físico com a criatura durante o ritual.
+
+Venenos, doenças e efeitos que possuam requisitos específicos de remoção continuam sujeitos às suas próprias regras.
+
+#### Regras do Ritual
+
+- Não exige o consumo de Pontos de Mana.
+- Não constitui conjuração de magia.
+- Não exige Concentração mágica.
+- Deve ser concluído para produzir seus efeitos.
+- Permite escolher apenas um efeito por utilização.
+
+Caso seja interrompido antes da conclusão, o ritual não produz efeitos e deverá ser reiniciado.
+
+A utilização é consumida quando o ritual é concluído.
+
+Você recupera a utilização desta habilidade após concluir um Descanso Longo.
+
+O Mestre determina a compatibilidade dos efeitos com as circunstâncias e a natureza das corrupções, doenças ou venenos envolvidos.
 
 ### 2.15. Bênção Superior do Círculo
 
@@ -498,9 +559,26 @@ Ainda assim, sabem que a verdadeira cura às vezes exige derrubar o que está co
 
 Sua presença fortalece qualquer forma de cura.
 
-Sempre que você restaurar pontos de vida com uma magia, adicione +1d6 ao total recuperado.
+#### Cura Aprimorada
 
-Além disso, você pode estabilizar automaticamente um aliado caído, sem realizar teste, gastando 1 PM.
+Sempre que uma magia conjurada por você restaurar Pontos de Vida, adicione +1d6 ao valor da recuperação.
+
+Esse benefício:
+
+- Pode ser aplicado uma vez por alvo em cada conjuração.
+- Não se repete automaticamente em cada resolução de cura de uma magia persistente.
+- Não se aplica à concessão de Pontos de Vida temporários.
+- Não permite ultrapassar os Pontos de Vida máximos da criatura.
+
+#### Estabilização Natural
+
+Como Ação, você pode gastar 1 PM para estabilizar automaticamente um aliado a 0 PV que possa tocar.
+
+O aliado deve estar vivo e em uma condição que permita sua estabilização.
+
+Essa habilidade não exige teste, não constitui conjuração de magia e não restaura Pontos de Vida.
+
+As demais regras universais de estabilização permanecem aplicáveis.
 
 > **Exemplo:** o guerreiro cai inconsciente após um golpe crítico. O druida se aproxima, toca sua testa e, com um simples sopro de vida, impede que ele sangre até a morte.
 
@@ -510,17 +588,48 @@ Além disso, você pode estabilizar automaticamente um aliado caído, sem realiz
 
 A energia vital que você concede retorna para você.
 
-Quando curar outra criatura com magia, você recupera para si metade do valor restaurado.
+Quando uma magia conjurada por você restaurar Pontos de Vida de outra criatura, você recupera metade dos Pontos de Vida efetivamente restaurados, arredondada para baixo.
 
-> **Exemplo:** ao curar 20 PV do mago, o próprio druida recebe 10 PV, como se a floresta respirasse através dele.
+A recuperação considera apenas os Pontos de Vida realmente recuperados pela criatura, desconsiderando qualquer valor excedente ao seu máximo.
+
+Caso a magia restaure os Pontos de Vida de múltiplas criaturas, calcule separadamente a recuperação correspondente a cada criatura.
+
+A recuperação concedida por Guardião da Vida:
+
+- Não exige uma ação adicional.
+- Não consome Mana adicional.
+- Não constitui uma nova conjuração de magia.
+- Não ativa novamente Guardião da Vida ou Toque Restaurador.
+- Não permite ultrapassar seus Pontos de Vida máximos.
+
+A concessão de Pontos de Vida temporários não ativa esta habilidade.
+
+> **Exemplo:** uma magia possui potencial para restaurar 20 PV, mas o aliado perdeu apenas 8 PV. O druida recupera 4 PV, correspondentes à metade da cura efetiva.
 
 ### Sopro da Criação
 
 **Nível:** 14º.
 
-Uma vez por descanso longo, você pode liberar uma onda de renovação primordial.
+Uma vez por Descanso Longo, você pode liberar uma onda de renovação primordial.
 
-Todos os aliados em até 9 metros recuperam 3d8 + seu modificador de Sabedoria em pontos de vida.
+Como Ação, você restaura os Pontos de Vida de todos os seus aliados em um raio de 9 metros centrado em você.
+
+**Recuperação = 3d8 + modificador de Sabedoria.**
+
+Realize uma única rolagem de recuperação e aplique o resultado a cada aliado afetado.
+
+A recuperação de cada criatura respeita seus respectivos Pontos de Vida máximos.
+
+Esta habilidade:
+
+- Não exige o consumo de Pontos de Mana.
+- Não constitui conjuração de magia.
+- Não ativa Toque Restaurador ou Guardião da Vida.
+- Não restaura criaturas mortas à vida.
+
+A utilização é consumida no momento da ativação.
+
+Você recupera a utilização desta habilidade após concluir um Descanso Longo.
 
 > **Exemplo:** cercado por mortos-vivos, o grupo sente as flores brotarem sob seus pés enquanto feridas se fecham instantaneamente.
 
@@ -530,7 +639,17 @@ Todos os aliados em até 9 metros recuperam 3d8 + seu modificador de Sabedoria e
 
 Sua alma torna-se um santuário vivo.
 
-Aliados a até 3 metros de você recebem resistência a dano não mágico enquanto você permanecer consciente.
+Enquanto você permanecer consciente, seus aliados em um raio de 3 metros centrado em você recebem Resistência a danos de origem não mágica.
+
+A área de proteção acompanha seu deslocamento.
+
+O benefício é aplicado enquanto o aliado permanecer dentro da área e você estiver consciente.
+
+A Resistência é aplicada individualmente aos componentes de dano de origem não mágica, conforme as regras universais de resolução de dano.
+
+Essa Resistência não se acumula com outras Resistências aplicáveis ao mesmo componente de dano.
+
+A habilidade não exige ação, Mana ou Concentração mágica.
 
 > **Exemplo:** flechas e lâminas perdem força ao se aproximarem do círculo de proteção natural criado pelo druida.
 
@@ -559,7 +678,11 @@ Suas transformações são mais rápidas e brutais, e em combate lutam como verd
 
 **Nível:** 2º.
 
-Enquanto estiver em Forma Selvagem, você recebe +2 na CA, refletindo sua agilidade bestial.
+Enquanto estiver em Forma Selvagem, você recebe +2 na Classe de Armadura, refletindo sua agilidade bestial.
+
+Esse bônus é aplicado à Classe de Armadura atual da forma assumida, respeitando as demais regras de cálculo e modificadores de CA.
+
+O benefício permanece ativo durante toda a transformação e termina quando Forma Selvagem é encerrada.
 
 > **Exemplo:** transformado em lobo, o druida esquiva de golpes que acertariam qualquer humano comum.
 
@@ -567,7 +690,19 @@ Enquanto estiver em Forma Selvagem, você recebe +2 na CA, refletindo sua agilid
 
 **Nível:** 6º.
 
-Seus ataques naturais na Forma Selvagem causam +1d8 de dano adicional do seu elemento.
+Seus ataques naturais na Forma Selvagem são fortalecidos pela Essência Arcana.
+
+Sempre que acertar um ataque natural concedido pela forma assumida, você causa +1d8 de dano adicional correspondente ao seu elemento escolhido.
+
+Esse dano:
+
+- É aplicado uma única vez por ataque natural que acertar.
+- É considerado um componente adicional de dano de origem mágica.
+- Não transforma automaticamente os demais componentes do ataque em dano de origem mágica.
+- Não exige o consumo de Mana.
+- Não constitui conjuração de magia.
+
+As regras universais de tipos de dano, acertos críticos, Resistências, Vulnerabilidades e Imunidades permanecem aplicáveis.
 
 > **Exemplo:** um druida do elemento fogo rasga um inimigo e as marcas das garras ardem como brasas vivas.
 
@@ -575,12 +710,30 @@ Seus ataques naturais na Forma Selvagem causam +1d8 de dano adicional do seu ele
 
 **Nível:** 14º.
 
-Suas formas tornam-se maiores e mais imponentes.
+Suas formas tornam-se mais imponentes e poderosas.
 
 Ao assumir Forma Selvagem, você recebe:
 
-- +10 PV temporários.
-- +3 metros de deslocamento.
+- +10 Pontos de Vida temporários.
+- +3 metros em cada modalidade de deslocamento disponível na forma assumida.
+
+#### Pontos de Vida Temporários
+
+O bônus de 10 Pontos de Vida temporários integra diretamente a reserva concedida por Forma Selvagem.
+
+**PV temporários = 2d8 + nível de Druida + 10.**
+
+Esse bônus não constitui uma reserva independente de Pontos de Vida temporários.
+
+#### Deslocamento
+
+O aumento de deslocamento permanece ativo enquanto durar a transformação.
+
+Esse benefício não concede modalidades de deslocamento que a forma assumida não possua.
+
+A habilidade não altera automaticamente o tamanho real, espaço ocupado ou alcance da besta.
+
+Todos os benefícios concedidos por Espírito Alfa terminam quando Forma Selvagem é encerrada.
 
 > **Exemplo:** a pantera em que você se transforma agora parece uma criatura lendária, capaz de saltar sobre muralhas.
 
@@ -588,9 +741,24 @@ Ao assumir Forma Selvagem, você recebe:
 
 **Nível:** 18º.
 
-Uma vez por descanso longo, ao entrar em Forma Selvagem você pode marcar um inimigo.
+Uma vez por Descanso Longo, ao assumir Forma Selvagem, você pode marcar uma criatura hostil que consiga perceber visualmente.
 
-Durante 3 turnos, seus ataques contra ele têm vantagem.
+A marcação ocorre como parte da ativação de Forma Selvagem e não exige uma ação ou custo de Mana adicional.
+
+Enquanto a marca estiver ativa, suas jogadas de ataque contra a criatura marcada possuem vantagem.
+
+A marca permanece ativa até o início do terceiro turno próprio seguinte ao turno de ativação.
+
+A marca termina antecipadamente caso:
+
+- Forma Selvagem seja encerrada.
+- A criatura marcada morra.
+
+A marca não pode ser transferida para outra criatura.
+
+A utilização é consumida no momento da marcação, independentemente de sua duração efetiva.
+
+Você recupera a utilização desta habilidade após concluir um Descanso Longo.
 
 > **Exemplo:** o druida fixa os olhos no líder orc; a presa está escolhida e não há fuga possível.
 
@@ -619,7 +787,22 @@ Civilizações os temem, pois sabem que a natureza não negocia.
 
 **Nível:** 2º.
 
-Magias ligadas a vento, raio, fogo intenso, gelo ou chuva custam –1 PM (mínimo 1).
+Sua conexão com os fenômenos naturais permite conduzir a Essência Arcana com maior eficiência.
+
+Magias ligadas a vento, raio, fogo intenso, gelo ou chuva possuem seu custo de conjuração reduzido em 1 PM, até o mínimo de 1 PM.
+
+A classificação da magia deve considerar seus efeitos e sua manifestação natural, conforme sua descrição aprovada pelo Mestre.
+
+Essa redução:
+
+- É aplicada uma única vez por conjuração.
+- Não altera o Círculo da magia.
+- Não se aplica automaticamente aos custos posteriores de sustentação ou manutenção.
+- Pode ser acumulada com Caminho Elemental quando a magia atender aos requisitos de ambas as habilidades.
+
+O custo final dessa combinação não pode ser inferior a 1 PM.
+
+A compatibilidade com outras fontes de redução de custo segue as regras universais de magia e as regras específicas das habilidades envolvidas.
 
 > **Exemplo:** conjurar relâmpagos torna-se tão natural quanto respirar antes de uma tempestade.
 
@@ -627,17 +810,61 @@ Magias ligadas a vento, raio, fogo intenso, gelo ou chuva custam –1 PM (mínim
 
 **Nível:** 6º.
 
-Adicione seu modificador de Inteligência ao dano de magias climáticas ou destrutivas.
+Sua compreensão dos fenômenos naturais fortalece o poder destrutivo de suas magias.
 
-> **Exemplo:** o raio invocado pelo druida carrega não só energia, mas também sua própria astúcia.
+Adicione seu modificador de Sabedoria ao dano de suas magias climáticas ou destrutivas.
+
+O bônus concedido por esta habilidade não pode ser inferior a zero.
+
+Esse benefício:
+
+- Pode ser aplicado uma vez por alvo em cada conjuração.
+- Não é multiplicado pela quantidade de projéteis que atinjam o mesmo alvo.
+- Não se repete automaticamente em cada resolução de dano de uma magia persistente.
+- Não constitui uma nova fonte independente de dano.
+- Não exige o consumo de Mana adicional.
+
+O bônus integra um componente de dano válido da magia e segue as regras universais de resolução de dano.
+
+A classificação da magia como climática ou destrutiva deve considerar sua descrição e seus efeitos aprovados pelo Mestre.
+
+> **Exemplo:** o raio invocado pelo druida carrega não apenas energia, mas também sua profunda conexão com a natureza.
 
 ### Avatar da Tormenta
 
 **Nível:** 14º.
 
-Você recebe resistência a dano de raio e vento.
+Seu corpo torna-se capaz de absorver parte da energia das tempestades.
 
-Sempre que sofrer esse tipo de dano, recupera 1 PM.
+#### Resistências Elementais
+
+Você recebe Resistência aos seguintes tipos de dano:
+
+- Raio.
+- Vento.
+
+Essas Resistências não se acumulam com outras Resistências aplicáveis ao mesmo componente de dano.
+
+#### Absorção da Tormenta
+
+Quando sofrer efetivamente dano de Raio ou Vento causado por uma criatura hostil durante um combate real, você recupera 1 PM.
+
+A recuperação:
+
+- Pode ocorrer apenas uma vez entre o início de um turno próprio e o início do próximo.
+- Recupera sua disponibilidade no início de cada turno próprio.
+- Não exige Ação, Ação Bônus, Reação ou Interação Livre.
+- Não permite ultrapassar seus Pontos de Mana máximos.
+
+A habilidade somente é ativada após a resolução das reduções, Resistências, Imunidades e demais modificadores aplicáveis ao dano.
+
+Caso nenhum componente de dano de Raio ou Vento resulte em dano efetivamente sofrido, a habilidade não é ativada.
+
+Danos absorvidos por Pontos de Vida temporários são considerados danos efetivamente sofridos para esta finalidade.
+
+Danos autoinfligidos, provocados por aliados ou produzidos deliberadamente para recuperar Mana não ativam esta habilidade.
+
+As utilizações não podem ser acumuladas.
 
 > **Exemplo:** atingido por um relâmpago inimigo, o druida sorri, a tempestade o alimenta.
 
@@ -645,9 +872,32 @@ Sempre que sofrer esse tipo de dano, recupera 1 PM.
 
 **Nível:** 18º.
 
-Uma vez por descanso longo, você pode maximizar o dano de uma magia (todos os dados assumem valor máximo).
+Você alcança o domínio máximo da força destrutiva da natureza.
 
-> **Exemplo:** em vez de rolar 8d6, o feitiço causa 48 de dano automaticamente, como o golpe perfeito de um furacão.
+Uma vez por Descanso Longo, antes de realizar uma rolagem de dano de uma magia conjurada por você, você pode escolher maximizar os dados de dano dessa resolução.
+
+Todos os dados de dano pertencentes à magia nessa resolução assumem seus respectivos valores máximos.
+
+Os modificadores fixos de dano são aplicados normalmente.
+
+Caso uma mesma rolagem de dano seja utilizada contra múltiplos alvos, todos esses alvos são afetados pelo resultado maximizado.
+
+Em magias que possuam múltiplas resoluções de dano independentes ou efeitos persistentes, a maximização se aplica exclusivamente à resolução escolhida.
+
+Esta habilidade:
+
+- Não maximiza dados de cura.
+- Não maximiza automaticamente dados adicionais provenientes de outras habilidades.
+- Não garante acertos automáticos.
+- Não transforma ataques em acertos críticos.
+- Não ignora testes de resistência, reduções de dano, Resistências ou Imunidades.
+- Não exige Mana ou uma ação adicional.
+
+A utilização é consumida no momento em que a maximização é aplicada.
+
+Você recupera a utilização desta habilidade após concluir um Descanso Longo.
+
+> **Exemplo:** em vez de rolar 8d6, o feitiço possui um resultado de 48 nos dados de dano, antes da aplicação dos demais modificadores.
 
 ---
 
@@ -674,7 +924,23 @@ Em batalha, transformam o terreno em aliado, erguendo muralhas de casca e aprisi
 
 **Nível:** 2º.
 
-Inimigos que se movem a até 3 metros de você tratam o terreno como difícil.
+Sua conexão com o solo dificulta a aproximação de invasores.
+
+Criaturas hostis que utilizem deslocamento sobre o terreno em um raio de 3 metros centrado em você tratam a área como terreno difícil.
+
+A área acompanha seu deslocamento.
+
+O benefício:
+
+- Afeta somente o deslocamento realizado dentro da área.
+- Não afeta você ou seus aliados.
+- Não afeta criaturas que atravessem a área sem utilizar o terreno.
+- Não acumula penalidades com outras fontes de terreno difícil.
+- Não provoca dano ou aplica condições adicionais.
+
+Criaturas capazes de ignorar o terreno difícil podem fazê-lo conforme suas respectivas habilidades.
+
+A habilidade não exige ação, Mana ou Concentração mágica.
 
 > **Exemplo:** raízes surgem sob os pés dos invasores, retardando seu avanço.
 
@@ -682,7 +948,22 @@ Inimigos que se movem a até 3 metros de você tratam o terreno como difícil.
 
 **Nível:** 6º.
 
-Você pode gastar 2 PM para receber +2 na CA por 2 turnos, quando cascas e pedras envolvem seu corpo.
+Você envolve seu corpo em cascas, raízes e pedras protetoras.
+
+Como Ação Bônus, você pode gastar 2 PM para receber +2 na Classe de Armadura.
+
+O benefício permanece ativo até o início do segundo turno próprio seguinte ao turno de ativação.
+
+Fora de combate, a duração corresponde a 12 segundos.
+
+Essa habilidade:
+
+- Não constitui conjuração de magia.
+- Não exige Concentração mágica.
+- Não constitui uma armadura equipada.
+- Não acumula seu bônus consigo mesma.
+
+Caso seja ativada novamente enquanto estiver ativa, seu custo é consumido normalmente e sua duração é renovada, sem aumentar o bônus concedido.
 
 > **Exemplo:** flechas cravam na crosta vegetal que se forma sobre o druida.
 
@@ -690,7 +971,19 @@ Você pode gastar 2 PM para receber +2 na CA por 2 turnos, quando cascas e pedra
 
 **Nível:** 14º.
 
-Inimigos têm desvantagem no primeiro teste de resistência contra suas magias de controle de terreno.
+Seu domínio sobre o terreno dificulta a resistência dos inimigos às suas magias.
+
+Criaturas hostis possuem desvantagem no primeiro teste de resistência que realizarem contra cada magia de controle territorial conjurada por você.
+
+Esse benefício é aplicado individualmente a cada criatura afetada por cada conjuração.
+
+Testes de resistência posteriores realizados pela mesma criatura contra a mesma conjuração não recebem novamente essa desvantagem.
+
+A classificação de uma magia como controle territorial deve considerar seus efeitos aprovados pelo Mestre, incluindo a manipulação do terreno e a restrição de movimentação através do ambiente.
+
+A habilidade não concede desvantagem a testes que não estejam relacionados à resolução da magia.
+
+As regras universais de vantagem, desvantagem, testes de resistência e Imunidades permanecem aplicáveis.
 
 > **Exemplo:** o feitiço de aprisionar torna-se quase impossível de resistir.
 
@@ -698,7 +991,26 @@ Inimigos têm desvantagem no primeiro teste de resistência contra suas magias d
 
 **Nível:** 18º.
 
-Você e aliados próximos recebem redução de dano igual ao seu modificador de Sabedoria.
+Sua presença transforma o ambiente em uma fortaleza viva.
+
+Enquanto permanecer consciente, você e seus aliados em um raio de 3 metros centrado em você recebem redução numérica geral de dano igual ao seu modificador de Sabedoria.
+
+O valor da redução não pode ser inferior a zero.
+
+A área de proteção acompanha seu deslocamento.
+
+A redução:
+
+- É aplicada uma única vez por ocorrência de dano para cada criatura protegida.
+- Não é aplicada separadamente a cada componente de dano da mesma ocorrência.
+- Segue a ordem universal de resolução de dano.
+- Respeita as regras universais de distribuição de reduções entre diferentes componentes de dano.
+- Não reduz o dano abaixo de zero.
+- Não se acumula com outra aplicação de Fortaleza Natural sobre a mesma criatura.
+
+A habilidade não exige ação, Mana ou Concentração mágica.
+
+O benefício termina para um aliado quando ele deixa a área de proteção ou quando você deixa de estar consciente.
 
 > **Exemplo:** golpes inimigos perdem força como se atingissem um antigo carvalho.
 
