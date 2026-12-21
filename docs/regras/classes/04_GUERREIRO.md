@@ -86,15 +86,27 @@ Você não pode escolher o mesmo estilo mais de uma vez, mesmo que outra caracte
 
 #### Arquearia
 
-Você recebe +2 nas jogadas de ataque realizadas com armas de ataque à distância.
+Você recebe +2 nas jogadas de ataque realizadas com armas classificadas como armas de ataque à distância.
+
+Esse benefício não se aplica automaticamente a armas corpo a corpo utilizadas através de arremesso, ataques desarmados ou ataques mágicos que não utilizem uma arma de ataque à distância.
 
 #### Combate com Armas Grandes
 
-Quando você rolar 1 ou 2 em um dado de dano de um ataque corpo a corpo realizado com uma arma de duas mãos ou versátil empunhada com ambas as mãos, você pode rolar novamente esse dado e utilizar o novo resultado.
+Quando você rolar 1 ou 2 em um dado de dano de um ataque corpo a corpo realizado com uma arma de duas mãos ou versátil empunhada com ambas as mãos, você pode rolar novamente esse dado.
+
+Cada dado elegível pode ser rolado novamente apenas uma vez através desta característica, devendo ser utilizado o novo resultado.
+
+Esse benefício se aplica aos dados de dano da própria arma, incluindo seus dados adicionais provenientes de um acerto crítico.
+
+Dados adicionais provenientes de magias, habilidades ou outros efeitos independentes não recebem automaticamente esse benefício.
 
 #### Combate com Duas Armas
 
-Quando estiver lutando com uma arma em cada mão, você pode adicionar o modificador do atributo utilizado no ataque ao dano do ataque realizado com a arma secundária.
+Quando realizar um ataque válido com a arma secundária através das regras de combate com duas armas, você pode adicionar ao dano desse ataque o modificador do atributo utilizado na jogada de ataque.
+
+Os requisitos de empunhadura, propriedades das armas e economia de ações estabelecidos pelas regras universais de combate com duas armas permanecem aplicáveis.
+
+Esta característica não concede ataques adicionais por si própria.
 
 #### Defesa
 
@@ -102,13 +114,19 @@ Enquanto estiver usando armadura, você recebe +1 na Classe de Armadura.
 
 #### Duelismo
 
-Quando estiver empunhando uma única arma corpo a corpo em uma mão e nenhuma outra arma, você recebe +2 nas jogadas de dano com essa arma.
+Quando estiver empunhando uma única arma corpo a corpo em uma mão e nenhuma outra arma, você recebe +2 nas jogadas de dano dos ataques realizados com essa arma.
+
+Empunhar um escudo na outra mão não impede a aplicação deste benefício.
 
 #### Proteção
 
-Quando uma criatura que você possa ver atacar um alvo a até 1,5 metro de você, você pode usar sua reação para impor desvantagem na jogada de ataque.
+Quando uma criatura que você possa ver realizar um ataque contra outra criatura localizada a até 1,5 metro de você, você pode utilizar sua Reação para impor desvantagem à jogada de ataque.
 
-Você deve estar empunhando um escudo.
+Você deve estar empunhando um escudo e possuir uma Reação disponível.
+
+A utilização deve ser declarada antes da realização da jogada de ataque.
+
+Esta característica não pode ser utilizada para proteger você mesmo.
 
 ### 2.2. Foco de Combate
 
@@ -116,25 +134,45 @@ Você deve estar empunhando um escudo.
 
 Você aprende a canalizar sua concentração em combate através da Essência Arcana.
 
-Como ação bônus, você pode gastar 1 PM para assumir um dos focos abaixo até o início do seu próximo turno:
+Durante seu turno, você pode utilizar uma Ação Bônus e gastar 1 PM para assumir um dos focos abaixo até o início do seu próximo turno:
 
 | Foco | Benefício |
 |---|---|
-| Ofensivo | Recebe +2 nas jogadas de dano. |
+| Ofensivo | Recebe +2 no dano de cada ataque bem-sucedido realizado com uma arma ou através de um ataque desarmado. |
 | Defensivo | Recebe +2 na Classe de Armadura. |
-| Preciso | Recebe +2 nas jogadas de ataque. |
+| Preciso | Recebe +2 nas jogadas de ataque realizadas com armas ou através de ataques desarmados. |
 
 Você pode manter apenas um foco ativo por vez.
 
+Caso ative outro foco enquanto possuir um foco ativo, o benefício anterior é encerrado imediatamente.
+
+O bônus do Foco Ofensivo é aplicado uma única vez por ataque bem-sucedido, independentemente da quantidade de componentes de dano desse ataque.
+
+Os focos Ofensivo e Preciso não concedem benefícios a ataques mágicos que não constituam ataques com armas ou ataques desarmados.
+
+Foco de Combate não constitui conjuração de magia e não exige Concentração mágica.
+
+A Mana é consumida no momento da ativação.
+
+Fora de combate, a duração correspondente de um foco é de 6 segundos.
+
 ### 2.3. Retomar o Fôlego
+
+**Nível:** 1º.
 
 Você possui uma reserva limitada de resistência física capaz de mantê-lo lutando mesmo após ferimentos severos.
 
-No seu turno, você pode usar uma ação bônus para recuperar pontos de vida iguais a:
+Durante seu turno, você pode utilizar uma Ação Bônus para recuperar pontos de vida iguais a:
 
 **1d10 + nível de Guerreiro.**
 
-Após utilizar esta característica, você deve terminar um descanso curto ou longo para utilizá-la novamente.
+A recuperação não pode elevar seus pontos de vida atuais acima dos seus pontos de vida máximos.
+
+Esta característica não constitui cura mágica, não consome Mana e não exige Concentração.
+
+Você possui uma utilização desta característica e recupera sua utilização ao concluir um Descanso Curto ou Longo válido.
+
+A utilização é consumida no momento da ativação.
 
 ### 2.4. Surto de Ação
 
@@ -142,11 +180,33 @@ Após utilizar esta característica, você deve terminar um descanso curto ou lo
 
 Você aprende a ultrapassar seus limites por um breve instante.
 
-Em seu turno, você pode realizar uma ação adicional completa além da sua ação normal e ação bônus.
+Durante seu turno, você pode utilizar esta característica para obter uma Ação adicional completa, além da sua Ação normal.
 
-Após utilizar esta característica, você deve terminar um descanso curto ou longo para utilizá-la novamente.
+A ativação de Surto de Ação não exige uma Ação, Ação Bônus, Reação ou Interação Livre.
 
-A partir do 17º nível, você pode utilizar esta característica duas vezes entre descansos, mas apenas uma vez por turno.
+A Ação adicional pode ser utilizada para realizar qualquer Ação válida cujos requisitos sejam atendidos.
+
+Caso seja utilizada para realizar uma Ação de Ataque, os benefícios aplicáveis de Ataque Extra são utilizados normalmente.
+
+Surto de Ação não concede:
+
+- Uma Ação Bônus adicional.
+- Uma Reação adicional.
+- Uma Interação Livre adicional.
+- Deslocamento adicional por si próprio.
+- Permissão para ultrapassar os limites universais de conjuração ou de outras habilidades.
+
+A Ação adicional deve ser utilizada durante o mesmo turno em que foi concedida e não pode ser armazenada para turnos posteriores.
+
+Você possui uma utilização desta característica.
+
+A partir do 17º nível, você passa a possuir duas utilizações.
+
+Independentemente da quantidade de utilizações disponíveis, Surto de Ação pode ser ativado apenas uma vez por turno próprio.
+
+Você recupera todas as utilizações ao concluir um Descanso Curto ou Longo válido.
+
+A utilização é consumida no momento da ativação.
 
 ### 2.5. Arquétipo Marcial
 
@@ -180,7 +240,7 @@ Como padrão, você não pode elevar um atributo acima de 20 com esta caracterí
 
 **Nível:** 5º.
 
-Você pode atacar duas vezes, em vez de uma, sempre que realizar a ação de Ataque no seu turno.
+Você pode realizar dois ataques, em vez de um, sempre que realizar uma Ação de Ataque durante seu turno.
 
 O número de ataques aumenta conforme a tabela:
 
@@ -190,19 +250,68 @@ O número de ataques aumenta conforme a tabela:
 | 11–19 | 3 |
 | 20 | 4 |
 
+O número indicado na tabela representa a quantidade total de ataques concedidos por cada Ação de Ataque, antes da aplicação de outras características compatíveis.
+
+Caso realize mais de uma Ação de Ataque durante seu turno, como através de Surto de Ação, os benefícios desta característica são aplicados separadamente a cada uma delas.
+
+Cada ataque deve respeitar individualmente seus requisitos de alcance, alvo, equipamento, munição e demais regras aplicáveis.
+
+Ataque Extra não se aplica automaticamente a:
+
+- Ataques realizados através de uma Ação Bônus.
+- Ataques realizados através de uma Reação.
+- Ataques de oportunidade.
+- Ataques realizados através da Ação Preparar.
+- Ataques adicionais que não constituam uma nova Ação de Ataque.
+- Ações próprias de outras habilidades.
+
+Exceções dependem de uma regra específica que permita expressamente essa aplicação.
+
 ### 2.8. Pressão de Combate
 
 **Nível:** 6º.
 
 Sua presença ofensiva começa a dominar o ritmo da batalha.
 
-Quando você acertar um ataque, pode gastar 1 PM para aplicar um dos efeitos abaixo ao alvo:
+Quando acertar uma criatura através de um ataque com arma ou ataque desarmado, você pode gastar 1 PM para aplicar um dos efeitos abaixo ao alvo.
 
-- Reduzir o deslocamento do alvo em 3 metros até o início do próximo turno dele.
-- Empurrar o alvo em até 1,5 metro.
-- Impor –1 na próxima jogada de ataque do alvo até o início do próximo turno dele.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-Você pode aplicar apenas um efeito por ataque.
+#### Redução de Deslocamento
+
+Reduz o deslocamento do alvo em 3 metros até o início do próximo turno dele.
+
+O deslocamento não pode ser reduzido abaixo de zero.
+
+Aplicações sucessivas deste efeito provenientes de Pressão de Combate não acumulam seus valores, apenas renovam sua duração.
+
+#### Empurrão
+
+Empurra o alvo em até 1,5 metro, afastando-o de você.
+
+O empurrão respeita as regras universais de movimentação forçada, obstáculos e demais limitações aplicáveis.
+
+Aplicações sucessivas deste efeito podem provocar novos deslocamentos forçados.
+
+#### Penalidade Ofensiva
+
+Impõe –1 à próxima jogada de ataque realizada pelo alvo antes do início do próximo turno dele.
+
+O efeito é encerrado após sua aplicação à jogada de ataque ou quando sua duração terminar, o que ocorrer primeiro.
+
+Aplicações sucessivas deste efeito provenientes de Pressão de Combate não acumulam seus valores, apenas renovam sua duração.
+
+#### Regras de Utilização
+
+- Você pode ativar Pressão de Combate apenas uma vez por ataque bem-sucedido.
+- Cada ativação consome 1 PM.
+- Apenas um dos efeitos pode ser escolhido por ativação.
+- Efeitos diferentes podem coexistir sobre o mesmo alvo.
+- Ataques diferentes podem ativar esta característica separadamente.
+- A ativação não exige uma Ação, Ação Bônus ou Reação adicional.
+- Esta característica não constitui conjuração de magia e não exige Concentração.
+
+A Mana é consumida no momento da ativação.
 
 ### 2.9. Indomável
 
@@ -210,11 +319,17 @@ Você pode aplicar apenas um efeito por ataque.
 
 Sua determinação permite superar efeitos que derrubariam outros combatentes.
 
-Quando falhar em um teste de resistência, você pode rolá-lo novamente, devendo utilizar o novo resultado.
+Quando falhar em um teste de resistência, você pode utilizar esta característica para realizar novamente o teste.
 
-Após usar esta característica, você deve terminar um descanso longo para utilizá-la novamente.
+A utilização deve ser declarada após a confirmação da falha, mas antes da aplicação de suas consequências.
 
-A quantidade de utilizações entre descansos aumenta conforme a tabela:
+Você deve utilizar o novo resultado, mesmo que seja inferior ao anterior.
+
+Esta característica não exige uma Ação, Ação Bônus, Reação ou consumo de Mana.
+
+Indomável pode ser utilizado apenas uma vez sobre o mesmo teste de resistência.
+
+A quantidade máxima de utilizações aumenta conforme a tabela:
 
 | Nível | Utilizações |
 |---|---:|
@@ -222,16 +337,36 @@ A quantidade de utilizações entre descansos aumenta conforme a tabela:
 | 13–16 | 2 |
 | 17–20 | 3 |
 
+Cada ativação consome uma utilização, independentemente do resultado do novo teste.
+
+Você recupera todas as utilizações ao concluir um Descanso Longo válido.
+
 ### 2.10. Resistência de Guerra
 
 **Nível:** 13º.
 
 Anos de combate constante transformam seu corpo em uma verdadeira fortaleza.
 
-Enquanto estiver com mais da metade dos seus pontos de vida máximos:
+Enquanto possuir mais da metade dos seus pontos de vida máximos em pontos de vida atuais:
 
 - Você recebe +1 na Classe de Armadura.
-- Reduz todo dano recebido em 2.
+- Você recebe redução de dano igual a 2.
+
+O bônus de Classe de Armadura permanece ativo enquanto o requisito de pontos de vida for atendido.
+
+Para determinar a aplicação da redução de dano, seus pontos de vida atuais são verificados imediatamente antes da resolução da ocorrência de dano.
+
+Caso o requisito seja atendido nesse momento, a redução é aplicada mesmo que o dano resultante reduza seus pontos de vida para metade ou menos do valor máximo.
+
+A redução é aplicada uma única vez por ocorrência de dano, independentemente da quantidade de componentes de dano envolvidos.
+
+A ordem de aplicação e a distribuição da redução entre componentes seguem as regras universais de resolução de dano.
+
+O dano não pode ser reduzido abaixo de zero.
+
+Pontos de vida temporários não são considerados para determinar se o requisito de pontos de vida atuais foi atendido.
+
+Esta característica é passiva e não exige ações, consumo de Mana ou Concentração.
 
 ### 2.11. Presença de Veterano
 
@@ -239,7 +374,17 @@ Enquanto estiver com mais da metade dos seus pontos de vida máximos:
 
 Sua postura em batalha impõe hesitação até mesmo em inimigos experientes.
 
-A primeira criatura que atacar você a cada turno sofre –2 na jogada de ataque.
+A primeira jogada de ataque realizada por cada criatura contra você durante um turno recebe uma penalidade de –2.
+
+A penalidade é aplicada independentemente de o ataque resultar em acerto ou erro.
+
+Ataques posteriores realizados pela mesma criatura contra você durante aquele mesmo turno não recebem novamente essa penalidade.
+
+Criaturas diferentes podem sofrer essa penalidade durante o mesmo turno, cada uma em sua primeira jogada de ataque contra você.
+
+O controle da aplicação é reiniciado a cada novo turno.
+
+Esta característica é passiva e não exige uma Ação, Ação Bônus, Reação, consumo de Mana ou Concentração.
 
 ### 2.12. Mestre de Guerra
 
@@ -247,9 +392,31 @@ A primeira criatura que atacar você a cada turno sofre –2 na jogada de ataque
 
 Sua habilidade marcial alcança o ápice.
 
-Sempre que rolar iniciativa, você recupera um uso de Surto de Ação caso não tenha nenhum restante.
+#### Recuperação de Surto de Ação
 
-Além disso, quando utilizar Surto de Ação, você pode realizar um ataque adicional durante esse turno.
+Quando rolar iniciativa ao ingressar em um combate real, caso não possua nenhuma utilização restante de Surto de Ação, você recupera uma utilização.
+
+Caso possua pelo menos uma utilização disponível, nenhuma utilização adicional é recuperada.
+
+Rolagens de iniciativa realizadas artificialmente, sem uma situação real de combate, não ativam este benefício.
+
+#### Ataque Adicional
+
+Quando ativar Surto de Ação, você pode realizar um ataque adicional com uma arma ou através de um ataque desarmado durante aquele mesmo turno.
+
+Esse ataque:
+
+- Não exige uma Ação, Ação Bônus ou Reação adicional.
+- Não constitui uma nova Ação de Ataque.
+- Não recebe os benefícios de Ataque Extra.
+- Deve respeitar os requisitos normais do ataque realizado.
+- Pode receber os benefícios de outras características compatíveis.
+
+O ataque adicional pode ser realizado independentemente da finalidade escolhida para a Ação concedida por Surto de Ação.
+
+Você pode realizar apenas um ataque adicional através desta característica por ativação de Surto de Ação.
+
+Caso não seja realizado durante o turno em que foi concedido, o ataque adicional é perdido.
 
 ---
 
@@ -287,7 +454,13 @@ Enquanto outros estudam formas alternativas de poder, o Campeão prova que a mae
 
 Seus ataques se tornam mais letais.
 
-Seus ataques com armas passam a causar acerto crítico com resultados 19 ou 20 no d20.
+Seus ataques com armas passam a causar acerto crítico com resultados naturais de 19 ou 20 no d20.
+
+A margem de acerto crítico concedida por esta característica segue as regras universais de acertos críticos estabelecidas no Capítulo 7 — Combate.
+
+Caso existam outras margens de acerto crítico aplicáveis ao mesmo ataque, utiliza-se a margem mais abrangente, salvo quando uma regra específica permitir expressamente outra interação.
+
+Esta característica não amplia automaticamente a margem de acerto crítico de ataques desarmados ou ataques mágicos que não constituam ataques com armas.
 
 ### Atletismo Extraordinário
 
@@ -295,19 +468,34 @@ Seus ataques com armas passam a causar acerto crítico com resultados 19 ou 20 n
 
 Seu condicionamento físico ultrapassa os limites comuns.
 
-Você adiciona metade do seu bônus de proficiência (arredondado para cima) em qualquer teste de Força, Destreza ou Constituição no qual já não adicione seu bônus de proficiência.
+Você adiciona metade do seu bônus de proficiência, arredondado para cima, aos testes de atributo de Força, Destreza ou Constituição nos quais ainda não aplique seu bônus de proficiência.
 
-Além disso, quando realizar um salto longo com corrida, a distância do salto aumenta em metros igual a:
+Esse benefício também se aplica aos testes de perícias associados a esses atributos, desde que o bônus de proficiência ainda não esteja sendo utilizado.
 
-**0,3 × modificador de Força.**
+Esta característica não se aplica a:
+
+- Jogadas de ataque.
+- Jogadas de dano.
+- Testes de resistência.
+- Testes que já recebam seu bônus de proficiência, integral ou parcialmente.
+
+Além disso, quando realizar um salto longo com corrida, a distância máxima do salto aumenta em metros conforme a fórmula:
+
+**Distância adicional = 0,3 × modificador de Força (mínimo de 0 metro).**
+
+Esse benefício não concede deslocamento adicional por si próprio.
+
+Os requisitos de corrida, deslocamento disponível e demais limitações estabelecidas pelas regras universais de salto permanecem aplicáveis.
 
 ### Estilo de Luta Adicional
 
 **Nível:** 10º.
 
-Você pode escolher um segundo Estilo de Luta dentre as opções disponíveis para a classe Guerreiro.
+Você pode escolher um segundo Estilo de Luta dentre as opções disponíveis na seção 2.1 — Estilo de Luta da classe Guerreiro.
 
-Você não pode escolher o mesmo estilo duas vezes.
+Você não pode escolher um estilo que já possua.
+
+Todas as regras, requisitos e limitações do estilo escolhido permanecem aplicáveis.
 
 ### Crítico Superior
 
@@ -315,7 +503,13 @@ Você não pode escolher o mesmo estilo duas vezes.
 
 Sua precisão em combate alcança um nível devastador.
 
-Seus ataques com armas passam a causar acerto crítico com resultados 18, 19 ou 20 no d20.
+Seus ataques com armas passam a causar acerto crítico com resultados naturais de 18, 19 ou 20 no d20.
+
+Esta característica substitui a margem de acerto crítico concedida por Crítico Aprimorado.
+
+As duas margens não são acumuladas.
+
+As regras universais de acertos críticos e as demais limitações estabelecidas em Crítico Aprimorado permanecem aplicáveis.
 
 ### Sobrevivente
 
@@ -323,11 +517,32 @@ Seus ataques com armas passam a causar acerto crítico com resultados 18, 19 ou 
 
 Sua resistência em batalha torna-se quase sobre-humana.
 
-No início de cada um dos seus turnos, caso esteja com menos da metade dos seus pontos de vida máximos e possua ao menos 1 ponto de vida, você recupera uma quantidade de vida igual a:
+No início de cada um dos seus turnos, caso possua pelo menos 1 ponto de vida e seus pontos de vida atuais sejam iguais ou inferiores à metade dos seus pontos de vida máximos, você recupera uma quantidade de pontos de vida igual a:
 
-**5 + modificador de Constituição.**
+**5 + modificador de Constituição (mínimo de 0).**
 
-Você não recebe este benefício enquanto estiver com 0 pontos de vida.
+A recuperação é aplicada integralmente quando o requisito é atendido, podendo elevar seus pontos de vida atuais acima da metade do valor máximo.
+
+Entretanto, a recuperação não pode elevar seus pontos de vida atuais acima dos seus pontos de vida máximos.
+
+Pontos de vida temporários não são considerados para determinar se o requisito de pontos de vida atuais foi atendido.
+
+Fora de combate, esta característica pode ser aplicada a cada 6 segundos decorridos, desde que seus requisitos permaneçam atendidos.
+
+A aplicação fora de combate não exige rolagens de iniciativa.
+
+A recuperação fora de combate e a recuperação no início do turno representam a mesma característica e não podem ser utilizadas simultaneamente para duplicar a recuperação dentro do mesmo intervalo.
+
+Esta característica:
+
+- Não exige uma Ação, Ação Bônus ou Reação.
+- Não consome Mana.
+- Não exige Concentração.
+- Não constitui cura mágica.
+- Não recupera pontos de vida temporários.
+- Não concede recuperação enquanto você possuir 0 pontos de vida.
+
+O benefício é encerrado automaticamente quando seus requisitos deixam de ser atendidos, podendo voltar a ser aplicado quando forem atendidos novamente.
 
 ---
 
