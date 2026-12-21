@@ -196,7 +196,9 @@ Você escolhe um arquétipo que representa sua especialização em combate:
 - Atirador de Supressão.
 - Atirador de Combate Próximo.
 
-Seu arquétipo concede habilidades no 3º nível e novamente no 7º, 10º, 15º e 18º níveis.
+Seu arquétipo concede duas habilidades no 3º nível, quando é escolhido, e uma habilidade adicional em cada um dos seguintes níveis: 7º, 10º, 15º e 18º.
+
+As habilidades concedidas em cada nível são determinadas pela tabela de progressão do arquétipo escolhido.
 
 ### 3.7. Incremento no Valor de Habilidade
 
@@ -483,7 +485,7 @@ Diferente do Atirador de Elite, que busca precisão absoluta, o Atirador de Supr
 
 | Nível | Habilidade |
 |---|---|
-| 1 | Fogo de Pressão |
+| 3 | Fogo de Pressão |
 | 3 | Tiro Amedrontador |
 | 7 | Zona de Supressão |
 | 10 | Controle Absoluto |
@@ -492,7 +494,7 @@ Diferente do Atirador de Elite, que busca precisão absoluta, o Atirador de Supr
 
 ### Fogo de Pressão
 
-**Nível:** 1º.
+**Nível:** 3º.
 
 Seus disparos dificultam a movimentação e a ofensiva dos inimigos.
 
@@ -612,16 +614,16 @@ Seu estilo combina mobilidade extrema, pressão constante e múltiplos disparos 
 
 | Nível | Habilidade |
 |---|---|
-| 1 | Tiro Rápido |
+| 3 | Tiro Rápido |
 | 3 | Reflexos Rápidos |
 | 7 | Ciclone de Balas |
-| 12 | Movimento Fluido |
+| 10 | Movimento Fluido |
 | 15 | Pressão Implacável |
 | 18 | Mestre em Combate Próximo |
 
 ### Tiro Rápido
 
-**Nível:** 1º.
+**Nível:** 3º.
 
 Sua velocidade de saque e disparo permite ofensivas rápidas antes que o inimigo consiga reagir.
 
@@ -669,7 +671,7 @@ Após usar esta habilidade, você não pode utilizá-la novamente até o início
 
 ### Movimento Fluido
 
-**Nível:** 12º.
+**Nível:** 10º.
 
 Seu combate se torna uma dança contínua entre disparos e deslocamentos.
 
