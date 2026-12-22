@@ -89,7 +89,7 @@ Você começa com o seguinte equipamento, além do equipamento concedido pelo se
 
 ## 3. Habilidades de Classe
 
-### 2.1. Estudo Arcano
+### 3.1. Estudo Arcano
 
 **Nível:** 1º.
 
@@ -121,7 +121,7 @@ A perda do grimório não remove automaticamente conhecimentos mágicos já adqu
 
 A reconstrução, substituição e recuperação de registros seguem as regras universais aplicáveis ao aprendizado e registro de magias.
 
-### 2.2. Conjuração Arcana
+### 3.2. Conjuração Arcana
 
 **Nível:** 1º.
 
@@ -182,7 +182,7 @@ A Conjuração Arcana segue as regras estabelecidas no Capítulo 5 — Magia, in
 
 Conjuração Arcana não permite ignorar essas regras, salvo quando uma característica estabelecer expressamente uma exceção.
 
-### 2.3. Afinidade Elemental
+### 3.3. Afinidade Elemental
 
 **Nível:** 1º.
 
@@ -217,7 +217,7 @@ A escolha de um tema narrativo não concede automaticamente acesso a novos eleme
 
 A aquisição e evolução de afinidades adicionais seguem exclusivamente as regras universais aplicáveis.
 
-### 2.4. Círculos de Magia
+### 3.4. Círculos de Magia
 
 Seu aprofundamento nos estudos arcanos permite acessar círculos de magia progressivamente mais complexos.
 
@@ -238,7 +238,7 @@ O desbloqueio de um círculo superior não elimina os custos, limitações ou re
 
 A criação, evolução e classificação das magias seguem as regras estabelecidas no Capítulo 5 — Magia.
 
-### 2.5. Caminho Arcano
+### 3.5. Caminho Arcano
 
 **Nível:** 3º.
 
@@ -280,7 +280,7 @@ Quando você atinge um dos níveis indicados, pode:
 
 Como padrão, você não pode elevar um valor de habilidade acima de 20 com essa característica.
 
-### 2.7. Recuperação Arcana
+### 3.7. Recuperação Arcana
 
 **Nível:** 5º.
 
@@ -302,7 +302,7 @@ A característica não permite receber múltiplas recuperações através de um 
 
 Recuperação Arcana não exige consumo de Mana e constitui uma exceção específica à ausência de recuperação convencional de Mana durante Descansos Curtos.
 
-### 2.8. Realidade Instável
+### 3.8. Realidade Instável
 
 **Nível:** 13º.
 
@@ -368,11 +368,17 @@ As duas magias devem possuir uma combinação válida conforme as regras univers
 
 Realidade Instável não permite manter uma terceira Concentração simultaneamente.
 
-Para estabelecer uma nova Concentração quando já estiver mantendo duas, você deverá encerrar pelo menos uma das anteriores.
+Caso já esteja mantendo duas Concentrações, você deverá escolher qual delas será substituída pela nova magia.
+
+A substituição segue as regras estabelecidas na subseção 17.5.6 do Capítulo 5 — Magia.
+
+A Concentração anterior somente será encerrada imediatamente antes de a nova manifestação entrar em vigor, após a validação dos recursos, requisitos e limites aplicáveis.
+
+Caso a nova conjuração seja interrompida ou cancelada antes desse momento, as Concentrações anteriores permanecem ativas, salvo quando outra regra determinar seu encerramento.
 
 A nova magia deverá respeitar os requisitos e custos aplicáveis à quantidade de Concentrações mantidas após sua conjuração.
 
-### 2.9. Avatar Arcano
+### 3.9. Avatar Arcano
 
 **Nível:** 20º.
 
