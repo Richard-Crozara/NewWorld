@@ -71,7 +71,7 @@ Como um Ladino, você adquire as seguintes características de classe.
 |---|---|
 | Armaduras | Armaduras leves |
 | Armas | Armas simples, bestas de mão, arcos longos, espadas longas, espadas curtas e rapieiras |
-| Ferramentas | Nenhuma |
+| Ferramentas | Ferramentas de ladão |
 | Testes de Resistência | Destreza e Inteligência |
 
 **Perícias:** escolha quatro dentre:
@@ -96,6 +96,7 @@ Você começa com o seguinte equipamento, além do equipamento concedido pelo se
 - (a) Um arco curto e uma aljava com 20 flechas ou (b) uma espada curta.
 - Armadura de couro.
 - Duas adagas.
+- Um conjunto de ferramentas de ladrão.
 
 **Riqueza Inicial:** 4d4 × 10 po.
 
@@ -107,21 +108,40 @@ Você começa com o seguinte equipamento, além do equipamento concedido pelo se
 
 **Níveis:** 1º e 6º.
 
-No 1º nível, escolha duas perícias nas quais você seja proficiente, ou uma perícia e ferramentas de ladrão.
+No 1º nível, escolha duas perícias nas quais você seja proficiente, ou uma perícia na qual seja proficiente e ferramentas de ladrão, desde que também possua proficiência com essas ferramentas.
 
-Seu bônus de proficiência é dobrado em qualquer teste realizado utilizando as proficiências escolhidas.
+Seu bônus de proficiência é dobrado nos testes de atributo realizados utilizando as proficiências escolhidas.
 
-No 6º nível, escolha mais duas proficiências para receber este benefício.
+No 6º nível, escolha mais duas proficiências elegíveis para receber este benefício.
+
+As escolhas devem corresponder a perícias ou ferramentas nas quais você já possua proficiência.
+
+Você não pode escolher novamente uma proficiência que já receba Especialização.
+
+Especialização dobra exclusivamente o bônus de proficiência aplicado ao teste, não o modificador de atributo, o resultado do d20 ou outros bônus.
+
+Múltiplas características que dobrem o bônus de proficiência não permitem multiplicá-lo repetidamente no mesmo teste.
+
+Esta característica não concede benefícios automáticos a jogadas de ataque, dano ou testes de resistência.
 
 ### 2.2. Astúcia Arcana
 
 O ladino utiliza a Essência Arcana de maneira prática, rápida e oportunista, incorporando pequenos efeitos sobrenaturais em técnicas furtivas, movimentação e ataques precisos.
 
-Você segue todas as regras gerais de magia apresentadas no Capítulo 3.3 — Magia, respeitando:
+Inteligência é seu atributo de conjuração.
 
+Quando uma magia utilizar seu atributo de conjuração para determinar sua Classe de Dificuldade ou seu modificador de ataque mágico, utilize o modificador de Inteligência conforme as fórmulas universais.
+
+Você segue as regras gerais apresentadas no Capítulo 5 — Magia, incluindo:
+
+- Afinidades e requisitos de acesso elemental.
 - Círculo máximo disponível por nível.
-- Custo em PM.
-- Limite de 1 magia por turno.
+- Aprendizado, criação e evolução de magias.
+- Custos em Pontos de Mana.
+- Limite de uma magia por turno, salvo exceções expressamente previstas.
+- Requisitos de Concentração.
+- Sustentação e manutenção de efeitos.
+- Limitações específicas de cada magia.
 
 As magias utilizadas por ladinos normalmente envolvem:
 
@@ -141,20 +161,58 @@ O ladino não pode aprender ou utilizar magias que:
 
 O Mestre possui a palavra final sobre a adequação temática de uma magia para esta classe.
 
+Astúcia Arcana não concede automaticamente acesso a magias, elementos ou círculos que ultrapassem os limites estabelecidos pelo sistema.
+
 ### 2.3. Ataque Furtivo
 
 **Nível:** 1º.
 
 Você aprende a explorar distrações e brechas na defesa de seus inimigos.
 
-Uma vez por turno, ao atingir uma criatura com uma arma de acuidade ou uma arma à distância, você pode causar dano adicional igual ao valor indicado na coluna Ataque Furtivo da tabela da classe.
+Uma vez por turno, quando acertar uma criatura com uma arma de acuidade ou uma arma à distância, você pode causar dano adicional igual ao valor indicado na coluna Ataque Furtivo da tabela da classe.
 
-Você pode aplicar esse dano adicional apenas se:
+#### Requisitos
+
+Você pode aplicar o dano adicional quando atender a pelo menos uma das seguintes condições:
 
 - Possuir vantagem na jogada de ataque; ou
-- Outro inimigo do alvo estiver a até 1,5 metro dele, desde que esse inimigo não esteja incapacitado e você não tenha desvantagem na jogada de ataque.
+- Outro inimigo do alvo estiver a até 1,5 metro dele, desde que esse inimigo não esteja Incapacitado e você não possua desvantagem na jogada de ataque.
 
-O dano adicional do Ataque Furtivo não multiplica efeitos mágicos, elementais ou adicionais concedidos por habilidades, itens ou encantamentos, a menos que uma característica diga o contrário.
+A avaliação de vantagem e desvantagem considera o resultado final das regras universais aplicáveis à jogada de ataque.
+
+Caso vantagem e desvantagem sejam anuladas, você ainda poderá utilizar Ataque Furtivo através da segunda condição, desde que seus requisitos sejam atendidos.
+
+Ataques desarmados e ataques mágicos que não utilizem uma arma elegível não recebem automaticamente os benefícios desta característica.
+
+#### Ativação
+
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
+
+Ataque Furtivo não exige uma Ação, Ação Bônus, Reação ou consumo adicional de Mana.
+
+O ataque que provoca sua ativação deve respeitar normalmente seus próprios requisitos e custos.
+
+#### Limite de Utilização
+
+Você pode utilizar Ataque Furtivo apenas uma vez durante cada turno, independentemente da quantidade de ataques realizados.
+
+Esse limite não é restrito ao seu próprio turno.
+
+Ataques realizados durante o turno de outra criatura, incluindo ataques de oportunidade, ataques preparados e ataques concedidos por outras características, podem receber Ataque Furtivo caso atendam aos requisitos.
+
+Uma utilização não consumida durante determinado turno não pode ser acumulada para turnos posteriores.
+
+#### Resolução do Dano
+
+Os dados de Ataque Furtivo integram o dano do ataque que provocou sua ativação.
+
+Seu tipo e sua origem devem ser compatíveis com a arma e o ataque realizado.
+
+Os dados de Ataque Furtivo seguem as regras universais de acertos críticos, resistências, vulnerabilidades e imunidades.
+
+Ataque Furtivo não multiplica por si próprio danos mágicos, elementais ou adicionais concedidos por outras habilidades, itens, venenos ou encantamentos.
+
+Cada componente adicional segue suas próprias regras de resolução.
 
 ### 2.4. Gíria de Ladrão
 
@@ -181,11 +239,19 @@ Além disso, você reconhece símbolos e marcas utilizadas por ladrões e organi
 
 Sua velocidade e agilidade permitem agir rapidamente em combate.
 
-Em cada um de seus turnos, você pode usar uma ação bônus para realizar uma das seguintes ações:
+Durante seu turno, você pode utilizar sua Ação Bônus para realizar uma das seguintes ações:
 
 - Disparada.
 - Desengajar.
 - Esconder.
+
+A ação escolhida segue seus requisitos, efeitos e limitações universais.
+
+Ação Ardilosa não concede uma Ação Bônus adicional.
+
+Você deve possuir uma Ação Bônus disponível para utilizar esta característica.
+
+A utilização não consome Mana e não constitui conjuração de magia.
 
 ### 2.6. Arquétipo de Ladino
 
@@ -194,6 +260,8 @@ Em cada um de seus turnos, você pode usar uma ação bônus para realizar uma d
 Você escolhe um arquétipo que representa o foco das suas técnicas e habilidades.
 
 Seu arquétipo concede características no 3º nível e novamente no 9º, 13º e 17º níveis.
+
+Características adicionais podem ser concedidas em outros níveis quando expressamente previstas na progressão específica do arquétipo.
 
 Os arquétipos de ladino são apresentados no final da classe:
 
@@ -216,7 +284,27 @@ Você não pode elevar um valor de habilidade acima de 20 através desta caracte
 
 **Nível:** 5º.
 
-Quando uma criatura que você possa ver atingir você com um ataque, você pode usar sua reação para reduzir o dano sofrido pela metade.
+Seus reflexos permitem minimizar os danos de ataques que não conseguiu evitar.
+
+Quando uma criatura que você possa ver acertar você com um ataque, você pode utilizar sua Reação para reduzir pela metade o dano provocado por aquele ataque.
+
+A utilização deve ser declarada após a confirmação do acerto e antes da rolagem de dano.
+
+Esquiva Sobrenatural constitui uma característica reativa própria, distinta da Esquiva convencional apresentada nas regras universais de combate.
+
+Sua utilização não exige uma jogada defensiva adicional.
+
+A característica reduz o dano, mas não transforma o acerto em erro.
+
+A redução pela metade segue as regras universais de resolução de dano, incluindo a ordem de aplicação, o tratamento dos componentes e os arredondamentos aplicáveis.
+
+Você não pode utilizar Esquiva Sobrenatural mais de uma vez contra o mesmo ataque.
+
+Outras características defensivas somente podem ser utilizadas em conjunto quando seus requisitos, custos e regras de compatibilidade forem atendidos.
+
+Esquiva Sobrenatural não impede automaticamente condições ou efeitos secundários independentes do dano.
+
+Esta característica não consome Mana e não exige Concentração.
 
 ### 2.9. Evasão
 
@@ -224,10 +312,20 @@ Quando uma criatura que você possa ver atingir você com um ataque, você pode 
 
 Você consegue evitar efeitos perigosos com agilidade sobrenatural.
 
-Quando for alvo de um efeito que permita um teste de resistência de Destreza para sofrer metade do dano, você:
+Quando for alvo de um efeito que normalmente permita realizar um teste de resistência de Destreza para sofrer metade do dano em caso de sucesso, você recebe os seguintes benefícios:
 
-- Não sofre dano se passar no teste.
-- Sofre apenas metade do dano se falhar.
+- Em caso de sucesso, não sofre o dano sujeito ao teste de resistência.
+- Em caso de falha, sofre apenas metade do dano sujeito ao teste de resistência.
+
+Evasão modifica exclusivamente a consequência de dano associada ao resultado daquele teste.
+
+A característica não se aplica automaticamente a outros testes de resistência de Destreza que possuam consequências diferentes.
+
+Condições, penalidades e efeitos secundários independentes do dano seguem suas próprias regras.
+
+A resolução do dano restante segue as regras universais aplicáveis.
+
+Evasão é uma característica passiva, não exige ações, não consome Reação ou Mana e não exige Concentração.
 
 ### 2.10. Talento Confiável
 
@@ -235,7 +333,21 @@ Quando for alvo de um efeito que permita um teste de resistência de Destreza pa
 
 Suas habilidades tornam-se extremamente refinadas.
 
-Sempre que realizar um teste de habilidade que utilize uma proficiência sua, qualquer resultado 9 ou menor no d20 é tratado como 10.
+Sempre que realizar um teste de atributo que utilize uma proficiência sua, qualquer resultado final do d20 igual ou inferior a 9 é tratado como 10 para o cálculo daquele teste.
+
+Quando o teste possuir vantagem ou desvantagem, determine primeiro qual resultado do d20 será utilizado conforme as regras universais.
+
+Em seguida, aplique o resultado mínimo concedido por Talento Confiável.
+
+Os modificadores de atributo, bônus de proficiência e demais modificadores aplicáveis são adicionados normalmente.
+
+Especialização permanece compatível com esta característica.
+
+Talento Confiável não altera o resultado natural originalmente obtido no d20 para fins de outros efeitos que dependam desse resultado.
+
+Esta característica não se aplica a jogadas de ataque, rolagens de dano ou testes de resistência.
+
+O benefício é passivo e não consome recursos.
 
 ### 2.11. Sentido Cego
 
@@ -243,7 +355,22 @@ Sempre que realizar um teste de habilidade que utilize uma proficiência sua, qu
 
 Seus sentidos tornam-se extremamente apurados.
 
-Se for capaz de ouvir, você sabe a localização de qualquer criatura invisível ou escondida a até 3 metros de você.
+Enquanto for capaz de ouvir, você sabe a localização de criaturas invisíveis ou escondidas a até 3 metros de você, desde que sua percepção sonora não esteja completamente impedida em relação a essas criaturas.
+
+Obstáculos, efeitos de silêncio e outras circunstâncias que impeçam completamente a percepção sonora podem impedir o funcionamento desta característica.
+
+Conhecer a localização de uma criatura não equivale a enxergá-la.
+
+Sentido Cego não remove automaticamente:
+
+- Invisibilidade.
+- Cobertura.
+- Penalidades decorrentes da ausência de visão.
+- Requisitos de características que exijam enxergar o alvo.
+
+A característica não permite perceber automaticamente criaturas fora de seu alcance.
+
+Sentido Cego é uma característica passiva e não exige ações, Mana ou Concentração.
 
 ### 2.12. Mente Escorregadia
 
@@ -259,19 +386,63 @@ Você adquire proficiência em testes de resistência de Sabedoria.
 
 Você se torna extremamente difícil de acertar.
 
-Enquanto não estiver incapacitado, nenhuma jogada de ataque contra você pode possuir vantagem.
+Enquanto não estiver Incapacitado, nenhuma jogada de ataque realizada contra você pode possuir vantagem.
+
+As fontes de vantagem aplicáveis ao ataque são desconsideradas antes da resolução das regras de vantagem e desvantagem.
+
+Fontes de vantagem desconsideradas através desta característica não podem ser utilizadas para anular fontes de desvantagem.
+
+Caso o atacante possua desvantagem, ela permanece aplicável normalmente.
+
+Elusivo não impede acertos críticos, não concede imunidade a ataques e não modifica automaticamente testes de resistência exigidos por outros efeitos.
+
+A característica é passiva e não exige ações, Reação, Mana ou Concentração.
 
 ### 2.14. Golpe de Sorte
 
 **Nível:** 20º.
 
-Você desenvolve uma habilidade sobrenatural de transformar falhas em sucesso.
+Você desenvolve uma habilidade sobrenatural de transformar falhas em oportunidades.
 
-Quando errar um ataque, você pode transformar a falha em um acerto.
+Uma vez por Descanso Curto ou Longo, você pode utilizar uma das seguintes opções:
 
-Alternativamente, quando falhar em um teste, você pode tratar o resultado do d20 como um 20 natural.
+#### Transformar um Erro em Acerto
 
-Após utilizar esta característica, você deve concluir um descanso curto ou longo para utilizá-la novamente.
+Quando uma jogada de ataque válida realizada por você resultar em erro, você pode transformar esse resultado em um acerto.
+
+A utilização deve ser declarada após a confirmação do erro e antes do encerramento da resolução do ataque.
+
+O acerto concedido por esta característica não constitui automaticamente um acerto crítico.
+
+Os requisitos de validade do ataque permanecem aplicáveis.
+
+O defensor ainda pode utilizar características defensivas válidas conforme seus respectivos gatilhos e as regras universais.
+
+Um ataque que tenha acertado originalmente, mas posteriormente tenha sido evitado através de Esquiva ou outra defesa, não constitui um erro elegível para esta opção.
+
+#### Transformar um Teste Malsucedido
+
+Quando falhar em um teste de atributo, você pode tratar o resultado do d20 como 20 para a resolução daquele teste.
+
+Os modificadores aplicáveis são mantidos normalmente.
+
+O resultado é tratado como 20 natural para os efeitos pertinentes àquele teste.
+
+A característica não garante sucesso automático quando as regras aplicáveis não estabelecerem esse resultado.
+
+Esta opção não se aplica a testes de resistência ou rolagens de dano.
+
+#### Limite de Utilização
+
+As duas opções compartilham a mesma utilização.
+
+Você deve escolher apenas uma delas a cada ativação.
+
+A utilização é consumida no momento da ativação, independentemente do resultado final.
+
+Você recupera sua utilização ao concluir um Descanso Curto ou Longo válido.
+
+Esta característica não exige ações adicionais, Reação, Mana ou Concentração.
 
 ---
 
@@ -315,7 +486,11 @@ Você adquire proficiência com:
 - Kit de Disfarce.
 - Kit de Venenos.
 
-Se já possuir uma dessas proficiências, pode escolher outra ferramenta à escolha do Mestre.
+Caso já possua uma dessas proficiências, você pode substituí-la por outra proficiência com ferramentas, conforme determinação do Mestre.
+
+Caso já possua ambas, pode realizar uma substituição para cada proficiência repetida.
+
+Esta característica não concede automaticamente Especialização nas ferramentas adquiridas.
 
 ### Execução Precisa
 
@@ -323,15 +498,40 @@ Se já possuir uma dessas proficiências, pode escolher outra ferramenta à esco
 
 Você aprende a explorar momentos de vulnerabilidade absoluta.
 
-Você possui vantagem em jogadas de ataque contra criaturas que ainda não tenham agido no combate.
+#### Ataque Antecipado
 
-Além disso, quando atingir uma criatura surpreendida com um ataque que ative Ataque Furtivo:
+Você possui vantagem nas jogadas de ataque realizadas contra criaturas que ainda não tenham agido no combate.
 
-- O dano do Ataque Furtivo é maximizado.
+Para fins desta característica, uma criatura é considerada como tendo agido quando:
 
-Dados adicionais de outras fontes, como magia, venenos ou itens, não são maximizados.
+- Concluir seu primeiro turno no combate; ou
+- Realizar uma ação, Ação Bônus, Reação ou outra atividade efetiva de combate antes da conclusão de seu primeiro turno.
 
-Após realizar esse ataque, a criatura deixa de ser considerada surpreendida para você.
+Rolar iniciativa não constitui, por si só, uma atividade que encerre esse benefício.
+
+#### Execução contra Alvos Surpreendidos
+
+Quando acertar uma criatura surpreendida com um ataque que utilize Ataque Furtivo, todos os dados de dano daquele Ataque Furtivo são maximizados.
+
+Cada d6 elegível produz seu resultado máximo de 6.
+
+Caso o ataque seja um acerto crítico, determine primeiro a quantidade de dados de Ataque Furtivo conforme as regras universais de acertos críticos.
+
+Em seguida, maximize os dados elegíveis.
+
+Dados de dano provenientes da arma, magias, venenos, itens ou outras características não são maximizados automaticamente.
+
+Após a resolução desse ataque, a criatura deixa de ser considerada surpreendida para fins de novas utilizações de Execução Precisa realizadas por você naquele combate.
+
+Isso não encerra automaticamente os efeitos universais da surpresa nem altera seus efeitos para outras criaturas.
+
+#### Regras Gerais
+
+Os benefícios de Execução Precisa não exigem ações adicionais, consumo de Mana ou Concentração.
+
+A característica não concede automaticamente um acerto crítico.
+
+Os requisitos e limites de utilização de Ataque Furtivo permanecem aplicáveis.
 
 ### Identidade Falsa
 
@@ -347,14 +547,35 @@ Com 7 dias de trabalho e 25 PO, você pode criar uma identidade falsa, incluindo
 - Profissão.
 - Afiliações aparentes.
 
+A criação da identidade exige acesso aos materiais, informações e demais recursos necessários, conforme determinação do Mestre.
+
 Enquanto utilizar essa identidade:
 
-- Criaturas comuns não possuem motivo para suspeitar de você.
-- Você possui vantagem em testes de Carisma (Enganação) para sustentar sua persona.
+- Criaturas comuns não possuem motivo imediato para suspeitar de você, salvo quando existirem evidências, comportamentos ou circunstâncias que justifiquem suspeitas.
+- Você possui vantagem em testes de Carisma (Enganação) destinados a sustentar a identidade criada.
 
 A identidade permanece válida até ser comprometida ou abandonada.
 
 Você pode manter um número de identidades falsas igual ao seu bônus de proficiência.
+
+Caso deseje criar uma identidade além desse limite, deverá abandonar uma das identidades existentes.
+
+#### Limitações
+
+Identidade Falsa não constitui uma transformação mágica.
+
+A característica não concede automaticamente:
+
+- Alterações físicas.
+- Conhecimentos profissionais.
+- Novas proficiências.
+- Autorizações legítimas.
+- Acesso a locais protegidos.
+- Memórias ou informações desconhecidas.
+
+A coerência da identidade e sua adequação às circunstâncias são avaliadas pelo Mestre.
+
+A vantagem concedida não representa sucesso automático em testes de Enganação.
 
 ### Impostor
 
@@ -362,16 +583,36 @@ Você pode manter um número de identidades falsas igual ao seu bônus de profic
 
 Você domina a arte de copiar comportamento, voz e escrita.
 
-Após observar uma criatura por pelo menos 1 hora, você pode reproduzir:
+Após observar uma criatura por pelo menos 1 hora, você pode reproduzir as características que tenha observado adequadamente, incluindo:
 
 - Sua forma de falar.
 - Maneirismos.
 - Postura.
 - Escrita.
 
-Criaturas possuem desvantagem em testes para perceber a falsificação, a menos que possuam convivência íntima com o alvo imitado.
+Criaturas possuem desvantagem em testes destinados a perceber sua imitação, salvo quando possuírem convivência íntima com o indivíduo imitado.
 
-Além disso, você possui vantagem em testes de Carisma (Enganação) feitos para se passar pela criatura observada.
+Além disso, você possui vantagem em testes de Carisma (Enganação) realizados para se passar pela criatura observada.
+
+#### Limitações
+
+Impostor não concede automaticamente acesso a:
+
+- Memórias.
+- Conhecimentos.
+- Informações pessoais desconhecidas.
+- Características físicas.
+- Proficiências.
+- Poderes ou habilidades.
+- Assinaturas e padrões de escrita que não tenham sido observados.
+
+A característica não altera magicamente sua aparência.
+
+Caso a imitação exija alterações visuais, documentos ou equipamentos específicos, você deverá obtê-los através de meios apropriados.
+
+A vantagem e a desvantagem concedidas por esta característica seguem as regras universais e não garantem sucesso automático.
+
+Impostor não consome Mana e não constitui conjuração de magia.
 
 ### Golpe Letal
 
@@ -379,28 +620,68 @@ Além disso, você possui vantagem em testes de Carisma (Enganação) feitos par
 
 Você se torna capaz de executar ataques devastadores contra alvos desprevenidos.
 
-Uma vez por turno, quando atingir uma criatura que:
+Uma vez por turno, quando acertar uma criatura que atenda a pelo menos uma das condições abaixo, você pode transformar o ataque em um Golpe Letal:
 
 - Esteja surpreendida; ou
-- Ainda não tenha agido no combate;
+- Ainda não tenha agido no combate.
 
-Você pode transformar o ataque em um Golpe Letal.
+A determinação de uma criatura que ainda não tenha agido segue os critérios estabelecidos em Execução Precisa.
 
-O alvo deve realizar um teste de resistência de Constituição:
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
+
+#### Teste de Resistência
+
+O alvo deve realizar um teste de resistência de Constituição contra a seguinte Classe de Dificuldade:
 
 **CD = 8 + bônus de proficiência + modificador de Destreza.**
 
 Em caso de falha:
 
-- O dano total do ataque é dobrado.
+- O dano direto do ataque é dobrado.
 
 Em caso de sucesso:
 
-- A criatura sofre dano normal.
+- A criatura sofre o dano normal do ataque.
 
-O dano adicional concedido por Golpe Letal não pode ser combinado com acertos críticos automáticos.
+#### Resolução do Dano
 
-**Limite de Uso:** uma vez por descanso curto ou longo.
+Em caso de falha no teste de resistência, determine os componentes de dano direto do ataque, incluindo os dados e modificadores elegíveis.
+
+Aplique o multiplicador de Golpe Letal antes das resistências, vulnerabilidades, imunidades e reduções defensivas do alvo, respeitando a ordem universal de resolução de dano.
+
+Cada componente mantém seu próprio tipo e origem.
+
+Golpe Letal pode ser combinado com Ataque Furtivo e Execução Precisa, desde que todos os requisitos das respectivas características sejam atendidos.
+
+O multiplicador não se aplica automaticamente a:
+
+- Danos contínuos produzidos posteriormente.
+- Ataques secundários.
+- Ocorrências independentes de dano.
+- Efeitos que não integrem diretamente o dano daquele ataque.
+- Duração ou intensidade de condições e penalidades.
+
+#### Compatibilidade com Acertos Críticos
+
+Golpe Letal pode ser combinado com acertos críticos obtidos através de resultados naturais elegíveis na jogada de ataque.
+
+Golpe Letal não pode ser combinado com características que transformem automaticamente um ataque em acerto crítico sem exigir um resultado natural elegível.
+
+A característica não transforma o ataque em um acerto crítico por si própria.
+
+Quando houver um acerto crítico natural elegível, determine primeiro os dados de dano conforme as regras universais de acertos críticos.
+
+Em seguida, aplique os demais efeitos compatíveis e o multiplicador de Golpe Letal.
+
+#### Limite de Utilização
+
+Você possui uma utilização de Golpe Letal.
+
+A utilização é consumida no momento da ativação, independentemente do resultado do teste de resistência.
+
+Você recupera sua utilização ao concluir um Descanso Curto ou Longo válido.
+
+A característica não exige ações adicionais, consumo de Mana ou Concentração.
 
 ### Mestre da Morte Silenciosa
 
@@ -408,13 +689,46 @@ O dano adicional concedido por Golpe Letal não pode ser combinado com acertos c
 
 Sua presença se torna quase impossível de rastrear após uma execução.
 
-Quando reduzir uma criatura a 0 pontos de vida usando Ataque Furtivo:
+Uma vez por turno, quando reduzir uma criatura a 0 pontos de vida através de um ataque que tenha utilizado Ataque Furtivo, você pode imediatamente realizar uma das seguintes ações:
 
-- Você pode imediatamente usar Desengajar ou Esconder sem gastar ação.
+- Desengajar.
+- Esconder.
 
-Além disso:
+A ação escolhida não exige o consumo de sua Ação, Ação Bônus ou Reação.
 
-- Criaturas têm desvantagem em testes para rastrear você por meios não mágicos durante 1 hora após o assassinato.
+A utilização deve ocorrer imediatamente após a resolução do ataque que provocou sua ativação.
+
+Caso não utilize o benefício naquele momento, ele é perdido e não pode ser armazenado para utilização posterior.
+
+#### Desengajar
+
+Desengajar segue seus efeitos e limitações universais.
+
+A característica não concede deslocamento adicional por si própria.
+
+#### Esconder
+
+Esconder segue os requisitos universais de furtividade, incluindo as condições necessárias para tentar ocultar sua presença.
+
+A característica não permite esconder-se automaticamente em situações nas quais os requisitos da ação não sejam atendidos.
+
+#### Rastros Silenciosos
+
+Sempre que reduzir uma criatura a 0 pontos de vida através de um ataque que tenha utilizado Ataque Furtivo, criaturas possuem desvantagem em testes destinados a rastrear você por meios não mágicos durante 1 hora.
+
+O benefício é concedido independentemente de a criatura atingida morrer imediatamente.
+
+Novas ativações renovam a duração do benefício, mas não acumulam desvantagens.
+
+Esta proteção não impede automaticamente rastreamento mágico, percepção direta ou outras formas de localização que não dependam de rastros.
+
+#### Regras Gerais
+
+O limite de uma utilização por turno aplica-se à realização gratuita de Desengajar ou Esconder.
+
+Rastros Silenciosos pode renovar sua duração sempre que seu gatilho for atendido.
+
+Esta característica não consome Mana e não exige Concentração.
 
 ---
 
