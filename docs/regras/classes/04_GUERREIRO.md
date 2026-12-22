@@ -1517,22 +1517,24 @@ Muitos Mestres de Batalha aprendem suas técnicas através de escolas marciais, 
 
 **Nível:** 3º.
 
-Você aprende manobras especiais abastecidas por dados de superioridade.
+Você aprende manobras especiais abastecidas por dados de superioridade, representando sua experiência, disciplina e domínio das técnicas marciais.
 
 #### Dados de Superioridade
 
-Você possui 4 dados de superioridade, que são d8s.
+Você possui 4 dados de superioridade, que inicialmente são d8s.
 
-Um dado de superioridade é gasto sempre que você utiliza uma manobra.
-
-Você recupera todos os dados gastos ao terminar um descanso curto ou longo.
+Cada ativação de uma manobra consome 1 dado de superioridade.
 
 Você adquire:
 
 - 1 dado adicional no 7º nível.
 - 1 dado adicional no 15º nível.
 
-#### Manobras
+O tipo de dado evolui conforme a característica Superioridade em Combate Aprimorada.
+
+Você recupera todos os dados gastos ao concluir um Descanso Curto ou Longo válido.
+
+#### Manobras Conhecidas
 
 No 3º nível, você aprende 3 manobras à sua escolha.
 
@@ -1542,19 +1544,64 @@ Você aprende:
 - Mais 2 manobras no 10º nível.
 - Mais 2 manobras no 15º nível.
 
-Sempre que aprender uma nova manobra, pode substituir uma já conhecida por outra disponível.
+Sempre que aprender uma nova manobra através dessa progressão, você pode substituir uma manobra já conhecida por outra disponível.
 
-Você só pode utilizar uma manobra por ataque.
+Você não pode aprender a mesma manobra mais de uma vez.
+
+#### Regras de Utilização
+
+Para utilizar uma manobra, você deve:
+
+- Conhecer a manobra escolhida.
+- Possuir pelo menos 1 dado de superioridade disponível.
+- Atender aos requisitos e gatilhos específicos da manobra.
+- Possuir a ação ou Reação necessária, quando aplicável.
+
+Você pode utilizar apenas uma manobra por ataque individual.
+
+Ataques diferentes podem receber manobras diferentes, inclusive quando realizados durante uma mesma Ação de Ataque ou através de Surto de Ação.
+
+Uma manobra que modifique uma jogada de ataque antes de sua resolução impede a aplicação de outra manobra ao mesmo ataque.
+
+Ataques concedidos diretamente por uma manobra não podem receber outra manobra do mesmo Mestre de Batalha.
+
+Manobras que não estejam vinculadas a um ataque individual seguem seus próprios requisitos de utilização.
+
+Não existe um limite geral adicional de manobras por turno, além dos recursos disponíveis, dos requisitos específicos e da economia de ações.
+
+O dado de superioridade é consumido no momento da ativação, independentemente do resultado obtido.
+
+Manobras não constituem conjuração de magia, não consomem Mana e não exigem Concentração mágica.
+
+#### Dano das Manobras
+
+Quando uma manobra adicionar um dado de superioridade ao dano de um ataque, esse dado integra a resolução de dano daquele ataque.
+
+O tipo e a origem do dano adicional devem ser compatíveis com o ataque e com a descrição da manobra.
+
+Os dados adicionais de dano seguem as regras universais de acertos críticos, resistências, vulnerabilidades e imunidades.
+
+Resultados utilizados para reduzir dano, aumentar a Classe de Armadura, modificar jogadas de ataque ou conceder pontos de vida temporários não constituem dados de dano.
 
 #### Teste de Resistência das Manobras
 
 Algumas manobras exigem testes de resistência.
 
-A CD é calculada da seguinte forma:
+A Classe de Dificuldade é calculada da seguinte forma:
 
 **CD = 8 + bônus de proficiência + modificador de Força ou Destreza.**
 
-Você escolhe entre Força ou Destreza ao utilizar a manobra.
+Você escolhe entre Força ou Destreza no momento da ativação da manobra.
+
+O atributo escolhido é utilizado para todos os testes de resistência exigidos por aquela ativação.
+
+#### Compatibilidade com Outras Características
+
+Manobras podem ser utilizadas em conjunto com características compatíveis da classe Guerreiro, incluindo Foco de Combate e Pressão de Combate.
+
+Cada característica deve respeitar individualmente seus requisitos, custos, gatilhos e limites de utilização.
+
+A utilização de uma manobra não concede gratuitamente os benefícios de outras características.
 
 ### Estudioso da Guerra
 
@@ -1580,7 +1627,17 @@ Se passar pelo menos 1 minuto observando ou interagindo com uma criatura fora de
 - Nível total.
 - Níveis de Guerreiro.
 
+A análise exige que você possa observar ou interagir adequadamente com a criatura durante o período necessário.
+
+Caso a análise seja interrompida antes de sua conclusão, você deverá iniciar novamente o período de observação ou interação.
+
+As comparações utilizam os valores efetivos existentes no momento da conclusão da análise, considerando modificadores temporários aplicáveis.
+
 O Mestre fornece apenas a comparação geral, não os valores exatos.
+
+Esta característica não revela automaticamente habilidades ocultas, equipamentos desconhecidos, pensamentos, intenções ou outras informações não contempladas pelas características escolhidas.
+
+Conheça seu Inimigo não consome Mana ou dados de superioridade e não constitui um efeito mágico.
 
 ### Superioridade em Combate Aprimorada
 
@@ -1596,7 +1653,17 @@ No 18º nível, tornam-se d12s.
 
 Sua disciplina impede que você fique completamente sem recursos em batalha.
 
-Quando rolar iniciativa e não possuir dados de superioridade restantes, você recupera 1 dado de superioridade.
+Quando rolar iniciativa ao ingressar em um combate real, caso não possua nenhum dado de superioridade restante, você recupera 1 dado de superioridade.
+
+O dado recuperado utiliza o tipo correspondente ao seu nível atual de Guerreiro.
+
+Caso possua pelo menos 1 dado de superioridade disponível, nenhum dado adicional é recuperado.
+
+Esta característica não permite ultrapassar sua quantidade máxima de dados de superioridade.
+
+Rolagens de iniciativa realizadas artificialmente, sem uma situação real de combate, não ativam este benefício.
+
+Esta característica não exige ações, consumo de Mana ou Concentração.
 
 ### Progressão dos Recursos de Superioridade
 
@@ -1616,131 +1683,361 @@ As manobras são apresentadas em ordem alfabética.
 
 #### Aparar
 
-Quando uma criatura causar dano corpo a corpo em você, pode usar sua reação e gastar 1 dado de superioridade para reduzir o dano recebido em:
+Quando sofrer dano proveniente de um ataque corpo a corpo, você pode utilizar sua Reação e gastar 1 dado de superioridade para reduzir o dano recebido.
 
-**Dado de superioridade + modificador de Destreza.**
+A utilização deve ser declarada durante a resolução do dano, antes de sua aplicação aos pontos de vida ou pontos de vida temporários.
+
+A redução é calculada da seguinte forma:
+
+**Dado de superioridade + modificador de Destreza (mínimo de 0).**
+
+A redução é aplicada uma única vez à ocorrência de dano provocada pelo ataque, independentemente da quantidade de componentes envolvidos.
+
+A ordem de aplicação e a distribuição da redução entre componentes seguem as regras universais de resolução de dano.
+
+O dano não pode ser reduzido abaixo de zero.
+
+O dado de superioridade e a Reação são consumidos independentemente da quantidade de dano efetivamente reduzida.
 
 #### Ataque Ameaçador
 
-Quando acertar um ataque com arma, pode gastar 1 dado de superioridade para tentar amedrontar o alvo.
+Quando acertar uma criatura através de um ataque com arma, você pode gastar 1 dado de superioridade para tentar amedrontar o alvo.
 
-Você adiciona o dado ao dano do ataque e o alvo deve realizar um teste de resistência de Sabedoria.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-Se falhar, fica amedrontado até o fim do seu próximo turno.
+Você adiciona o dado de superioridade ao dano do ataque.
+
+O alvo deve realizar um teste de resistência de Sabedoria contra a CD da manobra.
+
+Se falhar, recebe a condição Amedrontado até o fim do seu próximo turno.
+
+Criaturas imunes à condição Amedrontado não recebem essa condição, mas continuam sujeitas ao dano adicional normalmente.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido independentemente do resultado do teste de resistência.
 
 #### Ataque de Encontrão
 
-Quando acertar um ataque com arma, pode gastar 1 dado de superioridade para tentar empurrar o alvo.
+Quando acertar uma criatura através de um ataque com arma, você pode gastar 1 dado de superioridade para tentar empurrar o alvo.
 
-Você adiciona o dado ao dano do ataque.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-Se o alvo for Grande ou menor, deve realizar um teste de resistência de Força.
+Você adiciona o dado de superioridade ao dano do ataque.
 
-Se falhar, é empurrado até 4,5 metros.
+Caso o alvo seja de tamanho Grande ou menor, ele deve realizar um teste de resistência de Força contra a CD da manobra.
+
+Se falhar, você pode empurrá-lo em até 4,5 metros, afastando-o de você.
+
+O empurrão respeita as regras universais de movimentação forçada, obstáculos e demais limitações aplicáveis.
+
+Criaturas de tamanho superior a Grande continuam sujeitas ao dano adicional, mas não podem ser empurradas através desta manobra.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido independentemente do resultado do teste de resistência.
 
 #### Ataque de Finta
 
-Como ação bônus, você pode gastar 1 dado de superioridade para fintar uma criatura a até 1,5 metro.
+Durante seu turno, você pode utilizar uma Ação Bônus e gastar 1 dado de superioridade para fintar uma criatura localizada a até 1,5 metro de você.
 
-Você recebe vantagem na próxima jogada de ataque contra ela neste turno.
+Você recebe vantagem na próxima jogada de ataque realizada contra a criatura escolhida durante aquele mesmo turno.
 
-Se acertar, adiciona o dado de superioridade ao dano.
+Caso o ataque acerte, você adiciona o dado de superioridade ao dano do ataque.
+
+O benefício é consumido quando a jogada de ataque é realizada, independentemente de seu resultado.
+
+O ataque beneficiado por Ataque de Finta não pode receber outra manobra.
+
+Caso não realize uma jogada de ataque válida contra a criatura escolhida antes do término do turno, o benefício é perdido.
+
+Os requisitos normais de alcance, percepção e validade do ataque permanecem aplicáveis.
+
+O dado de superioridade é consumido no momento da ativação e não é recuperado caso o ataque erre ou não seja realizado.
 
 #### Ataque de Manobra
 
-Quando acertar um ataque com arma, pode gastar 1 dado de superioridade para mover um aliado.
+Quando acertar uma criatura através de um ataque com arma, você pode gastar 1 dado de superioridade para auxiliar o posicionamento de um aliado.
 
-Você adiciona o dado ao dano do ataque.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-Escolha um aliado que possa ver ou ouvir você. Ele pode usar sua reação para mover-se até metade do deslocamento sem provocar ataques de oportunidade do alvo atacado.
+Você adiciona o dado de superioridade ao dano do ataque.
+
+Escolha uma criatura aliada que possa ver ou ouvir você.
+
+Após a resolução do ataque, o aliado escolhido pode utilizar sua Reação para mover-se até metade do seu deslocamento atual.
+
+Esse deslocamento é concedido pela própria manobra e não consome o deslocamento normal do turno do aliado.
+
+Durante essa movimentação, o aliado não provoca ataques de oportunidade provenientes da criatura atingida pelo ataque original.
+
+Outras criaturas podem realizar ataques de oportunidade normalmente.
+
+Os requisitos de movimentação, condições, obstáculos e custos adicionais de terreno permanecem aplicáveis.
+
+O aliado pode optar por não utilizar sua Reação.
+
+O dado de superioridade permanece consumido mesmo que o aliado não realize a movimentação.
 
 #### Ataque de Precisão
 
-Quando realizar uma jogada de ataque com arma, pode gastar 1 dado de superioridade para adicionar o resultado à jogada.
+Quando realizar uma jogada de ataque com arma, você pode gastar 1 dado de superioridade para adicionar seu resultado à jogada de ataque.
 
-Você pode usar esta manobra antes ou depois de rolar o ataque, mas antes do resultado ser definido.
+A utilização pode ser declarada antes ou depois da rolagem do ataque, desde que o resultado ainda não tenha sido confirmado.
+
+O resultado do dado de superioridade é adicionado ao total da jogada de ataque.
+
+Esta manobra não altera o resultado natural do d20 nem amplia a margem de acerto crítico.
+
+As regras universais de resultados naturais, acertos críticos e falhas críticas permanecem aplicáveis.
+
+Ataque de Precisão não adiciona o dado de superioridade ao dano do ataque.
+
+O ataque beneficiado não pode receber outra manobra.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido independentemente de o ataque acertar ou errar.
 
 #### Ataque Desarmante
 
-Quando acertar um ataque com arma, pode gastar 1 dado de superioridade para tentar desarmar o alvo.
+Quando acertar uma criatura através de um ataque com arma, você pode gastar 1 dado de superioridade para tentar desarmar o alvo.
 
-Você adiciona o dado ao dano do ataque.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-O alvo deve realizar um teste de resistência de Força.
+Você adiciona o dado de superioridade ao dano do ataque.
 
-Se falhar, derruba um objeto que esteja segurando.
+Escolha um objeto que o alvo esteja segurando e que possa ser derrubado.
+
+O alvo deve realizar um teste de resistência de Força contra a CD da manobra.
+
+Se falhar, deixa cair o objeto escolhido em seu espaço.
+
+Objetos vestidos, fixados ao corpo, integrados à anatomia ou que não possam ser soltos normalmente não são automaticamente elegíveis para desarmamento.
+
+A recuperação do objeto segue as regras universais de interação com objetos e movimentação.
+
+A manobra não permite recolher ou empunhar automaticamente o objeto derrubado.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido independentemente do resultado do teste de resistência.
 
 #### Ataque Estendido
 
-Quando acertar um ataque corpo a corpo, pode gastar 1 dado de superioridade para aumentar o alcance desse ataque em 1,5 metro.
+Antes de realizar uma jogada de ataque corpo a corpo, você pode gastar 1 dado de superioridade para aumentar o alcance daquele ataque em 1,5 metro.
 
-Se acertar, adiciona o dado ao dano.
+O aumento de alcance deve ser aplicado antes da validação final do alcance do alvo e da realização da jogada de ataque.
+
+Caso o ataque acerte, você adiciona o dado de superioridade ao dano.
+
+O aumento de alcance é exclusivo daquele ataque.
+
+Esta manobra não altera permanentemente o alcance da arma, não amplia o alcance de outros ataques e não modifica a área ameaçada pelo personagem após sua resolução.
+
+Os demais requisitos de validade do ataque permanecem aplicáveis.
+
+O ataque beneficiado não pode receber outra manobra.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido independentemente de o ataque acertar ou errar.
 
 #### Ataque Provocante
 
-Quando acertar um ataque com arma, pode gastar 1 dado de superioridade para provocar o alvo.
+Quando acertar uma criatura através de um ataque com arma, você pode gastar 1 dado de superioridade para provocar o alvo.
 
-Você adiciona o dado ao dano do ataque.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-O alvo deve realizar um teste de resistência de Sabedoria.
+Você adiciona o dado de superioridade ao dano do ataque.
 
-Se falhar, possui desvantagem em ataques contra criaturas diferentes de você até o fim do seu próximo turno.
+O alvo deve realizar um teste de resistência de Sabedoria contra a CD da manobra.
+
+Se falhar, possui desvantagem nas jogadas de ataque realizadas contra criaturas diferentes de você até o fim do seu próximo turno.
+
+Esta manobra não obriga o alvo a atacar você, não impede sua movimentação e não restringe automaticamente outras ações que ele possa realizar.
+
+O efeito não constitui controle mental completo.
+
+Aplicações sucessivas da mesma manobra provenientes do mesmo personagem não acumulam desvantagens, apenas renovam sua duração.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido independentemente do resultado do teste de resistência.
 
 #### Ataque Trespassante
 
-Quando acertar um ataque corpo a corpo, pode gastar 1 dado de superioridade para atingir outra criatura próxima.
+Quando acertar uma criatura através de um ataque corpo a corpo, você pode gastar 1 dado de superioridade para atingir outra criatura próxima.
 
-Escolha uma criatura a até 1,5 metro do alvo original e dentro do alcance do ataque.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-Se a jogada original acertaria a segunda criatura, ela sofre dano igual ao resultado do dado de superioridade.
+Escolha uma segunda criatura que atenda aos seguintes requisitos:
+
+- Seja diferente do alvo original.
+- Esteja localizada a até 1,5 metro do alvo original.
+- Esteja dentro do alcance válido do ataque original.
+- Possa ser atingida conforme os requisitos aplicáveis de alcance, acesso e cobertura.
+
+Utilize o resultado da jogada de ataque original para determinar se ela também acertaria a segunda criatura, considerando suas defesas aplicáveis.
+
+Caso o resultado seja suficiente para acertá-la, a segunda criatura sofre dano igual ao resultado do dado de superioridade.
+
+O tipo e a origem desse dano devem ser compatíveis com o ataque original.
+
+Caso o ataque original possua múltiplos tipos de dano, escolha um tipo compatível com o golpe trespassante.
+
+O dano causado à segunda criatura é resolvido separadamente, considerando suas próprias resistências, vulnerabilidades, imunidades e reduções aplicáveis.
+
+O efeito secundário não constitui uma nova jogada de ataque e não recebe automaticamente os benefícios de um acerto crítico do ataque original.
+
+O dano do dado de superioridade não é adicionado ao dano do alvo original através desta manobra.
+
+O efeito secundário não permite:
+
+- Aplicar novamente o dano completo da arma.
+- Ativar outra manobra.
+- Ativar características que exijam um novo ataque bem-sucedido.
+- Produzir novos ataques trespassantes.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido mesmo que o resultado da jogada original não seja suficiente para acertar a segunda criatura.
 
 #### Contra-atacar
 
-Quando uma criatura errar um ataque corpo a corpo contra você, pode usar sua reação e gastar 1 dado de superioridade para realizar um ataque corpo a corpo contra ela.
+Quando uma criatura errar um ataque corpo a corpo contra você, você pode utilizar sua Reação e gastar 1 dado de superioridade para realizar imediatamente um ataque corpo a corpo contra ela.
 
-Se acertar, adiciona o dado ao dano.
+Você deve possuir uma Reação disponível e atender aos requisitos normais de alcance, equipamento e validade do ataque.
+
+Caso seu ataque acerte, você adiciona o dado de superioridade ao dano.
+
+O ataque concedido por Contra-atacar:
+
+- Não constitui uma Ação de Ataque.
+- Não recebe os benefícios de Ataque Extra.
+- Não constitui um ataque de oportunidade.
+- Não pode receber outra manobra do mesmo Mestre de Batalha.
+- Pode receber benefícios de outras características compatíveis.
+
+Características como Pressão de Combate podem ser utilizadas caso seus requisitos sejam atendidos e seus custos sejam pagos normalmente.
+
+O dado de superioridade e a Reação são consumidos independentemente de o contra-ataque acertar ou errar.
 
 #### Derrubar
 
-Quando acertar um ataque com arma, pode gastar 1 dado de superioridade para tentar derrubar o alvo.
+Quando acertar uma criatura através de um ataque com arma, você pode gastar 1 dado de superioridade para tentar derrubar o alvo.
 
-Você adiciona o dado ao dano do ataque.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-Se o alvo for Grande ou menor, deve realizar um teste de resistência de Força.
+Você adiciona o dado de superioridade ao dano do ataque.
 
-Se falhar, fica caído.
+Caso o alvo seja de tamanho Grande ou menor, ele deve realizar um teste de resistência de Força contra a CD da manobra.
+
+Se falhar, recebe a condição Caído.
+
+Criaturas de tamanho superior a Grande continuam sujeitas ao dano adicional, mas não podem receber a condição Caído através desta manobra.
+
+Imunidades e demais proteções contra a condição permanecem aplicáveis.
+
+A duração e o encerramento da condição Caído seguem as regras universais.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido independentemente do resultado do teste de resistência.
 
 #### Golpe Distrativo
 
-Quando acertar um ataque com arma, pode gastar 1 dado de superioridade para abrir uma brecha na defesa do alvo.
+Quando acertar uma criatura através de um ataque com arma, você pode gastar 1 dado de superioridade para abrir uma brecha em sua defesa.
 
-Você adiciona o dado ao dano.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
 
-A próxima jogada de ataque realizada contra o alvo por outra criatura possui vantagem caso aconteça antes do início do seu próximo turno.
+Você adiciona o dado de superioridade ao dano do ataque.
+
+A próxima jogada de ataque realizada contra o alvo por uma criatura diferente de você possui vantagem, desde que seja realizada antes do início do seu próximo turno.
+
+O benefício é consumido quando a jogada de ataque elegível é realizada, independentemente de resultar em acerto ou erro.
+
+Ataques realizados por você não recebem nem consomem esse benefício.
+
+Aplicações sucessivas de Golpe Distrativo sobre o mesmo alvo não acumulam múltiplas vantagens ou utilizações, apenas renovam a duração do efeito.
+
+Caso nenhuma jogada de ataque elegível seja realizada antes do término da duração, o benefício é perdido.
+
+A ativação não exige uma ação adicional.
 
 #### Golpe do Comandante
 
-Quando realizar a ação de Ataque, pode desistir de um dos ataques para comandar um aliado.
+Durante seu turno, quando realizar uma Ação de Ataque, você pode desistir de um dos ataques ainda não realizados para comandar um aliado.
 
-Como ação bônus, escolha uma criatura aliada que possa ver ou ouvir você e gaste 1 dado de superioridade.
+Para utilizar esta manobra, você deve:
 
-A criatura pode usar sua reação para realizar um ataque com arma, adicionando o dado de superioridade ao dano.
+- Possuir pelo menos um ataque disponível naquela Ação de Ataque.
+- Utilizar uma Ação Bônus.
+- Gastar 1 dado de superioridade.
+- Escolher uma criatura aliada que possa ver ou ouvir você.
+
+O ataque sacrificado é consumido sem que uma jogada de ataque seja realizada.
+
+O aliado escolhido pode utilizar imediatamente sua Reação para realizar um ataque com arma contra um alvo válido à sua escolha.
+
+Caso o ataque acerte, o aliado adiciona ao dano o resultado do dado de superioridade gasto pelo Mestre de Batalha.
+
+O ataque concedido ao aliado não constitui uma Ação de Ataque e não recebe os benefícios de Ataque Extra.
+
+O aliado pode utilizar suas próprias características compatíveis, respeitando seus requisitos, custos e limites individuais.
+
+O aliado deve possuir uma Reação disponível e atender aos requisitos normais do ataque realizado.
+
+Golpe do Comandante não concede deslocamento, munição, equipamentos ou recursos adicionais ao aliado.
+
+Caso o aliado não possa ou não queira realizar o ataque, o ataque sacrificado, a Ação Bônus e o dado de superioridade permanecem consumidos.
+
+O ataque concedido deve ser realizado imediatamente, não podendo ser armazenado para um momento posterior.
 
 #### Inspirar
 
-Como ação bônus, você pode gastar 1 dado de superioridade para fortalecer um aliado.
+Durante seu turno, você pode utilizar uma Ação Bônus e gastar 1 dado de superioridade para fortalecer um aliado.
 
-Escolha uma criatura que possa ver ou ouvir você.
+Escolha uma criatura aliada que possa ver ou ouvir você.
 
-Ela recebe pontos de vida temporários iguais a:
+A criatura recebe pontos de vida temporários iguais a:
 
-**Dado de superioridade + modificador de Carisma.**
+**Dado de superioridade + modificador de Carisma (mínimo de 0).**
+
+Os pontos de vida temporários concedidos por esta manobra seguem as regras universais aplicáveis, incluindo suas condições de duração, substituição e encerramento.
+
+Esta manobra não recupera pontos de vida atuais e não constitui cura mágica.
+
+Os pontos de vida temporários não são somados a outras reservas de pontos de vida temporários.
+
+O dado de superioridade é consumido no momento da ativação, independentemente de a criatura escolhida manter ou substituir uma reserva anterior.
 
 #### Passo Evasivo
 
-Quando se mover, pode gastar 1 dado de superioridade.
+Imediatamente antes de iniciar um deslocamento voluntário durante seu turno, você pode gastar 1 dado de superioridade para aprimorar sua defesa durante a movimentação.
 
-Role o dado e adicione o resultado à sua Classe de Armadura até terminar o deslocamento atual.
+Role o dado de superioridade e adicione seu resultado à sua Classe de Armadura enquanto durar aquele deslocamento.
+
+O bônus permanece ativo durante a resolução de ataques de oportunidade e outras jogadas de ataque realizadas contra você em resposta à movimentação.
+
+O benefício termina quando:
+
+- Você conclui aquele deslocamento.
+- Você interrompe voluntariamente a movimentação para realizar uma ação, Ação Bônus, ataque ou outra atividade independente.
+- Seu turno termina.
+- Você perde a capacidade de continuar a movimentação.
+
+Interrupções necessárias para resolver ataques de oportunidade ou outros efeitos desencadeados pela própria movimentação não encerram automaticamente o benefício, desde que você possa continuar o deslocamento.
+
+Caso volte a se movimentar após o encerramento do benefício, deverá realizar uma nova ativação para recebê-lo novamente.
+
+Ativações sucessivas de Passo Evasivo não acumulam seus bônus de Classe de Armadura.
+
+Esta manobra não concede deslocamento adicional, não impede ataques de oportunidade e não permite ignorar obstáculos ou condições.
+
+A ativação não exige uma ação adicional.
+
+O dado de superioridade é consumido no momento da ativação.
 
 ---
 
