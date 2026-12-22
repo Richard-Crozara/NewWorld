@@ -98,63 +98,168 @@ Você começa com o seguinte equipamento, além do equipamento concedido pelo se
 
 ## 2. Habilidades de Classe
 
-### 2.1. Defesa sem Armadura
+### 2.1. Defesa Marcial
 
-Enquanto não estiver usando armadura pesada ou escudo, sua Classe de Armadura é igual a:
+**Nível:** 1º.
+
+Seu treinamento marcial permite utilizar sua agilidade, percepção e domínio corporal como forma de defesa.
+
+Enquanto não estiver utilizando armadura pesada ou escudo, você pode calcular sua Classe de Armadura através da seguinte fórmula:
 
 **CA = 10 + modificador de Destreza + modificador de Sabedoria.**
+
+Esta característica pode ser utilizada enquanto estiver:
+
+- Sem armadura.
+- Utilizando armadura leve.
+- Utilizando armadura média.
+
+Caso possua outra fórmula válida de Classe de Armadura, você pode escolher qual utilizar.
+
+As diferentes fórmulas de Classe de Armadura não são somadas.
+
+Ao utilizar Defesa Marcial, os valores de CA base e os limites de modificador de Destreza próprios da armadura não são incorporados à fórmula desta característica.
+
+Os demais requisitos, propriedades e penalidades do equipamento utilizado permanecem aplicáveis.
+
+Bônus adicionais de Classe de Armadura seguem as regras universais de compatibilidade e acumulação.
+
+Defesa Marcial é uma característica passiva e não exige ações, Mana ou Concentração.
 
 ### 2.2. Estilos de Combate
 
 **Nível:** 1º.
 
-Você escolhe um dos estilos abaixo:
+Você escolhe um estilo de combate que representa sua especialização marcial.
+
+Os estilos disponíveis são:
 
 - Estilo Desarmado.
 - Estilo Armado.
 - Estilo Híbrido.
 
-Os estilos de combate são descritos na seção [Estilos de Combate](#3-estilos-de-combate).
+Cada estilo possui características próprias, concedidas nos níveis indicados em sua respectiva tabela de progressão.
+
+Você recebe exclusivamente as características do estilo escolhido, salvo quando uma regra específica determinar o contrário.
+
+A escolha é permanente, exceto quando uma regra específica permitir sua reformulação.
+
+As características dos estilos de combate são apresentadas no final desta classe.
 
 ### 2.3. Pressão Marcial
 
 **Nível:** 2º.
 
-Quando atingir uma criatura com um ataque corpo a corpo, pode marcá-la até o início do seu próximo turno.
+Você aprende a controlar o ritmo do combate, pressionando adversários e restringindo suas oportunidades de movimentação.
 
-Enquanto marcada:
+Quando acertar uma criatura com um ataque corpo a corpo, você pode aplicar uma marca de Pressão Marcial sobre ela.
 
-- Sofre –1 nas jogadas de ataque contra criaturas diferentes de você.
-- Se sair do seu alcance sem usar Desengajar, você pode usar sua reação para realizar um ataque corpo a corpo contra ela.
+A marcação ocorre após a confirmação do acerto e não exige uma ação adicional ou consumo de Mana.
 
-Se o ataque acertar:
+Características específicas de seu estilo de combate podem ampliar os tipos de ataques elegíveis para aplicar esta marca.
 
-- O deslocamento da criatura se torna 0 até o fim do turno.
+#### Duração e Limite de Marcas
 
-Você só pode manter uma criatura marcada por vez até o 10º nível.
+A marca permanece ativa até o início do seu próximo turno.
+
+Inicialmente, você pode manter apenas uma criatura marcada simultaneamente.
+
+Características posteriores podem ampliar esse limite.
+
+Marcar novamente uma criatura já marcada renova a duração de sua marca, sem acumular seus efeitos.
+
+Caso ultrapasse seu limite de marcas simultâneas, escolha qual marca anterior será encerrada.
+
+#### Pressão sobre o Alvo
+
+Uma criatura marcada sofre penalidade de -1 nas jogadas de ataque realizadas contra criaturas diferentes de você.
+
+A penalidade não obriga o alvo a atacar você.
+
+Aplicações repetidas de Pressão Marcial realizadas pelo mesmo Lutador não acumulam essa penalidade.
+
+A compatibilidade com efeitos provenientes de outras fontes segue as regras universais.
+
+#### Interrupção de Deslocamento
+
+Quando uma criatura marcada provocar um ataque de oportunidade ao tentar sair de seu alcance corpo a corpo, você pode utilizar sua Reação para realizar esse ataque.
+
+Caso o ataque acerte, além de resolver normalmente seu dano, o deslocamento da criatura é reduzido a zero até o fim do turno atual.
+
+A interrupção ocorre antes de a criatura concluir a saída do alcance que provocou o ataque.
+
+Este ataque constitui um ataque de oportunidade aprimorado por Pressão Marcial, e não um ataque reativo independente.
+
+Portanto:
+
+- Consome uma Reação disponível.
+- Respeita os efeitos de Desengajar.
+- Não recebe automaticamente os benefícios de Ataque Extra.
+- Não é provocado automaticamente por teleporte ou movimentação forçada.
+- Segue os demais requisitos universais de ataques de oportunidade.
+
+Caso o ataque erre ou seja evitado, o deslocamento da criatura não é interrompido por esta característica.
+
+#### Regras Gerais
+
+Pressão Marcial não constitui conjuração de magia e não exige Concentração.
+
+Suas marcas não concedem automaticamente conhecimento da localização do alvo, percepção através de obstáculos ou capacidade de atacar fora do alcance permitido.
 
 ### 2.4. Canalização Marcial
 
 **Nível:** 3º.
 
-O Lutador aprende a canalizar Essência Arcana através do próprio corpo, transformando movimentos, postura e impacto físico em manifestações sobrenaturais.
+Você aprende a canalizar a Essência Arcana através de seu corpo, de seus movimentos e de suas técnicas de combate.
 
-Suas técnicas nunca se parecem com conjuração tradicional. Cada efeito exige movimento corporal, impacto físico ou fluxo direto de energia através do combate.
+Essa canalização permite desenvolver Técnicas Marciais que combinam treinamento físico e manifestações arcanas.
 
-#### Exemplos de Manifestações
+#### Atributo de Manifestação
 
-- Reforço corporal temporário.
-- Golpes imbuídos com energia elemental.
-- Avanços, saltos ou impulsos sobrenaturais.
-- Ondas de impacto de curto alcance.
-- Técnicas de pressão e ruptura física.
+Sabedoria é o atributo principal de manifestação arcana do Lutador.
 
-#### Limitações
+Quando uma Técnica Marcial utilizar seu atributo de manifestação para determinar sua Classe de Dificuldade, utilize a seguinte fórmula:
 
-- O Lutador não realiza conjuração complexa.
-- Não pode invocar criaturas.
-- Não cria efeitos persistentes de grande escala.
-- Técnicas devem manter foco em combate corporal e curta distância.
+**CD = 8 + bônus de proficiência + modificador de Sabedoria.**
+
+Quando a técnica exigir uma jogada de ataque arcano baseada nesse atributo, utilize o modificador de Sabedoria conforme as regras universais.
+
+Técnicas fundamentadas diretamente em força física ou precisão corporal podem utilizar Força ou Destreza quando expressamente previsto em sua descrição mecânica.
+
+Características físicas da classe mantêm seus próprios atributos e fórmulas.
+
+#### Identidade das Técnicas Marciais
+
+As Técnicas Marciais devem priorizar:
+
+- Combate corporal.
+- Ataques com armas.
+- Movimentação e posicionamento.
+- Controle físico de adversários.
+- Aprimoramento corporal.
+- Manifestações elementais de curta distância.
+
+Suas manifestações devem possuir relação coerente com movimentos, posturas, impactos físicos ou técnicas de combate.
+
+Canalização Marcial não concede automaticamente acesso a:
+
+- Conjurações complexas incompatíveis com a identidade da classe.
+- Invocação de criaturas.
+- Efeitos persistentes de grande escala.
+- Elementos ou círculos indisponíveis.
+- Manipulações que ultrapassem os limites universais de poder.
+
+#### Criação e Evolução
+
+O aprendizado, a criação e a evolução das Técnicas Marciais seguem as regras aplicáveis do Capítulo 5 — Magia.
+
+Cada técnica deve possuir descrição mecânica aprovada pelo Mestre, estabelecendo seus custos, requisitos, alcance, efeitos, duração e limitações.
+
+Os requisitos de afinidade elemental, acesso, Concentração, sustentação e classificação dos efeitos permanecem aplicáveis.
+
+Canalização Marcial não estabelece uma progressão independente de círculos nem concede automaticamente uma quantidade adicional de técnicas conhecidas.
+
+A classificação de cada Técnica Marcial como conjuração de magia ou manifestação arcana de classe deve respeitar suas características específicas e as regras universais.
 
 ### 2.5. Incremento no Valor de Habilidade
 
@@ -169,117 +274,405 @@ Como padrão, você não pode elevar um valor de habilidade acima de 20 com essa
 
 ### 2.6. Ataque Extra
 
-**Níveis:** 5º, 11º e 17º.
+**Nível:** 5º.
 
-No 5º nível, você pode atacar duas vezes quando usar a ação de Ataque.
+Seu treinamento permite realizar múltiplos ataques durante uma mesma Ação de Ataque.
 
-No 11º nível, passa a realizar três ataques.
+Ao realizar a Ação de Ataque durante seu próprio turno, você pode realizar a quantidade de ataques indicada na tabela abaixo.
 
-No 17º nível, passa a realizar quatro ataques.
-
-| Nível | Ataques por Ação de Ataque |
-|---:|---:|
+| Nível de Lutador | Ataques por Ação de Ataque |
+|---|---:|
+| 1–4 | 1 |
 | 5–10 | 2 |
 | 11–16 | 3 |
 | 17–20 | 4 |
+
+Os valores representam a quantidade total de ataques concedidos por uma Ação de Ataque, e não uma quantidade adicional de ataques.
+
+Cada ataque é resolvido individualmente e deve respeitar seus próprios requisitos, custos e limitações.
+
+Caso possua mais de uma Ação de Ataque válida durante seu turno, Ataque Extra é aplicado separadamente a cada uma delas.
+
+Esta característica não se aplica automaticamente a:
+
+- Ataques de oportunidade.
+- Ataques preparados.
+- Ataques concedidos por Reações.
+- Ataques realizados através de Ações Bônus.
+- Ataques individuais concedidos por outras características.
+- Ações específicas de habilidades que não constituam a Ação de Ataque.
+
+Exceções somente são permitidas quando expressamente estabelecidas pela característica correspondente.
+
+Ataque Extra não concede ações adicionais nem altera os limites universais de utilização de outras habilidades.
 
 ### 2.7. Controle Aprimorado
 
 **Nível:** 6º.
 
-Os efeitos de redução de deslocamento causados por você aumentam para 6 metros.
+Seu domínio sobre o posicionamento dos adversários torna suas técnicas de controle mais eficientes.
+
+As reduções fixas de deslocamento de 3 metros concedidas pelas seguintes características passam a reduzir 6 metros:
+
+- Controle Preciso, do Estilo Desarmado.
+- Zona de Ameaça, do Estilo Armado.
+- Controle Adaptável, do Estilo Híbrido.
+
+Os requisitos, gatilhos, durações e limites de utilização dessas características permanecem inalterados.
+
+Controle Aprimorado não modifica automaticamente:
+
+- Reduções de deslocamento concedidas por magias independentes.
+- Efeitos de itens ou artefatos.
+- Reduções percentuais de deslocamento.
+- Efeitos que reduzam o deslocamento diretamente a zero.
+- Distâncias de empurrões ou outras formas de movimentação forçada.
+
+O deslocamento de uma criatura não pode ser reduzido abaixo de zero.
+
+A compatibilidade entre diferentes reduções de deslocamento segue as regras universais.
+
+Esta característica é passiva e não exige ações ou consumo adicional de Mana.
 
 ### 2.8. Derrubada Reativa
 
 **Nível:** 7º.
 
-Quando uma criatura marcada errar um ataque contra você, pode usar sua reação para tentar derrubá-la.
+Você aprende a aproveitar os erros de adversários pressionados para desequilibrá-los.
 
-A criatura deve realizar um teste de resistência de Força.
+Quando uma criatura marcada por sua Pressão Marcial errar um ataque contra você, você pode utilizar sua Reação para tentar derrubá-la.
+
+#### Requisitos
+
+A criatura deve:
+
+- Possuir uma marca ativa de sua Pressão Marcial.
+- Estar dentro de seu alcance corpo a corpo válido.
+- Possuir tamanho igual, inferior ou até uma categoria superior ao seu.
+
+A utilização ocorre imediatamente após a confirmação do erro do ataque.
+
+#### Teste de Resistência
+
+O alvo deve realizar um teste de resistência de Força contra a seguinte Classe de Dificuldade:
 
 **CD = 8 + bônus de proficiência + modificador de Força ou Destreza.**
 
-Em caso de falha:
+Você escolhe entre Força e Destreza no momento da ativação.
 
-- Fica Caída.
+Em caso de falha, o alvo recebe a condição Caído.
+
+Em caso de sucesso, o alvo não sofre os efeitos desta característica.
+
+#### Regras Gerais
+
+Derrubada Reativa não exige uma nova jogada de ataque e não causa dano por si própria.
+
+A característica não constitui uma Ação de Ataque e não recebe Ataque Extra.
+
+A Reação é consumida independentemente do resultado do teste de resistência.
+
+Os requisitos e imunidades relacionados à condição Caído permanecem aplicáveis.
+
+Esta característica não consome Mana e não exige Concentração.
 
 ### 2.9. Surto Marcial
 
 **Nível:** 9º.
 
-Como ação bônus, você entra em estado de domínio marcial até o fim do turno.
+Você entra em um estado de domínio marcial, ampliando temporariamente sua capacidade ofensiva e seu controle sobre o campo de batalha.
 
-Durante o Surto:
+#### Ativação e Duração
 
-- Pode marcar qualquer número de criaturas atingidas.
-- Recebe uma reação adicional.
-- Seus ataques causam +1d6 de dano adicional.
+Durante seu turno, você pode utilizar uma Ação Bônus para ativar Surto Marcial.
 
-O dano adicional aumenta para:
+O efeito permanece ativo até o início do seu próximo turno.
 
-- +1d8 no 15º nível.
-- +1d10 no 20º nível.
+A característica não consome Mana e não exige Concentração.
 
-#### Progressão do Dano Adicional
+#### Marcação Expandida
 
-| Nível | Dano Adicional |
+Enquanto Surto Marcial estiver ativo, você pode manter qualquer quantidade de criaturas marcadas simultaneamente através de Pressão Marcial.
+
+Cada marca deve ser aplicada através de um ataque elegível e mantém seus próprios requisitos e duração.
+
+O benefício não permite marcar automaticamente criaturas que não tenham sido atingidas.
+
+#### Reação Adicional
+
+Ao ativar Surto Marcial, você recebe uma Reação adicional.
+
+Essa Reação é independente de sua Reação normal e pode ser utilizada enquanto Surto Marcial permanecer ativo.
+
+Cada Reação exige um gatilho válido.
+
+Você não pode utilizar duas Reações em resposta ao mesmo gatilho.
+
+Caso a Reação adicional não seja utilizada antes do encerramento de Surto Marcial, ela é perdida.
+
+A característica não recupera automaticamente uma Reação normal que já tenha sido consumida.
+
+#### Dano Adicional
+
+Enquanto Surto Marcial estiver ativo, seus ataques bem-sucedidos causam dano adicional conforme seu nível de Lutador.
+
+| Nível de Lutador | Dano Adicional |
 |---:|---:|
 | 9–14 | +1d6 |
 | 15–19 | +1d8 |
 | 20 | +1d10 |
 
+O dano adicional é aplicado uma vez por ataque bem-sucedido, incluindo ataques realizados através de Reações enquanto Surto Marcial permanecer ativo.
+
+O tipo e a origem do dano adicional devem ser compatíveis com o ataque realizado.
+
+Os dados adicionais seguem as regras universais de acertos críticos e resolução de dano.
+
+#### Encerramento
+
+Surto Marcial termina no início do seu próximo turno ou quando uma regra específica determinar seu encerramento.
+
+Ao terminar:
+
+- Você perde os benefícios ofensivos da característica.
+- Qualquer Reação adicional não utilizada é perdida.
+- Seu limite convencional de marcas simultâneas volta a ser aplicado.
+
+Caso ainda possua marcas válidas acima de seu limite convencional, escolha quais permanecerão ativas.
+
+As demais marcas são encerradas imediatamente.
+
 #### Penalidade
 
-Após o término do efeito, você não pode realizar reações até o fim do próximo turno.
+Após o encerramento de Surto Marcial, você não pode realizar Reações até o fim do seu próximo turno, considerando como referência o turno em cujo início o Surto normalmente termina.
+
+Quando Surto Marcial terminar normalmente no início de seu turno, a penalidade permanece até o fim desse mesmo turno.
+
+A penalidade não impede a recuperação normal de sua Reação, mas impede sua utilização enquanto estiver ativa.
 
 #### Limite de Usos
 
-Você pode usar esta habilidade uma vez por descanso curto ou longo.
+Você possui uma utilização de Surto Marcial.
+
+A utilização é consumida no momento da ativação.
+
+Você recupera sua utilização ao concluir um Descanso Curto ou Longo válido.
 
 ### 2.10. Pressão Expandida
 
 **Nível:** 10º.
 
-Você pode manter até duas criaturas marcadas simultaneamente.
+Seu domínio marcial permite pressionar múltiplos adversários simultaneamente.
+
+Seu limite de criaturas marcadas através de Pressão Marcial aumenta de uma para duas.
+
+Cada marca possui seus próprios requisitos e duração.
+
+Marcar novamente uma criatura já marcada renova sua duração, sem ocupar uma marca adicional.
+
+Caso ultrapasse seu limite de marcas simultâneas, escolha qual marca anterior será encerrada.
+
+Enquanto Surto Marcial estiver ativo, o limite convencional de marcas simultâneas é temporariamente suspenso.
+
+Após o encerramento de Surto Marcial, o limite convencional volta a ser aplicado.
+
+Pressão Expandida é uma característica passiva e não exige ações ou consumo adicional de Mana.
 
 ### 2.11. Corpo Resiliente
 
 **Nível:** 13º.
 
-Enquanto não estiver usando armadura pesada, você recebe resistência a dano contundente, cortante e perfurante de ataques não mágicos.
+Seu treinamento físico torna seu corpo excepcionalmente resistente a impactos e ferimentos convencionais.
+
+Enquanto não estiver utilizando armadura pesada, você possui resistência aos seguintes tipos de dano provenientes de ataques não mágicos:
+
+- Contundente.
+- Cortante.
+- Perfurante.
+
+A resistência é aplicada exclusivamente aos componentes de dano que atendam simultaneamente aos requisitos de tipo e origem.
+
+Caso um ataque possua componentes mágicos e não mágicos, cada componente deve ser resolvido conforme suas próprias características.
+
+Corpo Resiliente não concede automaticamente resistência contra:
+
+- Danos de origem mágica.
+- Outros tipos de dano.
+- Danos de queda.
+- Perigos ambientais.
+- Ocorrências de dano que não sejam provenientes de ataques elegíveis.
+
+A resistência segue as regras universais de resolução de dano e não se acumula com outras resistências equivalentes.
+
+Esta característica é passiva e não exige ações, Reação, Mana ou Concentração.
 
 ### 2.12. Controle Superior
 
 **Nível:** 14º.
 
-Criaturas agarradas por você possuem desvantagem nos testes para escapar do agarrão.
+Seu domínio corporal dificulta que adversários escapem de suas técnicas de contenção.
+
+Criaturas agarradas por você possuem desvantagem nos testes realizados para escapar de seus agarrões.
+
+O benefício é aplicado enquanto o agarrão permanecer válido.
+
+Controle Superior não se aplica automaticamente:
+
+- Aos testes iniciais para estabelecer um agarrão.
+- Aos testes realizados para escapar de agarrões mantidos por outras criaturas.
+- Aos testes de outras criaturas que não sejam destinados à própria tentativa de escapar.
+- Aos efeitos que encerrem um agarrão sem exigir um teste.
+
+Os requisitos, limitações e condições de encerramento de agarrões seguem as regras universais.
+
+A característica é passiva e não exige ações ou consumo de Mana.
 
 ### 2.13. Presença Dominante
 
 **Nível:** 15º.
 
-Enquanto estiver adjacente a duas ou mais criaturas hostis, recebe +2 na Classe de Armadura.
+Sua experiência em combate permite utilizar a proximidade de múltiplos adversários para aprimorar sua postura defensiva.
+
+Enquanto estiver a até 1,5 metro de pelo menos duas criaturas hostis distintas que não estejam Incapacitadas, você recebe +2 na Classe de Armadura.
+
+A distância exigida por esta característica não aumenta em função do alcance de suas armas ou de seus ataques.
+
+O bônus é aplicado imediatamente quando os requisitos forem atendidos e removido imediatamente quando deixarem de ser atendidos.
+
+A presença de mais de duas criaturas hostis não aumenta o valor do bônus.
+
+Criaturas aliadas, neutras ou artificialmente utilizadas para simular hostilidade não são consideradas elegíveis.
+
+O bônus pode ser aplicado à fórmula válida de Classe de Armadura utilizada pelo Lutador, incluindo Defesa Marcial, respeitando as regras universais de acumulação.
+
+Presença Dominante é uma característica passiva e não exige ações, Reação, Mana ou Concentração.
 
 ### 2.14. Técnica Refinada
 
 **Nível:** 18º.
 
-Você pode aplicar dois efeitos diferentes de Controle Preciso no mesmo turno, desde que em criaturas diferentes.
+Seu domínio marcial alcança um novo estágio de refinamento, aprimorando as técnicas específicas de seu estilo de combate.
+
+Você recebe o benefício correspondente ao estilo escolhido no 1º nível.
+
+#### Estilo Desarmado — Controle Refinado
+
+Você pode utilizar Controle Preciso até duas vezes durante um mesmo turno.
+
+Para utilizar a característica pela segunda vez naquele turno:
+
+- O efeito escolhido deve ser diferente do efeito utilizado na primeira ativação.
+- A criatura afetada deve ser diferente da criatura afetada na primeira ativação.
+- O ataque deve atender normalmente aos requisitos de Controle Preciso.
+
+Cada ativação deve ser vinculada a um ataque individual elegível.
+
+Você não pode aplicar os dois efeitos através do mesmo ataque.
+
+#### Estilo Armado — Domínio Territorial
+
+Quando acertar uma criatura através de um ataque concedido por Zona de Ameaça, você pode, além de aplicar a redução de deslocamento da característica, empurrar o alvo em até 1,5 metro para longe de você.
+
+O empurrão não exige uma ação adicional, uma nova Reação ou consumo de Mana.
+
+A movimentação forçada segue as regras universais aplicáveis.
+
+O benefício não aumenta a quantidade de Reações disponíveis nem concede um ataque adicional.
+
+#### Estilo Híbrido — Adaptação Refinada
+
+Você pode utilizar Controle Adaptável até duas vezes durante um mesmo turno.
+
+Para utilizar a característica pela segunda vez naquele turno:
+
+- Uma ativação deve ocorrer através de um ataque com arma.
+- A outra ativação deve ocorrer através de um ataque desarmado elegível.
+- As duas ativações devem afetar criaturas diferentes.
+
+Cada ativação segue os efeitos correspondentes ao tipo de ataque realizado.
+
+Um único ataque não pode satisfazer simultaneamente os requisitos das duas ativações.
+
+#### Regras Gerais
+
+Técnica Refinada aprimora exclusivamente as características correspondentes ao estilo de combate escolhido.
+
+Os demais requisitos, custos, durações e limitações das características aprimoradas permanecem aplicáveis.
+
+Técnica Refinada não consome Mana e não exige Concentração.
 
 ### 2.15. Técnica Assinatura
 
 **Nível:** 20º.
 
-Você desenvolve sua própria técnica suprema.
+Seu domínio corporal e arcano permite desenvolver uma técnica suprema que representa a expressão definitiva de seu estilo marcial.
+
+#### Criação da Técnica
+
+Você desenvolve uma Técnica Assinatura personalizada junto ao Mestre.
 
 A técnica deve:
 
-- Respeitar os limites de dano do sistema.
-- Possuir custo em PM.
-- Exigir aprovação do Mestre.
-- Seguir os limites das Técnicas Marciais.
+- Respeitar os limites universais de poder e dano.
+- Possuir custo adequado em Pontos de Mana.
+- Respeitar seus requisitos de afinidade e acesso elemental.
+- Seguir a identidade e as limitações das Técnicas Marciais.
+- Possuir requisitos e limitações compatíveis com sua intensidade.
+- Ser aprovada pelo Mestre antes de sua utilização.
 
-Além disso, sempre que rolar iniciativa e não possuir uso de Surto Marcial, você recupera um uso.
+A criação, evolução e reformulação da técnica seguem as regras universais aplicáveis do Capítulo 5 — Magia.
+
+#### Descrição Mecânica
+
+A Técnica Assinatura deve possuir uma descrição mecânica completa, contendo, quando aplicável:
+
+- Nome.
+- Descrição narrativa.
+- Elemento ou manifestação utilizada.
+- Círculo correspondente.
+- Classificação da técnica e de seus efeitos.
+- Custo inicial de Mana.
+- Custos de manutenção ou sustentação.
+- Ação necessária ou gatilho de ativação.
+- Alcance.
+- Alvos elegíveis.
+- Área de efeito.
+- Dados, tipos e origem do dano.
+- Efeitos adicionais.
+- Duração.
+- Testes de resistência e Classe de Dificuldade.
+- Requisitos de Concentração.
+- Limites de utilização.
+- Regras de acumulação.
+- Condições de encerramento.
+- Restrições específicas.
+
+Campos que não sejam pertinentes à técnica devem ser identificados como não aplicáveis.
+
+#### Limitações
+
+Técnica Assinatura não concede automaticamente permissão para ultrapassar os limites universais de poder.
+
+A técnica não recebe automaticamente:
+
+- Isenção de custos de Mana.
+- Utilizações ilimitadas.
+- Dispensa de Concentração.
+- Isenção dos limites de efeitos persistentes.
+- Acesso a elementos indisponíveis.
+- Permissão para ignorar resistências ou imunidades.
+
+Benefícios excepcionais somente podem existir quando expressamente previstos pelas regras aplicáveis e aprovados pelo Mestre.
+
+#### Domínio Marcial Absoluto
+
+Sempre que rolar iniciativa ao ingressar em um combate real, caso não possua nenhuma utilização disponível de Surto Marcial, você recupera uma utilização.
+
+Essa recuperação não exige ações ou consumo de Mana.
+
+Caso já possua uma utilização disponível, não recebe uma utilização adicional.
+
+Rolagens artificiais de iniciativa ou situações criadas exclusivamente para recuperar recursos não permitem ativar este benefício.
 
 ---
 
