@@ -568,15 +568,29 @@ Você aprende a forçar a Essência Arcana além de seus limites naturais, aumen
 
 Quando conjurar uma magia que cause dano, você pode gastar Pontos de Mana adicionais para amplificar seu efeito.
 
-Para cada 1 PM extra gasto, adicione +1d8 ao dano da magia.
+Para cada 1 PM adicional gasto, acrescente 1d8 ao dano da magia.
 
-Você pode gastar um número máximo de PM extras igual ao seu modificador de Inteligência (mínimo 1).
+A quantidade máxima de PM adicionais que pode investir nesta característica é igual ao seu modificador de Inteligência, com mínimo de 1.
 
-Sobrecarga Arcana pode ser aplicada apenas uma vez por magia.
+#### Ativação
 
-Você deve decidir usar essa habilidade no momento da conjuração.
+A utilização e a quantidade de Mana investida devem ser declaradas no momento da conjuração, antes da resolução da magia.
 
-A energia da magia se torna instável e visivelmente mais intensa, como se estivesse prestes a sair do controle.
+Sobrecarga Arcana pode ser aplicada apenas uma vez por conjuração.
+
+O custo adicional integra o custo total da conjuração.
+
+#### Aplicação do Dano
+
+Os dados adicionais são acrescentados à resolução inicial de dano da magia.
+
+Eles possuem tipo e origem compatíveis com a manifestação utilizada e seguem as regras universais de dano e acertos críticos, quando aplicáveis.
+
+Os dados adicionais não são reaplicados automaticamente em ocorrências posteriores de dano produzidas por efeitos persistentes da mesma magia.
+
+A compatibilidade com outras características de amplificação respeita os limites universais de poder e acumulação.
+
+A energia da magia torna-se instável e visivelmente mais intensa, como se estivesse prestes a sair do controle.
 
 ### Explosão Instável
 
@@ -584,17 +598,33 @@ A energia da magia se torna instável e visivelmente mais intensa, como se estiv
 
 Sua magia deixa de se limitar a um único ponto e passa a se espalhar de forma imprevisível após o impacto.
 
-Quando você causar dano a uma criatura com uma magia, você pode gastar 1 PM para fazer a energia se propagar para outro alvo próximo.
+Uma vez por turno, quando causar dano efetivo a uma criatura com uma magia, você pode gastar 1 PM para propagar parte dessa energia.
 
 Escolha uma segunda criatura a até 3 metros do alvo original.
 
-Essa criatura sofre metade do dano causado pela magia.
+#### Dano Secundário
 
-A segunda criatura deve ser diferente do alvo original.
+A segunda criatura sofre metade do dano da magia correspondente à ocorrência original, calculado antes da aplicação das defesas individuais do alvo original e arredondado para baixo.
 
-Você pode usar essa habilidade apenas uma vez por turno.
+O dano secundário mantém os tipos e a origem mágica dos componentes de dano que o produziram.
 
-O dano causado à segunda criatura mantém o mesmo tipo da magia, mas não aplica efeitos adicionais (como condições ou debuffs), apenas o dano.
+A segunda criatura utiliza suas próprias resistências, imunidades e demais defesas aplicáveis.
+
+#### Limitações
+
+A segunda criatura:
+
+- Deve ser diferente do alvo original.
+- Não pode ter sido afetada pela mesma resolução de dano da magia.
+- Deve respeitar os requisitos universais de acessibilidade.
+
+Explosão Instável não transfere condições, penalidades ou outros efeitos adicionais da magia original.
+
+O dano secundário não constitui uma nova conjuração e não pode provocar outra Explosão Instável.
+
+Características que amplifiquem o dano principal da magia não são aplicadas novamente ao dano secundário.
+
+Explosão Instável não exige uma ação adicional ou Reação.
 
 ### Canalização Violenta
 
@@ -602,11 +632,23 @@ O dano causado à segunda criatura mantém o mesmo tipo da magia, mas não aplic
 
 Você aprende a concentrar a Essência Arcana com precisão brutal, garantindo que cada conjuração carregue mais impacto.
 
-Uma vez por turno, quando conjurar uma magia que cause dano, você pode adicionar seu modificador de Inteligência ao dano total da magia.
+Uma vez por turno, quando conjurar uma magia que cause dano, você pode acrescentar seu modificador de Inteligência ao dano principal da magia.
 
-Esse bônus é aplicado após todos os outros modificadores, incluindo efeitos como Sobrecarga Arcana.
+A utilização deve ser declarada no momento da conjuração.
 
-Canalização Violenta afeta apenas o dano principal da magia, não se aplicando a efeitos secundários ou danos adicionais causados por outras habilidades.
+O bônus é aplicado à resolução inicial de dano, após a determinação dos dados e demais bônus ofensivos aplicáveis, mas antes das defesas individuais dos alvos.
+
+Por constituir um modificador fixo, seu valor não é multiplicado automaticamente por acertos críticos.
+
+Canalização Violenta não é aplicada novamente:
+
+- A ocorrências posteriores de dano persistente.
+- Ao dano secundário de Explosão Instável.
+- A outras ocorrências independentes de dano produzidas por características adicionais.
+
+O bônus pode ser combinado com Sobrecarga Arcana e outros aprimoramentos compatíveis, respeitando as regras universais de poder e acumulação.
+
+Canalização Violenta não exige uma ação adicional ou consumo de Mana.
 
 ### Ruptura Arcana
 
@@ -614,13 +656,21 @@ Canalização Violenta afeta apenas o dano principal da magia, não se aplicando
 
 Sua magia se torna poderosa o suficiente para atravessar defesas que normalmente reduziriam seu impacto.
 
-Quando você causar dano com uma magia, esse dano ignora resistências mágicas do alvo.
+O dano mágico produzido por suas magias ignora resistências aplicáveis aos seus componentes de dano.
 
-Isso significa que efeitos que reduziriam o dano pela metade deixam de funcionar contra suas magias.
+Ruptura Arcana não permite ignorar automaticamente:
 
-Esta habilidade não ignora imunidades.
+- Imunidades ao dano.
+- Reduções fixas de dano.
+- Testes de resistência.
+- Efeitos de anulação mágica.
+- Outras formas de defesa que não constituam resistência ao dano.
 
-Se uma criatura for completamente imune a um tipo de dano, ela continua não sendo afetada por ele.
+Componentes de dano que não possuam origem mágica não recebem automaticamente este benefício.
+
+A característica não transforma imunidades em resistências.
+
+Ruptura Arcana é uma característica passiva e não exige ações ou consumo de Mana.
 
 ### Cataclismo Arcano
 
@@ -628,17 +678,71 @@ Se uma criatura for completamente imune a um tipo de dano, ela continua não sen
 
 Suas conjurações deixam de ser apenas ataques e passam a causar reações no próprio mundo ao redor.
 
-Sempre que você conjurar uma magia que custe 5 PM ou mais, escolha um dos efeitos abaixo para ser ativado sem custo adicional:
+Uma vez por turno, quando conjurar uma magia cujo custo efetivamente pago seja igual ou superior a 5 PM, você pode escolher um dos aprimoramentos abaixo sem custo adicional de Mana.
 
-- Causar +2d8 de dano adicional;
-- Empurrar o alvo até 6 metros;
-- Derrubar o alvo, caso ele falhe no teste de resistência;
-- Criar uma área de terreno difícil de até 6 metros ao redor do ponto de impacto por 2 turnos;
-- Causar 2d6 de dano em todas as criaturas a até 3 metros do alvo.
+O custo considerado inclui os aprimoramentos pagos no momento da conjuração, mas não inclui custos futuros de sustentação ou características ativadas posteriormente.
 
-Você pode aplicar apenas um desses efeitos por turno.
+A escolha deve ser realizada no momento da conjuração.
 
-Os efeitos representam a instabilidade da Essência Arcana, que começa a afetar não apenas o alvo, mas o ambiente ao redor.
+#### Intensificação Destrutiva
+
+Acrescente 2d8 ao dano da resolução inicial da magia.
+
+Os dados adicionais possuem tipo e origem compatíveis com a manifestação utilizada.
+
+Eles seguem as regras universais de dano e acertos críticos, quando aplicáveis.
+
+O dano adicional não é reaplicado automaticamente em ocorrências posteriores de dano persistente.
+
+#### Impacto Cataclísmico
+
+Escolha uma criatura atingida ou afetada com sucesso pela magia.
+
+Empurre essa criatura em até 6 metros para longe do ponto de origem da manifestação.
+
+A movimentação forçada respeita os requisitos, obstáculos e limitações universais.
+
+#### Ruptura de Equilíbrio
+
+Escolha uma criatura atingida ou afetada com sucesso pela magia.
+
+A criatura deve realizar um teste de resistência de Força contra sua CD de Magia.
+
+Em caso de falha, recebe a condição Caído.
+
+Em caso de sucesso, não sofre este efeito adicional.
+
+#### Distorção do Terreno
+
+Crie uma área de terreno difícil com raio de até 6 metros ao redor de um ponto de impacto válido da magia.
+
+A área permanece durante 2 rodadas, encerrando-se no início de seu segundo turno subsequente à criação.
+
+O efeito respeita os requisitos universais de classificação, coexistência e manutenção de efeitos persistentes.
+
+#### Explosão Cataclísmica
+
+Escolha uma criatura atingida ou afetada com sucesso pela magia.
+
+Todas as outras criaturas a até 3 metros do alvo escolhido sofrem 2d6 de dano de tipo e origem compatíveis com a manifestação.
+
+O alvo escolhido não sofre esse dano adicional.
+
+Cada criatura afetada utiliza suas próprias defesas aplicáveis.
+
+Esta ocorrência de dano não constitui uma nova conjuração e não recebe novamente os aprimoramentos aplicados ao dano principal da magia.
+
+#### Regras Gerais
+
+Você pode utilizar apenas um aprimoramento de Cataclismo Arcano por turno.
+
+Cada aprimoramento deve possuir uma aplicação válida conforme a natureza da magia conjurada.
+
+Cataclismo Arcano não concede novas afinidades elementais nem permite ignorar os limites universais de poder, classificação ou acumulação.
+
+A característica não exige uma ação adicional.
+
+Seus efeitos representam a instabilidade da Essência Arcana, que começa a afetar não apenas o alvo, mas também o ambiente ao redor.
 
 ---
 
@@ -670,16 +774,49 @@ Dizem que, quando um verdadeiro Arquiteto luta, o mundo ao redor parece se reorg
 
 Você aprende a moldar a Essência Arcana antes mesmo dela se manifestar, ajustando a forma de suas magias com precisão.
 
-Sempre que conjurar uma magia, você pode escolher um dos efeitos abaixo para alterar sua forma:
+Uma vez por turno, quando conjurar uma magia, você pode escolher um dos seguintes aprimoramentos.
 
-- Aumentar o alcance em 3 metros;
-- Aumentar a área em 3 metros;
-- Mudar o formato da área (linha, cone ou círculo pequeno);
-- Mover o ponto de origem da magia em até 3 metros.
+#### Alcance Ampliado
 
-Você pode usar essa habilidade uma vez por turno.
+Aumente o alcance da magia em 3 metros.
 
-A magia mantém seus efeitos normais, mas sua forma se adapta à situação, como se fosse esculpida no momento da conjuração.
+Magias de alcance pessoal ou de toque não são automaticamente transformadas em magias de alcance à distância.
+
+#### Área Ampliada
+
+Aumente em 3 metros a dimensão espacial aplicável à área da magia.
+
+A ampliação respeita a geometria da manifestação e os limites universais de poder.
+
+#### Forma Adaptável
+
+Altere o formato da área da magia para uma configuração compatível, como linha, cone ou círculo pequeno.
+
+A alteração não permite ampliar automaticamente a extensão espacial, a intensidade ou a quantidade de efeitos independentes da magia.
+
+As dimensões da nova configuração devem respeitar os limites universais e ser validadas pelo Mestre.
+
+#### Origem Deslocada
+
+Desloque o ponto de origem da magia em até 3 metros em relação à sua origem convencional.
+
+A nova origem deve ser válida e respeitar os requisitos de alcance, acessibilidade e obstáculos.
+
+O deslocamento não permite conjurar através de barreiras que normalmente impeçam a manifestação.
+
+#### Regras Gerais
+
+O aprimoramento deve ser escolhido no momento da conjuração.
+
+Você pode aplicar apenas um aprimoramento de Molde Arcano por turno.
+
+A magia mantém seus efeitos, custos e requisitos convencionais, exceto pelas alterações expressamente concedidas.
+
+Uma mesma conjuração não pode acumular aprimoramentos de dimensão de área provenientes de Molde Arcano, Domínio da Forma e Avatar Arcano.
+
+Aprimoramentos que modifiquem propriedades diferentes podem coexistir, respeitando as regras universais.
+
+Molde Arcano não exige uma ação adicional ou consumo de Mana.
 
 ### Barreira Instantânea
 
@@ -687,14 +824,41 @@ A magia mantém seus efeitos normais, mas sua forma se adapta à situação, com
 
 Você aprende a solidificar a Essência Arcana em um instante, criando proteção no exato momento do impacto.
 
-Quando você for atingido por um ataque ou sofrer dano, pode usar sua reação para gastar 2 PM e escolher um dos efeitos abaixo:
+Quando for atingido por um ataque ou estiver prestes a sofrer dano, você pode utilizar sua Reação e gastar 2 PM para escolher um dos seguintes benefícios.
 
-- Receber +2 na CA até o início do seu próximo turno; ou
-- Reduzir o dano recebido em um valor igual ao seu modificador de Inteligência (mínimo 1).
+#### Barreira Defensiva
 
-Você deve decidir usar essa habilidade após saber que foi atingido, mas antes de receber o dano.
+Quando um ataque acertar você, antes da aplicação do dano, receba +2 na Classe de Armadura até o início do seu próximo turno.
 
-A barreira surge como uma manifestação rápida e visível da sua magia, bloqueando ou amortecendo o impacto.
+O bônus é aplicado também ao ataque que provocou a Reação.
+
+Reavalie o resultado do ataque considerando sua nova Classe de Armadura.
+
+Caso o ataque deixe de atingir sua Classe de Armadura, ele passa a ser considerado um erro.
+
+Acertos automáticos e outras regras específicas que independam da Classe de Armadura permanecem aplicáveis.
+
+Este benefício não pode ser utilizado exclusivamente em resposta a uma ocorrência de dano que não envolva uma jogada de ataque contra você.
+
+#### Amortecimento Arcano
+
+Durante a resolução de uma ocorrência de dano contra você, reduza o dano recebido em um valor igual ao seu modificador de Inteligência, com mínimo de 1.
+
+A redução é aplicada uma única vez à ocorrência que provocou a Reação, respeitando a ordem universal de resolução de dano.
+
+O dano não pode ser reduzido abaixo de zero.
+
+#### Regras Gerais
+
+Cada utilização consome uma Reação e 2 PM.
+
+Você deve escolher apenas um dos benefícios por utilização.
+
+Os recursos consumidos não são recuperados caso a barreira não seja suficiente para evitar completamente o ataque ou o dano.
+
+Barreira Instantânea constitui uma manifestação arcana de classe e não uma conjuração independente.
+
+A característica não exige Concentração própria.
 
 ### Terreno Controlado
 
@@ -702,13 +866,39 @@ A barreira surge como uma manifestação rápida e visível da sua magia, bloque
 
 Sua magia começa a alterar o próprio campo de batalha.
 
-Sempre que você conjurar uma magia que afete uma área, você pode escolher um ponto dentro da área afetada para distorcer o terreno ao redor.
+Uma vez por turno, quando conjurar uma magia que afete uma área, você pode escolher um ponto dentro da área afetada para distorcer o terreno ao redor.
 
-Uma área de até 3 metros ao redor desse ponto se torna terreno difícil por 2 turnos.
+Uma área com raio de até 3 metros ao redor desse ponto torna-se terreno difícil durante 2 rodadas.
 
-Criaturas que se movem dentro dessa área têm seu deslocamento reduzido pela metade.
+A duração começa quando a área entra em vigor e termina no início de seu segundo turno subsequente à criação.
 
-Você pode usar este efeito uma vez por turno.
+#### Controle de Movimentação
+
+Criaturas que realizem movimentação dentro da área possuem seu deslocamento reduzido pela metade enquanto estiverem nela.
+
+A redução de deslocamento e o custo adicional de movimentação por terreno difícil são efeitos distintos.
+
+Ambos podem ser aplicados simultaneamente.
+
+A redução não é acumulada repetidamente por permanecer, entrar ou sair da área.
+
+Ao deixar a área, a criatura recupera seu deslocamento convencional, descontando a movimentação já utilizada durante o turno.
+
+A recuperação do deslocamento não concede uma nova reserva de movimentação.
+
+A característica não distingue automaticamente aliados de inimigos.
+
+#### Limite de Áreas
+
+Você pode manter apenas uma área criada por Terreno Controlado simultaneamente.
+
+Caso crie uma nova área, a anterior será substituída imediatamente antes de a nova entrar em vigor, após a validação dos requisitos aplicáveis.
+
+A substituição segue as regras universais de efeitos persistentes.
+
+Terreno Controlado não exige uma ação adicional ou consumo próprio de Mana.
+
+A classificação e os requisitos de manutenção do efeito seguem o Capítulo 5 — Magia.
 
 ### Estrutura Arcana
 
@@ -716,10 +906,37 @@ Você pode usar este efeito uma vez por turno.
 
 Sua compreensão da Essência Arcana atinge um nível onde suas criações deixam de ser frágeis manifestações temporárias e passam a se comportar como estruturas reais.
 
-Sempre que você criar barreiras, paredes ou efeitos defensivos através de magia, escolha um dos benefícios abaixo:
+Quando criar barreiras, paredes ou estruturas defensivas através de uma magia, você pode escolher um dos seguintes aprimoramentos.
 
-- Aumentar em +2 a CD para destruir ou atravessar a estrutura; ou
-- Conceder +10 pontos de vida à estrutura.
+#### Estrutura Reforçada
+
+Aumente em 2 a Classe de Dificuldade dos testes realizados para destruir ou atravessar a estrutura.
+
+O bônus somente se aplica quando a estrutura possuir uma Classe de Dificuldade apropriada para esses testes.
+
+O aprimoramento não aumenta automaticamente a CD geral da magia.
+
+#### Integridade Ampliada
+
+Aumente em 10 os Pontos de Vida máximos e iniciais da estrutura criada.
+
+O aprimoramento somente se aplica a estruturas que possuam Pontos de Vida definidos.
+
+Ele não concede automaticamente Pontos de Vida a manifestações que não utilizem esse recurso.
+
+#### Regras Gerais
+
+O aprimoramento deve ser escolhido no momento da criação da estrutura.
+
+Cada estrutura elegível pode receber apenas um dos benefícios desta característica.
+
+O benefício permanece durante a existência da estrutura.
+
+Aplicações repetidas não acumulam o mesmo aprimoramento sobre uma estrutura já existente.
+
+Estrutura Arcana não altera automaticamente a duração, a Concentração ou os custos de sustentação da magia.
+
+A característica não exige uma ação adicional ou consumo de Mana.
 
 ### Domínio da Forma
 
@@ -727,17 +944,65 @@ Sempre que você criar barreiras, paredes ou efeitos defensivos através de magi
 
 Seu domínio sobre a Essência Arcana é tão preciso que você pode moldar suas magias enquanto elas já estão ativas.
 
-Sempre que conjurar uma magia que afete uma área, você pode escolher um dos efeitos abaixo para aprimorá-la:
+Uma vez por turno, quando conjurar uma magia que afete uma área, você pode escolher um dos seguintes aprimoramentos.
 
-- A magia não atinge aliados dentro da área;
-- A duração da magia é aumentada em até +2 turnos;
-- A área aumenta em +3 metros;
-- Você pode mover a área da magia até 3 metros por turno, enquanto ela durar;
-- Aliados dentro da área recebem cobertura parcial (+2 na CA contra ataques vindos de fora da área).
+#### Área Seletiva
 
-Você pode aplicar apenas um desses efeitos por turno.
+Criaturas aliadas elegíveis dentro da área não sofrem os efeitos prejudiciais da magia.
 
-Você deve escolher o efeito no momento da conjuração.
+A proteção não concede imunidade a outras manifestações ou efeitos independentes presentes na mesma região.
+
+Efeitos benéficos da própria magia podem continuar afetando os aliados quando aplicáveis.
+
+#### Persistência Ampliada
+
+Aumente a duração da magia em até 2 rodadas.
+
+O aprimoramento somente pode ser aplicado a magias que possuam duração compatível.
+
+A duração adicional não elimina requisitos de Concentração, sustentação ou encerramento antecipado.
+
+#### Expansão Espacial
+
+Aumente em 3 metros a dimensão espacial aplicável à área da magia.
+
+A ampliação respeita a geometria original e os limites universais de poder.
+
+#### Área Móvel
+
+Enquanto a área da magia permanecer ativa, você pode utilizar uma Ação Bônus durante seu turno para deslocá-la em até 3 metros.
+
+Você pode realizar esse deslocamento apenas uma vez durante cada um de seus turnos.
+
+A movimentação respeita os obstáculos, limites de alcance e requisitos de acessibilidade aplicáveis à manifestação.
+
+O deslocamento não reinicia a duração da magia.
+
+Mover a área não provoca automaticamente uma nova ocorrência de dano ou efeito sobre criaturas já afetadas.
+
+Os gatilhos de aplicação da magia continuam seguindo sua descrição e as regras universais.
+
+#### Cobertura Arcana
+
+Criaturas aliadas dentro da área recebem cobertura parcial, concedendo +2 na Classe de Armadura contra ataques provenientes de fora da área.
+
+O benefício permanece enquanto a criatura estiver dentro da área e a manifestação estiver ativa.
+
+A cobertura segue as regras universais de acumulação e não concede automaticamente proteção contra ataques originados dentro da área.
+
+#### Regras Gerais
+
+O aprimoramento deve ser escolhido no momento da conjuração.
+
+Você pode aplicar apenas um aprimoramento de Domínio da Forma por turno.
+
+A escolha do aprimoramento não possui custo adicional de Mana.
+
+Uma mesma conjuração não pode acumular aprimoramentos de dimensão de área provenientes de Molde Arcano, Domínio da Forma e Avatar Arcano.
+
+Aprimoramentos que modifiquem propriedades diferentes podem coexistir, respeitando os limites universais.
+
+Domínio da Forma não permite ignorar requisitos de Concentração, sustentação, classificação ou coexistência de efeitos persistentes.
 
 ---
 
@@ -769,21 +1034,23 @@ Sua magia raramente explode. Ela se infiltra. E quando o inimigo percebe, já é
 
 Você aprende a interferir diretamente na estabilidade mental dos seus inimigos, explorando falhas momentâneas em sua resistência.
 
-Quando uma criatura falhar em um teste de resistência contra uma magia sua, você pode gastar 1 PM para afetar sua mente.
+Uma vez por turno, quando uma criatura falhar em um teste de resistência contra uma magia sua, você pode gastar 1 PM para afetar sua mente.
 
-Até o final do próximo turno, a criatura sofre desvantagem na próxima rolagem que fizer (ataque, teste ou resistência).
+A criatura possui desvantagem na próxima rolagem elegível que realizar, entre:
 
-Você deve escolher usar essa habilidade no momento em que a criatura falha no teste.
+- Jogadas de ataque.
+- Testes de habilidade.
+- Testes de resistência.
 
-Você pode usar essa habilidade apenas uma vez por turno.
+O efeito termina imediatamente após a resolução dessa rolagem ou ao fim do próximo turno da criatura, o que ocorrer primeiro.
 
-**Exemplo:**
+A utilização deve ser declarada no momento em que a criatura falhar no teste de resistência original.
 
-O mago lança uma magia contra um inimigo, que falha no teste de resistência.
+Aplicações repetidas não acumulam desvantagens nem concedem múltiplas penalidades pendentes sobre a mesma criatura.
 
-Aproveitando essa brecha, o mago usa Toque da Vontade.
+O efeito respeita imunidades e limitações universais aplicáveis à influência mental.
 
-No turno seguinte, quando o inimigo tenta atacar, ele rola com desvantagem, como se sua mente estivesse instável.
+Toque da Vontade não exige uma ação adicional ou Reação.
 
 ### Medo Arcano
 
@@ -791,21 +1058,29 @@ No turno seguinte, quando o inimigo tenta atacar, ele rola com desvantagem, como
 
 Sua presença começa a pressionar a mente dos inimigos, evocando um medo que não vem do mundo físico, mas de dentro deles mesmos.
 
-Quando você causar dano a uma criatura com uma magia, pode gastar 2 PM para forçá-la a fazer um teste de resistência de Sabedoria.
+Uma vez por turno, quando causar dano efetivo a uma criatura com uma magia, você pode gastar 2 PM para tentar amedrontá-la.
 
-Se falhar, a criatura fica Amedrontada até o final do próximo turno.
+A criatura deve realizar um teste de resistência de Sabedoria contra sua CD de Magia.
 
-Uma criatura que passar nesse teste se torna imune a este efeito até o final do próximo turno.
+#### Falha
 
-Você pode usar essa habilidade apenas uma vez por turno.
+A criatura recebe a condição Amedrontado, tendo você como fonte do medo, até o fim de seu próximo turno.
 
-#### Condição: Amedrontado
+A condição segue integralmente sua definição universal.
 
-Uma criatura amedrontada:
+#### Sucesso
 
-- Sofre desvantagem em ataques contra você;
-- Não pode se aproximar voluntariamente de você;
-- Sofre desvantagem em testes de habilidade enquanto estiver sob efeito.
+A criatura não recebe a condição e torna-se imune a novas aplicações de Medo Arcano provenientes de você até o fim de seu próximo turno.
+
+Essa imunidade temporária não concede imunidade geral à condição Amedrontado ou a outras fontes de medo.
+
+#### Regras Gerais
+
+Medo Arcano respeita imunidades e limitações universais aplicáveis à condição Amedrontado e à influência mental.
+
+A utilização deve ser declarada após a resolução do dano que provocou a característica.
+
+Medo Arcano não exige uma ação adicional ou Reação.
 
 ### Quebra Mental
 
@@ -813,21 +1088,28 @@ Uma criatura amedrontada:
 
 Você aprende a enfraquecer a mente do alvo antes mesmo que sua magia se manifeste completamente.
 
-Uma vez por turno, quando conjurar uma magia que exija teste de resistência, você pode gastar 2 PM para desestabilizar a mente do alvo.
+Uma vez por turno, quando conjurar uma magia que exija um teste de resistência, você pode gastar 2 PM para desestabilizar a mente de uma criatura afetada.
 
-A criatura sofre –2 no teste de resistência contra essa magia.
+Escolha uma única criatura elegível antes da resolução de seu teste inicial de resistência contra a magia.
 
-Você deve decidir usar essa habilidade no momento da conjuração, antes do alvo realizar o teste.
+A criatura sofre uma penalidade de -2 nesse teste.
 
-Este efeito se aplica apenas ao teste inicial da magia, não afetando testes posteriores causados por efeitos contínuos.
+A utilização deve ser declarada no momento da conjuração, antes da realização do teste.
 
-**Exemplo:**
+#### Limitações
 
-O mago lança uma magia que exige um teste de Sabedoria.
+A penalidade:
 
-Antes do inimigo rolar, ele ativa Quebra Mental.
+- Afeta exclusivamente o teste inicial da criatura escolhida.
+- Não afeta automaticamente outras criaturas atingidas pela magia.
+- Não é reaplicada em testes posteriores de efeitos contínuos.
+- Não altera permanentemente os atributos ou bônus da criatura.
 
-O alvo realiza o teste com –2, aumentando as chances de falhar e sofrer o efeito completo da magia.
+A compatibilidade com vantagem, desvantagem e outras penalidades segue as regras universais de acumulação.
+
+Quebra Mental respeita imunidades e limitações universais aplicáveis à influência mental.
+
+A característica não exige uma ação adicional ou Reação.
 
 ### Domínio da Alma
 
@@ -835,60 +1117,113 @@ O alvo realiza o teste com –2, aumentando as chances de falhar e sofrer o efei
 
 Você aprende a impor sua vontade sobre a mente de outra criatura, controlando suas ações por um breve instante.
 
-Quando uma criatura falhar em um teste de resistência contra uma magia sua, você pode gastar 3 PM para influenciar seu comportamento.
+Uma vez por turno, quando uma criatura falhar em um teste de resistência contra uma magia sua, você pode gastar 3 PM para influenciar seu comportamento.
 
-No próximo turno da criatura, você pode forçá-la a realizar uma ação simples à sua escolha.
+Escolha um comando simples e válido no momento da ativação.
 
-A ação deve ser algo direto e plausível dentro da situação, como:
+Durante o próximo turno da criatura, ela deverá executar o comando escolhido, desde que continue sendo possível realizá-lo.
 
-- Realizar um ataque básico;
-- Se mover em uma direção específica;
-- Soltar um objeto;
+#### Comandos Permitidos
+
+O comando deve representar uma atividade direta e plausível dentro da situação, como:
+
+- Realizar um ataque básico contra um alvo válido.
+- Realizar um ataque básico contra um aliado próximo.
+- Mover-se em uma direção específica.
+- Soltar um objeto.
 - Assumir uma postura defensiva.
 
-O Mestre tem a palavra final sobre a ação escolhida.
+O comando não concede ações, ataques, movimentação ou interações adicionais.
+
+A criatura utiliza os recursos convencionais de seu turno para executar a atividade.
+
+Após cumprir o comando, ela mantém o controle sobre o restante de seu turno.
+
+#### Comandos Proibidos
 
 A criatura não pode ser forçada a:
 
-- Causar dano a si mesma;
-- Usar habilidades complexas;
-- Gastar recursos limitados (como habilidades especiais ou magia).
+- Causar dano deliberadamente a si mesma.
+- Caminhar diretamente para um perigo evidente.
+- Conjurar magias.
+- Utilizar habilidades complexas.
+- Consumir recursos limitados de características especiais.
+- Realizar atividades fisicamente impossíveis.
+- Executar múltiplas atividades independentes através de um único comando.
 
-Você pode usar essa habilidade apenas uma vez por turno.
+O Mestre possui a palavra final sobre a validade e a interpretação do comando.
 
-**Exemplo:**
+#### Resolução
 
-O mago lança uma magia que o inimigo falha em resistir.
+Domínio da Alma não exige um segundo teste de resistência exclusivamente para sua aplicação.
 
-No turno seguinte, usando Domínio da Alma, ele força o inimigo a recuar, abrindo espaço para o grupo avançar.
+A falha no teste original constitui o gatilho necessário.
 
-Em outra situação, ele obriga o alvo a atacar um aliado próximo, criando desvantagem estratégica para o inimigo.
+Entretanto, imunidades e limitações universais de controle mental permanecem aplicáveis.
+
+Caso o comando não possa ser executado validamente durante o próximo turno da criatura, o efeito termina sem conceder uma nova oportunidade de controle.
+
+O efeito termina após a execução do comando ou ao fim do próximo turno da criatura, o que ocorrer primeiro.
+
+Aplicações repetidas não permitem acumular múltiplos comandos pendentes sobre a mesma criatura.
+
+Domínio da Alma não exige uma ação adicional ou Reação.
 
 ### Presença Absoluta
 
 **Nível:** 18º.
 
-Sua influência sobre a mente se torna tão profunda que até mesmo aqueles que resistem à sua magia ainda sofrem seus efeitos.
+Sua influência sobre a mente se torna tão profunda que até mesmo aqueles que resistem à sua magia ainda podem sofrer parte de seus efeitos.
 
-Sempre que uma criatura passar em um teste de resistência contra uma magia sua, você pode escolher aplicar um dos efeitos abaixo:
+Uma vez por turno, quando uma criatura obtiver sucesso em um teste de resistência contra uma magia sua, você pode escolher um dos seguintes efeitos adicionais.
 
-- Sofrer metade do efeito da magia (se aplicável);
-- Sofrer desvantagem na próxima rolagem;
-- Perder a reação até o início do próximo turno;
-- Sofrer 1d8 de dano psíquico;
-- Ter o deslocamento reduzido pela metade por 1 turno.
+#### Resistência Incompleta
 
-Você pode aplicar esse efeito apenas uma vez por turno.
+A criatura sofre metade de um efeito quantitativamente divisível da magia original, quando aplicável.
 
-**Exemplo:**
+Valores fracionários são arredondados conforme as regras universais.
 
-O mago lança uma magia mental contra um inimigo poderoso.
+O efeito não permite dividir condições ou manifestações que não possuam uma intensidade numericamente divisível.
 
-O alvo consegue resistir… mas não completamente.
+Caso o sucesso no teste já conceda metade daquele efeito, esta opção não o aplica novamente.
 
-O mago ativa Presença Absoluta e escolhe reduzir o deslocamento do inimigo.
+A opção não permite ignorar imunidades ou regras específicas que impeçam completamente a aplicação do efeito.
 
-Mesmo tendo resistido, ele sente sua mente pressionada, seus movimentos ficam mais lentos e sua reação em combate é afetada.
+#### Instabilidade Mental
+
+A criatura possui desvantagem na próxima jogada de ataque, teste de habilidade ou teste de resistência que realizar.
+
+O efeito termina após a resolução da rolagem ou ao fim do próximo turno da criatura, o que ocorrer primeiro.
+
+#### Supressão Reativa
+
+A criatura fica impossibilitada de utilizar Reações até o início de seu próximo turno.
+
+A característica não remove retroativamente Reações já utilizadas.
+
+#### Pressão Psíquica
+
+A criatura sofre 1d8 de dano psíquico.
+
+O dano constitui uma ocorrência adicional independente e respeita as defesas aplicáveis.
+
+Ele não constitui uma nova conjuração e não recebe novamente os aprimoramentos da magia original.
+
+#### Lentidão Mental
+
+O deslocamento da criatura é reduzido pela metade até o fim de seu próximo turno.
+
+Aplicações repetidas deste efeito não acumulam sucessivas reduções pela metade.
+
+#### Regras Gerais
+
+A escolha deve ser realizada imediatamente após a confirmação do sucesso no teste de resistência original.
+
+Você pode aplicar apenas um efeito de Presença Absoluta por turno.
+
+Os efeitos respeitam as imunidades e limitações universais aplicáveis à influência mental, ao dano e às condições envolvidas.
+
+Presença Absoluta não exige uma ação adicional, Reação ou consumo de Mana.
 
 ---
 
@@ -918,27 +1253,32 @@ Onde outros magos causam caos, o Guardião mantém o equilíbrio. E quando a mag
 
 **Nível:** 3º.
 
-Você aprende a envolver seu corpo com uma camada constante de Essência Arcana, reduzindo o impacto de magias que o atingem.
+Você aprende a envolver seu corpo com uma camada constante de Essência Arcana, reduzindo o impacto de manifestações mágicas que o atingem.
 
-Sempre que você sofrer dano causado por magia, reduza esse dano em um valor igual ao seu modificador de Inteligência (mínimo 1).
+Sempre que sofrer uma ocorrência de dano de origem mágica, reduza seus componentes de dano mágico em um valor total igual ao seu modificador de Inteligência, com mínimo de 1.
 
-Essa redução se aplica a:
+A redução pode ser aplicada a:
 
-- Magias de dano direto;
-- Efeitos mágicos de área;
-- Habilidades de criaturas consideradas mágicas (a critério do Mestre).
+- Magias de dano direto.
+- Efeitos mágicos de área.
+- Habilidades de criaturas classificadas como mágicas.
+- Outras manifestações de dano de origem mágica reconhecidas pelas regras.
 
-A redução ocorre após a rolagem de dano.
+#### Resolução
 
-**Exemplo:**
+A redução é aplicada uma única vez por ocorrência de dano.
 
-Um inimigo lança uma magia que causa 18 de dano.
+Ela não é aplicada separadamente para cada dado ou componente de dano mágico da mesma ocorrência.
 
-O mago possui +3 de Inteligência.
+Componentes de dano de origem não mágica não são reduzidos por esta característica.
 
-Com Escudo Arcano, ele sofre apenas 15 de dano.
+O dano não pode ser reduzido abaixo de zero.
 
-Em outro momento, uma explosão mágica atinge vários alvos — o mago ainda reduz parte do dano, pois a proteção é constante.
+A ordem de aplicação da redução e sua compatibilidade com outras defesas seguem as regras universais de resolução de dano.
+
+Escudo Arcano não se aplica a danos que expressamente não possam ser reduzidos.
+
+A característica é passiva e não exige ações, Reação, Concentração ou consumo de Mana.
 
 ### Interferência Mágica
 
@@ -946,27 +1286,47 @@ Em outro momento, uma explosão mágica atinge vários alvos — o mago ainda re
 
 Você aprende a perturbar o fluxo da Essência Arcana ao redor de outros conjuradores, tornando suas magias instáveis.
 
-Quando uma criatura que você possa ver, a até 9 metros, conjurar uma magia, você pode usar sua reação e gastar 2 PM para interferir.
+Uma vez por turno, quando uma criatura que você possa ver, a até 9 metros de você, realizar uma conjuração perceptível, você pode utilizar sua Reação e gastar 2 PM para interferir.
 
-Escolha um dos efeitos:
+A utilização deve ser declarada durante a conjuração, antes da resolução dos efeitos da magia.
 
-- Impor desvantagem no teste de ataque da magia;
-- Conceder vantagem no teste de resistência contra a magia para um alvo;
-- Aumentar o custo da magia em +1 PM (se o conjurador não puder pagar, a magia falha).
+Escolha um dos seguintes benefícios.
 
-Você deve decidir usar essa habilidade no momento da conjuração.
+#### Perturbação Ofensiva
 
-Você pode usar essa habilidade apenas uma vez por turno.
+Imponha desvantagem a uma jogada de ataque realizada como parte da resolução inicial da magia.
 
-**Exemplo:**
+Caso a magia possua múltiplas jogadas de ataque, apenas uma delas recebe o efeito.
 
-Um mago inimigo lança uma magia contra seu aliado.
+A escolha deve ocorrer antes da rolagem afetada.
 
-Você ativa Interferência Mágica e escolhe dar vantagem no teste de resistência.
+#### Proteção Reativa
 
-O aliado consegue resistir com mais facilidade, como se o feitiço tivesse sido enfraquecido no ar.
+Escolha uma criatura afetada pela magia.
 
-Em outra situação, você força o inimigo a gastar mais energia — e ele não tem mana suficiente, fazendo a magia falhar.
+A criatura possui vantagem em seu teste inicial de resistência contra aquela conjuração.
+
+O benefício não se estende automaticamente a outras criaturas ou a testes posteriores de efeitos persistentes.
+
+#### Instabilidade de Custo
+
+Aumente em 1 PM o custo da conjuração.
+
+O conjurador deve possuir recursos suficientes para pagar o custo adicional antes que a magia entre em vigor.
+
+Caso não possa pagar, a conjuração falha e não produz seus efeitos.
+
+A ação utilizada e os Pontos de Mana originalmente comprometidos na conjuração são consumidos, respeitando as regras específicas de interrupção e cancelamento de magias.
+
+#### Regras Gerais
+
+Cada utilização consome uma Reação e 2 PM.
+
+Você pode escolher apenas um efeito por utilização.
+
+A característica não pode modificar retroativamente uma jogada ou efeito já resolvido.
+
+Interferência Mágica não constitui uma conjuração independente e não exige Concentração própria.
 
 ### Véu Protetor
 
@@ -974,14 +1334,26 @@ Em outra situação, você força o inimigo a gastar mais energia — e ele não
 
 Você aprende a estender sua proteção além de si mesmo, envolvendo aliados próximos com a mesma Essência Arcana que o protege.
 
-Quando você conjurar uma magia, pode escolher uma criatura aliada a até 3 metros de você.
+Uma vez por turno, quando conjurar uma magia, você pode escolher uma criatura aliada a até 3 metros de você.
 
-Até o início do seu próximo turno, essa criatura recebe:
+A criatura recebe os seguintes benefícios:
 
-- +1 na CA;
-- +1 em testes de resistência contra magia.
+- +1 na Classe de Armadura.
+- +1 nos testes de resistência contra magias.
 
-Você pode conceder esse benefício apenas a uma criatura por turno.
+Os benefícios permanecem até o início do seu próximo turno.
+
+O requisito de distância deve ser atendido no momento da aplicação da proteção.
+
+O afastamento posterior da criatura não encerra automaticamente o benefício.
+
+Aplicações repetidas de Véu Protetor sobre a mesma criatura não acumulam seus bônus.
+
+A compatibilidade com outras características defensivas segue as regras universais de acumulação.
+
+Véu Protetor não exige uma ação adicional, Reação ou consumo de Mana.
+
+A característica não exige Concentração própria.
 
 ### Absorção Arcana
 
@@ -989,13 +1361,36 @@ Você pode conceder esse benefício apenas a uma criatura por turno.
 
 Você aprende a converter parte da energia mágica que o atinge em poder para si mesmo.
 
-Uma vez por turno, quando sofrer dano causado por magia, você pode absorver parte dessa energia.
+Uma vez por turno, quando sofrer dano mágico proveniente de uma manifestação hostil real, você pode absorver parte dessa energia.
 
-Você recupera Pontos de Mana iguais à metade do dano recebido (arredondado para baixo).
+A quantidade de Mana recuperada corresponde à metade do dano mágico efetivamente sofrido, arredondada para baixo.
 
-**Limite:** você não pode recuperar mais PM do que seu modificador de Inteligência (mínimo 1) por uso.
+O valor máximo recuperado por utilização é igual ao seu modificador de Inteligência, com mínimo de 1 para esse limite.
 
-Você ainda sofre o dano normalmente.
+#### Dano Elegível
+
+Considere exclusivamente os componentes de dano mágico efetivamente sofridos após a aplicação das defesas pertinentes, incluindo Escudo Arcano.
+
+Dano evitado, anulado ou reduzido a zero não concede recuperação de Mana.
+
+A característica não reduz o dano recebido.
+
+#### Limitações
+
+A recuperação não pode elevar seus Pontos de Mana acima de seu valor máximo.
+
+Absorção Arcana não pode ser ativada através de:
+
+- Dano autoinfligido.
+- Manifestações produzidas deliberadamente por aliados para recuperar Mana.
+- Situações artificiais organizadas exclusivamente para explorar a característica.
+- Ocorrências de dano que expressamente impeçam esse tipo de benefício.
+
+O Mestre determina a validade de situações duvidosas conforme o contexto da manifestação.
+
+A recuperação ocorre após a resolução do dano.
+
+Absorção Arcana não exige uma ação adicional, Reação ou consumo de Mana.
 
 ### Véu Absoluto
 
@@ -1003,17 +1398,73 @@ Você ainda sofre o dano normalmente.
 
 Sua presença estabiliza a Essência Arcana ao seu redor, criando uma zona onde a magia perde parte de sua força destrutiva.
 
-Sempre que você ou uma criatura aliada a até 6 metros sofrer dano causado por magia, você pode usar sua reação para intervir.
+Uma vez por turno, quando você ou uma criatura aliada a até 6 metros de você estiver prestes a sofrer dano ou outro efeito elegível de uma magia, você pode utilizar sua Reação para intervir.
 
-Escolha um dos efeitos abaixo:
+Escolha um dos seguintes benefícios, respeitando seu momento específico de ativação.
 
-- Reduzir o dano em 2d8;
-- Conceder +2 no teste de resistência contra a magia;
-- Anular um efeito secundário da magia (como empurrar, derrubar, paralisar);
-- Conceder resistência a esse dano até o início do próximo turno;
-- Impedir que o alvo seja movido ou derrubado até o próximo turno.
+#### Amortecimento Superior
 
-Você pode usar essa habilidade apenas uma vez por turno.
+Durante a resolução de uma ocorrência de dano mágico contra o alvo protegido, reduza esse dano em 2d8.
+
+A redução é aplicada antes do dano ser descontado dos recursos de Vida do alvo.
+
+A ordem de aplicação segue as regras universais de resolução de dano.
+
+O dano não pode ser reduzido abaixo de zero.
+
+#### Resistência Reforçada
+
+Após o alvo protegido realizar um teste de resistência contra uma magia, mas antes da confirmação de seu resultado, acrescente +2 ao total do teste.
+
+O bônus pode alterar uma falha para um sucesso quando o novo resultado alcançar a Classe de Dificuldade exigida.
+
+O resultado natural do dado não é alterado.
+
+Regras específicas de sucesso ou falha automática permanecem aplicáveis.
+
+#### Anulação Secundária
+
+Antes da aplicação de um efeito secundário prejudicial de uma magia, você pode impedir que esse efeito seja aplicado ao alvo protegido.
+
+O efeito deve ser mecanicamente distinto do efeito principal da manifestação.
+
+Exemplos incluem empurrões, derrubadas e condições adicionais.
+
+Esta opção não permite anular automaticamente o efeito principal da magia ou remover efeitos já aplicados.
+
+#### Resistência Arcana
+
+Antes da aplicação de uma ocorrência de dano mágico, conceda ao alvo protegido resistência aos componentes de dano mágico elegíveis daquela manifestação.
+
+A resistência é aplicada à ocorrência que provocou a Reação e permanece contra os componentes elegíveis da mesma manifestação até o início do próximo turno do alvo protegido.
+
+A característica não concede resistência geral a todos os tipos de dano mágico.
+
+A acumulação de resistências segue as regras universais.
+
+#### Estabilidade Absoluta
+
+Antes da aplicação de um efeito mágico que tente mover ou derrubar o alvo protegido, impeça a movimentação forçada ou a aplicação da condição Caído provocada por aquele efeito.
+
+O alvo permanece protegido contra novas aplicações mágicas de movimentação forçada e derrubada até o início de seu próximo turno.
+
+O benefício não remove retroativamente movimentações ou condições já aplicadas.
+
+Ele não impede a movimentação voluntária do alvo.
+
+#### Regras Gerais
+
+Cada utilização consome uma Reação.
+
+Você pode escolher apenas um benefício por utilização e utilizar Véu Absoluto apenas uma vez por turno.
+
+O alvo deve atender ao requisito de distância no momento da ativação.
+
+A característica não pode modificar retroativamente efeitos completamente resolvidos.
+
+Véu Absoluto não exige consumo de Mana ou Concentração própria.
+
+A compatibilidade com outras características defensivas segue as regras universais.
 
 ---
 
