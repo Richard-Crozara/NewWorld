@@ -692,44 +692,122 @@ Você transforma o próprio corpo em instrumento de domínio absoluto.
 
 ### Golpe Marcial
 
-Seus ataques desarmados causam dano contundente conforme a tabela abaixo:
+Seu treinamento permite utilizar o próprio corpo como uma arma de combate.
 
-| Nível | Dano Desarmado |
+O dano base de seus ataques desarmados segue a progressão abaixo:
+
+| Nível de Lutador | Dado de Dano |
 |---:|---:|
 | 1–4 | 1d6 |
 | 5–10 | 1d8 |
 | 11–20 | 1d10 |
 
-Seus ataques desarmados contam como armas corpo a corpo.
+O modificador de atributo aplicável é acrescentado conforme as regras de ataques desarmados.
 
-#### Interação com Ataques Naturais
+#### Ataques Naturais
 
-Personagens que possuam ataques naturais poderão utilizá-los como ataques desarmados para fins das características compatíveis com o Estilo Desarmado.
+Caso possua ataques naturais concedidos por sua raça ou outra característica compatível, você pode escolher entre utilizar a fórmula de dano original do ataque natural ou a fórmula concedida por Golpe Marcial.
 
-Ao realizar um ataque natural, o personagem poderá utilizar sua fórmula racial de dano ou a fórmula de dano desarmado concedida por Golpe Marcial.
+Os dados de dano das duas fórmulas não são somados.
 
-Caso utilize a fórmula de Golpe Marcial, deverá aplicar o dado de dano correspondente ao seu nível de Lutador e o tipo de dano contundente estabelecido pela característica.
+A escolha da fórmula não altera automaticamente o tipo de dano ou as propriedades específicas do ataque natural.
 
-Os dados de dano racial e os dados de Golpe Marcial não serão somados automaticamente.
+#### Compatibilidade Marcial
 
-Componentes adicionais exclusivos da fórmula racial também não serão acrescentados à fórmula de Golpe Marcial, salvo quando uma regra específica estabelecer essa possibilidade.
+Seus ataques desarmados são considerados ataques com armas corpo a corpo para fins de compatibilidade com características marciais que exijam essa categoria de ataque.
 
-A escolha deverá ser realizada antes da jogada de ataque, respeitando as regras de Ataques Naturais estabelecidas no Capítulo 2.
+Essa classificação não significa que você esteja empunhando fisicamente uma arma.
 
-Independentemente da fórmula escolhida, o ataque poderá ativar características compatíveis com ataques desarmados, desde que seus demais requisitos sejam cumpridos.
+Golpe Marcial não concede automaticamente propriedades de equipamentos, como:
+
+- Acuidade.
+- Leve.
+- Alcance.
+- Pesada.
+- Duas Mãos.
+
+Características que exijam uma arma física empunhada ou uma propriedade específica continuam exigindo o cumprimento desses requisitos.
+
+Seus ataques desarmados não são considerados mágicos exclusivamente por receberem os benefícios de Golpe Marcial.
+
+Esta característica é passiva e não consome Mana.
 
 ### Controle Preciso
 
-Uma vez por turno, quando acertar um ataque desarmado, pode escolher:
+Você aprende a utilizar seus golpes para controlar fisicamente seus adversários.
 
-- Empurrar o alvo em 1,5 metro.
-- Reduzir o deslocamento em 3 metros até o início do próximo turno.
-- Tentar agarrar como parte do mesmo ataque.
+Uma vez por turno, quando acertar uma criatura com um ataque desarmado elegível, você pode aplicar um dos seguintes efeitos:
+
+#### Empurrar
+
+Empurre o alvo em até 1,5 metro para longe de você.
+
+A movimentação forçada respeita os requisitos, obstáculos e limitações estabelecidos pelas regras universais.
+
+#### Reduzir Deslocamento
+
+Reduza o deslocamento do alvo em 3 metros até o início do seu próximo turno.
+
+A partir do 6º nível de Lutador, Controle Aprimorado aumenta essa redução para 6 metros.
+
+Aplicações repetidas desta característica sobre a mesma criatura renovam a duração da redução, sem acumular seu valor.
+
+O deslocamento não pode ser reduzido abaixo de zero.
+
+#### Agarrar
+
+Realize uma tentativa de agarrão contra o alvo como parte da resolução do ataque bem-sucedido.
+
+A tentativa não exige uma ação ou ataque adicional.
+
+Os requisitos físicos, limites de tamanho, testes e demais regras universais de agarrão permanecem aplicáveis.
+
+O acerto do ataque não garante automaticamente o sucesso do agarrão.
+
+#### Regras Gerais
+
+A utilização deve ser declarada após a confirmação do acerto.
+
+O ataque mantém seu dano normal, independentemente do efeito escolhido.
+
+Você pode aplicar apenas um efeito de Controle Preciso por ataque individual.
+
+O limite de uma utilização por turno não é restrito ao seu próprio turno.
+
+A partir do 18º nível, Técnica Refinada permite uma segunda utilização durante o mesmo turno, respeitando seus requisitos específicos.
+
+Controle Preciso não exige uma ação adicional, Reação ou consumo de Mana.
 
 ### Base Firme
 
-- Você possui vantagem para resistir a ser empurrado ou derrubado.
-- Enquanto estiver agarrando uma criatura, recebe +1 na CA.
+Seu treinamento aprimora sua estabilidade corporal e sua capacidade de manter posições defensivas durante o combate.
+
+Você recebe os seguintes benefícios:
+
+#### Estabilidade Corporal
+
+Você possui vantagem nos testes realizados para resistir a efeitos que tentem:
+
+- Empurrar você.
+- Derrubar você.
+
+A vantagem somente é aplicada quando o efeito permitir um teste apropriado para resistir a ele.
+
+Esta característica não concede imunidade a movimentações forçadas ou à condição Caído.
+
+#### Postura Defensiva
+
+Enquanto estiver mantendo pelo menos uma criatura validamente agarrada, você recebe +1 na Classe de Armadura.
+
+O bônus não aumenta conforme a quantidade de criaturas agarradas.
+
+O benefício é removido imediatamente quando você deixar de manter qualquer criatura agarrada.
+
+O bônus pode ser aplicado à fórmula válida de Classe de Armadura utilizada pelo Lutador, incluindo Defesa Marcial.
+
+Sua compatibilidade com Presença Dominante e outros bônus segue as regras universais de acumulação.
+
+Base Firme é uma característica passiva e não exige ações, Reação ou consumo de Mana.
 
 ---
 
@@ -739,24 +817,127 @@ Você integra técnica marcial ao uso de armas.
 
 ### Técnica com Arma
 
-Enquanto empunhar uma arma corpo a corpo, recebe +1 nas jogadas de ataque.
+Seu treinamento especializado aprimora sua precisão no combate com armas corpo a corpo.
 
-Esse bônus aumenta para +2 no 11º nível.
+Você recebe um bônus nas jogadas de ataque realizadas com armas corpo a corpo que esteja empunhando, conforme a tabela abaixo:
 
-| Nível | Bônus nas Jogadas de Ataque |
+| Nível de Lutador | Bônus de Ataque |
 |---:|---:|
 | 1–10 | +1 |
 | 11–20 | +2 |
 
+O bônus é aplicado exclusivamente às jogadas de ataque corpo a corpo realizadas com a própria arma elegível.
+
+Esta característica não concede automaticamente bônus a:
+
+- Ataques desarmados.
+- Ataques realizados com armas à distância.
+- Ataques de arremesso.
+- Ataques arcanos independentes da arma utilizada.
+
+O bônus não é acrescentado às jogadas de dano.
+
+Técnica com Arma não altera o resultado natural do dado nem a margem de acerto crítico.
+
+Os requisitos de utilização e proficiência da arma permanecem aplicáveis.
+
+Esta característica é passiva e não consome Mana.
+
 ### Zona de Ameaça
 
-Quando uma criatura entrar no seu alcance pela primeira vez em um turno, você pode usar sua reação para realizar um ataque corpo a corpo contra ela.
+Você aprende a controlar o espaço ao seu redor através do alcance de suas armas.
 
-Se acertar, o deslocamento dela é reduzido em 3 metros até o fim do turno.
+Quando uma criatura entrar voluntariamente no alcance de uma arma corpo a corpo que esteja empunhando pela primeira vez durante um turno, você pode utilizar sua Reação para realizar um ataque corpo a corpo contra ela com essa arma.
+
+#### Momento de Resolução
+
+O ataque é realizado imediatamente após a criatura entrar no alcance da arma e antes que ela prossiga com sua movimentação.
+
+O alcance utilizado corresponde ao alcance válido da arma empregada no ataque.
+
+Caso não utilize sua Reação na primeira entrada elegível da criatura naquele turno, entradas posteriores da mesma criatura durante aquele turno não concedem uma nova oportunidade através desta característica.
+
+#### Redução de Deslocamento
+
+Caso o ataque acerte, o deslocamento do alvo é reduzido em 3 metros até o fim do turno atual.
+
+A partir do 6º nível de Lutador, Controle Aprimorado aumenta essa redução para 6 metros.
+
+O deslocamento não pode ser reduzido abaixo de zero.
+
+Caso a redução faça com que a criatura já tenha utilizado todo o deslocamento disponível, ela não poderá continuar sua movimentação voluntária utilizando aquele deslocamento.
+
+Aplicações repetidas desta característica não acumulam o valor da redução.
+
+#### Ataque de Oportunidade Especial
+
+O ataque concedido por Zona de Ameaça constitui uma modalidade especial de ataque de oportunidade, provocada pela entrada no alcance da arma.
+
+Portanto:
+
+- Consome uma Reação disponível.
+- Respeita os efeitos de Desengajar.
+- Não recebe automaticamente Ataque Extra.
+- Não é provocado automaticamente por teleporte.
+- Não é provocado automaticamente por movimentação forçada.
+- Respeita os demais requisitos universais de ataques de oportunidade.
+
+A movimentação do próprio Lutador que faça uma criatura entrar no alcance de sua arma não constitui, por si só, um gatilho válido.
+
+#### Compatibilidade com Pressão Marcial
+
+Caso possua Pressão Marcial, um ataque bem-sucedido concedido por Zona de Ameaça pode aplicar normalmente uma marca sobre o alvo.
+
+Zona de Ameaça e a interrupção de deslocamento de Pressão Marcial possuem gatilhos distintos.
+
+Zona de Ameaça é provocada pela entrada no alcance.
+
+A interrupção de deslocamento de Pressão Marcial é provocada pela tentativa de saída de uma criatura marcada.
+
+A utilização de ambas exige Reações disponíveis e o cumprimento individual de seus requisitos.
+
+A redução de deslocamento a zero concedida por Pressão Marcial não é aplicada automaticamente ao ataque de entrada de Zona de Ameaça.
+
+#### Aprimoramento
+
+A partir do 18º nível, Técnica Refinada permite acrescentar um empurrão de até 1,5 metro ao ataque bem-sucedido de Zona de Ameaça.
+
+A movimentação forçada segue as regras universais.
+
+Zona de Ameaça não consome Mana.
 
 ### Pressão à Distância
 
-Você pode aplicar Pressão Marcial com ataques realizados com arma.
+Seu domínio sobre armas permite exercer Pressão Marcial mesmo contra adversários distantes.
+
+Você pode aplicar Pressão Marcial através de ataques bem-sucedidos realizados com armas, incluindo:
+
+- Armas corpo a corpo.
+- Armas de arremesso.
+- Armas à distância.
+- Armas de fogo.
+
+Cada ataque deve respeitar os requisitos, propriedades, alcance, munição e demais limitações da arma utilizada.
+
+Pressão à Distância não concede novas proficiências.
+
+As marcas aplicadas através desta característica seguem normalmente os requisitos, efeitos, duração e limites de Pressão Marcial.
+
+Esta característica amplia exclusivamente os tipos de ataques elegíveis para aplicar a marca.
+
+Ela não aumenta automaticamente:
+
+- O alcance de ataques de oportunidade.
+- O alcance de Zona de Ameaça.
+- O alcance de Derrubada Reativa.
+- O alcance de agarrões.
+- O alcance de outras características marciais.
+
+Uma criatura marcada à distância somente pode sofrer os efeitos adicionais de outras características quando atender aos requisitos específicos dessas características.
+
+Pressão à Distância não concede conhecimento automático da localização da criatura marcada.
+
+Esta característica é passiva e não consome Mana.
 
 ---
 
@@ -766,26 +947,131 @@ Você alterna entre combate armado e corporal com fluidez.
 
 ### Transição Fluida
 
-Se realizar ao menos um ataque desarmado e um ataque com arma no mesmo turno, recebe +2 na CA até o início do próximo turno.
+Você aprende a alternar naturalmente entre ataques armados e desarmados, utilizando diferentes posturas para aprimorar sua defesa.
 
-Ataques naturais poderão satisfazer o requisito de ataque desarmado desta característica.
+Quando realizar pelo menos um ataque com arma e um ataque desarmado durante o mesmo turno, você recebe +2 na Classe de Armadura até o início do seu próximo turno.
 
-Entretanto, um ataque natural não poderá satisfazer simultaneamente os requisitos de ataque desarmado e ataque com arma.
+#### Ativação
 
-Para receber o benefício de Transição Fluida, o personagem deverá realizar ataques distintos, sendo pelo menos um ataque desarmado ou natural e pelo menos um ataque realizado com uma arma empunhada.
+O benefício é aplicado imediatamente após a resolução do ataque que completar os dois requisitos.
+
+Não é necessário acertar os ataques para ativar esta característica.
+
+Ataques realizados através de ações, Ações Bônus ou Reações podem satisfazer os requisitos, desde que ocorram durante o mesmo turno.
+
+Ataques naturais compatíveis com as regras de ataques desarmados podem satisfazer o requisito de ataque desarmado.
+
+Um único ataque não pode satisfazer simultaneamente os requisitos de ataque armado e desarmado.
+
+#### Duração e Acumulação
+
+O bônus permanece ativo até o início do seu próximo turno.
+
+Novas ativações válidas não acumulam o valor do bônus.
+
+A contagem dos tipos de ataque realizados é reiniciada a cada novo turno.
+
+Ataques realizados em turnos diferentes não podem ser combinados para ativar Transição Fluida.
+
+O bônus pode ser aplicado à fórmula válida de Classe de Armadura utilizada pelo Lutador, incluindo Defesa Marcial.
+
+Sua compatibilidade com Presença Dominante e outros bônus segue as regras universais de acumulação.
+
+#### Limitações
+
+Transição Fluida não concede ataques adicionais.
+
+A característica não permite sacar, guardar ou trocar equipamentos ignorando as regras universais de interação com objetos.
+
+Os ataques utilizados para ativar a característica devem respeitar seus próprios requisitos.
+
+Transição Fluida não exige uma ação adicional ou consumo de Mana.
 
 ### Controle Adaptável
 
-Uma vez por turno:
+Você aprende a adaptar suas técnicas de controle conforme o tipo de ataque realizado.
 
-- Se acertar com arma, pode empurrar o alvo em 1,5 metro.
-- Se acertar desarmado, pode reduzir o deslocamento do alvo em 3 metros.
+Uma vez por turno, quando acertar uma criatura com um ataque elegível, você pode aplicar o efeito correspondente ao tipo de ataque utilizado.
+
+#### Ataque com Arma
+
+Empurre o alvo em até 1,5 metro para longe de você.
+
+A movimentação forçada respeita os requisitos, obstáculos e limitações estabelecidos pelas regras universais.
+
+#### Ataque Desarmado
+
+Reduza o deslocamento do alvo em 3 metros até o início do seu próximo turno.
+
+A partir do 6º nível de Lutador, Controle Aprimorado aumenta essa redução para 6 metros.
+
+Aplicações repetidas desta característica sobre a mesma criatura renovam a duração da redução, sem acumular seu valor.
+
+O deslocamento não pode ser reduzido abaixo de zero.
+
+#### Regras Gerais
+
+A utilização deve ser declarada após a confirmação do acerto.
+
+O ataque mantém seu dano normal.
+
+Cada ataque individual pode receber apenas um efeito de Controle Adaptável.
+
+Ataques naturais compatíveis com as regras de ataques desarmados podem ativar o efeito correspondente.
+
+Um único ataque não pode ser considerado simultaneamente armado e desarmado para aplicar os dois efeitos.
+
+O limite de uma utilização por turno não é restrito ao seu próprio turno.
+
+A partir do 18º nível, Técnica Refinada permite uma segunda utilização durante o mesmo turno, desde que:
+
+- Uma utilização ocorra através de um ataque com arma.
+- A outra utilização ocorra através de um ataque desarmado.
+- Os ataques afetem criaturas diferentes.
+
+Controle Adaptável não exige uma ação adicional, Reação ou consumo de Mana.
 
 ### Equilíbrio Marcial
 
+Seu domínio sobre diferentes formas de combate permite combinar contenção corporal e ataques armados com maior eficiência.
+
 Você pode manter uma criatura agarrada com uma mão enquanto empunha uma arma leve na outra.
 
-Enquanto estiver agarrando alguém, seus ataques com arma causam dano adicional igual ao seu modificador de Sabedoria (mínimo 1).
+Os requisitos físicos e demais limitações universais de agarrão permanecem aplicáveis.
+
+#### Dano Adicional
+
+Enquanto estiver mantendo pelo menos uma criatura validamente agarrada e empunhando uma arma leve na mão disponível, seus ataques bem-sucedidos realizados com essa arma causam dano adicional.
+
+O dano adicional é determinado pela seguinte fórmula:
+
+**Dano adicional = modificador de Sabedoria, com mínimo de 1.**
+
+O alvo do ataque não precisa ser a criatura agarrada.
+
+O bônus é aplicado uma única vez por ataque individual bem-sucedido.
+
+A quantidade de criaturas agarradas não aumenta o valor do bônus.
+
+O dano adicional possui tipo e origem compatíveis com o dano da arma utilizada.
+
+Por constituir um bônus fixo, seu valor não é multiplicado automaticamente por acertos críticos.
+
+#### Encerramento do Benefício
+
+O dano adicional deixa de ser aplicado imediatamente quando:
+
+- Você deixar de manter qualquer criatura validamente agarrada.
+- Deixar de empunhar uma arma leve elegível.
+- Deixar de atender aos requisitos físicos da característica.
+
+#### Limitações
+
+Equilíbrio Marcial não concede mãos adicionais, ataques adicionais ou ações adicionais.
+
+A característica não permite ignorar propriedades de armas, requisitos de empunhadura ou limitações de agarrões.
+
+Equilíbrio Marcial é uma característica passiva e não consome Mana.
 
 ---
 
