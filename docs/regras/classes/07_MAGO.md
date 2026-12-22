@@ -73,14 +73,7 @@ Como um mago, você adquire as seguintes características de classe.
 | Ferramentas | Nenhuma |
 | Testes de Resistência | Inteligência e Sabedoria |
 
-**Perícias:**
-
-- Arcanismo;
-- História;
-- Intuição;
-- Investigação;
-- Medicina;
-- Religião.
+- **Perícias:** Escolha duas entre Arcanismo, História, Intuição, Investigação, Medicina e Religião.
 
 ### 2.4. Equipamento Inicial
 
@@ -96,67 +89,185 @@ Você começa com o seguinte equipamento, além do equipamento concedido pelo se
 
 ## 3. Habilidades de Classe
 
-### 3.1. Estudo Arcano
+### 2.1. Estudo Arcano
 
 **Nível:** 1º.
 
-Desde o 1º nível, você mantém um grimório onde registra símbolos, fórmulas e descobertas.
+Você dedica seus estudos à compreensão da Essência Arcana, utilizando um grimório para registrar seus conhecimentos, descobertas e experimentações mágicas.
 
-Se perder o grimório, você ainda pode conjurar magias conhecidas, mas não pode criar novas até recuperá-lo.
+O grimório constitui uma ferramenta de estudo, registro e desenvolvimento de magias.
 
-### 3.2. Conjuração Arcana
+A criação e a evolução de magias seguem as regras estabelecidas no Capítulo 5 — Magia.
 
-Você pode conjurar apenas 1 magia por turno.
+#### Utilização do Grimório
 
-- O custo da magia é igual ao seu Círculo.
-- O Círculo máximo depende do seu nível.
-- Suas magias devem ser coerentes com seu elemento.
-- A magia sempre se manifesta de forma visível.
+Você deve possuir acesso a um grimório funcional para desenvolver e registrar novas magias através de Estudo Arcano.
 
-### 3.3. Afinidade Elemental
+O grimório não é consumido durante a conjuração.
 
-Todo mago possui um elemento ou tema mágico.
+Sua utilização como ferramenta de estudo não estabelece, por si própria, custos adicionais de Mana.
 
-Exemplos:
+#### Perda do Grimório
 
-- Fogo;
-- Gelo;
-- Vento;
-- Relâmpago;
-- Água;
-- Terra;
-- Luz;
-- Sombras;
-- Metal;
-- Vida.
+Caso perca seu grimório ou ele seja destruído, você:
 
-O elemento define o estilo, não limita a criatividade.
+- Continua capaz de conjurar suas magias conhecidas.
+- Mantém seus Pontos de Mana.
+- Mantém suas afinidades elementais.
+- Mantém os círculos de magia aos quais possui acesso.
+- Fica impossibilitado de criar novas magias através de Estudo Arcano até possuir novamente um grimório funcional.
 
-### 3.4. Círculos de Magia
+A perda do grimório não remove automaticamente conhecimentos mágicos já adquiridos.
 
-O mago alcança até o 4º Círculo.
+A reconstrução, substituição e recuperação de registros seguem as regras universais aplicáveis ao aprendizado e registro de magias.
 
-Outras classes chegam até o 2º.
+### 2.2. Conjuração Arcana
 
-| Nível | Círculo Máximo |
-|---|---|
-| 1–4 | 1º Círculo |
-| 5–8 | 2º Círculo |
-| 9–14 | 3º Círculo |
-| 15–20 | 4º Círculo |
+**Nível:** 1º.
 
-### 3.5. Caminho Arcano
+Seu conhecimento da Essência Arcana permite conjurar magias compatíveis com suas afinidades, conhecimentos e círculos disponíveis.
+
+#### Atributo de Conjuração
+
+Inteligência é seu atributo principal de conjuração.
+
+Utilize as seguintes fórmulas quando uma magia depender de seu atributo de conjuração:
+
+**CD de Magia = 8 + bônus de proficiência + modificador de Inteligência.**
+
+**Bônus de Ataque Mágico = bônus de proficiência + modificador de Inteligência.**
+
+#### Custo de Mana
+
+O custo básico de uma magia corresponde ao seu círculo.
+
+| Círculo | Custo Básico |
+|---|---:|
+| 1º | 1 PM |
+| 2º | 2 PM |
+| 3º | 3 PM |
+| 4º | 4 PM |
+
+Custos adicionais de aprimoramento, sustentação e características específicas devem ser considerados conforme as regras aplicáveis.
+
+Reduções de custo seguem os limites e requisitos universais.
+
+#### Limite de Conjuração
+
+Você pode conjurar uma magia por turno, respeitando os requisitos de ação, Mana, conhecimento, afinidade e círculo.
+
+A manutenção de uma magia anteriormente conjurada não constitui automaticamente uma nova conjuração.
+
+Exceções ao limite de conjuração somente são permitidas quando expressamente estabelecidas por uma regra específica.
+
+#### Manifestação Arcana
+
+A conjuração produz manifestações perceptíveis da Essência Arcana, conforme a natureza da magia utilizada.
+
+Características específicas podem modificar essas manifestações quando expressamente previsto.
+
+#### Regras Universais
+
+A Conjuração Arcana segue as regras estabelecidas no Capítulo 5 — Magia, incluindo:
+
+- Afinidade e acesso elemental.
+- Criação e evolução de magias.
+- Círculos disponíveis.
+- Requisitos de conjuração.
+- Concentração.
+- Sustentação.
+- Classificação de efeitos.
+- Limites de efeitos persistentes.
+- Limites de poder e acumulação.
+
+Conjuração Arcana não permite ignorar essas regras, salvo quando uma característica estabelecer expressamente uma exceção.
+
+### 2.3. Afinidade Elemental
+
+**Nível:** 1º.
+
+Você desenvolve uma afinidade elemental que representa sua conexão inicial com a Essência Arcana.
+
+A escolha deve respeitar as regras de afinidade, raridade e acesso estabelecidas no Capítulo 5 — Magia.
+
+Os elementos reconhecidos pelo sistema são:
+
+- Luz.
+- Cura.
+- Umbra.
+- Fogo.
+- Raio.
+- Água.
+- Gelo.
+- Terra.
+- Metal.
+- Vento.
+- Etéreo.
+- Escuridão.
+
+A presença de um elemento nesta lista não garante que ele esteja automaticamente disponível para escolha.
+
+Cada elemento possui identidade, propriedades e limitações próprias.
+
+Elementos distintos não são considerados mecanicamente equivalentes apenas por apresentarem semelhanças narrativas ou visuais.
+
+Você pode desenvolver um tema narrativo para representar suas manifestações mágicas, desde que ele seja compatível com suas afinidades e conhecimentos.
+
+A escolha de um tema narrativo não concede automaticamente acesso a novos elementos, magias ou propriedades elementais.
+
+A aquisição e evolução de afinidades adicionais seguem exclusivamente as regras universais aplicáveis.
+
+### 2.4. Círculos de Magia
+
+Seu aprofundamento nos estudos arcanos permite acessar círculos de magia progressivamente mais complexos.
+
+| Nível de Mago | Círculo Máximo |
+|---|---:|
+| 1–4 | 1º |
+| 5–8 | 2º |
+| 9–14 | 3º |
+| 15–20 | 4º |
+
+O círculo máximo representa o limite de complexidade das magias que você pode aprender, desenvolver e conjurar.
+
+Desbloquear um novo círculo não concede automaticamente conhecimento de todas as magias pertencentes a ele.
+
+Cada magia continua exigindo o cumprimento de seus requisitos específicos de aprendizado, criação, afinidade e acesso.
+
+O desbloqueio de um círculo superior não elimina os custos, limitações ou requisitos das magias de círculos anteriores.
+
+A criação, evolução e classificação das magias seguem as regras estabelecidas no Capítulo 5 — Magia.
+
+### 2.5. Caminho Arcano
 
 **Nível:** 3º.
 
-Escolha um dos seguintes caminhos:
+Você escolhe um Caminho Arcano que representa sua especialização no estudo e na manipulação da Essência Arcana.
 
-- Tecelão da Força;
-- Arquiteto da Forma;
-- Sussurrador da Essência;
+Os caminhos disponíveis são:
+
+- Tecelão da Força.
+- Arquiteto da Forma.
+- Sussurrador da Essência.
 - Guardião do Véu.
 
-Você recebe habilidades no 3º, 7º, 11º, 15º e 18º níveis.
+Seu caminho concede características nos seguintes níveis:
+
+| Nível de Mago | Progressão |
+|---:|---|
+| 3 | Característica inicial |
+| 7 | Característica de caminho |
+| 11 | Característica de caminho |
+| 15 | Característica de caminho |
+| 18 | Característica superior |
+
+Você recebe exclusivamente as características do caminho escolhido, salvo quando uma regra específica determinar o contrário.
+
+A escolha é permanente, exceto quando uma regra específica permitir sua reformulação.
+
+As características de cada Caminho Arcano são apresentadas no final desta classe.
+
+Os benefícios concedidos pelo caminho devem respeitar as regras universais de magia, exceto nos pontos em que estabelecerem expressamente uma exceção.
 
 ### 3.6. Incremento no Valor de Habilidade
 
@@ -169,73 +280,255 @@ Quando você atinge um dos níveis indicados, pode:
 
 Como padrão, você não pode elevar um valor de habilidade acima de 20 com essa característica.
 
-### 3.7. Recuperação Arcana
+### 2.7. Recuperação Arcana
 
 **Nível:** 5º.
 
-Uma vez por descanso curto, você recupera:
+Seu conhecimento da Essência Arcana permite recuperar parte de suas reservas mágicas através de períodos de descanso.
 
-**1d12 + modificador de Inteligência em PM.**
+Ao concluir um Descanso Curto válido, você pode recuperar uma quantidade de Pontos de Mana determinada pela seguinte fórmula:
 
-### 3.8. Realidade Instável
+**Mana recuperada = 1d12 + modificador de Inteligência.**
+
+A quantidade recuperada não pode ser inferior a zero.
+
+A recuperação não pode elevar seus Pontos de Mana acima de seu valor máximo.
+
+Você pode receber este benefício uma única vez por Descanso Curto concluído.
+
+Descansos interrompidos, incompletos ou inválidos não concedem esta recuperação.
+
+A característica não permite receber múltiplas recuperações através de um mesmo período de descanso.
+
+Recuperação Arcana não exige consumo de Mana e constitui uma exceção específica à ausência de recuperação convencional de Mana durante Descansos Curtos.
+
+### 2.8. Realidade Instável
 
 **Nível:** 13º.
 
-Você pode manter duas magias ao mesmo tempo.
+Seu domínio sobre a Essência Arcana permite dividir sua atenção entre duas estruturas mágicas simultaneamente.
 
-- A segunda custa +2 PM.
-- Você tem desvantagem em testes de concentração.
-- Se falhar, ambas terminam.
+#### Concentração Dupla
 
-### 3.9. Avatar Arcano
+Você pode manter até duas magias que exijam Concentração simultaneamente.
+
+Ao conjurar uma segunda magia que exija Concentração enquanto já estiver mantendo outra, você pode utilizar Realidade Instável para preservar a primeira.
+
+A utilização deve ser declarada no momento da conjuração da segunda magia.
+
+A segunda magia possui um custo adicional de 2 Pontos de Mana.
+
+Esse custo é acrescentado ao custo aplicável da conjuração e não substitui eventuais custos de aprimoramento ou sustentação.
+
+Caso não utilize Realidade Instável, a nova conjuração segue as regras convencionais de substituição de Concentração.
+
+#### Testes de Concentração
+
+Enquanto estiver mantendo duas magias através de Realidade Instável:
+
+- Você possui desvantagem nos testes de Concentração.
+- Realiza um único teste de Concentração por ocorrência que exija esse teste.
+- Em caso de sucesso, ambas as magias permanecem ativas.
+- Em caso de falha, ambas as Concentrações são encerradas.
+
+A interação entre vantagem e desvantagem segue as regras universais.
+
+Efeitos que encerrem automaticamente sua capacidade de manter Concentração afetam ambas as magias.
+
+#### Encerramento Individual
+
+Caso uma das magias termine por duração, encerramento voluntário ou outra condição específica que não comprometa sua capacidade geral de manter Concentração, a outra pode permanecer ativa.
+
+Enquanto estiver mantendo apenas uma magia, seus testes de Concentração voltam a seguir as regras convencionais.
+
+O custo adicional anteriormente consumido não é recuperado.
+
+Caso conjure outra magia para ocupar novamente a segunda Concentração, deverá pagar novamente o custo adicional de 2 Pontos de Mana.
+
+#### Sustentação e Efeitos Persistentes
+
+Cada magia mantém seus próprios requisitos, duração e custos de sustentação.
+
+Realidade Instável não permite compartilhar custos de sustentação entre magias diferentes.
+
+A característica constitui uma exceção específica ao limite convencional de Concentração.
+
+Ela não amplia automaticamente:
+
+- O limite de magias conjuradas por turno.
+- O limite de Efeitos Maiores simultâneos.
+- Os limites de acumulação de efeitos.
+- Os círculos disponíveis.
+- Os limites universais de poder.
+- A quantidade de ações disponíveis.
+
+As duas magias devem possuir uma combinação válida conforme as regras universais de coexistência de efeitos.
+
+#### Limite de Concentrações
+
+Realidade Instável não permite manter uma terceira Concentração simultaneamente.
+
+Para estabelecer uma nova Concentração quando já estiver mantendo duas, você deverá encerrar pelo menos uma das anteriores.
+
+A nova magia deverá respeitar os requisitos e custos aplicáveis à quantidade de Concentrações mantidas após sua conjuração.
+
+### 2.9. Avatar Arcano
 
 **Nível:** 20º.
 
-Você se torna um canal vivo da Essência Arcana.
+Você alcança um estado temporário de domínio extraordinário sobre a Essência Arcana, intensificando suas manifestações mágicas além de suas capacidades convencionais.
 
-**Limite de uso:** uma vez por descanso longo.
+#### Ativação
 
-**Duração:** 3 turnos.
+Durante seu turno, você pode utilizar uma Ação Bônus para ativar Avatar Arcano.
 
-Sempre que conjurar uma magia durante esse período, escolha um dos seguintes efeitos:
+A ativação não possui custo inicial de Mana e não exige Concentração própria.
 
-- +3d8 de dano;
-- Dobrar a área;
-- Dobrar o alcance;
-- Ignorar resistência mágica;
-- Aplicar um efeito médio extra.
+Avatar Arcano permanece ativo durante 3 rodadas, encerrando-se no início de seu terceiro turno subsequente à ativação.
+
+Você possui uma utilização desta característica e recupera sua utilização ao concluir um Descanso Longo válido.
+
+A utilização é consumida no momento da ativação.
+
+Avatar Arcano constitui uma manifestação arcana de classe e não uma conjuração independente de magia.
+
+#### Amplificação Arcana
+
+Enquanto Avatar Arcano estiver ativo, cada magia que você conjurar pode receber um dos seguintes aprimoramentos.
+
+A escolha deve ser realizada no momento da conjuração, antes da resolução dos efeitos da magia.
+
+##### Amplificação de Dano
+
+Acrescente 3d8 ao dano da resolução inicial da magia.
+
+O dano adicional deve possuir tipo e origem compatíveis com a manifestação utilizada.
+
+O aprimoramento não acrescenta automaticamente esses dados a ocorrências posteriores de dano produzidas por efeitos persistentes da mesma magia.
+
+Os dados adicionais seguem as regras universais de resolução de dano e acertos críticos, quando aplicáveis.
+
+##### Amplificação de Área
+
+Dobre as dimensões espaciais que determinam a área de efeito da magia.
+
+A amplificação deve respeitar a geometria original da manifestação.
+
+Por exemplo, uma área circular com raio de 3 metros passa a possuir raio de 6 metros.
+
+O aprimoramento não altera automaticamente o alcance de conjuração, a duração ou a quantidade de efeitos independentes produzidos.
+
+##### Amplificação de Alcance
+
+Dobre o alcance convencional da magia.
+
+O aprimoramento não dobra automaticamente sua área de efeito.
+
+Magias de alcance pessoal ou de toque não são automaticamente transformadas em magias de alcance à distância.
+
+Os requisitos de percepção, acessibilidade e seleção de alvos permanecem aplicáveis.
+
+##### Ruptura de Resistência
+
+O dano mágico produzido pela magia ignora resistências aplicáveis aos seus componentes de dano.
+
+O aprimoramento não permite ignorar automaticamente:
+
+- Imunidades.
+- Reduções fixas de dano.
+- Testes de resistência.
+- Efeitos de anulação mágica.
+- Outras formas de defesa que não constituam resistência ao dano.
+
+##### Amplificação de Efeito
+
+Acrescente um efeito de intensidade média compatível com a identidade e a manifestação da magia.
+
+O efeito adicional deve possuir descrição mecânica aprovada pelo Mestre.
+
+Sua classificação, duração, alcance, alvos, testes de resistência e limitações devem respeitar as regras universais de magia.
+
+O aprimoramento não permite acrescentar livremente efeitos de intensidade superior à permitida.
+
+#### Limitações da Amplificação
+
+Cada conjuração pode receber apenas um aprimoramento concedido por Avatar Arcano.
+
+Os aprimoramentos não possuem custo adicional próprio de Mana.
+
+A magia continua exigindo seus custos convencionais, incluindo eventuais custos de sustentação e outros aprimoramentos.
+
+Avatar Arcano não concede automaticamente:
+
+- Conjurações adicionais por turno.
+- Ações adicionais.
+- Novas afinidades elementais.
+- Novos círculos de magia.
+- Dispensa de Concentração.
+- Aumento do limite de Efeitos Maiores.
+- Isenção dos requisitos de aprendizado e criação.
+
+A compatibilidade com aprimoramentos provenientes de outras características segue as regras universais de acumulação.
+
+Os aprimoramentos concedidos a uma magia não são removidos retroativamente quando Avatar Arcano termina, respeitando a duração e as limitações da própria magia.
 
 #### Domínio Arcano
 
-Durante o Avatar, sua ligação com a Essência Arcana se torna absoluta.
+Enquanto Avatar Arcano estiver ativo, você possui vantagem nos testes de resistência realizados contra magias.
 
-Você tem vantagem em testes de resistência contra magia.
+Sua conjuração não é interrompida exclusivamente por distrações simples ou condições ambientais comuns que não constituam impedimentos reais de conjuração.
 
-- Terreno instável;
-- Condições ambientais comuns (vento, chuva, escuridão);
-- Distrações simples;
-- Dano leve durante a conjuração;
-- Efeitos fracos de interrupção.
+Este benefício não permite ignorar:
 
-Apenas efeitos poderosos, como:
+- Condições incapacitantes.
+- Efeitos de anulação mágica.
+- Requisitos físicos de conjuração.
+- Ausência de Mana suficiente.
+- Requisitos de percepção e acessibilidade dos alvos.
+- Outros impedimentos expressamente estabelecidos pelas regras.
 
-- Outras magias de alto nível;
-- Habilidades que anulam magia;
-- Falhas críticas;
-- Ou decisões diretas do Mestre em situações extremas;
+Você continua realizando testes de Concentração quando exigidos.
 
-podem impedir sua conjuração.
+Domínio Arcano não concede imunidade à perda de Concentração.
 
-#### Manifestação da Essência
+#### Encerramento
 
-O ambiente ao redor se distorce visivelmente: o ar vibra, a luz se curva e o espaço parece instável, como se a realidade estivesse sendo forçada a obedecer.
+Avatar Arcano termina ao concluir sua duração ou quando uma regra específica determinar seu encerramento antecipado.
+
+Ao terminar, você perde os benefícios de Amplificação Arcana e Domínio Arcano.
+
+Independentemente da forma de encerramento, você sofre imediatamente os efeitos de Exaustão Arcana.
 
 #### Exaustão Arcana
 
-Quando o efeito termina:
+O encerramento de Avatar Arcano provoca uma sobrecarga interna de Essência Arcana.
 
-- Você não pode conjurar magia por 1 turno;
-- Sofre 2d10 de dano arcano que ignora defesa.
+Você sofre imediatamente 2d10 de dano arcano.
+
+Esse dano constitui uma consequência direta da sobrecarga e não uma jogada de ataque.
+
+Ele não pode ser evitado ou reduzido através de:
+
+- Classe de Armadura.
+- Esquiva.
+- Bloqueio.
+- Resistência ao dano.
+- Imunidade ao dano.
+- Reduções convencionais de dano.
+
+A aplicação do dano segue as demais regras universais pertinentes, incluindo suas consequências sobre Pontos de Vida e Concentração.
+
+Além disso, você fica impossibilitado de conjurar novas magias durante um turno próprio completo.
+
+Quando Avatar Arcano terminar normalmente no início de seu turno, essa restrição permanece até o fim daquele mesmo turno.
+
+Caso termine antecipadamente, a restrição permanece até o fim de seu próximo turno próprio.
+
+A impossibilidade de conjurar novas magias não encerra automaticamente magias anteriormente conjuradas.
+
+Os requisitos de Concentração e sustentação dessas magias permanecem aplicáveis.
+
+Exaustão Arcana não constitui automaticamente um nível da condição Exaustão.
 
 ---
 
