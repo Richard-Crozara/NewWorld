@@ -1051,19 +1051,37 @@ O arquétipo é neutro quanto ao elemento utilizado. A aparência visual e narra
 
 ### Limite Arcano
 
-As técnicas do Algoz Arcano possuem um limite de canalização.
+As técnicas do Algoz Arcano possuem um limite de canalização para habilidades cujo investimento de Mana possa ser determinado pelo jogador.
 
-O custo máximo de PM que você pode gastar em uma única habilidade deste arquétipo é igual à metade do seu nível de personagem (arredondado para baixo).
+O gasto máximo variável de PM em uma única ativação é igual à metade do seu nível de personagem, arredondada para baixo.
 
 **Fórmula:**
 
-Custo máximo de PM = metade do nível de personagem, arredondado para baixo.
+Limite Arcano = metade do nível de personagem, arredondada para baixo.
 
-**Exemplo:** um personagem de nível 8 pode gastar no máximo 4 PM em uma habilidade do Algoz Arcano.
+#### Aplicação do Limite
+
+O Limite Arcano aplica-se às habilidades do arquétipo que permitam escolher a quantidade de Mana investida em uma ativação.
+
+Habilidades com custos fixos expressamente estabelecidos podem ser utilizadas normalmente a partir do nível em que forem desbloqueadas, mesmo quando seu custo ultrapassar o Limite Arcano.
+
+O limite não corresponde ao total de Mana que pode ser gasto durante um turno, uma rodada ou um combate.
+
+Custos de manutenção e sustentação são resolvidos separadamente, conforme as regras específicas de cada habilidade.
+
+O Limite Arcano não permite ignorar:
+
+- A quantidade de Mana disponível.
+- Os requisitos de ativação.
+- Os limites de utilização.
+- Os limites universais de poder.
+- As restrições específicas de cada habilidade.
+
+**Exemplo:** um personagem de nível 8 possui Limite Arcano de 4 PM para habilidades com investimento variável de Mana.
 
 #### Tabela de Limite Arcano
 
-| Nível de Personagem | Limite de PM por Habilidade |
+| Nível de Personagem | Limite de PM por Ativação Variável |
 |---:|---:|
 | 3 | 1 |
 | 4–5 | 2 |
@@ -1082,30 +1100,135 @@ Custo máximo de PM = metade do nível de personagem, arredondado para baixo.
 
 Você aprende a projetar uma manifestação ilusória de si mesmo, confundindo inimigos e criando aberturas letais.
 
-#### Custo
+#### Ativação
 
-- 2 PM para conjurar.
-- 1 PM por turno para manter.
+- **Custo inicial:** 2 PM.
+- **Ativação:** Ação Bônus.
+- **Manutenção:** 1 PM por turno próprio subsequente.
+- **Alcance de criação:** 9 metros.
+- **Duração máxima:** número de rodadas igual ao seu bônus de proficiência.
+- **Limite de usos:** número de utilizações igual ao seu modificador de Inteligência, com mínimo de uma, por Descanso Longo.
 
-#### Duração
+Você cria um eco ilusório em um espaço desocupado que possa ver a até 9 metros de você.
 
-Máximo de rodadas igual ao seu bônus de proficiência.
+Você pode possuir apenas um Eco do Algoz ativo simultaneamente.
 
-#### Limite de Usos
+A utilização e o custo inicial são consumidos no momento da ativação.
 
-Número de vezes igual ao seu modificador de Inteligência por descanso longo.
+#### Características do Eco
 
-#### Efeitos
+O eco possui:
 
-- Você cria um eco ilusório em um espaço desocupado que possa ver a até 9 metros.
-- O eco possui CA 10 + seu bônus de proficiência e 1 ponto de vida.
-- Caso o eco sofra qualquer dano, ele é destruído.
-- Você pode realizar ataques a partir da posição do eco.
-- O primeiro ataque realizado através do eco em cada turno pode ativar Ataque Furtivo mesmo sem vantagem ou aliado adjacente ao alvo.
-- Quando um ataque é realizado através do eco, o dano do Ataque Furtivo é reduzido pela metade.
-- Criaturas possuem desvantagem em testes para identificar qual é o verdadeiro usuário enquanto o eco estiver ativo.
+- **Classe de Armadura:** 10 + seu bônus de proficiência.
+- **Pontos de Vida:** 1.
 
-O eco não ocupa seu espaço real e não realiza ações próprias. Ele funciona apenas como um ponto de origem para ataques e efeitos do Algoz Arcano.
+Caso sofra qualquer quantidade positiva de dano efetivo, o eco é destruído.
+
+O eco não constitui uma criatura autônoma.
+
+Ele não possui:
+
+- Ações próprias.
+- Ações Bônus próprias.
+- Reações próprias.
+- Equipamentos independentes.
+- Recursos independentes.
+- Capacidade de realizar ataques por iniciativa própria.
+
+O eco funciona como um ponto de origem para ataques e efeitos expressamente compatíveis do Algoz Arcano.
+
+#### Ataques através do Eco
+
+Você pode realizar seus próprios ataques a partir da posição ocupada pelo eco.
+
+O ataque continua sendo realizado por você e utiliza normalmente:
+
+- Seus atributos.
+- Suas proficiências.
+- Seus equipamentos.
+- Suas ações e Reações.
+- Sua munição, quando aplicável.
+- Seus recursos e utilizações de características.
+
+Alcance, cobertura e acesso ao alvo são determinados a partir da posição do eco.
+
+Você não recebe automaticamente os sentidos do eco.
+
+Os requisitos de percepção e identificação do alvo permanecem aplicáveis ao próprio Ladino.
+
+O eco não permite ignorar automaticamente obstáculos ou requisitos específicos de uma habilidade.
+
+#### Ataque Furtivo através do Eco
+
+O primeiro ataque realizado através do eco em cada turno pode ativar Ataque Furtivo mesmo quando você não possuir vantagem ou quando não houver outro inimigo do alvo a até 1,5 metro dele.
+
+Para utilizar essa exceção, você ainda deve:
+
+- Realizar um ataque com arma elegível para Ataque Furtivo.
+- Acertar o alvo.
+- Não possuir desvantagem efetiva na jogada de ataque.
+- Possuir sua utilização de Ataque Furtivo disponível naquele turno.
+
+Ataques posteriores realizados através do eco seguem os requisitos convencionais de Ataque Furtivo.
+
+Sempre que aplicar Ataque Furtivo através de um ataque originado no eco, o dano adicional de Ataque Furtivo é reduzido pela metade, arredondado para baixo.
+
+Essa redução também se aplica quando o ataque atender naturalmente aos requisitos convencionais de Ataque Furtivo.
+
+Em caso de acerto crítico, determine primeiro os dados elegíveis de Ataque Furtivo conforme as regras universais.
+
+Em seguida, determine o dano desses dados e aplique a redução pela metade.
+
+A redução não se aplica automaticamente ao dano da arma ou a outros componentes independentes do ataque.
+
+Ataques diretos e ataques realizados através do eco compartilham o mesmo limite de uma utilização de Ataque Furtivo por turno.
+
+#### Confusão Ilusória
+
+Enquanto o eco estiver ativo, criaturas possuem desvantagem em testes destinados a identificar qual manifestação corresponde ao verdadeiro Algoz.
+
+Essa característica não impede automaticamente que uma criatura identifique você através de sentidos especiais, evidências ou outras capacidades compatíveis.
+
+A manifestação não concede invisibilidade nem impõe desvantagem automática em jogadas de ataque contra você.
+
+#### Manutenção e Duração
+
+No início de cada turno próprio subsequente à ativação, você deve gastar 1 PM para manter o eco ativo.
+
+Caso não possa ou não queira pagar esse custo, o eco desaparece imediatamente.
+
+O eco permanece limitado à sua duração máxima, mesmo quando você possuir Mana suficiente para continuar pagando sua manutenção.
+
+O turno de ativação é utilizado como referência para a contagem da duração.
+
+O eco desaparece no início do turno correspondente ao término de sua duração máxima, antes de qualquer novo pagamento de manutenção.
+
+Fora de combate, cada rodada corresponde a 6 segundos para fins de duração e manutenção.
+
+#### Encerramento
+
+O eco desaparece quando:
+
+- Sofrer dano suficiente para ser destruído.
+- Sua duração máxima terminar.
+- Seu custo de manutenção não for pago.
+- Você ficar Inconsciente.
+- Você decidir encerrá-lo voluntariamente.
+- Uma regra específica determinar seu encerramento.
+
+O encerramento não recupera Mana ou utilizações consumidas.
+
+#### Classificação Arcana
+
+Eco do Algoz constitui uma manifestação arcana persistente de classe, sem autonomia própria.
+
+Sua classificação como Efeito Convencional ou Efeito Maior deve respeitar os critérios universais do Capítulo 5 — Magia.
+
+A característica não constitui automaticamente uma conjuração de magia convencional.
+
+Seus requisitos de manutenção, persistência e compatibilidade com outros efeitos seguem as regras específicas desta habilidade e as regras universais aplicáveis.
+
+Você recupera todas as utilizações gastas ao concluir um Descanso Longo válido.
 
 ### Precisão Sobrenatural
 
@@ -1114,16 +1237,48 @@ O eco não ocupa seu espaço real e não realiza ações próprias. Ele funciona
 Seus sentidos são ampliados pela Essência Arcana, permitindo reagir a golpes quase impossíveis de acompanhar.
 
 - **Custo:** 3 PM.
-- **Uso:** reação.
-- **Limite de Usos:** número de vezes igual ao seu modificador de Inteligência por descanso longo.
+- **Ativação:** Reação.
+- **Limite de usos:** número de utilizações igual ao seu modificador de Inteligência, com mínimo de uma, por Descanso Longo.
 
 #### Efeito
 
-Quando uma criatura que você possa ver atingir você com um ataque, você pode reduzir o dano sofrido em:
+Quando uma criatura que você possa ver acertar você com um ataque, você pode utilizar sua Reação e gastar 3 PM para reduzir o dano provocado por aquele ataque.
 
-**1d10 + seu modificador de Destreza.**
+A utilização deve ser declarada durante a resolução do dano, antes de sua aplicação aos pontos de vida ou pontos de vida temporários.
 
-Se o dano for reduzido a 0, o golpe é completamente evitado.
+A redução é calculada da seguinte forma:
+
+**Redução de dano = 1d10 + modificador de Destreza (mínimo de 0).**
+
+A redução é aplicada uma única vez à ocorrência de dano provocada pelo ataque, independentemente da quantidade de componentes envolvidos.
+
+A ordem de aplicação e a distribuição da redução seguem as regras universais de resolução de dano.
+
+O dano não pode ser reduzido abaixo de zero.
+
+#### Dano Reduzido a Zero
+
+Caso o dano seja reduzido a zero, você não sofre dano proveniente daquela ocorrência.
+
+Isso não transforma retroativamente o acerto em erro.
+
+Efeitos que dependam de sofrer dano não são ativados quando nenhum dano efetivo for sofrido.
+
+Condições e efeitos independentes que dependam apenas da confirmação do acerto seguem suas próprias regras.
+
+#### Compatibilidade
+
+Precisão Sobrenatural é uma característica reativa própria, distinta da Esquiva convencional e de Esquiva Sobrenatural.
+
+Você não pode utilizar Precisão Sobrenatural mais de uma vez contra o mesmo ataque.
+
+Outras características defensivas somente podem ser utilizadas em conjunto quando seus requisitos, custos e regras de compatibilidade forem atendidos.
+
+Esta característica não constitui conjuração de magia e não exige Concentração.
+
+A Reação, a Mana e a utilização são consumidas no momento da ativação.
+
+Você recupera todas as utilizações gastas ao concluir um Descanso Longo válido.
 
 ### Passos entre Fendas
 
@@ -1132,18 +1287,59 @@ Se o dano for reduzido a 0, o golpe é completamente evitado.
 Você aprende a atravessar pequenas distorções da realidade, movendo-se de maneira impossível de prever.
 
 - **Custo:** 2 PM.
-- **Uso:** ação bônus.
-- **Limite de Usos:** número de vezes igual ao seu bônus de proficiência por descanso longo.
+- **Ativação:** Ação Bônus.
+- **Alcance:** 6 metros.
+- **Limite de usos:** número de utilizações igual ao seu bônus de proficiência por Descanso Longo.
 
 #### Restrição
 
-Você não pode utilizar esta habilidade usando armaduras médias ou pesadas.
+Você não pode utilizar esta característica enquanto estiver usando armadura média ou pesada.
 
-#### Efeitos
+#### Modalidades de Deslocamento
 
-- Você se teleporta para um espaço desocupado que possa ver a até 6 metros.
-- O próximo ataque que realizar até o final do turno possui vantagem.
-- Se o Eco do Algoz estiver ativo, você pode trocar de posição com ele ao invés de realizar o teleporte normal.
+Ao ativar Passos entre Fendas, escolha uma das seguintes modalidades:
+
+##### Teleporte
+
+Você se teleporta para um espaço desocupado que possa ver a até 6 metros de sua posição atual.
+
+##### Troca com o Eco
+
+Caso possua um Eco do Algoz ativo, você pode trocar de posição com ele em vez de realizar o teleporte convencional.
+
+O eco deve estar localizado a até 6 metros de você.
+
+Você deve ser capaz de perceber visualmente a posição do eco.
+
+As posições resultantes devem ser válidas para você e para a manifestação.
+
+A troca não constitui uma nova ativação do Eco do Algoz e não renova sua duração, seus pontos de vida ou suas utilizações.
+
+#### Benefício Ofensivo
+
+Após concluir o teleporte ou a troca de posição, você possui vantagem na próxima jogada de ataque que realizar até o fim do seu turno atual.
+
+O benefício é consumido quando a jogada de ataque é realizada, independentemente de seu resultado.
+
+Caso não realize uma jogada de ataque antes do término do turno, o benefício é perdido.
+
+Aplicações sucessivas não acumulam múltiplas vantagens ou utilizações.
+
+#### Regras Gerais
+
+Ambas as modalidades seguem os requisitos universais de teleporte e as restrições específicas de efeitos que possam impedir esse tipo de deslocamento.
+
+O teleporte não consome o deslocamento normal do personagem e não percorre fisicamente os espaços intermediários.
+
+A característica não concede acesso automático a espaços inválidos ou protegidos contra teleporte.
+
+Passos entre Fendas constitui uma técnica arcana de classe, não uma conjuração de magia convencional.
+
+A característica não exige Concentração.
+
+A Mana e a utilização são consumidas no momento da ativação válida.
+
+Você recupera todas as utilizações gastas ao concluir um Descanso Longo válido.
 
 ### Golpe Imbuído
 
@@ -1151,19 +1347,41 @@ Você não pode utilizar esta habilidade usando armaduras médias ou pesadas.
 
 Você aprende a canalizar Essência Arcana diretamente em seus ataques.
 
-#### Restrição
+#### Requisitos
 
-Esta habilidade só pode ser utilizada com armas de acuidade.
+Esta característica somente pode ser utilizada em ataques realizados com armas de acuidade.
 
-#### Efeito
+Quando acertar uma criatura utilizando uma arma elegível, você pode investir Mana para amplificar o golpe.
 
-Quando atingir uma criatura com um ataque usando uma arma de acuidade, você pode gastar PM para amplificar o golpe.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
+
+#### Investimento de Mana
+
+Você escolhe a quantidade de Mana investida na ativação.
+
+O gasto mínimo é de 1 PM.
+
+O gasto máximo corresponde ao seu Limite Arcano.
+
+Você deve possuir Mana suficiente para realizar o investimento escolhido.
+
+#### Dano Elemental
 
 O ataque causa:
 
-- +1d8 de dano elemental para cada PM gasto.
+**+1d8 de dano elemental para cada PM gasto.**
 
-O dano elemental não é multiplicado por acertos críticos e não recebe benefícios do Ataque Furtivo.
+O elemento utilizado deve respeitar suas afinidades, seus requisitos de acesso e as regras universais de manifestação elemental.
+
+O dano adicional constitui um componente separado de origem mágica, cujo tipo corresponde à manifestação elemental utilizada.
+
+O dano elemental concedido por Golpe Imbuído não é multiplicado por acertos críticos.
+
+Esse dano também não é aumentado automaticamente pelos dados ou benefícios específicos de Ataque Furtivo.
+
+Resistências, vulnerabilidades, imunidades e reduções seguem as regras universais de resolução de dano.
+
+#### Efeito Elemental Secundário
 
 O ataque também pode aplicar um efeito leve coerente com o elemento utilizado, como:
 
@@ -1172,11 +1390,35 @@ O ataque também pode aplicar um efeito leve coerente com o elemento utilizado, 
 - Penalidade leve em testes físicos.
 - Desvantagem no próximo ataque do alvo.
 
-O efeito adicional fica a critério do Mestre.
+O efeito secundário deve ser definido previamente junto ao Mestre, respeitando as regras universais de manifestações elementais e os limites de poder aplicáveis.
 
-#### Limite
+Sua descrição deve estabelecer, quando pertinente:
 
-O gasto máximo de PM segue a regra de Limite Arcano do arquétipo.
+- Elemento utilizado.
+- Intensidade do efeito.
+- Duração.
+- Alvos elegíveis.
+- Teste de resistência e Classe de Dificuldade.
+- Regras de acumulação.
+- Condições de encerramento.
+
+O investimento adicional de Mana não aumenta automaticamente a intensidade ou a duração do efeito secundário, salvo quando expressamente previsto em sua descrição aprovada.
+
+O efeito secundário não pode ultrapassar os limites estabelecidos pelo sistema para efeitos leves.
+
+#### Limite de Utilização
+
+Você pode utilizar Golpe Imbuído uma vez por ataque individual elegível.
+
+Ataques diferentes podem receber ativações diferentes, inclusive durante uma mesma rodada, desde que você possua Mana suficiente.
+
+Cada ativação possui seu próprio investimento de Mana e deve respeitar individualmente o Limite Arcano.
+
+A característica pode ser utilizada em conjunto com Ataque Furtivo e ataques realizados através do Eco do Algoz, desde que todos os requisitos sejam atendidos.
+
+Golpe Imbuído não exige uma ação adicional, não constitui conjuração de magia convencional e não exige Concentração para seu dano imediato.
+
+Efeitos secundários persistentes seguem os requisitos universais aplicáveis à sua classificação.
 
 ### Domínio do Algoz
 
@@ -1185,18 +1427,83 @@ O gasto máximo de PM segue a regra de Limite Arcano do arquétipo.
 Você se torna um predador arcano completo, misturando ilusão, deslocamento e intenção assassina em um único fluxo de combate.
 
 - **Custo:** 6 PM.
-- **Uso:** ação.
-- **Duração:** 1 minuto.
-- **Limite de Usos:** 1 vez por descanso longo.
+- **Ativação:** Ação.
+- **Duração:** 1 minuto (10 rodadas).
+- **Limite de usos:** uma utilização por Descanso Longo.
 
-#### Efeitos
+#### Benefícios
 
-Enquanto esta habilidade estiver ativa:
+Enquanto Domínio do Algoz estiver ativo, você recebe os seguintes benefícios:
 
-- O Eco do Algoz não exige custo de manutenção.
-- Seus ataques realizados através do eco causam +1d8 de dano elemental.
-- Criaturas possuem desvantagem em ataques contra você enquanto o eco estiver ativo.
-- Quando você destruir uma criatura com Ataque Furtivo, pode mover o eco até 6 metros sem custo.
+##### Manutenção Gratuita
+
+Seu Eco do Algoz não exige o pagamento de Mana para sua manutenção.
+
+A duração máxima do eco permanece limitada ao seu bônus de proficiência.
+
+O benefício não renova automaticamente a duração de um eco existente.
+
+Caso o eco desapareça, você pode criar outro através da ativação normal de Eco do Algoz, pagando seu custo inicial e consumindo uma utilização disponível.
+
+##### Amplificação Elemental
+
+Seus ataques bem-sucedidos realizados através do eco causam +1d8 de dano elemental.
+
+O elemento deve ser compatível com suas afinidades e requisitos de acesso.
+
+O dano adicional constitui um componente de origem mágica e segue as regras universais de resolução de dano, incluindo as regras de acertos críticos aplicáveis.
+
+O benefício é aplicado uma vez por ataque bem-sucedido realizado através do eco.
+
+##### Defesa Ilusória
+
+Enquanto possuir um Eco do Algoz ativo, criaturas possuem desvantagem nas jogadas de ataque realizadas contra você.
+
+O benefício termina imediatamente caso o eco desapareça.
+
+Caso você crie outro eco enquanto Domínio do Algoz permanecer ativo, o benefício volta a ser aplicado.
+
+Vantagens e desvantagens seguem as regras universais.
+
+##### Reposicionamento do Eco
+
+Quando reduzir uma criatura a 0 pontos de vida através de um ataque que tenha utilizado Ataque Furtivo, você pode mover imediatamente seu eco ativo em até 6 metros.
+
+O benefício não exige uma ação adicional ou consumo de Mana.
+
+O eco deve terminar a movimentação em um espaço desocupado e válido.
+
+A movimentação respeita os obstáculos e as limitações aplicáveis à manifestação.
+
+O reposicionamento não constitui uma nova ativação do eco e não renova sua duração, seus pontos de vida ou suas utilizações.
+
+#### Duração e Encerramento
+
+Domínio do Algoz termina no início do décimo turno próprio subsequente ao turno de sua ativação.
+
+Fora de combate, sua duração corresponde a 60 segundos.
+
+A característica também termina caso:
+
+- Você fique Inconsciente.
+- Você decida encerrá-la voluntariamente.
+- Uma regra específica determine seu encerramento.
+
+O desaparecimento do Eco do Algoz não encerra automaticamente Domínio do Algoz.
+
+Entretanto, benefícios que dependam da existência de um eco ativo permanecem indisponíveis enquanto você não possuir outro eco.
+
+Quando Domínio do Algoz terminar, qualquer eco ainda ativo permanece sujeito à sua duração máxima e volta a exigir seu custo normal de manutenção nos momentos apropriados.
+
+#### Regras Gerais
+
+A Mana e a utilização são consumidas no momento da ativação.
+
+Domínio do Algoz constitui uma manifestação arcana persistente de classe.
+
+Sua classificação e compatibilidade com outros efeitos seguem as regras universais do Capítulo 5 — Magia.
+
+Você recupera sua utilização ao concluir um Descanso Longo válido.
 
 ### Técnica Assinatura
 
@@ -1204,7 +1511,7 @@ Enquanto esta habilidade estiver ativa:
 
 Você desenvolve uma técnica única que representa a forma definitiva do seu estilo de combate.
 
-Ao invés de receber uma habilidade fixa, você cria uma técnica personalizada junto ao Mestre.
+Em vez de receber uma habilidade fixa, você cria uma técnica personalizada junto ao Mestre.
 
 Essa técnica pode assumir diferentes formas, como:
 
@@ -1214,12 +1521,64 @@ Essa técnica pode assumir diferentes formas, como:
 - Avanço elemental devastador.
 - Manipulação extrema de velocidade ou percepção.
 
-A técnica deve seguir as regras do sistema de magia:
+#### Criação da Técnica
 
-- Respeitar o limite de dano do círculo correspondente.
-- Possuir custo em PM adequado.
-- Efeitos extremamente fortes devem possuir limitações ou condições.
-- Depende da aprovação do Mestre.
+A Técnica Assinatura deve seguir as regras universais de criação, aprendizado e evolução de magias e técnicas apresentadas no Capítulo 5 — Magia.
+
+A técnica deve:
+
+- Respeitar o teto de poder do círculo correspondente.
+- Possuir custo de Mana adequado.
+- Respeitar os requisitos de afinidade e acesso elemental.
+- Possuir limitações ou condições compatíveis com sua intensidade.
+- Respeitar as regras universais de efeitos persistentes.
+- Ser aprovada pelo Mestre antes de sua utilização.
+
+Caso possua investimento variável de Mana, a técnica também deve respeitar o Limite Arcano.
+
+#### Descrição Mecânica
+
+A Técnica Assinatura deve possuir uma descrição mecânica completa, contendo, quando aplicável:
+
+- Nome.
+- Descrição narrativa.
+- Elemento ou manifestação utilizada.
+- Círculo correspondente.
+- Classificação da técnica e de seus efeitos.
+- Custo inicial de Mana.
+- Custos de manutenção ou sustentação.
+- Ação necessária ou gatilho de ativação.
+- Alcance.
+- Alvos elegíveis.
+- Área de efeito.
+- Dados, tipos e origem do dano.
+- Efeitos adicionais.
+- Duração.
+- Testes de resistência e Classe de Dificuldade.
+- Requisitos de Concentração.
+- Limites de utilização.
+- Regras de acumulação.
+- Condições de encerramento.
+- Restrições específicas.
+
+Campos que não sejam pertinentes à técnica devem ser identificados como não aplicáveis.
+
+#### Limitações
+
+O desbloqueio de Técnica Assinatura não concede automaticamente permissão para ultrapassar os limites universais de poder.
+
+A técnica não recebe automaticamente:
+
+- Isenção de custos de Mana.
+- Utilizações ilimitadas.
+- Dispensa de Concentração.
+- Isenção dos limites de efeitos persistentes.
+- Acesso a elementos indisponíveis.
+- Permissão para ignorar resistências ou imunidades.
+
+Benefícios excepcionais somente podem existir quando expressamente previstos pelas regras aplicáveis e aprovados pelo Mestre.
+
+A evolução ou reformulação da técnica segue os procedimentos universais correspondentes.
 
 A Técnica Assinatura representa a identidade definitiva do Algoz Arcano e não pode ser facilmente replicada por outros usuários da Essência Arcana.
 
