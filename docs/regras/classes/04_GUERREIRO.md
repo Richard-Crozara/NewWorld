@@ -573,35 +573,86 @@ Diferente de conjuradores tradicionais, o Guardião não manipula magia de forma
 
 **Nível:** 3º.
 
-Você aprende a utilizar runas ancestrais.
+Você aprende a utilizar runas ancestrais, despertando inscrições capazes de fortalecer seu corpo, seus equipamentos e sua presença em combate.
 
-- Você conhece 3 Runas Menores e 1 Runa Maior à sua escolha.
-- Ativar uma runa exige uma ação bônus e consome PM.
-- Você não pode conhecer mais de 8 Runas Menores ao mesmo tempo.
+#### Runas Conhecidas
 
-Sempre que terminar um descanso longo, pode substituir uma Runa Menor conhecida por outra disponível.
+A quantidade de runas conhecidas aumenta conforme seu nível de Guerreiro:
 
-Além disso, você adquire proficiência em Arcanismo ou História.
+| Nível | Runas Menores | Runas Maiores |
+|---|---:|---:|
+| 3–6 | 3 | 1 |
+| 7–9 | 4 | 1 |
+| 10–14 | 5 | 2 |
+| 15–17 | 7 | 2 |
+| 18–20 | 8 | 3 |
+
+Sempre que sua quantidade de runas conhecidas aumentar, escolha novas runas dentre as opções disponíveis da categoria correspondente.
+
+Você não pode aprender a mesma runa mais de uma vez.
+
+Ao concluir um Descanso Longo válido, você pode substituir uma Runa Menor conhecida por outra disponível.
+
+Runas Maiores não podem ser substituídas através desta regra.
+
+#### Ativação das Runas
+
+Salvo quando indicado de outra forma, ativar uma runa exige uma Ação Bônus durante seu turno e o pagamento do custo correspondente:
+
+- Runas Menores: 2 PM.
+- Runas Maiores: 4 PM.
+
+Você deve conhecer a runa, possuir Mana suficiente e atender aos requisitos específicos de sua ativação.
+
+A Mana é consumida no momento da ativação.
+
+As runas constituem manifestações arcanas, mas sua ativação não constitui conjuração de magia e não exige Concentração mágica, salvo quando uma regra específica estabelecer o contrário.
+
+As runas permanecem sujeitas às regras universais aplicáveis aos seus efeitos.
+
+#### Duração das Runas
+
+Quando a duração de uma runa for expressa em rodadas, ela termina no início do turno próprio correspondente à quantidade de rodadas indicada, contado a partir de sua ativação.
+
+Uma runa com duração de 2 rodadas, ativada durante seu turno, termina no início do segundo turno próprio subsequente.
+
+Fora de combate, cada rodada corresponde a 6 segundos.
+
+Runas instantâneas são resolvidas conforme seus gatilhos e não permanecem ativas após a resolução de seus efeitos.
+
+#### Conhecimento Ancestral
+
+Você adquire proficiência em Arcanismo ou História, à sua escolha.
 
 ### Limite de Ativações
 
-As runas permanecem ativas até o fim de sua duração, até serem dissipadas ou até você ultrapassar seu limite de manutenção.
+As runas persistentes permanecem ativas até o término de sua duração, até serem dissipadas ou até serem encerradas pelas regras de manutenção.
 
 #### Até o 14º nível
 
-Você pode manter:
+Você pode manter uma das seguintes combinações:
 
-- Qualquer quantidade de Runas Menores simultaneamente; ou
-- 1 única Runa Maior ativa.
+- Qualquer quantidade de Runas Menores conhecidas simultaneamente, sem nenhuma Runa Maior ativa; ou
+- Uma única Runa Maior ativa, sem nenhuma Runa Menor persistente ativa.
 
 #### A partir do 15º nível
 
-Você pode manter:
+Você pode manter uma das seguintes combinações:
 
-- 1 Runa Maior; e
-- 1 Runa Menor simultaneamente.
+- Qualquer quantidade de Runas Menores conhecidas simultaneamente, sem nenhuma Runa Maior ativa; ou
+- Uma Runa Maior e até uma Runa Menor persistente simultaneamente.
 
-Caso ative uma runa além do limite permitido, a runa mais antiga é dissipada imediatamente.
+#### Regras de Manutenção
+
+- Você não pode manter mais de uma instância da mesma runa simultaneamente.
+- Ativar novamente uma runa já ativa exige o pagamento integral de seu custo e renova sua duração.
+- A renovação não duplica seus efeitos.
+- Caso a ativação de uma nova runa ultrapasse os limites de manutenção, encerre as runas anteriores necessárias para estabelecer uma combinação válida, começando pelas mais antigas dentre as incompatíveis.
+- A runa recém-ativada é preservada durante esse procedimento.
+- Runas instantâneas não ocupam espaços de manutenção de runas persistentes.
+- O encerramento de uma runa não devolve a Mana utilizada em sua ativação.
+
+Os efeitos de runas diferentes podem coexistir quando a combinação for válida, respeitando as regras universais de acúmulo de efeitos.
 
 ### Escrita de Batalha
 
@@ -609,7 +660,19 @@ Caso ative uma runa além do limite permitido, a runa mais antiga é dissipada i
 
 Suas runas passam a reagir instintivamente ao combate.
 
-Se não estiver surpreso no início de uma batalha, você pode ativar uma Runa Menor conhecida sem gastar ação, como parte da rolagem de iniciativa.
+Quando rolar iniciativa ao ingressar em um combate real, caso não esteja Surpreso, você pode ativar uma Runa Menor persistente conhecida sem utilizar uma Ação Bônus.
+
+A ativação exige o pagamento normal da Mana e deve respeitar os requisitos específicos da runa e os limites de manutenção.
+
+Você pode ativar apenas uma runa através desta característica por início de combate.
+
+A duração da runa começa no momento da ativação.
+
+Para fins de contagem de duração, seu primeiro turno naquele combate é considerado o turno de referência da ativação.
+
+Runas que exigem gatilhos específicos não podem ser ativadas através desta característica sem que seus requisitos sejam atendidos.
+
+Rolagens artificiais de iniciativa não ativam este benefício.
 
 ### Eco das Eras
 
@@ -617,10 +680,27 @@ Se não estiver surpreso no início de uma batalha, você pode ativar uma Runa M
 
 Ecos do poder ancestral fortalecem você sempre que uma runa é ativada.
 
-Sempre que ativar uma runa, escolha um dos efeitos abaixo:
+Sempre que ativar validamente uma runa, escolha um dos efeitos abaixo:
 
 - Recebe +1 na Classe de Armadura até o início do seu próximo turno.
-- Recebe +2 na próxima jogada de ataque realizada antes do fim do turno.
+- Recebe +2 na próxima jogada de ataque realizada antes do fim do turno atual.
+
+O bônus de ataque é consumido quando aplicado à jogada, independentemente de seu resultado.
+
+Ativações sucessivas de Eco das Eras não acumulam bônus provenientes da mesma opção.
+
+Uma nova aplicação da mesma opção renova sua duração.
+
+Os dois efeitos diferentes podem coexistir quando suas durações coincidirem.
+
+#### Ativação Durante a Iniciativa
+
+Caso Eco das Eras seja ativado através de Escrita de Batalha:
+
+- O bônus de Classe de Armadura permanece até o início do segundo turno próprio naquele combate.
+- O bônus de ataque permanece disponível até o fim do primeiro turno próprio, sendo consumido na primeira jogada de ataque realizada dentro desse intervalo.
+
+Esta característica não exige ações adicionais, consumo adicional de Mana ou Concentração.
 
 ### Corpo Gravado
 
@@ -628,10 +708,18 @@ Sempre que ativar uma runa, escolha um dos efeitos abaixo:
 
 As inscrições rúnicas passam a proteger diretamente sua essência.
 
-Sempre que ativar uma runa:
+Sempre que ativar validamente uma runa, você recebe os seguintes benefícios até o início do seu próximo turno:
 
-- Você recebe resistência contra dano mágico até o início do próximo turno.
-- Você possui vantagem em testes de resistência contra medo e paralisia causados por magia.
+- Resistência contra dano de origem mágica.
+- Vantagem em testes de resistência contra efeitos mágicos que possam aplicar as condições Amedrontado ou Paralisado.
+
+Caso a ativação ocorra através de Escrita de Batalha, os benefícios permanecem até o início do segundo turno próprio naquele combate.
+
+Ativações sucessivas renovam a duração dos benefícios, mas não acumulam resistências ou vantagens provenientes desta característica.
+
+A resistência é aplicada aos componentes de dano elegíveis conforme as regras universais de resolução de dano.
+
+Esta característica não exige ações adicionais, consumo adicional de Mana ou Concentração.
 
 ### Mestre das Inscrições
 
@@ -639,7 +727,11 @@ Sempre que ativar uma runa:
 
 Sua maestria permite sustentar inscrições mais complexas simultaneamente.
 
-Você pode manter 1 Runa Maior e 1 Runa Menor ativas ao mesmo tempo.
+Você passa a poder manter uma Runa Maior e até uma Runa Menor persistente ativas ao mesmo tempo.
+
+Você também preserva a capacidade de manter qualquer quantidade de Runas Menores conhecidas simultaneamente, desde que não possua uma Runa Maior ativa.
+
+Os demais requisitos e limitações estabelecidos na seção Limite de Ativações permanecem aplicáveis.
 
 ### Voz dos Antepassados
 
@@ -647,11 +739,23 @@ Você pode manter 1 Runa Maior e 1 Runa Menor ativas ao mesmo tempo.
 
 As runas reagem automaticamente para impedir sua queda.
 
-Uma vez por descanso longo, quando você for reduzido a 0 pontos de vida:
+Uma vez por Descanso Longo, quando uma ocorrência de dano reduziria seus pontos de vida a zero, sem provocar morte instantânea, você pode ativar esta característica para receber os seguintes benefícios:
 
-- Cai para 1 ponto de vida no lugar disso.
-- Recebe resistência a todo dano até o início do seu próximo turno.
-- Ativa gratuitamente uma Runa Maior conhecida.
+- Permanece com 1 ponto de vida em vez de ser reduzido a zero.
+- Recebe resistência a todos os tipos de dano até o início do seu próximo turno.
+- Pode ativar gratuitamente uma Runa Maior conhecida.
+
+A ativação da Runa Maior não exige uma Ação, Ação Bônus, Reação ou consumo de Mana.
+
+Os requisitos específicos da runa e os limites de manutenção permanecem aplicáveis.
+
+A resistência concedida por esta característica não reduz retroativamente o dano que provocou sua ativação.
+
+Resistências provenientes de diferentes fontes não se acumulam sobre o mesmo componente de dano.
+
+A utilização é consumida no momento da ativação, mesmo que você não escolha ativar uma Runa Maior.
+
+Você recupera sua utilização ao concluir um Descanso Longo válido.
 
 ---
 
@@ -674,90 +778,181 @@ Uma vez por descanso longo, quando você for reduzido a 0 pontos de vida:
 
 **Custo:** 2 PM.
 
+**Duração:** 3 rodadas.
+
 Sua arma é envolvida por energia primordial.
 
-Por 3 turnos, seus ataques causam dano adicional igual a:
+Enquanto a runa estiver ativa, cada ataque com arma que acertar causa 1d6 de dano adicional.
 
-**1d6.**
+O tipo de dano adicional é escolhido no momento da ativação, dentre os tipos compatíveis com a manifestação rúnica aprovada pelo Mestre.
 
-O tipo do dano é escolhido quando a runa é ativada.
+O tipo escolhido permanece o mesmo durante aquela ativação.
+
+O dano adicional constitui um componente de origem mágica e não altera automaticamente os demais componentes de dano do ataque.
+
+Aplicam-se normalmente as regras universais de acertos críticos, resistências, vulnerabilidades e imunidades.
 
 #### Runa da Pedra Firme
 
 **Custo:** 2 PM.
 
+**Duração:** 2 rodadas.
+
 Símbolos defensivos percorrem sua armadura.
 
-Você recebe +2 na Classe de Armadura por 2 turnos.
+Enquanto a runa estiver ativa, você recebe +2 na Classe de Armadura.
+
+Ativações sucessivas desta runa não acumulam seus bônus.
 
 #### Runa da Âncora
 
 **Custo:** 2 PM.
 
+**Duração:** 1 rodada.
+
 Inscrições de estabilidade percorrem seu corpo.
 
-Por 1 turno, você não pode ser empurrado, derrubado ou movido à força contra sua vontade.
+Enquanto a runa estiver ativa, você não pode ser empurrado, puxado, derrubado ou submetido a outras formas de deslocamento forçado contra sua vontade.
+
+Esta proteção impede a aplicação da condição Caído quando ela resultar de um efeito destinado a derrubá-lo.
+
+A runa não remove a condição Caído caso você já esteja sob seus efeitos.
+
+A proteção não impede deslocamentos voluntários, não concede sustentação aérea e não anula automaticamente as consequências de uma queda.
+
+Outras condições e efeitos não relacionados à estabilidade permanecem aplicáveis.
 
 #### Runa do Caçador
 
 **Custo:** 2 PM.
 
-Você marca um inimigo visível com inscrições ancestrais.
+**Duração:** 3 rodadas.
 
-Por 3 turnos, você recebe +2 nas jogadas de ataque contra o alvo marcado.
+Você marca uma criatura hostil que possa ver no momento da ativação.
+
+Enquanto a runa estiver ativa, você recebe +2 nas jogadas de ataque contra a criatura marcada.
+
+Você pode manter apenas uma criatura marcada através desta runa.
+
+Uma nova ativação substitui a marca anterior.
+
+A marca não concede automaticamente conhecimento da localização do alvo, visão através de obstáculos ou capacidade de ignorar cobertura.
+
+Os requisitos normais de alcance, percepção e validade dos ataques permanecem aplicáveis.
 
 #### Runa do Sussurro
 
 **Custo:** 2 PM.
 
+**Duração:** 2 rodadas.
+
 Runas perceptivas ampliam seus sentidos.
 
-Por 2 turnos:
+Enquanto a runa estiver ativa:
 
 - Você possui vantagem em testes de Percepção.
-- Possui vantagem contra ilusões.
+- Você possui vantagem em testes de atributo e testes de resistência destinados a identificar, discernir ou resistir a ilusões.
+
+Esta runa não permite identificar ilusões automaticamente, não concede novos sentidos e não ignora os requisitos específicos dos efeitos ilusórios.
 
 #### Runa da Égide
 
 **Custo:** 2 PM.
 
+**Duração:** 2 rodadas.
+
 Uma barreira rúnica protege seu corpo.
 
-Enquanto a runa estiver ativa:
+Enquanto a runa estiver ativa, você recebe redução de dano igual a 3 contra componentes de dano físico de origem não mágica.
 
-- Você reduz em 3 o dano físico não mágico recebido.
-- Se estiver usando escudo, a redução aumenta para 5.
+Caso esteja empunhando um escudo no momento da ocorrência de dano, essa redução aumenta para 5.
+
+A redução de 5 substitui a redução de 3, não sendo acumulada com ela.
+
+A redução é aplicada uma única vez por ocorrência de dano, exclusivamente aos componentes elegíveis.
+
+A ordem de aplicação e a distribuição da redução seguem as regras universais de resolução de dano.
+
+O dano não pode ser reduzido abaixo de zero.
 
 #### Runa do Vendaval
 
 **Custo:** 2 PM.
 
+**Duração:** 2 rodadas.
+
 Correntes de vento impulsionam seus movimentos.
 
-Por 2 turnos:
+Enquanto a runa estiver ativa:
 
 - Seu deslocamento aumenta em 3 metros.
-- Você ignora terreno difícil.
+- Você ignora o custo adicional de movimentação provocado por terreno difícil.
+
+O benefício não concede novas modalidades de deslocamento.
+
+Ignorar terreno difícil não permite ignorar obstáculos, condições, perigos ambientais ou outros efeitos independentes do custo de movimentação.
 
 #### Runa do Reflexo
 
 **Custo:** 2 PM.
 
-Como reação a um ataque contra você, imponha desvantagem na jogada de ataque.
+**Duração:** Instantânea.
 
-Se o ataque errar, você pode mover-se até 3 metros sem provocar ataques de oportunidade.
+Quando uma criatura realizar um ataque contra você, você pode utilizar sua Reação e gastar 2 PM para ativar esta runa.
+
+A ativação deve ocorrer antes da realização da jogada de ataque.
+
+Você impõe desvantagem à jogada de ataque que provocou a ativação.
+
+Caso o ataque erre, você pode imediatamente mover-se até 3 metros sem provocar ataques de oportunidade.
+
+Esse deslocamento é concedido pela própria característica e não consome o deslocamento normal do seu turno.
+
+Os requisitos de movimentação, obstáculos, condições e custos de terreno permanecem aplicáveis.
+
+A Mana e a Reação são consumidas independentemente do resultado do ataque.
+
+Esta runa constitui uma exceção à regra geral de ativação por Ação Bônus.
+
+Por possuir duração instantânea, não ocupa espaços de manutenção de runas persistentes.
+
+Sua ativação pode conceder os benefícios de Eco das Eras e Corpo Gravado normalmente.
 
 #### Runa da Corrente
 
 **Custo:** 2 PM.
 
-Ao acertar um ataque, o alvo tem o deslocamento reduzido à metade até o início do próximo turno dele.
+**Duração:** 2 rodadas.
+
+Inscrições ancestrais restringem os movimentos de seus adversários.
+
+Enquanto a runa estiver ativa, sempre que acertar uma criatura através de um ataque com arma, o deslocamento do alvo é reduzido à metade até o início do próximo turno dele.
+
+Aplicações sucessivas desta runa sobre a mesma criatura não acumulam a redução, apenas renovam sua duração.
+
+Criaturas diferentes podem sofrer o efeito simultaneamente.
+
+A redução não impede automaticamente deslocamentos forçados ou outras formas de movimentação que não dependam do deslocamento do alvo.
+
+O encerramento da runa impede novas aplicações, mas não encerra antecipadamente as reduções já aplicadas.
 
 #### Runa do Elo
 
 **Custo:** 2 PM.
 
-Enquanto estiver consciente, aliados a até 3 metros de você recebem +1 nas jogadas de ataque.
+**Duração:** 3 rodadas.
+
+Inscrições de união fortalecem seus companheiros.
+
+Enquanto a runa estiver ativa e você estiver consciente, criaturas aliadas localizadas a até 3 metros de você recebem +1 nas jogadas de ataque.
+
+A área de efeito acompanha sua posição.
+
+O benefício é aplicado enquanto o aliado permanecer dentro da área e os demais requisitos forem atendidos.
+
+Você não recebe o bônus da própria runa.
+
+Uma criatura não pode acumular múltiplos bônus provenientes da Runa do Elo, mesmo quando concedidos por Guardiões Rúnicos diferentes.
 
 ---
 
@@ -775,51 +970,121 @@ Enquanto estiver consciente, aliados a até 3 metros de você recebem +1 nas jog
 
 **Custo:** 4 PM.
 
-Por 3 turnos:
+**Duração:** 3 rodadas.
 
-- Aliados a até 3 metros recebem +2 na Classe de Armadura.
-- O terreno ao redor de você torna-se terreno difícil para inimigos.
+Você transforma sua presença em uma fortificação rúnica.
+
+Enquanto a runa estiver ativa:
+
+- Criaturas aliadas localizadas a até 3 metros de você recebem +2 na Classe de Armadura.
+- O terreno dentro de um raio de 3 metros ao seu redor é considerado terreno difícil para criaturas hostis.
+
+A área acompanha sua posição.
+
+Os benefícios e penalidades são aplicados somente enquanto as criaturas permanecerem dentro da área.
+
+Você não recebe o bônus de Classe de Armadura concedido pela própria runa.
+
+Múltiplas aplicações da Runa do Bastião não acumulam seus bônus de Classe de Armadura ou custos de terreno difícil.
+
+Criaturas capazes de ignorar terreno difícil podem ignorar o custo adicional de movimentação provocado pela runa.
 
 #### Runa da Ruptura
 
 **Custo:** 4 PM.
 
-Seu próximo ataque:
+**Duração:** Até o fim do próximo turno próprio ou até sua utilização.
 
-- Ignora resistências a dano.
-- Dobra seu bônus de proficiência na jogada de ataque.
+Você desperta inscrições capazes de romper as defesas de seus adversários.
 
-Esta runa não ignora imunidades.
+A próxima jogada de ataque válida realizada enquanto a runa estiver ativa recebe os seguintes benefícios:
+
+- O bônus de proficiência aplicado à jogada de ataque é dobrado.
+- O dano causado pelo ataque ignora as resistências do alvo.
+
+Caso o ataque não receba seu bônus de proficiência normalmente, a runa não concede proficiência adicional.
+
+A runa não ignora imunidades, reduções numéricas de dano ou outros mecanismos defensivos independentes de resistência.
+
+O benefício é consumido quando a jogada de ataque é realizada, independentemente de resultar em acerto ou erro.
+
+Caso o ataque acerte, o benefício de ignorar resistências permanece aplicável durante a resolução de seu dano.
+
+A runa não afeta ataques posteriores.
 
 #### Runa do Guardião
 
 **Custo:** 4 PM.
 
-Quando um aliado a até 6 metros sofrer dano, você pode usar sua reação para receber esse dano no lugar dele.
+**Duração:** 3 rodadas ou até sua utilização.
 
-O dano recebido é reduzido em:
+Você estabelece uma inscrição ancestral de proteção.
 
-**1d12 + modificador de Constituição.**
+Enquanto a runa estiver ativa, quando uma criatura aliada localizada a até 6 metros de você sofrer uma ocorrência de dano elegível para transferência, você pode utilizar sua Reação para receber esse dano no lugar dela.
+
+O dano transferido recebe uma redução igual a:
+
+**1d12 + modificador de Constituição (mínimo de 0).**
+
+A redução é aplicada uma única vez à ocorrência de dano transferida, independentemente da quantidade de componentes envolvidos.
+
+A determinação do dano elegível, a transferência, a aplicação das defesas e a ordem de resolução seguem as regras universais de transferência de dano.
+
+Esta runa não permite transferir automaticamente condições, penalidades ou outros efeitos independentes do dano.
+
+Você pode realizar apenas uma transferência por ativação da runa.
+
+Após a resolução da transferência, a runa é encerrada.
+
+A utilização da Reação não exige um novo pagamento de Mana.
 
 #### Runa do Julgamento
 
 **Custo:** 4 PM.
 
-Você marca uma criatura visível por 2 turnos.
+**Duração:** 2 rodadas.
+
+Você marca uma criatura que possa ver no momento da ativação.
 
 Enquanto a runa estiver ativa:
 
-- Ataques contra o alvo possuem vantagem.
-- O alvo possui desvantagem para atacar criaturas diferentes de você.
+- Jogadas de ataque contra a criatura marcada possuem vantagem.
+- A criatura marcada possui desvantagem nas jogadas de ataque realizadas contra criaturas diferentes de você.
+
+Você pode manter apenas uma criatura marcada através desta runa.
+
+Uma nova ativação substitui a marca anterior.
+
+A runa não obriga o alvo a atacar você e não impede a realização de outras ações.
+
+Os requisitos normais de alcance, percepção, validade de alvos e demais regras de ataque permanecem aplicáveis.
+
+Vantagens e desvantagens são resolvidas conforme as regras universais.
 
 #### Runa do Colosso
 
 **Custo:** 4 PM.
 
-Por 3 turnos:
+**Duração:** 3 rodadas.
 
-- Você recebe +2 em Força.
-- Possui vantagem em testes de Atletismo.
+Inscrições ancestrais ampliam temporariamente sua força física.
+
+Enquanto a runa estiver ativa:
+
+- Seu valor de Força aumenta em 2.
+- Você possui vantagem em testes de Atletismo.
+
+O aumento temporário pode ultrapassar em até 2 pontos o limite normal de Força do personagem.
+
+Um personagem cujo limite normal de Força seja 20 pode alcançar temporariamente até 22 através desta runa.
+
+O modificador de Força e os valores derivados são recalculados conforme as regras universais de atributos.
+
+O aumento não altera permanentemente seu valor de Força ou seu limite normal de atributo.
+
+Ativações sucessivas desta runa não acumulam aumentos de Força.
+
+Quando a runa terminar, seu valor de Força retorna ao valor que possuiria sem o benefício desta característica.
 
 ---
 
@@ -827,11 +1092,19 @@ Por 3 turnos:
 
 Guardiões Rúnicos registram suas inscrições em tomos, placas metálicas, armas gravadas ou fragmentos ancestrais.
 
-Durante um descanso longo, você pode:
+Durante um Descanso Longo, você pode realizar atividades leves relacionadas à manutenção de seu repertório rúnico, incluindo:
 
-- Substituir 1 Runa Menor conhecida.
 - Alterar a aparência ou manifestação visual de suas runas.
-- Reorganizar inscrições e símbolos do seu repertório rúnico.
+- Reorganizar inscrições e símbolos de seu repertório.
+- Preparar a substituição de uma Runa Menor conhecida.
+
+Ao concluir validamente o Descanso Longo, você pode efetivar a substituição de uma Runa Menor conforme as regras de Despertar das Runas.
+
+A substituição representa a mesma utilização concedida por Despertar das Runas, não permitindo substituir duas runas durante o mesmo descanso.
+
+Alterações narrativas ou visuais não modificam automaticamente os efeitos mecânicos das runas.
+
+Essas atividades devem respeitar as regras universais de descanso.
 
 ---
 
@@ -869,9 +1142,15 @@ Ele os força a obedecer.
 
 Você estabelece um vínculo com um elemento primordial à sua escolha.
 
+A escolha deve respeitar as regras de afinidade, raridade, acesso e demais requisitos elementais estabelecidos pelo sistema.
+
 Esse elemento passa a influenciar suas técnicas, ataques e manifestações.
 
-O tipo de dano elemental e os efeitos narrativos de suas habilidades devem ser coerentes com o elemento escolhido.
+O tipo de dano elemental e os efeitos de suas habilidades devem ser coerentes com o elemento escolhido e com as regras universais aplicáveis.
+
+A escolha permanece vinculada ao arquétipo, salvo quando uma regra específica permitir sua reformulação.
+
+Esta característica não concede automaticamente acesso a outros elementos, magias completas ou capacidades elementais não previstas pelas habilidades do personagem.
 
 ### Canalização Elemental
 
@@ -879,11 +1158,19 @@ O tipo de dano elemental e os efeitos narrativos de suas habilidades devem ser c
 
 Seus ataques passam a carregar fragmentos do seu elemento.
 
-Uma vez por turno, quando acertar um ataque com arma, você pode gastar 1 PM para causar dano elemental adicional igual a:
+Uma vez durante cada turno próprio, quando acertar uma criatura através de um ataque com arma, você pode gastar 1 PM para causar dano elemental adicional igual a:
 
 **1d6.**
 
-Além disso, o ataque pode aplicar um efeito leve coerente com seu elemento até o início do próximo turno do alvo.
+A utilização deve ser declarada após a confirmação do acerto e antes da resolução do dano.
+
+O dano adicional constitui um componente de origem mágica compatível com seu elemento primordial.
+
+Os demais componentes de dano do ataque não são alterados automaticamente.
+
+Além disso, o ataque pode aplicar um efeito secundário leve, coerente com o elemento, até o início do próximo turno do alvo.
+
+O efeito secundário deve ser previamente definido e aprovado pelo Mestre, incluindo seus requisitos e consequências mecânicas.
 
 #### Exemplos
 
@@ -892,7 +1179,15 @@ Além disso, o ataque pode aplicar um efeito leve coerente com seu elemento até
 - Vento pode desestabilizar.
 - Eletricidade pode gerar breves espasmos.
 
+Esses exemplos representam possibilidades de manifestação e não concedem efeitos mecânicos adicionais automaticamente.
+
 Os efeitos não podem impedir ações ou substituir magias de controle pesado.
+
+A ativação não exige uma Ação, Ação Bônus ou Reação adicional.
+
+Canalização Elemental não constitui uma nova conjuração de magia e não exige Concentração.
+
+A Mana é consumida no momento da ativação.
 
 ### Técnicas Elementais
 
@@ -904,14 +1199,48 @@ Você aprende 3 Técnicas Elementais, escolhidas junto ao Mestre ou criadas segu
 
 #### Regras das Técnicas
 
-- Custam entre 1 e 3 PM.
-- Você pode utilizar apenas 1 técnica por turno.
-- Técnicas devem complementar o combate físico, não substituí-lo.
-- Técnicas não podem ultrapassar os limites de dano do sistema.
+- As Técnicas Elementais iniciais custam entre 1 e 3 PM.
+- Você pode utilizar apenas uma Técnica Elemental por turno, salvo quando uma regra específica permitir expressamente outra utilização.
+- As técnicas devem complementar o combate físico, não substituí-lo.
+- As técnicas devem ser compatíveis com seu elemento primordial.
+- As técnicas devem respeitar os limites de dano, controle, duração, alcance e equilíbrio definidos pelo sistema.
+- A criação e a evolução das técnicas seguem as regras universais aplicáveis.
 
-A CD para resistir aos efeitos de suas técnicas é igual a:
+A classificação de uma técnica como habilidade marcial não permite ignorar os limites universais de poder.
+
+#### Estrutura das Técnicas
+
+Cada técnica deve possuir uma descrição mecânica previamente definida, contendo, conforme aplicável:
+
+- Nome.
+- Elemento.
+- Custo de Mana.
+- Tipo de ação ou gatilho de ativação.
+- Alcance.
+- Alvos ou área de efeito.
+- Dano e demais efeitos.
+- Duração.
+- Testes de resistência.
+- Requisitos de Concentração.
+- Custos de sustentação ou manutenção.
+- Limitações específicas.
+- Condições de encerramento.
+
+Essas informações devem ser aprovadas antes que a técnica possa ser utilizada.
+
+#### Classe de Dificuldade
+
+Quando uma Técnica Elemental exigir um teste de resistência, sua Classe de Dificuldade é calculada da seguinte forma:
 
 **CD = 8 + bônus de proficiência + modificador de Inteligência.**
+
+#### Compatibilidade com o Sistema de Magia
+
+Cada técnica deve possuir uma classificação mecânica compatível com as regras universais.
+
+Quando uma técnica constituir conjuração de magia ou possuir efeitos sujeitos às regras de Concentração, sustentação, manutenção ou Efeitos Maiores, os respectivos requisitos e limitações permanecem aplicáveis.
+
+Uma Técnica Elemental não concede automaticamente acesso a magias completas ou efeitos que ultrapassem as capacidades permitidas ao personagem.
 
 ### Forma Elemental
 
@@ -921,16 +1250,20 @@ Seu elemento passa a envolver seu corpo durante o combate.
 
 Sua presença altera o ambiente ao redor e sua energia torna-se visível.
 
-Como ação bônus, você pode gastar 4 PM para assumir sua Forma Elemental por 3 turnos.
+Durante seu turno, você pode utilizar uma Ação Bônus e gastar 4 PM para assumir sua Forma Elemental por 3 rodadas.
 
 Enquanto estiver nessa forma:
 
 - Recebe +2 na Classe de Armadura.
-- Recebe +2 nas jogadas de dano com armas.
-- Seus ataques causam 1d8 de dano elemental adicional.
-- Você ignora terreno difícil criado pelo próprio elemento.
+- Recebe +2 no dano de cada ataque com arma que acertar.
+- Cada ataque com arma que acertar causa 1d8 de dano elemental adicional.
+- Ignora o custo adicional de movimentação provocado por terreno difícil criado pelo próprio elemento.
 
-Você não pode ativar esta habilidade novamente enquanto ela estiver ativa.
+O dano elemental adicional constitui um componente de origem mágica compatível com seu elemento primordial.
+
+Ignorar terreno difícil não concede imunidade automática aos danos, condições ou perigos presentes no ambiente.
+
+A transformação segue as Regras Gerais das Formas Elementais.
 
 ### Especialização Elemental
 
@@ -940,32 +1273,62 @@ Sua afinidade evolui para uma forma mais específica de manifestação.
 
 Escolha um dos caminhos abaixo.
 
+A escolha é permanente, salvo quando uma regra específica permitir sua reformulação.
+
 #### 🐉 Caminho da Manifestação
 
 Seu elemento torna-se uma extensão agressiva e destrutiva do seu combate.
 
-Você aprende uma Técnica de Manifestação Avançada, criada junto ao Mestre.
+Você aprende uma Técnica de Manifestação Avançada adicional, criada junto ao Mestre.
 
-Essas técnicas:
+Essa técnica pode possuir:
 
-- Possuem maior impacto ofensivo.
-- Podem atingir múltiplos alvos.
-- Podem possuir efeitos elementais intensificados.
+- Maior impacto ofensivo.
+- Capacidade de atingir múltiplos alvos.
+- Efeitos elementais intensificados.
 
-Ainda assim, devem respeitar os limites gerais do sistema.
+Essas possibilidades não concedem benefícios mecânicos automaticamente.
+
+A técnica deve possuir sua própria descrição mecânica e respeitar os limites universais de criação, evolução, custo, dano, área, duração e controle.
+
+Sua utilização permanece sujeita às regras de Técnicas Elementais, incluindo o limite de utilização por turno.
 
 #### 🧊 Caminho das Construções
 
 Você aprende a moldar o elemento em formas estáveis e controladas.
 
-Você pode criar estruturas ou manifestações elementais temporárias com funções defensivas, utilitárias ou de suporte leve.
+Você pode desenvolver estruturas ou manifestações elementais temporárias com funções defensivas, utilitárias ou de suporte leve.
+
+Cada construção deve possuir uma descrição mecânica previamente definida e aprovada pelo Mestre.
+
+##### Estrutura das Construções
+
+Cada construção deve especificar, conforme aplicável:
+
+- Nome e finalidade.
+- Elemento utilizado.
+- Custo de Mana.
+- Tipo de ação necessário para sua criação.
+- Alcance de criação.
+- Dimensões e área ocupada.
+- Duração.
+- Resistência estrutural e pontos de vida.
+- Efeitos produzidos.
+- Requisitos de sustentação ou Concentração.
+- Condições de encerramento.
 
 ##### Regras das Construções
 
-- Você pode manter apenas 1 construção ativa por vez.
+- Você pode manter apenas uma construção ativa através desta especialização.
+- Criar uma nova construção encerra a construção anterior.
 - Construções possuem duração limitada.
 - Construções não podem agir independentemente como criaturas completas.
 - Construções não substituem invocações ou magias complexas.
+- Construções devem respeitar as regras universais aplicáveis à sua classificação.
+
+Caso uma construção seja classificada como um Efeito Maior, sua criação e manutenção devem respeitar os requisitos e limites universais correspondentes.
+
+O limite de uma construção ativa não substitui nem amplia outros limites universais de manutenção de efeitos.
 
 ### Forma Avançada
 
@@ -975,17 +1338,43 @@ Sua Forma Elemental evolui para um estado muito mais perigoso.
 
 O elemento deixa de apenas responder aos seus movimentos e passa a se curvar à sua vontade.
 
-Como ação bônus, você pode gastar 6 PM para assumir sua Forma Avançada por 3 turnos.
+Durante seu turno, você pode utilizar uma Ação Bônus e gastar 6 PM para assumir sua Forma Avançada por 3 rodadas.
 
 Enquanto estiver nessa forma:
 
 - Recebe +3 na Classe de Armadura.
-- Recebe +3 nas jogadas de dano.
-- Pode realizar 1 ação bônus ofensiva adicional por turno.
-- Recebe resistência ao próprio elemento.
+- Recebe +3 no dano de cada ataque com arma que acertar.
+- Cada ataque com arma que acertar causa 1d8 de dano elemental adicional.
+- Pode realizar uma Ação Bônus ofensiva adicional por turno próprio.
+- Recebe resistência ao tipo de dano correspondente ao seu elemento primordial, conforme as regras universais.
 - Seus efeitos elementais tornam-se visualmente mais intensos.
 
-A intensificação narrativa não altera a mecânica básica das habilidades.
+O dano elemental adicional constitui um componente de origem mágica compatível com seu elemento primordial.
+
+A intensificação narrativa não altera automaticamente a mecânica das habilidades.
+
+#### Ação Bônus Ofensiva Adicional
+
+A Ação Bônus adicional pode ser utilizada exclusivamente para:
+
+- Realizar ataques que normalmente exijam uma Ação Bônus.
+- Utilizar Técnicas Elementais ofensivas que normalmente exijam uma Ação Bônus.
+
+A Ação Bônus adicional não pode ser utilizada para:
+
+- Retomar o Fôlego.
+- Foco de Combate.
+- Ativar ou encerrar transformações.
+- Realizar ações defensivas ou utilitárias não ofensivas.
+- Ignorar limites de frequência de outras habilidades.
+
+A característica não concede automaticamente um novo ataque ou uma nova Técnica Elemental.
+
+Você deve possuir uma opção ofensiva válida que possa ser realizada através dessa Ação Bônus.
+
+A Ação Bônus adicional não utilizada é perdida ao término do turno.
+
+A transformação segue as Regras Gerais das Formas Elementais.
 
 ### Avatar Elemental
 
@@ -995,34 +1384,111 @@ Você alcança o ápice da fusão entre guerreiro e elemento.
 
 Por um breve instante, o campo de batalha torna-se uma extensão da sua presença.
 
-Como ação bônus, você pode gastar 10 PM para assumir sua forma de Avatar Elemental por 2 turnos.
+Durante seu turno, você pode utilizar uma Ação Bônus e gastar 10 PM para assumir sua forma de Avatar Elemental por 2 rodadas.
 
 Enquanto estiver nessa forma:
 
-- Possui vantagem nas jogadas de ataque.
-- Recebe +4 nas jogadas de dano.
-- Seus ataques causam 2d8 de dano elemental adicional.
-- Seus ataques ignoram resistência ao seu elemento.
+- Possui vantagem nas jogadas de ataque realizadas com armas.
+- Recebe +4 no dano de cada ataque com arma que acertar.
+- Cada ataque com arma que acertar causa 2d8 de dano elemental adicional.
+- Os componentes de dano de seus ataques com armas correspondentes ao seu elemento primordial ignoram a resistência do alvo.
 
-Esta habilidade não ignora imunidades.
+O dano elemental adicional constitui um componente de origem mágica compatível com seu elemento primordial.
+
+Esta característica não ignora imunidades, reduções numéricas de dano ou outros mecanismos defensivos independentes de resistência.
+
+A transformação segue as Regras Gerais das Formas Elementais.
 
 #### Esgotamento Elemental
 
-Após o término do Avatar Elemental, o desgaste extremo afeta seu corpo.
+Quando Avatar Elemental terminar, independentemente do motivo de seu encerramento, você sofre Esgotamento Elemental até o fim do seu próximo turno próprio.
 
-Até o fim do seu próximo turno:
+Enquanto estiver sob esse efeito:
 
 - Seu deslocamento é reduzido à metade.
-- Você não pode utilizar técnicas elementais.
-- Não pode ativar Formas Elementais novamente.
+- Você não pode utilizar Técnicas Elementais.
+- Você não pode ativar nenhuma Forma Elemental.
+
+O encerramento antecipado do Avatar Elemental não impede a aplicação de Esgotamento Elemental.
+
+Esgotamento Elemental não constitui automaticamente um nível da condição Exaustão.
+
+Fora de combate, sua duração corresponde a 6 segundos.
+
+O efeito termina automaticamente quando sua duração for concluída.
+
+### Regras Gerais das Formas Elementais
+
+Forma Elemental, Forma Avançada e Avatar Elemental representam estados distintos de manifestação do elemento primordial.
+
+#### Ativação
+
+- Cada transformação exige uma Ação Bônus durante seu turno e o pagamento integral de seu custo de Mana.
+- Você deve possuir acesso à transformação e atender aos requisitos de sua ativação.
+- A Mana é consumida no momento da ativação.
+- As transformações não constituem conjuração de magia e não exigem Concentração mágica por si próprias.
+
+#### Exclusividade
+
+Você pode manter apenas uma Forma Elemental ativa por vez.
+
+Os benefícios das diferentes formas não se acumulam e uma forma superior não herda automaticamente os benefícios das formas anteriores.
+
+Você não pode ativar novamente uma forma que já esteja ativa.
+
+Você pode substituir Forma Elemental ou Forma Avançada por outra transformação disponível, mediante o pagamento integral do novo custo.
+
+A forma anterior é encerrada no momento da nova ativação.
+
+Avatar Elemental não pode ser substituído diretamente por outra forma, pois seu encerramento provoca Esgotamento Elemental.
+
+#### Duração
+
+A duração de cada transformação é contabilizada a partir de sua ativação.
+
+Uma transformação com duração de 3 rodadas termina no início do terceiro turno próprio subsequente à sua ativação.
+
+Fora de combate, cada rodada corresponde a 6 segundos.
+
+#### Benefícios Ofensivos
+
+Os bônus fixos de dano concedidos pelas transformações são aplicados uma única vez por ataque com arma que acertar, independentemente da quantidade de componentes de dano envolvidos.
+
+Os dados de dano elemental adicional também são aplicados uma única vez por ataque elegível.
+
+Os componentes de dano elemental seguem as regras universais de acertos críticos, resistências, vulnerabilidades e imunidades.
+
+Canalização Elemental pode ser utilizada durante uma transformação, respeitando seu custo, gatilho e limite de utilização.
+
+#### Encerramento
+
+Uma transformação termina quando:
+
+- Sua duração é concluída.
+- Você fica Inconsciente.
+- Você utiliza uma Ação Bônus para encerrá-la voluntariamente.
+- Ela é substituída validamente por outra transformação.
+- Uma regra específica determina seu encerramento.
+
+O encerramento remove imediatamente os benefícios concedidos pela transformação.
+
+A Mana utilizada não é recuperada.
+
+Efeitos independentes produzidos durante a transformação permanecem sujeitos às suas próprias durações e condições de encerramento.
+
+O encerramento de Avatar Elemental sempre provoca Esgotamento Elemental.
 
 ### Regras Gerais do Arquétipo
 
 - O Guerreiro Elemental continua sendo um combatente físico antes de tudo.
 - Suas habilidades devem complementar ataques e combate corpo a corpo.
-- Técnicas elementais não substituem magias completas de conjuradores.
-- Efeitos de controle não podem impedir ações por mais de 1 turno, salvo aprovação do Mestre.
+- Técnicas Elementais não substituem magias completas de conjuradores.
+- Efeitos de controle não podem impedir ações por mais de uma rodada, salvo quando uma regra específica e a aprovação do Mestre permitirem expressamente outra duração.
 - Técnicas devem respeitar os limites de dano e equilíbrio definidos pelo sistema.
+- A criação e a evolução de técnicas e manifestações seguem as regras universais aplicáveis.
+- Benefícios provenientes de habilidades diferentes podem coexistir quando forem compatíveis, respeitando as regras universais de acúmulo de efeitos.
+- O acesso a uma manifestação elemental não permite ignorar requisitos de afinidade, raridade ou acesso a outros elementos.
+- A classificação de uma habilidade como técnica marcial não permite ignorar requisitos universais de Concentração, sustentação, manutenção ou limites de conjuração quando forem aplicáveis.
 
 ---
 
