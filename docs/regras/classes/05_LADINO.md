@@ -757,112 +757,274 @@ Para um Ladrão, qualquer objeto pode ser uma ferramenta… e qualquer lugar pod
 
 **Nível:** 3º.
 
-Sua velocidade manual se torna quase sobrenatural.
+Sua habilidade com objetos e ferramentas permite realizar atividades complexas com rapidez.
 
-Você pode utilizar a ação bônus concedida por Ação Ardilosa para realizar uma das opções abaixo:
+Você pode utilizar a Ação Bônus concedida pelas opções de Ação Ardilosa para realizar uma das seguintes atividades:
 
-- Fazer um teste de Destreza (Prestidigitação).
-- Usar ferramentas de ladrão para abrir fechaduras ou desarmar armadilhas.
+- Realizar um teste de Destreza (Prestidigitação).
+- Utilizar ferramentas de ladrão para abrir fechaduras, desarmar armadilhas ou realizar outras atividades compatíveis.
 - Sacar, guardar ou utilizar um objeto pequeno.
-- Utilizar itens consumíveis simples, como poções, bombas, kits ou ferramentas leves.
+- Utilizar um consumível simples, como uma poção, bomba ou kit apropriado.
 
-O Mestre pode limitar usos que exijam grande precisão, tempo prolongado ou objetos complexos.
+A atividade escolhida utiliza sua Ação Bônus normal.
+
+Mãos Rápidas não concede uma Ação Bônus ou Interação Livre adicional.
+
+Os requisitos de alcance, acesso, equipamento, proficiência e testes necessários permanecem aplicáveis.
+
+A característica permite utilizar consumíveis simples como Ação Bônus, mesmo quando sua utilização convencional exigir uma Ação.
+
+Objetos complexos, atividades prolongadas e itens mágicos com requisitos específicos de ativação não têm automaticamente seu tempo de utilização reduzido.
+
+Mãos Rápidas não permite realizar múltiplas atividades independentes através de uma única Ação Bônus.
+
+Esta característica não consome Mana.
 
 ### Andarilho de Telhados
 
 **Nível:** 3º.
 
-Sua mobilidade permite atravessar ambientes urbanos e obstáculos com facilidade absurda.
+Sua experiência em ambientes urbanos e terrenos perigosos aprimora sua capacidade de movimentação.
 
-- Escalar não custa movimento adicional para você.
-- Seu deslocamento não é reduzido ao atravessar superfícies estreitas ou instáveis.
-- Quando realizar um salto com corrida, a distância do salto aumenta em metros iguais ao seu modificador de Destreza.
+Você recebe os seguintes benefícios:
 
-Além disso, quedas cuja altura efetiva seja igual ou inferior a 6 metros não causam dano em você, desde que esteja consciente e não esteja Incapacitado.
+#### Escalada
 
-Esse benefício constitui uma proteção de anulação condicional do dano de queda, não uma redução da altura efetiva.
+Escalar não exige custo adicional de deslocamento.
 
-A característica poderá funcionar conjuntamente com proteções que reduzam a altura efetiva da queda, respeitando as regras de interação entre proteções contra quedas estabelecidas no Capítulo 7.
+Você ainda deve respeitar os requisitos físicos da escalada, incluindo superfícies acessíveis, obstáculos e testes necessários.
 
-Caso a altura efetiva ultrapasse 6 metros, essa característica não reduzirá nem anulará o dano de queda.
+#### Equilíbrio
+
+Você pode movimentar-se normalmente sobre superfícies estreitas ou instáveis, sem penalidades adicionais de deslocamento decorrentes exclusivamente dessas características.
+
+Situações particularmente perigosas ainda podem exigir testes apropriados, conforme determinação do Mestre.
+
+#### Saltos
+
+Sua distância máxima de salto aumenta em uma quantidade de metros igual ao seu modificador de Destreza, com mínimo de zero.
+
+Esse benefício não concede deslocamento adicional e não elimina os demais requisitos universais de salto.
+
+#### Proteção contra Quedas
+
+Enquanto estiver consciente e não estiver Incapacitado, você não sofre dano de queda quando a altura efetiva da queda for igual ou inferior a 6 metros.
+
+A altura efetiva é determinada conforme as regras universais de queda, considerando os segmentos controlados e as reduções de altura compatíveis.
+
+Caso a altura efetiva ultrapasse 6 metros, esta característica não anula o dano da queda.
+
+A proteção não elimina automaticamente outras consequências independentes do dano.
+
+#### Regras Gerais
+
+Os benefícios de Andarilho de Telhados são passivos e não consomem ações, Reação ou Mana.
 
 ### Furtividade Suprema
 
 **Nível:** 9º.
 
-Você aprende a desaparecer mesmo sob observação parcial.
+Você aprimora sua capacidade de permanecer despercebido mesmo em circunstâncias desfavoráveis.
 
-Você possui vantagem em testes de Destreza (Furtividade) caso:
+Você possui vantagem em testes de Destreza (Furtividade) quando atender a pelo menos uma das seguintes condições:
 
-- Mova-se no máximo metade do deslocamento no turno; ou
-- Esteja em iluminação baixa, cobertura parcial ou multidões.
+- Utilizar no máximo metade de seu deslocamento durante o turno.
+- Estar em condições de iluminação baixa.
+- Possuir cobertura parcial apropriada.
+- Estar em uma multidão que permita ocultar sua presença.
 
-Além disso, criaturas possuem desvantagem em testes de Percepção para detectar você enquanto estiver escondido.
+As condições ambientais devem ser adequadas à tentativa de furtividade, conforme as regras universais e a avaliação do Mestre.
+
+#### Movimentação Reduzida
+
+Caso utilize a vantagem exclusivamente por limitar sua movimentação à metade do deslocamento, você deverá respeitar esse limite durante o restante do turno.
+
+Você pode optar por ultrapassar esse limite.
+
+Caso o faça, perde a proteção de furtividade obtida exclusivamente através dessa condição, salvo quando outra condição válida sustentar o benefício.
+
+A situação deverá ser reavaliada conforme as regras universais de furtividade.
+
+#### Dificuldade de Detecção
+
+Enquanto estiver escondido, criaturas possuem desvantagem em testes de Sabedoria (Percepção) realizados para detectar sua presença.
+
+Este benefício não impede automaticamente sua detecção através de sentidos especiais ou outras capacidades compatíveis.
+
+#### Limitações
+
+Furtividade Suprema não elimina os requisitos necessários para esconder-se.
+
+A característica não permite ocultar-se automaticamente diante de uma criatura que esteja observando diretamente você.
+
+Vantagens e desvantagens seguem as regras universais e não se acumulam como benefícios adicionais da mesma natureza.
+
+Esta característica é passiva e não consome Mana.
 
 ### Usar Instrumento Mágico
 
 **Nível:** 13º.
 
-Você desenvolve compreensão prática sobre dispositivos mágicos e artefatos incomuns.
+Sua experiência permite compreender e manipular instrumentos mágicos normalmente restritos a outros usuários.
 
-Você ignora requisitos de:
+Você pode ignorar requisitos de classe, nível e profissão para utilizar itens mágicos.
 
-- Classe.
-- Nível.
-- Profissão.
+Além disso, possui vantagem em testes apropriados destinados a:
 
-Esses requisitos são ignorados para utilizar itens mágicos.
+- Identificar funções básicas de instrumentos mágicos.
+- Ativar dispositivos mágicos desconhecidos.
+- Evitar falhas simples durante sua utilização.
 
-Caso um item exija sintonia, pacto ou vínculo específico extremamente raro, o Mestre pode exigir condições adicionais.
+A vantagem não garante sucesso automático e não revela funções ocultas que não possam ser identificadas através dos meios utilizados.
 
-Além disso, você possui vantagem em testes relacionados a:
+#### Limitações
 
-- Identificar funções básicas de itens mágicos.
-- Ativar dispositivos desconhecidos.
-- Evitar falhas simples em artefatos.
+Esta característica não permite ignorar automaticamente:
+
+- Vínculos exclusivos de artefatos.
+- Requisitos obrigatórios de afinidade elemental.
+- Requisitos de sintonia.
+- Custos de Mana.
+- Cargas e utilizações limitadas.
+- Requisitos físicos de utilização.
+- Restrições específicas de ativação.
+- Outras condições fundamentais estabelecidas pelo item.
+
+Usar Instrumento Mágico não permite assumir, transferir ou romper automaticamente o vínculo exclusivo de um artefato.
+
+O item mantém seus efeitos, custos, limitações e condições de encerramento originais.
+
+Esta característica não concede acesso permanente às magias ou habilidades armazenadas no item.
+
+A utilização de cada instrumento segue suas regras específicas e as regras universais aplicáveis.
 
 ### Reflexos de Ladrão
 
 **Nível:** 17º.
 
-Sua velocidade mental e física ultrapassa os limites comuns.
+Sua velocidade de reação permite agir duas vezes durante os momentos iniciais de um combate.
 
-Durante o primeiro turno de cada combate:
+Uma vez por Descanso Curto ou Longo, ao ingressar em um combate real, você pode realizar dois turnos durante a primeira rodada.
 
-- Você pode realizar dois turnos separados.
+Você não pode utilizar esta característica caso esteja surpreendido no início do combate.
 
-O primeiro ocorre normalmente na sua iniciativa.
+#### Ordem dos Turnos
 
-O segundo ocorre na iniciativa –10.
+Seu primeiro turno ocorre normalmente, de acordo com o resultado de sua iniciativa.
 
-Você não pode utilizar esta característica se estiver surpreendido.
+Seu segundo turno ocorre na mesma rodada, em um valor de iniciativa igual ao resultado original menos 10.
 
-Durante o segundo turno:
+O segundo turno permanece na primeira rodada mesmo quando seu valor de iniciativa for igual ou inferior a zero.
 
-- Você não pode conjurar magias de círculo elevado.
-- Não pode usar a mesma habilidade limitada que já tenha usado no primeiro turno.
+Empates seguem as regras universais de iniciativa.
 
-Após utilizar esta habilidade, você deve finalizar um descanso curto ou longo para utilizá-la novamente.
+A partir da segunda rodada, você volta a possuir apenas seu turno normal.
+
+#### Recursos do Segundo Turno
+
+O segundo turno constitui um turno próprio completo.
+
+Você possui normalmente:
+
+- Uma Ação.
+- Uma Ação Bônus.
+- Seu deslocamento disponível.
+- Uma Interação Livre.
+- Recuperação da Reação conforme as regras universais de início de turno.
+
+Características limitadas a uma utilização por turno podem ser utilizadas novamente, desde que seus requisitos sejam atendidos.
+
+O segundo turno não recupera automaticamente Mana, pontos de vida ou utilizações de características que dependam de descansos ou outras condições específicas.
+
+Recursos não utilizados no primeiro turno não são acumulados para o segundo.
+
+#### Restrição Arcana
+
+Durante o segundo turno concedido por Reflexos de Ladrão, você somente pode conjurar magias de 1º ou 2º círculo.
+
+Os requisitos de acesso, afinidade, custo, Concentração e demais limitações universais permanecem aplicáveis.
+
+A característica não concede acesso a magias que você normalmente não possa utilizar.
+
+#### Duração de Efeitos
+
+Efeitos processados no início ou no fim de seus turnos também são processados normalmente durante o segundo turno.
+
+Isso inclui:
+
+- Encerramento de efeitos temporários.
+- Recuperações vinculadas ao início do turno.
+- Testes periódicos.
+- Custos de manutenção.
+- Danos e outros efeitos recorrentes.
+
+O segundo turno não suspende nem prolonga automaticamente efeitos favoráveis ou desfavoráveis.
+
+#### Limite de Utilização
+
+A utilização é consumida quando você ativa Reflexos de Ladrão ao ingressar no combate.
+
+Caso não consiga aproveitar o segundo turno, a utilização permanece consumida.
+
+Você recupera a utilização ao concluir um Descanso Curto ou Longo válido.
+
+Rolagens artificiais de iniciativa não permitem ativar esta característica.
+
+Reflexos de Ladrão não consome Mana.
 
 ### Mestre da Oportunidade
 
 **Nível:** 17º.
 
-Você aprende a transformar pequenos descuidos em vantagens imediatas.
+Você aprende a transformar erros de seus adversários em oportunidades imediatas.
 
-Uma vez por turno, quando uma criatura:
+Uma vez por turno, quando uma criatura errar um ataque contra você ou falhar em um teste oposto contra uma de suas perícias, você pode realizar imediatamente uma das seguintes atividades:
 
-- Errar um ataque contra você; ou
-- Falhar em um teste oposto contra suas perícias;
+#### Movimentação Oportunista
 
-Você pode realizar uma das opções abaixo sem gastar reação:
+Mova-se até metade de seu deslocamento atual.
 
-- Mover até metade do deslocamento.
-- Sacar ou usar um objeto simples.
-- Realizar um teste de Furtividade.
-- Interagir rapidamente com o ambiente.
+Essa movimentação não consome o deslocamento normal de seu turno e não provoca ataques de oportunidade.
 
-Esse movimento não provoca ataques de oportunidade.
+Os requisitos de movimentação, obstáculos, condições e custos adicionais de terreno permanecem aplicáveis.
+
+#### Manipulação Rápida
+
+Saque ou utilize um objeto simples e acessível.
+
+Os requisitos específicos do objeto permanecem aplicáveis.
+
+Esta opção não permite ativar automaticamente objetos complexos ou itens que exijam procedimentos prolongados.
+
+#### Ocultação Oportunista
+
+Realize uma tentativa de esconder-se.
+
+Os requisitos universais de furtividade permanecem aplicáveis.
+
+Esta opção não garante sucesso automático.
+
+#### Interação com o Ambiente
+
+Realize uma interação simples com um objeto ou elemento acessível do ambiente.
+
+A interação deve ser compatível com as regras universais de interação com objetos.
+
+#### Regras Gerais
+
+A atividade escolhida deve ser realizada imediatamente após a resolução do gatilho.
+
+Sua utilização não consome Ação, Ação Bônus, Reação ou Interação Livre.
+
+Você pode escolher apenas uma atividade por ativação.
+
+O limite de uma utilização por turno não é restrito ao seu próprio turno.
+
+Ativações não utilizadas não podem ser armazenadas para turnos posteriores.
+
+Gatilhos artificiais produzidos exclusivamente para obter os benefícios desta característica não são elegíveis.
+
+Esta característica não consome Mana.
 
 ---
 
