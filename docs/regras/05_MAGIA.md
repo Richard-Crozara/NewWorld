@@ -311,6 +311,77 @@ As regras de funcionamento, consumo e desgaste dos itens mágicos pertencem ao s
 
 Artefatos possuem natureza própria e seguem as regras específicas estabelecidas no Capítulo 9.
 
+### 2.10. Afinidade, Acesso, Conhecimento e Conjuração
+
+A utilização da Essência Arcana envolve quatro conceitos distintos: afinidade elemental, acesso, conhecimento e conjuração.
+
+Esses conceitos são complementares, mas não são mecanicamente equivalentes.
+
+#### 2.10.1. Afinidade Elemental
+
+A afinidade elemental representa a conexão de um indivíduo com determinado elemento.
+
+Cada indivíduo nasce com uma única afinidade elemental, respeitando as regras de identidade, independência e raridade estabelecidas neste capítulo.
+
+Características de classe que desenvolvam manifestações elementais devem respeitar as afinidades às quais o personagem já possua acesso válido.
+
+Essas características não concedem automaticamente novas afinidades, salvo quando uma regra específica estabelecer expressamente essa possibilidade.
+
+A utilização de itens mágicos, artefatos ou outras fontes externas de poder não representa automaticamente a aquisição de uma afinidade elemental.
+
+#### 2.10.2. Acesso
+
+O acesso representa a possibilidade de aprender, desenvolver ou utilizar determinadas manifestações da Essência Arcana.
+
+O acesso depende dos requisitos aplicáveis, incluindo:
+
+- Afinidade elemental, quando exigida.
+- Nível do personagem.
+- Círculo de Magia disponível.
+- Características de classe e arquétipo.
+- Natureza e finalidade da manifestação.
+- Restrições e permissões específicas.
+
+Possuir acesso a determinado elemento ou Círculo de Magia não concede automaticamente conhecimento sobre todas as manifestações correspondentes.
+
+#### 2.10.3. Conhecimento
+
+O conhecimento representa as magias, técnicas e manifestações efetivamente aprendidas, desenvolvidas ou concedidas ao personagem.
+
+A aquisição desses conhecimentos deve respeitar as regras de aprendizado, criação e evolução de magias, assim como as características específicas responsáveis por concedê-los.
+
+Alcançar um novo Círculo de Magia não concede automaticamente conhecimento sobre todas as magias pertencentes àquele círculo.
+
+O conhecimento de uma manifestação também não permite ignorar seus requisitos de utilização.
+
+#### 2.10.4. Conjuração
+
+A conjuração representa a utilização efetiva de uma manifestação mágica.
+
+Para conjurar uma magia, o personagem deverá atender aos requisitos aplicáveis no momento de sua utilização, incluindo:
+
+- Acesso válido à manifestação.
+- Conhecimento da magia, quando exigido.
+- Círculo compatível.
+- Disponibilidade de Pontos de Mana.
+- Disponibilidade da ação necessária.
+- Limites de utilização.
+- Requisitos de alcance, percepção e acessibilidade.
+- Requisitos de Concentração e coexistência de efeitos.
+- Demais condições específicas da manifestação.
+
+Possuir afinidade, acesso e conhecimento não garante que uma magia possa ser conjurada em qualquer circunstância.
+
+#### 2.10.5. Exceções Específicas
+
+Itens mágicos, artefatos, características de classe e outras fontes de poder podem conceder manifestações que não dependam de todos os requisitos convencionais de conjuração.
+
+Essas manifestações seguem suas próprias regras de acesso e utilização, respeitando as regras universais aplicáveis.
+
+Uma exceção somente modifica os requisitos expressamente abrangidos por ela.
+
+Os demais requisitos e limitações permanecem aplicáveis.
+
 ---
 
 ## 3. Círculos de Magia
@@ -328,23 +399,48 @@ A magia se organiza em Círculos Arcanos, que representam o grau de domínio nec
 
 ### 3.1. Progressão
 
-#### Classes Comuns
+A progressão dos Círculos de Magia segue uma estrutura universal, determinada pelo nível do personagem.
 
-| Nível do personagem | Círculo |
+| Nível do personagem | Círculo máximo disponível |
 |---|---|
 | 1–4 | 1º Círculo |
 | 5–8 | 2º Círculo |
 | 9–14 | 3º Círculo |
 | 15–20 | 4º Círculo |
 
-#### Magos
+O Círculo máximo disponível representa o limite convencional de complexidade e poder das manifestações mágicas que o personagem pode aprender, desenvolver e conjurar.
 
-Alcançam esses níveis mais rapidamente, pois dedicam suas vidas ao estudo da Essência Arcana.
+#### 3.1.1. Diferenças entre Classes
+
+Todas as classes seguem a mesma progressão universal de Círculos de Magia, salvo quando uma regra específica estabelecer expressamente uma exceção.
+
+As diferenças entre classes são determinadas por suas características próprias, incluindo:
+
+- Quantidade e recuperação de Pontos de Mana.
+- Natureza das manifestações permitidas.
+- Formas de aprendizado e desenvolvimento.
+- Especializações mágicas.
+- Aprimoramentos e amplificações.
+- Capacidades de Concentração e manutenção.
+- Restrições específicas de conjuração.
+
+Alcançar determinado Círculo de Magia não permite ignorar as limitações estabelecidas pela classe ou pelo arquétipo do personagem.
+
+Combatentes físicos e conjuradores especializados podem acessar o mesmo Círculo de Magia sem possuir necessariamente acesso às mesmas formas de manifestação.
+
+#### 3.1.2. Desbloqueio de Novos Círculos
+
+Ao alcançar o nível necessário para acessar um novo Círculo de Magia, o personagem passa a poder aprender, desenvolver e conjurar manifestações daquele círculo, desde que seus demais requisitos sejam atendidos.
+
+O desbloqueio não concede automaticamente conhecimento sobre novas magias.
+
+A aquisição de novas manifestações segue as regras de criação, aprendizado e evolução estabelecidas neste capítulo e nas características específicas do personagem.
+
+O personagem mantém o acesso aos círculos inferiores, respeitando as demais regras aplicáveis.
 
 Nem todos estão destinados aos círculos mais altos.
 
 E aqueles que chegam… raramente permanecem os mesmos.
-
 ---
 
 ## 4. Limites da Conjuração
@@ -1531,11 +1627,21 @@ Essa manifestação é chamada de **Expressão Arcana**: técnicas onde magia e 
 Diferente dos conjuradores puros, combatentes físicos normalmente:
 
 - Possuem menos mana.
-- Acessam círculos mais lentamente.
+- Desenvolvem manifestações voltadas ao combate físico.
 - Dependem mais de posicionamento e combate direto.
 - Utilizam magia como suporte ou explosão de poder.
 
 Por isso, suas técnicas costumam ser rápidas, agressivas e ligadas ao próprio estilo de luta.
+
+Combatentes físicos seguem a mesma progressão universal de Círculos de Magia estabelecida na seção 3 deste capítulo.
+
+Entretanto, o acesso a um determinado círculo não concede automaticamente acesso às mesmas manifestações disponíveis para conjuradores especializados.
+
+A natureza, a finalidade e a complexidade das técnicas devem respeitar as características da classe e do arquétipo responsáveis por permitir seu desenvolvimento.
+
+A Expressão Arcana não constitui uma progressão independente de Círculos de Magia.
+
+Características específicas podem estabelecer requisitos, custos, limites e formas próprias de utilização, respeitando as regras universais aplicáveis.
 
 ### 18.2. Formas Comuns de Expressão Arcana
 
