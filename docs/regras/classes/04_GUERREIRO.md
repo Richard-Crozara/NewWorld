@@ -279,7 +279,7 @@ A utilização deve ser declarada após a confirmação do acerto e antes da res
 
 #### Redução de Deslocamento
 
-Reduz o deslocamento do alvo em 3 metros até o início do próximo turno dele.
+Reduz o deslocamento do alvo em 3 metros até o fim do próximo turno dele.
 
 O deslocamento não pode ser reduzido abaixo de zero.
 
@@ -295,7 +295,7 @@ Aplicações sucessivas deste efeito podem provocar novos deslocamentos forçado
 
 #### Penalidade Ofensiva
 
-Impõe –1 à próxima jogada de ataque realizada pelo alvo antes do início do próximo turno dele.
+Impõe –1 à próxima jogada de ataque realizada pelo alvo até o fim do próximo turno dele.
 
 O efeito é encerrado após sua aplicação à jogada de ataque ou quando sua duração terminar, o que ocorrer primeiro.
 
@@ -926,7 +926,7 @@ Sua ativação pode conceder os benefícios de Eco das Eras e Corpo Gravado norm
 
 Inscrições ancestrais restringem os movimentos de seus adversários.
 
-Enquanto a runa estiver ativa, sempre que acertar uma criatura através de um ataque com arma, o deslocamento do alvo é reduzido à metade até o início do próximo turno dele.
+Enquanto a runa estiver ativa, sempre que acertar uma criatura através de um ataque com arma, o deslocamento do alvo é reduzido à metade até o fim do próximo turno dele.
 
 Aplicações sucessivas desta runa sobre a mesma criatura não acumulam a redução, apenas renovam sua duração.
 
@@ -1407,7 +1407,10 @@ Enquanto estiver sob esse efeito:
 
 - Seu deslocamento é reduzido à metade.
 - Você não pode utilizar Técnicas Elementais.
+- Você não pode utilizar Canalização Elemental.
 - Você não pode ativar nenhuma Forma Elemental.
+
+Você ainda pode realizar ataques convencionais e utilizar outras características marciais, desde que seus requisitos sejam atendidos.
 
 O encerramento antecipado do Avatar Elemental não impede a aplicação de Esgotamento Elemental.
 
