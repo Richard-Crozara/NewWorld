@@ -416,7 +416,11 @@ O acerto concedido por esta característica não constitui automaticamente um ac
 
 Os requisitos de validade do ataque permanecem aplicáveis.
 
-O defensor ainda pode utilizar características defensivas válidas conforme seus respectivos gatilhos e as regras universais.
+Para fins de resolução da Esquiva, o resultado efetivo do ataque corresponde ao maior valor entre o resultado total original da jogada de ataque e a Classe de Armadura do defensor no momento da ativação de Golpe de Sorte.
+
+Esse resultado efetivo não altera o resultado natural do d20 nem concede automaticamente outros benefícios vinculados ao valor da jogada de ataque.
+
+O defensor ainda pode utilizar Esquiva, Bloqueio e outras características defensivas válidas conforme seus respectivos gatilhos e as regras universais.
 
 Um ataque que tenha acertado originalmente, mas posteriormente tenha sido evitado através de Esquiva ou outra defesa, não constitui um erro elegível para esta opção.
 
@@ -521,10 +525,11 @@ Em seguida, maximize os dados elegíveis.
 
 Dados de dano provenientes da arma, magias, venenos, itens ou outras características não são maximizados automaticamente.
 
-Após a resolução desse ataque, a criatura deixa de ser considerada surpreendida para fins de novas utilizações de Execução Precisa realizadas por você naquele combate.
+Após a resolução completa desse ataque, a criatura deixa de ser considerada surpreendida para fins de suas características de classe naquele combate.
 
-Isso não encerra automaticamente os efeitos universais da surpresa nem altera seus efeitos para outras criaturas.
+Características compatíveis, como Golpe Letal, ainda podem ser aplicadas durante a resolução do mesmo ataque, desde que seus respectivos requisitos sejam atendidos.
 
+Essa limitação não encerra automaticamente os efeitos universais da surpresa nem altera seus efeitos para outras criaturas.
 #### Regras Gerais
 
 Os benefícios de Execução Precisa não exigem ações adicionais, consumo de Mana ou Concentração.
@@ -802,9 +807,11 @@ Situações particularmente perigosas ainda podem exigir testes apropriados, con
 
 #### Saltos
 
-Sua distância máxima de salto aumenta em uma quantidade de metros igual ao seu modificador de Destreza, com mínimo de zero.
+Sua distância máxima de salto com corrida aumenta em uma quantidade de metros igual ao seu modificador de Destreza, com mínimo de zero.
 
-Esse benefício não concede deslocamento adicional e não elimina os demais requisitos universais de salto.
+Esse benefício não se aplica a saltos realizados sem corrida.
+
+O benefício não concede deslocamento adicional e não elimina os demais requisitos universais de salto.
 
 #### Proteção contra Quedas
 
@@ -933,6 +940,10 @@ Você possui normalmente:
 - Recuperação da Reação conforme as regras universais de início de turno.
 
 Características limitadas a uma utilização por turno podem ser utilizadas novamente, desde que seus requisitos sejam atendidos.
+
+Entretanto, você não pode utilizar novamente, durante o segundo turno, uma característica limitada por Descanso Curto ou Longo que já tenha utilizado durante o primeiro turno, mesmo que ainda possua utilizações disponíveis.
+
+Outras características limitadas que não tenham sido utilizadas durante o primeiro turno podem ser utilizadas normalmente, respeitando seus respectivos requisitos.
 
 O segundo turno não recupera automaticamente Mana, pontos de vida ou utilizações de características que dependam de descansos ou outras condições específicas.
 
@@ -1136,6 +1147,23 @@ Ele não possui:
 - Capacidade de realizar ataques por iniciativa própria.
 
 O eco funciona como um ponto de origem para ataques e efeitos expressamente compatíveis do Algoz Arcano.
+
+#### Ocupação Espacial
+
+O eco constitui uma manifestação ilusória e não ocupa fisicamente seu espaço como uma criatura ou estrutura sólida.
+
+Embora sua criação exija um espaço desocupado, outras criaturas podem posteriormente atravessar ou compartilhar o espaço em que ele se encontra.
+
+O eco:
+
+- Não bloqueia fisicamente a movimentação.
+- Não constitui um obstáculo sólido.
+- Não concede cobertura física.
+- Não provoca ataques de oportunidade por si próprio.
+
+Sua ausência de ocupação física não impede que seja escolhido como alvo de ataques ou efeitos capazes de afetá-lo.
+
+O eco mantém sua Classe de Armadura, seus Pontos de Vida e suas regras de destruição.
 
 #### Ataques através do Eco
 
