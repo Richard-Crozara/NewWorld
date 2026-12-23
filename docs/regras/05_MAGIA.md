@@ -1326,29 +1326,223 @@ As regras completas da Ação Preparar estão disponíveis no Capítulo 7, na su
 
 A magia cresce junto com o conjurador, mas o crescimento sem controle leva à ruína.
 
-### 17.1. Quando Criar uma Magia?
+### 17.1. Criação e Aprendizado de Magias
+
+O desenvolvimento de novas manifestações mágicas representa a evolução da conexão do personagem com a Essência Arcana.
+
+As oportunidades de criação e aprendizado podem ocorrer:
 
 - Ao atingir novos níveis.
-- Ao alcançar novo Círculo.
+- Ao alcançar um novo Círculo de Magia.
 - Após eventos marcantes.
 
-### 17.2. Limite de Magias Preparadas
+Essas situações representam oportunidades de desenvolvimento e não concedem automaticamente novas magias ao personagem.
+
+#### 17.1.1. Desenvolvimento de uma Magia
+
+O jogador pode propor a criação de uma nova magia ou o aprendizado de uma manifestação existente.
+
+A proposta deverá respeitar:
+
+- As afinidades elementais do personagem.
+- O Círculo de Magia disponível.
+- As características e limitações de sua classe e arquétipo.
+- O limite de magias conhecidas.
+- Os custos e requisitos de conjuração.
+- As regras de classificação e coexistência de efeitos.
+- Os limites de poder estabelecidos neste capítulo.
+
+A manifestação deverá possuir suas características mecânicas devidamente definidas, conforme as regras universais de estruturação de magias.
+
+#### 17.1.2. Aprovação e Registro
+
+A criação ou o aprendizado de uma magia depende da aprovação do Mestre.
+
+A quantidade de manifestações que podem ser desenvolvidas em determinada oportunidade será definida pelo Mestre, respeitando a progressão do personagem e os limites estabelecidos pelo sistema.
+
+Após sua aprovação, a magia deverá ser registrada na ficha do personagem com suas características mecânicas e narrativas.
+
+Somente após a conclusão desse processo a manifestação passa a integrar suas magias conhecidas.
+
+Características específicas podem conceder outras oportunidades ou formas de aprendizado, respeitando seus respectivos requisitos.
+
+### 17.2. Limite de Magias Conhecidas
+
+O personagem possui um limite de manifestações mágicas que pode manter como parte de seu conhecimento convencional.
+
+O limite é determinado pela seguinte fórmula:
 
 **6 + modificador de Inteligência**
 
+O modificador de Inteligência utilizado nesta fórmula independe do atributo empregado pelo personagem em suas jogadas de conjuração.
+
+#### 17.2.1. Contabilização de Magias
+
+Cada magia conhecida através do sistema de criação e aprendizado ocupa uma posição dentro desse limite.
+
+Uma magia aprimorada permanentemente continua ocupando apenas uma posição, desde que sua versão aprimorada substitua a versão anterior.
+
+Possuir acesso a um elemento ou Círculo de Magia não ocupa posições no limite de magias conhecidas.
+
+Características de classe, técnicas com limites próprios, itens mágicos e artefatos seguem suas respectivas regras de aquisição e contabilização.
+
+Uma manifestação concedida por essas fontes não ocupa automaticamente uma posição no limite de magias conhecidas, salvo quando integrar expressamente o sistema convencional de aprendizado.
+
+#### 17.2.2. Disponibilidade das Magias
+
+As magias conhecidas encontram-se disponíveis para conjuração sempre que seus respectivos requisitos forem atendidos.
+
+O personagem não precisa selecionar diariamente um conjunto separado de magias para utilização.
+
+Conhecer uma magia não permite ignorar seus custos, requisitos, limitações ou condições de conjuração.
+
+#### 17.2.3. Distinção entre Conhecimento e Preparação
+
+Magias conhecidas correspondem às manifestações aprendidas e registradas pelo personagem.
+
+Magias preparadas mediante a Ação Preparar correspondem a manifestações cuja liberação aguarda a ocorrência de um gatilho previamente estabelecido.
+
+A preparação de uma magia não ocupa uma posição adicional no limite de magias conhecidas.
+
+As regras da Ação Preparar permanecem aplicáveis conforme a subseção 16.1 deste capítulo e o Capítulo 7 — Combate.
+
 ### 17.3. Regra de Substituição
 
-- Abandonar uma magia; ou
-- Aprimorar uma existente.
+Ao alcançar seu limite de magias conhecidas, o personagem não pode acrescentar uma nova magia sem liberar uma posição disponível.
+
+Diante de uma oportunidade válida de desenvolvimento, o personagem pode:
+
+- Abandonar uma magia conhecida para aprender outra.
+- Aprimorar uma magia conhecida.
+
+#### 17.3.1. Abandono de Magias
+
+Ao abandonar uma magia, o personagem deixa de mantê-la como parte de seu conhecimento mágico disponível para conjuração convencional.
+
+A magia abandonada libera uma posição no limite de magias conhecidas.
+
+O abandono não concede automaticamente uma nova magia.
+
+O aprendizado de outra manifestação deverá respeitar as regras de criação, aprendizado e aprovação estabelecidas neste capítulo.
+
+#### 17.3.2. Substituição de Magias
+
+A substituição consiste no abandono de uma magia conhecida e na aquisição de outra manifestação válida.
+
+A nova magia deverá respeitar todos os requisitos de aprendizado aplicáveis.
+
+A substituição não aumenta o limite de magias conhecidas do personagem.
+
+A alteração deverá ser registrada na ficha após sua aprovação pelo Mestre.
+
+#### 17.3.3. Aprimoramento de Magias
+
+O personagem pode utilizar uma oportunidade de desenvolvimento para aprimorar uma magia que já conheça.
+
+O aprimoramento segue as regras de evolução estabelecidas na subseção 17.4.
+
+A versão aprimorada substitui a versão anterior e continua ocupando apenas uma posição no limite de magias conhecidas.
+
+#### 17.3.4. Reaprendizado
+
+Uma magia anteriormente abandonada pode ser reaprendida mediante uma nova oportunidade válida de desenvolvimento.
+
+O reaprendizado deverá respeitar os requisitos de acesso, conhecimento, aprovação e disponibilidade de posições.
+
+O conhecimento anterior não concede automaticamente o direito de conjurar uma magia abandonada.
+
+#### 17.3.5. Restrições de Substituição
+
+O personagem não pode substituir livremente suas magias conhecidas durante o combate ou fora de uma oportunidade válida de desenvolvimento.
+
+Descansos Curtos e Longos não concedem automaticamente a possibilidade de substituir magias conhecidas.
+
+Regras específicas podem estabelecer exceções, respeitando seus respectivos requisitos.
 
 ### 17.4. Evolução de Magias
 
-Escolha apenas UMA:
+As manifestações mágicas podem evoluir conforme o desenvolvimento de seu conjurador.
 
-- +1 dado OU +1 passo de dado.
-- Melhorar efeito.
-- Aumentar área.
-- Reduzir custo situacional.
+Cada evolução permite escolher apenas UMA das seguintes modalidades:
+
+- Acrescentar 1 dado OU aumentar 1 passo de dado.
+- Melhorar um efeito.
+- Aumentar a área.
+- Reduzir o custo de forma situacional.
+
+#### 17.4.1. Aprimoramento de Dados
+
+O personagem pode escolher entre acrescentar um dado à fórmula existente ou aumentar um passo do dado utilizado pela manifestação.
+
+Essas duas opções são mutuamente exclusivas dentro de uma mesma evolução.
+
+O aprimoramento deverá respeitar os limites de poder aplicáveis à magia.
+
+#### 17.4.2. Melhoria de Efeito
+
+O personagem pode aprimorar uma propriedade mecânica de um efeito existente na manifestação.
+
+A melhoria deverá respeitar a identidade elemental, a finalidade, a intensidade e os limites de poder da magia.
+
+Os novos valores, requisitos e consequências deverão ser expressamente definidos em seu registro.
+
+#### 17.4.3. Aumento de Área
+
+O personagem pode ampliar a área de manifestação de uma magia.
+
+As novas dimensões deverão ser expressamente definidas, respeitando a geometria, a finalidade e os limites de poder aplicáveis.
+
+#### 17.4.4. Redução Situacional de Custo
+
+O personagem pode desenvolver uma redução no custo de Mana de uma magia sob determinadas condições.
+
+As condições necessárias e o valor da redução deverão ser expressamente definidos.
+
+A redução somente será aplicada quando seus requisitos forem atendidos, respeitando as regras universais de custos de Mana.
+
+#### 17.4.5. Validação da Evolução
+
+Toda evolução deverá ser aprovada pelo Mestre e registrada na ficha do personagem.
+
+O aprimoramento deverá respeitar:
+
+- A afinidade elemental da manifestação.
+- O Círculo de Magia aplicável.
+- As limitações de classe e arquétipo.
+- Os limites de poder.
+- Os custos e requisitos de conjuração.
+- A classificação e as regras de coexistência de efeitos.
+- As demais regras universais pertinentes.
+
+A evolução não permite ignorar automaticamente os requisitos ou limites da manifestação.
+
+Caso o aprimoramento torne a magia incompatível com suas regras atuais, a proposta deverá ser ajustada antes de sua aprovação.
+
+#### 17.4.6. Registro da Evolução
+
+Uma evolução modifica permanentemente as características registradas da magia.
+
+A versão aprimorada substitui a versão anterior e permanece disponível nas conjurações posteriores.
+
+A evolução não concede automaticamente uma segunda magia conhecida.
+
+As características que não tenham sido modificadas pela evolução permanecem aplicáveis.
+
+O registro deverá identificar as alterações aprovadas, permitindo distinguir as propriedades originais da magia de seus aprimoramentos permanentes.
+
+#### 17.4.7. Evolução e Amplificação Temporária
+
+A evolução permanente de uma magia não é equivalente à sua amplificação durante uma conjuração.
+
+A evolução modifica as características registradas da manifestação.
+
+A amplificação temporária modifica uma utilização específica da magia, conforme os requisitos, custos, duração e limitações da característica responsável por concedê-la.
+
+Amplificações temporárias não modificam permanentemente o registro da magia.
+
+A utilização de uma amplificação não consome uma oportunidade de evolução.
+
+A compatibilidade entre aprimoramentos permanentes e amplificações temporárias segue as regras universais e específicas aplicáveis.
 
 ### 17.5. Efeitos de Grande Poder
 
