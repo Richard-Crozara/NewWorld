@@ -715,7 +715,7 @@ As regras de interrupção durante a substituição estão disponíveis na subse
 
 A preparação de uma magia mediante a Ação Preparar também exige Concentração, mesmo quando a magia preparada normalmente não possui esse requisito.
 
-Uma Concentração anterior somente será encerrada quando a nova preparação mágica for validamente estabelecida, após a verificação dos requisitos e recursos necessários.
+Salvo quando uma regra específica permitir manter múltiplas Concentrações, uma Concentração anterior somente será encerrada quando a nova preparação mágica for validamente estabelecida, após a verificação dos requisitos e recursos necessários.
 
 A preparação de uma magia não permite manter uma Concentração anterior suspensa para retomá-la posteriormente.
 
@@ -1135,15 +1135,21 @@ Sua duração somente começa a ser contabilizada quando a magia for efetivament
 
 Toda magia preparada exige Concentração durante o período de espera, mesmo quando sua manifestação normalmente não exige Concentração.
 
-A preparação ocupa a disponibilidade convencional de Concentração da criatura.
+A preparação ocupa uma das Concentrações disponíveis da criatura.
 
-Caso a criatura esteja mantendo outra Concentração, esta será encerrada quando a nova preparação for validamente estabelecida, respeitando as regras de substituição da Concentração.
+Caso a criatura esteja mantendo outra Concentração, esta será encerrada quando a nova preparação for validamente estabelecida, respeitando as regras de substituição da Concentração, salvo quando uma regra específica permitir preservar ambas.
+
+Características que permitam manter múltiplas Concentrações, como Realidade Instável do Mago, também poderão ser aplicadas à preparação de magias, respeitando seus respectivos limites, custos adicionais e requisitos.
+
+Caso todas as Concentrações disponíveis estejam ocupadas, deverão ser observadas as regras de substituição aplicáveis.
 
 Uma tentativa inválida de preparação não encerra automaticamente uma Concentração anterior.
 
-Durante a espera, a criatura deverá respeitar todos os requisitos e testes convencionais de manutenção da Concentração.
+Durante a espera, a criatura deverá respeitar todos os requisitos e testes aplicáveis à manutenção da Concentração.
 
-A perda da Concentração encerra imediatamente a preparação da magia.
+A perda da Concentração utilizada para manter a preparação encerra imediatamente a preparação da magia.
+
+Quando uma regra específica determinar a perda simultânea de múltiplas Concentrações, todas as manifestações e preparações afetadas serão encerradas.
 
 #### 16.1.3. Liberação da Magia
 
