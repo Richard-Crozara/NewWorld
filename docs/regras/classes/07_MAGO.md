@@ -186,9 +186,11 @@ Conjuração Arcana não permite ignorar essas regras, salvo quando uma caracter
 
 **Nível:** 1º.
 
-Você desenvolve uma afinidade elemental que representa sua conexão inicial com a Essência Arcana.
+Você desenvolve sua conexão natural com a Essência Arcana, utilizando sua afinidade elemental como fundamento para suas manifestações mágicas.
 
-A escolha deve respeitar as regras de afinidade, raridade e acesso estabelecidas no Capítulo 5 — Magia.
+A afinidade elemental do personagem deve ser definida conforme as regras de criação de personagens, identidade, raridade e acesso estabelecidas no Capítulo 5 — Magia.
+
+Esta característica desenvolve uma afinidade existente e não concede automaticamente uma afinidade adicional.
 
 Os elementos reconhecidos pelo sistema são:
 
@@ -214,6 +216,10 @@ Elementos distintos não são considerados mecanicamente equivalentes apenas por
 Você pode desenvolver um tema narrativo para representar suas manifestações mágicas, desde que ele seja compatível com suas afinidades e conhecimentos.
 
 A escolha de um tema narrativo não concede automaticamente acesso a novos elementos, magias ou propriedades elementais.
+
+Possuir uma afinidade elemental não concede automaticamente conhecimento sobre todas as magias relacionadas ao elemento.
+
+O aprendizado, a criação, a evolução e a conjuração de magias devem respeitar as regras universais e as características específicas do personagem.
 
 A aquisição e evolução de afinidades adicionais seguem exclusivamente as regras universais aplicáveis.
 
