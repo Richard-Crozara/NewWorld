@@ -1015,14 +1015,24 @@ Criar magia não é acumular poder, é refiná-lo.
 
 Mesmo a liberdade possui limites.
 
-| Círculo | Dano Médio |
+| Círculo | Referência de Dano |
 |---|---|
 | 1º | 1d8 + modificador |
 | 2º | 3d8 |
 | 3º | 6d8 |
 | 4º | 10d8 |
 
-Quando uma magia ultrapassa esses limites, ela exige um preço.
+Esses valores representam referências de poder para a criação e a evolução permanente de magias cujo efeito principal seja causar dano contra um único alvo.
+
+Não constituem um limite absoluto de dano que uma criatura pode causar através de uma conjuração.
+
+Quando uma magia ultrapassa esses parâmetros em sua estrutura permanente, ela exige um preço.
+
+Esse preço deverá ser representado por contrapartidas mecânicas adequadas, conforme as regras de equilíbrio e avaliação estabelecidas neste capítulo.
+
+Amplificações temporárias concedidas por características de classe ou outras regras específicas podem elevar o poder de uma conjuração além desses valores, respeitando seus respectivos requisitos, custos e limitações.
+
+As regras complementares de avaliação estão disponíveis nas seções 20, 21 e 22 deste capítulo.
 
 Pois a Essência Arcana nunca concede poder sem cobrar algo em troca.
 
@@ -2127,18 +2137,48 @@ Efeitos prolongados:
 
 ### 19.8. Custo de PM
 
-Toda magia exige um gasto de Pontos de Mana.
+A manifestação da Essência Arcana normalmente exige um gasto de Pontos de Mana.
 
-Como referência geral:
+O custo base convencional de uma magia corresponde ao seu Círculo de Magia.
 
-| Círculo | PM Médio |
+| Círculo | Custo Base |
+|---|---|
+| 1º | 1 PM |
+| 2º | 2 PM |
+| 3º | 3 PM |
+| 4º | 4 PM |
+
+Durante a criação e a evolução de magias, os seguintes valores servem como referência geral para a avaliação de seu custo inicial completo:
+
+| Círculo | Referência de Custo Inicial |
 |---|---|
 | 1º | 1–3 PM |
 | 2º | 4–6 PM |
 | 3º | 7–10 PM |
 | 4º | 11 PM ou mais |
 
+Esses valores de referência não constituem cobranças adicionais obrigatórias sobre o custo base.
+
 Magias com maior área, duração prolongada, efeitos de controle ou múltiplas funções podem exigir custos superiores aos valores de referência.
+
+O custo de uma manifestação pode possuir quatro componentes distintos:
+
+- **Custo Base:** valor convencional correspondente ao Círculo de Magia.
+- **Custo Adicional da Magia:** valor incorporado à estrutura da manifestação em razão de suas propriedades mecânicas.
+- **Custo de Amplificação:** valor exigido por características utilizadas para modificar uma conjuração específica.
+- **Custo de Sustentação:** valor exigido posteriormente para manter determinada manifestação ativa.
+
+O custo inicial próprio da magia corresponde à soma de seu custo base e de seus custos adicionais registrados.
+
+Caso a manifestação possua um custo inicial fixo expressamente estabelecido, esse valor substitui o cálculo convencional do custo inicial próprio da magia.
+
+O custo base não deverá ser acrescentado novamente a um custo inicial que já o inclua.
+
+Características específicas podem estabelecer custos, reduções ou dispensas de pagamento, respeitando seus respectivos requisitos.
+
+As regras de Sustentação estão disponíveis na subseção 19.8.1.
+
+As regras de cálculo e redução do custo inicial estão disponíveis na subseção 19.8.2.
 
 #### 19.8.1. Sustentação de Magias
 
@@ -2790,6 +2830,112 @@ Magias, habilidades e outros efeitos podem estabelecer custos, limites, requisit
 
 Regras específicas prevalecem sobre as regras gerais.
 
+#### 19.8.2. Cálculo do Custo Inicial
+
+O custo inicial total de uma conjuração deve considerar os custos próprios da manifestação, as reduções aplicáveis e os custos adicionais das características utilizadas.
+
+Salvo regra específica, o cálculo segue esta ordem:
+
+1. Determinar o custo base da manifestação.
+2. Acrescentar os custos adicionais registrados na magia.
+3. Aplicar as reduções compatíveis ao custo inicial próprio da magia.
+4. Respeitar o custo mínimo aplicável.
+5. Acrescentar os custos de amplificação.
+6. Acrescentar outros custos específicos exigidos pela conjuração.
+7. Verificar a disponibilidade de Mana para o pagamento integral.
+
+Caso a manifestação possua um custo inicial fixo, este substitui as duas primeiras etapas do cálculo.
+
+Os custos posteriores de Sustentação não integram o custo inicial total, salvo indicação contrária.
+
+##### 19.8.2.1. Reduções de Custo
+
+Reduções de custo modificam exclusivamente os componentes expressamente abrangidos pela característica responsável por concedê-las.
+
+Salvo indicação contrária, uma redução convencional de custo é aplicada ao custo inicial próprio da magia.
+
+Essa redução não modifica automaticamente:
+
+- Custos de amplificação.
+- Custos de Sustentação.
+- Custos de características independentes.
+- Custos adicionais exigidos por regras específicas.
+
+Reduções situacionais somente são aplicadas quando seus respectivos requisitos forem atendidos.
+
+##### 19.8.2.2. Acumulação de Reduções
+
+Reduções provenientes de fontes distintas podem ser acumuladas quando suas regras forem compatíveis.
+
+Uma mesma fonte de redução não pode ser aplicada repetidamente sobre uma única conjuração, salvo indicação expressa.
+
+Caso uma característica estabeleça incompatibilidade com outras reduções, sua restrição deverá ser respeitada.
+
+O custo resultante não pode ser inferior ao custo mínimo aplicável.
+
+##### 19.8.2.3. Custo Mínimo
+
+O custo inicial próprio de uma magia convencional não pode ser reduzido abaixo de 1 PM.
+
+Esse limite não impede a existência de manifestações gratuitas expressamente concedidas por características ou regras específicas.
+
+Uma dispensa do custo próprio da manifestação não elimina automaticamente outros custos exigidos por sua utilização.
+
+Custos de amplificação, Sustentação e características independentes permanecem aplicáveis, salvo quando expressamente dispensados.
+
+Nenhuma redução pode produzir um custo negativo ou conceder recuperação de Mana exclusivamente por ultrapassar o valor originalmente exigido.
+
+##### 19.8.2.4. Custo Efetivo da Conjuração
+
+O custo efetivo da conjuração corresponde à quantidade total de Mana efetivamente consumida em seu estabelecimento inicial.
+
+Esse valor considera:
+
+- O custo inicial próprio da magia após as reduções aplicáveis.
+- Os custos de amplificação pagos durante a conjuração.
+- Outros custos específicos integrantes da mesma conjuração.
+
+Não integram esse valor:
+
+- Custos futuros de Sustentação.
+- Valores dispensados por reduções de custo.
+- Custos de características independentes que não integrem a conjuração.
+- Recursos que não tenham sido efetivamente consumidos.
+
+Quando uma característica exigir determinado custo efetivo de conjuração como requisito, deverá ser utilizado o valor final efetivamente pago.
+
+A própria característica não pode utilizar um custo condicionado à sua ativação para satisfazer retroativamente seu requisito de utilização, salvo indicação expressa.
+
+##### 19.8.2.5. Validação e Pagamento
+
+Antes de confirmar uma conjuração, devem ser definidos os aprimoramentos, amplificações e reduções que serão utilizados naquele momento.
+
+O conjurador deverá possuir Mana suficiente para pagar integralmente o custo inicial total.
+
+Uma conjuração cujo custo não possa ser pago integralmente não poderá ser estabelecida, salvo regra específica.
+
+Características ativadas em etapas posteriores da resolução seguem seus próprios momentos de declaração, validação e pagamento.
+
+As regras de interrupção, cancelamento e consumo de recursos permanecem aplicáveis.
+
+##### 19.8.2.6. Exemplo de Cálculo
+
+Uma magia de 3º Círculo possui:
+
+- Custo base de 3 PM.
+- Custo adicional registrado de 2 PM.
+- Redução situacional de 1 PM.
+- Amplificação de 3 PM.
+- Sustentação de 2 PM por pagamento.
+
+O custo inicial próprio da magia corresponde a 5 PM.
+
+Após a redução situacional, esse custo passa a corresponder a 4 PM.
+
+Com a amplificação, o custo inicial total corresponde a 7 PM.
+
+Os pagamentos posteriores de Sustentação correspondem a 2 PM, respeitando as regras e os momentos de pagamento estabelecidos na subseção 19.8.1.
+
 ### 19.9. Testes de Resistência
 
 Quando uma magia puder ser evitada ou reduzida, o alvo realiza um teste de resistência.
@@ -3080,9 +3226,9 @@ As regras completas de classificação e manutenção estão disponíveis na sub
 
 ## 20. Teto de Poder por Círculo — Referência de Criação
 
-Os valores abaixo representam o dano médio esperado para magias cujo efeito principal seja causar dano contra um único alvo e sem efeitos relevantes de controle ou área.
+Os valores abaixo representam as fórmulas de dano de referência para magias cujo efeito principal seja causar dano contra um único alvo e sem efeitos relevantes de controle ou área.
 
-| Círculo | Dano Médio |
+| Círculo | Referência de Dano |
 |---|---|
 | 1º | 1d8 + modificador |
 | 2º | 3d8 |
@@ -3097,6 +3243,52 @@ Magias que:
 - Possuem múltiplos efeitos.
 
 Devem reduzir dano ou aumentar custo/limitações.
+
+### 20.1. Aplicação das Referências
+
+Os valores de referência orientam a criação, o aprendizado e a evolução permanente das manifestações mágicas.
+
+A avaliação deve considerar o conjunto das propriedades da magia, e não exclusivamente sua fórmula de dano.
+
+Uma manifestação pode ultrapassar os valores de referência quando possuir contrapartidas mecânicas adequadas e receber a aprovação do Mestre.
+
+Essas contrapartidas podem incluir:
+
+- Maior custo de Mana.
+- Limitações de utilização.
+- Requisitos adicionais.
+- Preparação.
+- Concentração.
+- Redução de alcance ou área.
+- Redução de duração.
+- Redução da intensidade de efeitos secundários.
+- Outras limitações compatíveis com a manifestação.
+
+A existência de uma contrapartida não garante automaticamente a aprovação de uma magia.
+
+O conjunto de suas propriedades deverá permanecer compatível com seu Círculo de Magia, sua finalidade e as demais regras do sistema.
+
+### 20.2. Evolução Permanente
+
+A evolução permanente de uma magia deve considerar suas propriedades atuais, incluindo os aprimoramentos anteriormente registrados.
+
+Cada nova evolução deverá respeitar as regras estabelecidas na subseção 17.4.
+
+A evolução não permite ignorar os parâmetros de poder exclusivamente por modificar uma magia anteriormente aprovada.
+
+Caso a nova versão ultrapasse os parâmetros aplicáveis, suas propriedades, custos ou limitações deverão ser reavaliados.
+
+### 20.3. Amplificações Temporárias
+
+Amplificações temporárias concedidas por características de classe, artefatos ou outras regras específicas podem elevar o poder de uma conjuração além dos valores convencionais de referência.
+
+Essas amplificações não modificam permanentemente as propriedades registradas da magia.
+
+Características previamente estabelecidas pelo sistema não exigem uma nova aprovação do Mestre a cada utilização, desde que todos os seus requisitos sejam atendidos.
+
+Amplificações personalizadas que ainda não possuam regras definidas deverão ser avaliadas antes de sua utilização.
+
+A compatibilidade entre múltiplas amplificações segue as regras estabelecidas na seção 21.
 
 ---
 
@@ -3114,6 +3306,84 @@ Toda magia deve seguir esta lógica:
 | Múltiplos efeitos | Limitações maiores |
 
 Nenhuma magia deve resolver todas as funções ao mesmo tempo.
+
+### 21.1. Compatibilidade entre Amplificações
+
+Uma manifestação pode receber múltiplas amplificações temporárias provenientes de características distintas, desde que seus requisitos sejam atendidos e suas regras sejam compatíveis.
+
+A aplicação de uma amplificação não impede automaticamente a utilização de outra.
+
+Entretanto, deverão ser respeitados:
+
+- Os limites individuais de utilização.
+- Os custos de cada característica.
+- Os momentos de declaração e aplicação.
+- As propriedades que podem ser modificadas.
+- As restrições expressas de acumulação.
+- As regras universais de resolução e acúmulo de efeitos.
+
+Uma mesma característica não pode ser aplicada repetidamente à mesma conjuração para acumular seus próprios benefícios, salvo indicação expressa.
+
+Investimentos variáveis expressamente permitidos por uma característica constituem uma única aplicação, respeitando seus respectivos limites.
+
+### 21.2. Amplificações de Dano
+
+Dados adicionais e modificadores fixos provenientes de características distintas podem ser acumulados quando suas regras forem compatíveis.
+
+A fórmula de dano deverá considerar:
+
+1. A fórmula atualmente registrada na magia, incluindo suas evoluções permanentes.
+2. Os dados adicionais concedidos pelas amplificações válidas.
+3. Os modificadores fixos aplicáveis.
+4. As demais regras de resolução de dano.
+
+Cada componente deverá respeitar suas próprias regras de aplicação, incluindo sua compatibilidade com acertos críticos.
+
+Uma amplificação aplicada ao dano inicial de uma magia não é automaticamente reaplicada aos danos periódicos ou posteriores da mesma manifestação.
+
+A quantidade de alvos afetados, a frequência de aplicação e a distribuição dos bônus seguem as regras da característica responsável pela amplificação.
+
+### 21.3. Amplificações de Área e Outras Propriedades
+
+Amplificações de alcance, área, duração e outras propriedades seguem suas respectivas regras de compatibilidade.
+
+Características distintas podem modificar propriedades diferentes de uma mesma manifestação, desde que não exista incompatibilidade expressa.
+
+A possibilidade de acumular amplificações de dano não elimina as restrições específicas de acumulação de área, alcance ou duração.
+
+Quando uma característica determinar que apenas uma amplificação de determinada propriedade pode ser aplicada, o conjurador deverá escolher qual benefício utilizar.
+
+As demais amplificações compatíveis permanecem aplicáveis.
+
+### 21.4. Compatibilidade com Evoluções Permanentes
+
+As evoluções permanentes integram as propriedades atuais da magia.
+
+Amplificações temporárias são aplicadas sobre essas propriedades, respeitando seus requisitos e limitações.
+
+A aplicação de uma amplificação não modifica permanentemente o registro da magia.
+
+O encerramento de uma amplificação não remove os aprimoramentos permanentes anteriormente adquiridos.
+
+### 21.5. Independência dos Custos e Requisitos
+
+A acumulação de amplificações não elimina os custos ou requisitos individuais das características utilizadas.
+
+Uma característica gratuita não torna gratuitas as demais características aplicadas à mesma conjuração.
+
+Uma amplificação não concede automaticamente utilizações adicionais de outra característica.
+
+Os limites de frequência, disponibilidade de recursos e demais requisitos deverão ser verificados individualmente.
+
+A acumulação de amplificações não permite ignorar as regras de Concentração, Sustentação, classificação ou coexistência de efeitos.
+
+### 21.6. Regras Específicas
+
+Características de classe, magias, artefatos e outras manifestações podem estabelecer regras próprias de acumulação.
+
+Essas regras prevalecem sobre as regras gerais exclusivamente nos aspectos expressamente abrangidos por elas.
+
+Quando duas características forem incompatíveis, seus benefícios não poderão ser acumulados sobre a mesma propriedade ou ocorrência, conforme a restrição aplicável.
 
 ---
 
