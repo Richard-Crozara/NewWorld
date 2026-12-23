@@ -1140,17 +1140,25 @@ Ele os força a obedecer.
 
 **Nível:** 3º.
 
-Você estabelece um vínculo com um elemento primordial à sua escolha.
+Você aprofunda sua conexão com a Essência Arcana, incorporando o poder de um elemento ao seu estilo de combate.
+
+Ao adquirir esta característica, escolha um elemento correspondente a uma afinidade elemental que você possua validamente.
 
 A escolha deve respeitar as regras de afinidade, raridade, acesso e demais requisitos elementais estabelecidos pelo sistema.
 
-Esse elemento passa a influenciar suas técnicas, ataques e manifestações.
+Caso possua apenas uma afinidade elemental válida, esta será utilizada pelas características do arquétipo.
+
+Esse elemento passa a influenciar suas técnicas, ataques e manifestações, sendo considerado seu elemento primordial para fins das características do Guerreiro Elemental.
 
 O tipo de dano elemental e os efeitos de suas habilidades devem ser coerentes com o elemento escolhido e com as regras universais aplicáveis.
 
 A escolha permanece vinculada ao arquétipo, salvo quando uma regra específica permitir sua reformulação.
 
-Esta característica não concede automaticamente acesso a outros elementos, magias completas ou capacidades elementais não previstas pelas habilidades do personagem.
+Despertar Elemental não concede uma nova afinidade elemental.
+
+A aquisição posterior de outra afinidade não altera automaticamente o elemento escolhido para o arquétipo.
+
+Esta característica também não concede automaticamente acesso a outros elementos, magias completas ou capacidades elementais não previstas pelas habilidades do personagem.
 
 ### Canalização Elemental
 
