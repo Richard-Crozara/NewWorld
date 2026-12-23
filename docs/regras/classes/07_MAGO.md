@@ -310,30 +310,63 @@ Seu domínio sobre a Essência Arcana permite dividir sua atenção entre duas e
 
 #### Concentração Dupla
 
-Você pode manter até duas magias que exijam Concentração simultaneamente.
+Você pode manter até duas Concentrações mágicas simultaneamente.
 
-Ao conjurar uma segunda magia que exija Concentração enquanto já estiver mantendo outra, você pode utilizar Realidade Instável para preservar a primeira.
+Essas Concentrações podem corresponder a magias já manifestadas ou a magias preparadas mediante a Ação Preparar.
 
-A utilização deve ser declarada no momento da conjuração da segunda magia.
+Ao conjurar ou preparar uma magia que exija Concentração enquanto já estiver mantendo outra, você pode utilizar Realidade Instável para preservar a Concentração anterior.
 
-A segunda magia possui um custo adicional de 2 Pontos de Mana.
+A utilização deve ser declarada no momento da conjuração ou da preparação da nova magia.
 
-Esse custo é acrescentado ao custo aplicável da conjuração e não substitui eventuais custos de aprimoramento ou sustentação.
+Sempre que uma nova magia for estabelecida e você optar por manter duas Concentrações simultaneamente, deverá pagar um custo adicional de 2 Pontos de Mana.
 
-Caso não utilize Realidade Instável, a nova conjuração segue as regras convencionais de substituição de Concentração.
+Esse custo também se aplica quando uma das duas Concentrações existentes for substituída por uma nova, mantendo o total de duas Concentrações.
+
+O custo é acrescentado ao custo aplicável da conjuração ou da preparação e não substitui eventuais custos de aprimoramento ou sustentação.
+
+Caso não utilize Realidade Instável, a nova magia segue as regras convencionais de substituição de Concentração.
+
+#### Preparação de Magias
+
+Uma magia preparada mediante a Ação Preparar ocupa uma das Concentrações disponíveis através de Realidade Instável, mesmo quando sua manifestação normalmente não exige Concentração.
+
+Caso esteja mantendo outra Concentração, você pode preservá-la mediante o pagamento adicional de 2 PM durante a preparação.
+
+Caso já esteja mantendo duas Concentrações, deverá escolher qual delas será substituída pela nova preparação.
+
+A substituição somente ocorre quando a preparação for validamente estabelecida, após a verificação dos recursos e requisitos aplicáveis.
+
+Uma tentativa inválida, interrompida ou cancelada antes do estabelecimento da preparação não encerra automaticamente as Concentrações anteriores.
+
+Quando liberar a magia preparada:
+
+- Caso a magia não exija Concentração após sua manifestação, a Concentração utilizada durante a preparação será encerrada.
+- Caso a magia exija Concentração após sua manifestação, ela continuará ocupando a mesma Concentração utilizada durante a preparação.
+
+A liberação não exige um novo pagamento dos 2 PM adicionais anteriormente consumidos.
+
+Enquanto estiver mantendo duas Concentrações, incluindo uma magia preparada, os testes seguem as regras de Concentração Dupla.
+
+A falha em um desses testes encerra ambas as Concentrações, incluindo a preparação ainda não liberada.
+
+O cancelamento ou a expiração individual de uma preparação não encerra automaticamente a outra Concentração.
+
+A preparação não permite ignorar os limites de conjuração, classificação, coexistência ou manutenção de Efeitos Maiores.
 
 #### Testes de Concentração
 
-Enquanto estiver mantendo duas magias através de Realidade Instável:
+Enquanto estiver mantendo duas Concentrações através de Realidade Instável:
 
 - Você possui desvantagem nos testes de Concentração.
 - Realiza um único teste de Concentração por ocorrência que exija esse teste.
-- Em caso de sucesso, ambas as magias permanecem ativas.
+- Em caso de sucesso, ambas as Concentrações são mantidas.
 - Em caso de falha, ambas as Concentrações são encerradas.
+
+Essas regras também se aplicam quando uma das Concentrações corresponder a uma magia preparada mediante a Ação Preparar.
 
 A interação entre vantagem e desvantagem segue as regras universais.
 
-Efeitos que encerrem automaticamente sua capacidade de manter Concentração afetam ambas as magias.
+Efeitos que encerrem automaticamente sua capacidade de manter Concentração afetam ambas as Concentrações.
 
 #### Encerramento Individual
 
@@ -368,15 +401,17 @@ As duas magias devem possuir uma combinação válida conforme as regras univers
 
 Realidade Instável não permite manter uma terceira Concentração simultaneamente.
 
-Caso já esteja mantendo duas Concentrações, você deverá escolher qual delas será substituída pela nova magia.
+Caso já esteja mantendo duas Concentrações, você deverá escolher qual delas será substituída pela nova magia ou preparação.
 
-A substituição segue as regras estabelecidas na subseção 17.5.6 do Capítulo 5 — Magia.
+A substituição segue as regras estabelecidas na subseção 17.5.6 do Capítulo 5 — Magia, quando aplicáveis.
 
-A Concentração anterior somente será encerrada imediatamente antes de a nova manifestação entrar em vigor, após a validação dos recursos, requisitos e limites aplicáveis.
+A Concentração anterior somente será encerrada imediatamente antes de a nova manifestação entrar em vigor ou quando a nova preparação for validamente estabelecida, após a validação dos recursos, requisitos e limites aplicáveis.
 
-Caso a nova conjuração seja interrompida ou cancelada antes desse momento, as Concentrações anteriores permanecem ativas, salvo quando outra regra determinar seu encerramento.
+Caso a nova conjuração ou preparação seja interrompida ou cancelada antes desse momento, as Concentrações anteriores permanecem ativas, salvo quando outra regra determinar seu encerramento.
 
-A nova magia deverá respeitar os requisitos e custos aplicáveis à quantidade de Concentrações mantidas após sua conjuração.
+A nova magia ou preparação deverá respeitar os requisitos e custos aplicáveis à quantidade de Concentrações mantidas.
+
+Caso duas Concentrações permaneçam ativas após a substituição, o custo adicional de 2 PM deverá ser pago.
 
 ### 3.9. Avatar Arcano
 
@@ -397,6 +432,10 @@ Você possui uma utilização desta característica e recupera sua utilização 
 A utilização é consumida no momento da ativação.
 
 Avatar Arcano constitui uma manifestação arcana de classe e não uma conjuração independente de magia.
+
+#### Manifestação da Essência
+
+O ambiente ao redor se distorce visivelmente: o ar vibra, a luz se curva e o espaço parece instável, como se a realidade estivesse sendo forçada a obedecer.
 
 #### Amplificação Arcana
 
@@ -482,7 +521,7 @@ Os aprimoramentos concedidos a uma magia não são removidos retroativamente qua
 
 Enquanto Avatar Arcano estiver ativo, você possui vantagem nos testes de resistência realizados contra magias.
 
-Sua conjuração não é interrompida exclusivamente por distrações simples ou condições ambientais comuns que não constituam impedimentos reais de conjuração.
+Sua conjuração não é interrompida exclusivamente por distrações simples, danos leves ou condições ambientais comuns que não constituam impedimentos reais de conjuração.
 
 Este benefício não permite ignorar:
 
@@ -493,13 +532,19 @@ Este benefício não permite ignorar:
 - Requisitos de percepção e acessibilidade dos alvos.
 - Outros impedimentos expressamente estabelecidos pelas regras.
 
-Você continua realizando testes de Concentração quando exigidos.
+Sofrer dano continua podendo exigir testes de Concentração conforme as regras universais.
+
+Você continua realizando testes de Concentração sempre que exigidos.
 
 Domínio Arcano não concede imunidade à perda de Concentração.
 
 #### Encerramento
 
-Avatar Arcano termina ao concluir sua duração ou quando uma regra específica determinar seu encerramento antecipado.
+Avatar Arcano termina quando:
+
+- Sua duração for concluída.
+- Você ficar Inconsciente.
+- Uma regra específica determinar seu encerramento antecipado.
 
 Ao terminar, você perde os benefícios de Amplificação Arcana e Domínio Arcano.
 
@@ -523,6 +568,8 @@ Ele não pode ser evitado ou reduzido através de:
 - Reduções convencionais de dano.
 
 A aplicação do dano segue as demais regras universais pertinentes, incluindo suas consequências sobre Pontos de Vida e Concentração.
+
+O dano provocado por Exaustão Arcana não pode ser utilizado para recuperar Mana através de Absorção Arcana.
 
 Além disso, você fica impossibilitado de conjurar novas magias durante um turno próprio completo.
 
