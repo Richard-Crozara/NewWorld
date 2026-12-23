@@ -702,15 +702,25 @@ O dano base de seus ataques desarmados segue a progressão abaixo:
 | 5–10 | 1d8 |
 | 11–20 | 1d10 |
 
+Os ataques realizados utilizando a fórmula de Golpe Marcial causam dano contundente.
+
 O modificador de atributo aplicável é acrescentado conforme as regras de ataques desarmados.
 
 #### Ataques Naturais
 
 Caso possua ataques naturais concedidos por sua raça ou outra característica compatível, você pode escolher entre utilizar a fórmula de dano original do ataque natural ou a fórmula concedida por Golpe Marcial.
 
+A escolha deve ser realizada antes da jogada de ataque.
+
+Ao utilizar a fórmula original do ataque natural, preserve seu dado de dano, seu tipo de dano e suas propriedades específicas.
+
+Ao utilizar a fórmula de Golpe Marcial, utilize o dado correspondente ao seu nível de Lutador e o tipo de dano contundente.
+
 Os dados de dano das duas fórmulas não são somados.
 
-A escolha da fórmula não altera automaticamente o tipo de dano ou as propriedades específicas do ataque natural.
+Benefícios exclusivos de uma fórmula não são automaticamente transferidos para a outra.
+
+Características independentes que sejam compatíveis com o ataque escolhido continuam aplicáveis, respeitando as regras universais.
 
 #### Compatibilidade Marcial
 
