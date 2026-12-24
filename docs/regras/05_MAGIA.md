@@ -1603,6 +1603,22 @@ A classificação depende das características, intensidade, duração e impacto
 
 Essa classificação deve ser estabelecida durante a criação e aprovação da magia ou habilidade pelo Mestre.
 
+##### 17.5.2.1. Classificação e Aprimoramentos
+
+A classificação de uma manifestação deve considerar o conjunto de suas propriedades mecânicas, incluindo suas possibilidades previstas de amplificação.
+
+A evolução permanente de uma magia pode exigir a reavaliação de sua classificação, conforme as alterações realizadas em suas propriedades.
+
+Amplificações temporárias não modificam automaticamente a classificação de uma manifestação.
+
+Uma manifestação convencional não se torna automaticamente um efeito maior exclusivamente por receber uma amplificação de dano, alcance, área, duração ou outra propriedade.
+
+Quando uma amplificação modificar a classificação de uma manifestação, essa alteração deverá estar expressamente prevista em suas regras.
+
+Nesse caso, os requisitos e limites correspondentes à nova classificação deverão ser verificados antes do estabelecimento da manifestação.
+
+A classificação não permite ignorar os limites de poder, as regras de equilíbrio ou as restrições específicas da manifestação.
+
 #### 17.5.3. Limite de Efeitos Maiores
 
 Salvo descrição contrária, uma criatura pode manter apenas um efeito mágico maior ativo simultaneamente.
@@ -1632,6 +1648,27 @@ Um efeito maior que exige Sustentação ocupa o limite de efeitos maiores e exig
 
 Quando uma manifestação exige Concentração e Sustentação, ambas as regras devem ser atendidas.
 
+##### 17.5.4.1. Independência dos Requisitos de Manutenção
+
+A classificação de uma manifestação e seus requisitos de manutenção representam propriedades mecânicas independentes.
+
+Uma manifestação pode:
+
+- Exigir Concentração sem exigir Sustentação.
+- Exigir Sustentação sem exigir Concentração.
+- Exigir simultaneamente Concentração e Sustentação.
+- Não exigir Concentração nem Sustentação.
+
+Qualquer uma dessas possibilidades pode estar presente em efeitos convencionais ou efeitos maiores, conforme suas respectivas descrições.
+
+A classificação como efeito maior não estabelece automaticamente requisitos de Concentração ou Sustentação.
+
+Da mesma forma, a existência desses requisitos não determina automaticamente a classificação de uma manifestação como efeito maior.
+
+A ausência de determinado requisito não dispensa o cumprimento dos demais.
+
+Cada manifestação deverá atender simultaneamente a todos os limites, custos e condições de manutenção aplicáveis.
+
 #### 17.5.5. Combinações de Efeitos
 
 A manutenção de um efeito maior não impede automaticamente a utilização de outras manifestações mágicas.
@@ -1650,6 +1687,24 @@ A manutenção de um efeito maior não impede automaticamente a utilização de 
 As combinações apresentadas consideram que todos os demais requisitos e limitações foram atendidos.
 
 Ataques mágicos instantâneos e manifestações convencionais podem ser utilizados durante a manutenção de um efeito maior.
+
+##### 17.5.5.1. Aplicação de Exceções Específicas
+
+As combinações apresentadas nesta subseção consideram os limites universais de manutenção.
+
+Características específicas podem permitir combinações que normalmente seriam incompatíveis.
+
+Uma exceção deverá ser aplicada exclusivamente ao limite ou requisito expressamente abrangido por sua descrição.
+
+Uma característica que permita manter duas manifestações que exigem Concentração não aumenta automaticamente o limite de efeitos maiores.
+
+Uma característica que dispense o pagamento de Sustentação não elimina automaticamente os requisitos de Concentração ou os limites de efeitos maiores.
+
+Uma característica que permita manter múltiplos efeitos maiores não aumenta automaticamente a capacidade de Concentração do personagem.
+
+Quando uma manifestação possuir múltiplos requisitos de manutenção, todos aqueles que não tenham sido expressamente modificados pela exceção permanecem aplicáveis.
+
+As exceções não eliminam automaticamente restrições de duração, acúmulo, economia de ações ou incompatibilidades específicas entre manifestações.
 
 #### 17.5.6. Substituição de Efeitos Maiores
 
@@ -1787,6 +1842,60 @@ Essas exceções devem estar expressamente previstas em suas descrições.
 Uma exceção ao limite de efeitos maiores não concede automaticamente uma exceção às regras de Concentração, Sustentação ou acúmulo.
 
 Regras específicas prevalecem sobre as regras gerais.
+
+##### 17.5.10.1. Encerramento de Manifestações
+
+Uma manifestação pode ser encerrada por diferentes circunstâncias, conforme suas regras de utilização e manutenção.
+
+Entre essas circunstâncias estão:
+
+- Término de sua duração.
+- Perda da Concentração necessária.
+- Ausência de pagamento obrigatório de Sustentação.
+- Encerramento voluntário, quando permitido.
+- Substituição por outra manifestação.
+- Destruição da manifestação.
+- Perda de requisitos indispensáveis à sua manutenção.
+- Outras condições específicas de encerramento.
+
+Cada circunstância deverá ser resolvida conforme suas respectivas regras.
+
+O encerramento de uma manifestação libera imediatamente todos os limites de manutenção que ela ocupava.
+
+Uma manifestação encerrada deixa de exigir pagamentos futuros de Sustentação.
+
+O encerramento não recupera automaticamente os recursos anteriormente consumidos.
+
+##### 17.5.10.2. Independência entre Manifestações
+
+O encerramento de uma manifestação não encerra automaticamente outras manifestações mantidas pelo mesmo personagem.
+
+As demais manifestações permanecem ativas enquanto seus próprios requisitos e condições de manutenção continuarem sendo atendidos.
+
+Quando duas ou mais manifestações possuírem uma dependência expressamente estabelecida, o encerramento de uma delas deverá produzir as consequências previstas em suas respectivas regras.
+
+Características que estabeleçam testes compartilhados de Concentração ou outras condições conjuntas de manutenção seguem suas próprias regras.
+
+O encerramento de uma amplificação não remove automaticamente manifestações anteriormente estabelecidas através dela.
+
+Os efeitos já produzidos permanecem sujeitos às durações, condições e limitações definidas durante seu estabelecimento, salvo quando dependerem expressamente da manutenção da amplificação.
+
+##### 17.5.10.3. Liberação e Reutilização de Limites
+
+A liberação de uma posição de Concentração ou de efeito maior permite que ela seja utilizada por outra manifestação válida.
+
+Essa liberação não concede automaticamente:
+
+- Uma nova ação.
+- Uma nova ação bônus.
+- Uma nova reação.
+- Uma conjuração adicional.
+- Recuperação de Mana.
+- Recuperação de utilizações limitadas.
+
+O estabelecimento de uma nova manifestação continua sujeito às regras de acesso, conjuração, economia de ações e disponibilidade de recursos.
+
+As regras de substituição simultânea e interrupção de manifestações permanecem aplicáveis conforme a subseção 17.5.6.
 
 ### 17.6. Regra de Equilíbrio
 
@@ -3214,13 +3323,29 @@ Quanto maior o impacto, maior deve ser a limitação.
 
 A descrição de uma magia deve informar sua classificação como efeito convencional ou efeito maior.
 
-Essa classificação deve considerar as características e o impacto da manifestação.
+Essa classificação deve considerar as características, intensidade, duração e impacto da manifestação.
+
+O registro da manifestação deverá identificar separadamente:
+
+- Sua classificação.
+- A existência ou ausência de requisitos de Concentração.
+- A existência ou ausência de requisitos de Sustentação.
+- Sua duração.
+- Suas condições de encerramento.
+- Suas limitações de coexistência.
+- Suas exceções específicas, quando existentes.
 
 A classificação não substitui os requisitos de Concentração, Sustentação, duração ou demais limitações.
 
-Quando uma magia possuir uma exceção ao limite de efeitos maiores, essa exceção deve estar expressamente prevista em sua descrição.
+Quando uma magia possuir uma exceção ao limite de efeitos maiores, essa exceção deverá estar expressamente prevista em sua descrição.
 
-As regras completas de classificação e manutenção estão disponíveis na subseção 17.5.
+A evolução permanente de uma manifestação poderá exigir a reavaliação de sua classificação.
+
+Amplificações temporárias não modificam automaticamente essa classificação, salvo quando suas regras estabelecerem expressamente essa alteração.
+
+As propriedades modificadas temporariamente não alteram permanentemente o registro original da manifestação.
+
+As regras completas de classificação, coexistência e manutenção estão disponíveis na subseção 17.5.
 
 ---
 
