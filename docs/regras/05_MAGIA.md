@@ -1829,6 +1829,18 @@ A utilização de um item mágico ou Artefato não concede automaticamente uma e
 
 As regras específicas de equipamentos, encantamentos e Artefatos continuam aplicáveis.
 
+Os poderes concedidos por Artefatos deverão possuir classificação e requisitos individuais de utilização e manutenção, conforme estabelecido no Capítulo 9 — Artefatos.
+
+A natureza transcendental de uma manifestação não concede automaticamente exceções às regras universais de magia.
+
+Exceções relacionadas à afinidade elemental, Círculos de Magia, conhecimento, custos, frequência de conjuração, Concentração, Sustentação ou coexistência deverão estar expressamente estabelecidas na descrição do poder responsável.
+
+A utilização de um poder próprio de um Artefato não constitui automaticamente uma conjuração convencional.
+
+Quando o poder constituir uma conjuração, deverão ser respeitadas as regras aplicáveis, salvo exceções expressamente estabelecidas.
+
+A evolução do vínculo transcendental e a concessão de novos poderes seguem as regras específicas do Capítulo 9.
+
 #### 17.5.9. Manifestações Ambientais
 
 Manifestações naturais do ambiente não ocupam automaticamente o limite de efeitos maiores das criaturas presentes.
