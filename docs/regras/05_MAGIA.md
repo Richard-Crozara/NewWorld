@@ -38,7 +38,9 @@ E, como toda força viva, ela exige respeito.
 - [20. Teto de Poder por Círculo — Referência de Criação](#20-teto-de-poder-por-círculo--referência-de-criação)
 - [21. Regra de Equilíbrio](#21-regra-de-equilíbrio)
 - [22. Avaliação de Novas Magias](#22-avaliação-de-novas-magias)
-- [23. Intenção Final](#23-intenção-final)
+- [23. Resolução de Manifestações Mágicas](#23-resolução-de-manifestações-mágicas)
+- [24. Intenção Final](#24-intenção-final)
+
 
 ---
 
@@ -3529,7 +3531,361 @@ Caso uma magia ultrapasse significativamente os parâmetros do sistema, seu cust
 
 ---
 
-## 23. Intenção Final
+## 23. Resolução de Manifestações Mágicas
+
+A utilização da Essência Arcana envolve diferentes etapas, desde a declaração de uma manifestação até a aplicação e manutenção de seus efeitos.
+
+As regras desta seção estabelecem uma estrutura geral de resolução, integrando os requisitos de conjuração, custos, interações, defesas e consequências estabelecidos pelo sistema.
+
+### 23.1. Ordem Geral de Resolução
+
+Salvo quando uma regra específica estabelecer um procedimento diferente, a resolução de uma manifestação mágica considera as seguintes etapas:
+
+1. Declaração.
+2. Validação.
+3. Comprometimento dos recursos.
+4. Interferências.
+5. Resolução.
+6. Aplicação dos efeitos.
+7. Estabelecimento de manifestações persistentes.
+8. Manutenção e encerramento.
+
+Essa sequência representa uma referência geral de resolução.
+
+Nem todas as manifestações possuem todas essas etapas.
+
+Reações, interrupções, defesas e características específicas devem ser resolvidas nos momentos estabelecidos por suas respectivas regras.
+
+A ordem geral não modifica os momentos específicos de declaração, pagamento, aplicação ou encerramento estabelecidos pelo sistema.
+
+### 23.2. Declaração da Manifestação
+
+O personagem deverá declarar a manifestação que pretende utilizar e as escolhas necessárias para sua resolução.
+
+Conforme as características da manifestação, a declaração poderá incluir:
+
+- Magia ou técnica utilizada.
+- Forma de utilização.
+- Alvo ou alvos.
+- Ponto de origem.
+- Área de manifestação.
+- Efeitos escolhidos.
+- Amplificações.
+- Investimentos adicionais de Mana.
+- Demais escolhas exigidas pela manifestação.
+
+Escolhas que devam ocorrer em etapas posteriores da resolução seguem seus respectivos momentos de declaração.
+
+A declaração de uma manifestação não garante automaticamente sua validade ou sucesso.
+
+### 23.3. Validação dos Requisitos
+
+Antes da confirmação da manifestação, deverão ser verificados todos os requisitos aplicáveis naquele momento.
+
+Essa validação considera:
+
+- Afinidade e acesso.
+- Conhecimento da manifestação.
+- Círculo de Magia disponível.
+- Características de classe e arquétipo.
+- Disponibilidade de ações.
+- Disponibilidade de Mana e demais recursos.
+- Limites de utilização.
+- Alcance, percepção e acessibilidade.
+- Validade dos alvos.
+- Condições do personagem.
+- Limites de Concentração.
+- Limites de efeitos maiores.
+- Restrições específicas de coexistência.
+- Demais requisitos aplicáveis.
+
+Quando o estabelecimento da manifestação exigir a substituição de outra manifestação ativa, deverão ser respeitadas as regras da subseção 17.5.6.
+
+Requisitos que devam ser verificados em etapas posteriores seguem seus respectivos momentos de validação.
+
+Uma manifestação que não atenda aos requisitos necessários não poderá ser confirmada, salvo quando uma regra específica estabelecer uma exceção.
+
+### 23.4. Comprometimento dos Recursos
+
+Após a validação, os recursos necessários deverão ser comprometidos ou consumidos nos momentos estabelecidos pelas regras da manifestação.
+
+O cálculo do custo inicial deverá respeitar a subseção 19.8.2.
+
+A utilização de uma manifestação poderá exigir:
+
+- Pontos de Mana.
+- Ações.
+- Ações bônus.
+- Reações.
+- Utilizações limitadas.
+- Componentes consumíveis.
+- Cargas de itens ou artefatos.
+- Outros recursos específicos.
+
+A disponibilidade de um recurso não substitui a necessidade de atender aos demais requisitos.
+
+Custos de características ativadas durante etapas posteriores da resolução deverão ser pagos em seus respectivos momentos.
+
+Os recursos anteriormente consumidos não são recuperados automaticamente quando a manifestação deixa de produzir o resultado pretendido.
+
+### 23.5. Interferências e Interrupções
+
+Manifestações mágicas podem sofrer interferências antes, durante ou após sua resolução.
+
+As interferências podem modificar suas propriedades, dificultar sua utilização, impedir determinados efeitos ou interromper seu estabelecimento.
+
+Cada interferência deverá respeitar:
+
+- Seu gatilho de ativação.
+- Seu momento de aplicação.
+- Seus requisitos.
+- Seus custos.
+- Seus limites.
+- As consequências expressamente estabelecidas.
+
+Uma interferência não pode modificar retroativamente uma etapa já concluída, salvo quando sua descrição permitir expressamente essa possibilidade.
+
+A interrupção de uma conjuração não implica automaticamente a recuperação dos recursos consumidos.
+
+Quando uma manifestação interrompida substituiria outra manifestação ativa, deverão ser respeitadas as regras da subseção 17.5.6.3.
+
+### 23.6. Resolução da Manifestação
+
+A manifestação deverá ser resolvida conforme suas características mecânicas.
+
+Sua resolução poderá envolver:
+
+- Jogadas de ataque.
+- Testes de resistência.
+- Testes de habilidade.
+- Aplicação direta de efeitos.
+- Interações com outras manifestações.
+- Interações com o ambiente.
+- Outros procedimentos específicos.
+
+Nem toda manifestação exige uma jogada de ataque ou um teste de resistência.
+
+Os procedimentos necessários deverão estar definidos em sua descrição.
+
+As regras de jogadas, defesas, dano, resistência, imunidade e demais consequências seguem o Capítulo 7 — Combate e as regras específicas aplicáveis.
+
+Interações elementais deverão respeitar a subseção 5.4 deste capítulo e as regras ambientais estabelecidas no Capítulo 6.
+
+### 23.7. Aplicação dos Efeitos
+
+Os efeitos de uma manifestação deverão ser aplicados conforme os resultados obtidos durante sua resolução.
+
+Esses efeitos podem incluir:
+
+- Dano.
+- Cura.
+- Vigor Temporário.
+- Condições.
+- Deslocamentos.
+- Alterações ambientais.
+- Modificações de atributos ou propriedades.
+- Criação de manifestações persistentes.
+- Outros efeitos específicos.
+
+Cada efeito deverá respeitar seus requisitos de aplicação, intensidade, duração e limitações.
+
+A aplicação de um efeito não implica automaticamente a aplicação de todos os demais efeitos associados à manifestação.
+
+Efeitos dependentes de acerto, dano, falha em testes de resistência ou outras condições somente serão aplicados quando seus respectivos requisitos forem atendidos.
+
+As regras específicas de resolução determinam a ordem entre os efeitos quando essa ordem for mecanicamente relevante.
+
+### 23.8. Estabelecimento de Manifestações Persistentes
+
+Manifestações que permaneçam ativas após sua resolução inicial deverão ser registradas conforme suas características.
+
+O registro deverá considerar:
+
+- Responsável pela manifestação.
+- Alvos ou área afetada.
+- Classificação.
+- Momento de estabelecimento.
+- Duração.
+- Requisitos de Concentração.
+- Requisitos de Sustentação.
+- Limites de coexistência.
+- Condições de encerramento.
+- Demais propriedades relevantes.
+
+Quando uma manifestação exigir a substituição de outra manifestação ativa, o efeito anterior deverá ser encerrado no momento estabelecido pela subseção 17.5.6.
+
+O registro de uma manifestação persistente não modifica o momento em que seus efeitos efetivamente entram em vigor.
+
+Uma manifestação não ocupa posições adicionais de manutenção exclusivamente por produzir múltiplos efeitos, salvo quando suas regras estabelecerem manifestações independentes.
+
+### 23.9. Manutenção e Encerramento
+
+Após seu estabelecimento, uma manifestação permanece sujeita às suas regras de duração, manutenção e encerramento.
+
+Os requisitos de Concentração, Sustentação e coexistência deverão ser atendidos conforme suas respectivas regras.
+
+Efeitos periódicos deverão ser resolvidos nos momentos definidos pela manifestação.
+
+A aplicação de um efeito periódico não constitui automaticamente uma nova conjuração.
+
+O encerramento de uma manifestação segue as regras da subseção 17.5.10 e suas respectivas condições específicas.
+
+### 23.10. Invalidação, Interrupção e Falha
+
+A impossibilidade de confirmar uma manifestação, sua interrupção e a ausência do resultado pretendido representam situações mecanicamente distintas.
+
+#### 23.10.1. Invalidação
+
+Uma manifestação é considerada inválida quando não atende aos requisitos necessários para sua confirmação.
+
+A invalidação identificada antes do comprometimento dos recursos não provoca seu consumo.
+
+Quando um requisito precisar ser verificado posteriormente, as consequências de sua ausência deverão seguir as regras aplicáveis àquela etapa.
+
+A invalidação não recupera automaticamente recursos validamente consumidos em etapas anteriores.
+
+#### 23.10.2. Interrupção
+
+Uma manifestação é considerada interrompida quando uma interferência ou circunstância válida impede a continuidade de sua resolução.
+
+As consequências da interrupção dependem de seu momento de ocorrência e das regras responsáveis por provocá-la.
+
+Recursos anteriormente consumidos não são recuperados automaticamente.
+
+Recursos cujo momento de consumo ainda não tenha ocorrido permanecem disponíveis, salvo indicação contrária.
+
+#### 23.10.3. Falha de Resolução
+
+Uma manifestação pode ser validamente utilizada sem produzir todos os resultados pretendidos.
+
+Isso pode ocorrer quando:
+
+- Uma jogada de ataque não acerta.
+- Um alvo obtém sucesso em um teste de resistência.
+- Uma defesa impede determinado efeito.
+- Uma imunidade impede a aplicação de uma consequência.
+- Uma interação modifica ou neutraliza seus efeitos.
+- Outra circunstância válida impede o resultado pretendido.
+
+Essas situações não tornam retroativamente inválida uma conjuração que tenha sido corretamente estabelecida.
+
+Os recursos consumidos permanecem gastos, salvo regra específica.
+
+#### 23.10.4. Cancelamento
+
+O cancelamento voluntário de uma manifestação somente poderá ocorrer quando permitido pelas regras aplicáveis.
+
+O cancelamento não recupera automaticamente ações, Mana, utilizações limitadas ou outros recursos anteriormente consumidos.
+
+O cancelamento de uma magia preparada deverá respeitar as regras da subseção 16.1.
+
+O encerramento voluntário de manifestações ativas segue suas respectivas regras de manutenção e encerramento.
+
+### 23.11. Gatilhos de Aplicação
+
+Características e manifestações podem depender de acontecimentos específicos para produzir seus efeitos.
+
+Cada gatilho deverá ser interpretado conforme sua descrição e seu momento de aplicação.
+
+#### 23.11.1. Gatilhos de Conjuração
+
+Características ativadas ao conjurar uma magia deverão respeitar o momento de declaração e aplicação estabelecido em suas descrições.
+
+A declaração de uma magia inválida não constitui uma conjuração válida.
+
+A utilização de uma característica dependente de conjuração não exige automaticamente que a magia cause dano ou acerte um alvo.
+
+Esses requisitos somente serão exigidos quando expressamente estabelecidos.
+
+#### 23.11.2. Gatilhos de Acerto
+
+Características dependentes de acerto somente poderão ser aplicadas quando o ataque for considerado efetivamente bem-sucedido pelas regras de resolução.
+
+Uma defesa que transforme um acerto em erro impede os efeitos que dependam daquele acerto.
+
+A redução do dano de um ataque a zero não transforma automaticamente seu acerto em erro.
+
+Efeitos dependentes exclusivamente de acerto podem permanecer aplicáveis mesmo quando o ataque não causar dano efetivo, respeitando imunidades e demais requisitos.
+
+#### 23.11.3. Gatilhos de Dano
+
+Características dependentes de causar ou sofrer dano exigem a ocorrência de dano efetivo superior a zero.
+
+O dano efetivo deverá considerar as defesas, resistências, imunidades, reduções e demais regras aplicáveis.
+
+Dano absorvido por Vigor Temporário continua sendo considerado dano efetivo.
+
+Um ataque cujo dano tenha sido integralmente evitado ou reduzido a zero não ativa efeitos dependentes de causar ou sofrer dano.
+
+Os momentos de declaração de características que modifiquem o próprio dano permanecem definidos por suas respectivas regras.
+
+#### 23.11.4. Gatilhos de Testes de Resistência
+
+Características dependentes de sucesso ou falha em testes de resistência deverão considerar o resultado válido do teste, após a resolução das modificações aplicáveis.
+
+Um sucesso em teste de resistência não representa automaticamente a ausência completa de efeitos.
+
+As consequências de sucesso e falha deverão respeitar a descrição da manifestação.
+
+#### 23.11.5. Gatilhos de Redução a Zero PV
+
+Características dependentes de reduzir uma criatura a zero Pontos de Vigor exigem que a ocorrência responsável provoque efetivamente essa transição.
+
+Uma criatura que já possua zero Pontos de Vigor não ativa novamente esse gatilho exclusivamente por sofrer dano adicional.
+
+Reduzir uma criatura a zero Pontos de Vigor não equivale automaticamente a provocar sua morte.
+
+As consequências seguem as regras universais de combate e as características específicas envolvidas.
+
+#### 23.11.6. Limites de Ativação
+
+O atendimento aos requisitos de um gatilho não elimina os limites de utilização da característica correspondente.
+
+Deverão ser respeitados:
+
+- Limites por ataque.
+- Limites por ocorrência.
+- Limites por conjuração.
+- Limites por turno.
+- Limites por rodada.
+- Limites por descanso.
+- Outros limites específicos.
+
+Uma mesma ocorrência não concede automaticamente múltiplas ativações de uma característica.
+
+### 23.12. Manifestações com Múltiplos Alvos
+
+Uma magia capaz de afetar múltiplos alvos continua sendo considerada uma única conjuração.
+
+A quantidade de criaturas afetadas não multiplica automaticamente seu custo inicial ou sua frequência de utilização.
+
+Cada alvo deverá resolver individualmente os testes, defesas, resistências, imunidades e demais consequências que lhe sejam aplicáveis.
+
+A quantidade de jogadas de ataque e rolagens de dano deverá respeitar a descrição da manifestação e as regras universais de combate.
+
+Características aplicadas à conjuração não são automaticamente ativadas novamente para cada alvo afetado.
+
+Características aplicadas individualmente a ataques, alvos ou ocorrências deverão respeitar seus próprios requisitos e limites de frequência.
+
+A distribuição de dados adicionais, modificadores fixos e efeitos secundários deverá seguir as regras responsáveis por concedê-los.
+
+Uma manifestação que produza efeitos em momentos posteriores não constitui automaticamente uma nova conjuração a cada aplicação.
+
+### 23.13. Regras Específicas de Resolução
+
+As regras desta seção complementam os procedimentos estabelecidos nos demais capítulos.
+
+A Ação Preparar mantém seus próprios momentos de declaração, validação, pagamento, liberação e encerramento.
+
+As regras de Concentração, Sustentação, amplificação, substituição de manifestações e interações elementais permanecem aplicáveis.
+
+Características de classe, magias, técnicas, itens mágicos e artefatos podem estabelecer procedimentos específicos de resolução.
+
+Esses procedimentos prevalecem sobre a estrutura geral exclusivamente nos aspectos expressamente abrangidos por suas descrições.
+
+---
+
+## 24. Intenção Final
 
 A magia existe para expressar identidade.
 
