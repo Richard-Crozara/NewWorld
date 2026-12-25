@@ -2192,6 +2192,12 @@ O Bônus de Proficiência é aplicado apenas quando o personagem possui profici�
 
 Regras específicas de armas, habilidades ou características podem estabelecer exceções.
 
+Ataques realizados por arremesso de armas originalmente classificadas como corpo a corpo utilizam o atributo aplicável à sua modalidade de ataque corpo a corpo.
+
+Armas com Acuidade permitem escolher entre Força e Destreza, conforme suas regras.
+
+Os requisitos e propriedades das armas seguem o Capítulo 8 — Equipamentos e Riqueza, no documento Armas.
+
 ### 17.3. Ataque Mágico
 
 **1d20 + Atributo Mágico + Bônus de Proficiência**
@@ -2466,6 +2472,7 @@ Ataques convencionais com armas adicionam, por padrão, o modificador do atribut
 | Arma corpo a corpo | Força |
 | Arma com Acuidade | Força ou Destreza, conforme escolhido para o ataque |
 | Arma à distância | Destreza |
+| Arma corpo a corpo arremessada | Atributo utilizado na jogada de ataque |
 | Arma de fogo | Destreza |
 | Ataque desarmado | Conforme suas regras específicas |
 | Ataque natural | Conforme suas regras específicas |
@@ -2706,6 +2713,7 @@ BP = Bônus de Proficiência.
 |---|---|
 | Ataque Corpo a Corpo | 1d20 + Força (ou Destreza com Acuidade) + BP (quando proficiente) |
 | Ataque à Distância | 1d20 + Destreza + BP (quando proficiente) |
+| Arma Corpo a Corpo Arremessada | 1d20 + Atributo aplicável à arma + BP (quando proficiente) |
 | Ataque Mágico | 1d20 + Atributo Mágico + BP |
 | Iniciativa | 1d20 + Destreza |
 | Esquiva | 1d20 + Destreza + BP |
