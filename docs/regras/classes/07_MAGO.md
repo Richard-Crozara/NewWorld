@@ -439,6 +439,24 @@ A utilização é consumida no momento da ativação.
 
 Avatar Arcano constitui uma manifestação arcana de classe e não uma conjuração independente de magia.
 
+#### Classificação e Coexistência
+
+Avatar Arcano é classificado como um efeito maior.
+
+A manifestação não exige Concentração ou pagamentos de Sustentação.
+
+Sua ativação deve respeitar o limite universal de efeitos maiores e as regras de substituição de manifestações.
+
+Avatar Arcano pode coexistir com magias e efeitos convencionais, incluindo manifestações que exijam Concentração.
+
+Realidade Instável não concede uma exceção ao limite de efeitos maiores.
+
+As amplificações concedidas por Avatar Arcano não ocupam automaticamente posições adicionais de efeitos maiores.
+
+A classificação das magias amplificadas permanece sujeita às regras universais de classificação e amplificação temporária.
+
+O encerramento de Avatar Arcano por substituição ou qualquer outra circunstância continua provocando as consequências estabelecidas em Exaustão Arcana.
+
 #### Manifestação da Essência
 
 O ambiente ao redor se distorce visivelmente: o ar vibra, a luz se curva e o espaço parece instável, como se a realidade estivesse sendo forçada a obedecer.
@@ -592,6 +610,26 @@ Exaustão Arcana não constitui automaticamente um nível da condição Exaustã
 ---
 
 ## 4. Caminhos Arcanos
+
+### Classificação das Características dos Caminhos Arcanos
+
+Características passivas e amplificações de magias não ocupam automaticamente posições independentes no limite de efeitos maiores.
+
+Sobrecarga Arcana, Canalização Violenta, Molde Arcano, Estrutura Arcana e Domínio da Forma modificam manifestações ou propriedades existentes, respeitando suas respectivas regras de aplicação.
+
+Cataclismo Arcano constitui uma amplificação, podendo produzir efeitos independentes conforme a opção utilizada.
+
+Barreira Instantânea, Terreno Controlado, Domínio da Alma, Véu Protetor e Véu Absoluto são classificados como efeitos convencionais.
+
+Essas características não exigem Concentração ou pagamentos próprios de Sustentação.
+
+A classificação convencional não elimina seus custos de ativação, limites de utilização, durações ou demais requisitos.
+
+Efeitos independentes concedidos pelas características dos Caminhos Arcanos deverão respeitar suas classificações e condições específicas de manutenção.
+
+Amplificações temporárias não modificam automaticamente a classificação das magias sobre as quais são aplicadas.
+
+As regras universais de classificação, amplificação e coexistência estabelecidas no Capítulo 5 — Magia permanecem aplicáveis.
 
 ## 4.1. Tecelão da Força
 
@@ -773,6 +811,14 @@ A área permanece durante 2 rodadas, encerrando-se no início de seu segundo tur
 
 O efeito respeita os requisitos universais de classificação, coexistência e manutenção de efeitos persistentes.
 
+A área criada por Distorção do Terreno é classificada como um efeito convencional independente.
+
+A área não exige Concentração ou pagamentos de Sustentação.
+
+Sua manutenção não depende da permanência da magia que originou sua criação, salvo quando uma regra específica estabelecer essa dependência.
+
+As regras universais de duração, encerramento, coexistência e acúmulo de efeitos permanecem aplicáveis.
+
 #### Explosão Cataclísmica
 
 Escolha uma criatura atingida ou afetada com sucesso pela magia.
@@ -951,7 +997,13 @@ A substituição segue as regras universais de efeitos persistentes.
 
 Terreno Controlado não exige uma ação adicional ou consumo próprio de Mana.
 
-A classificação e os requisitos de manutenção do efeito seguem o Capítulo 5 — Magia.
+Terreno Controlado é classificado como um efeito convencional independente.
+
+A área não exige Concentração ou pagamentos de Sustentação.
+
+Sua manutenção não depende da permanência da magia que originou sua criação, salvo quando uma regra específica estabelecer essa dependência.
+
+As regras universais de classificação, coexistência, duração e encerramento permanecem aplicáveis.
 
 ### Estrutura Arcana
 
