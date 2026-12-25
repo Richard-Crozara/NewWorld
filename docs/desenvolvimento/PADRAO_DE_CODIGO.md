@@ -337,7 +337,7 @@ Arquivos com nomes obrigatórios deverão ser preservados.
 | Vigor | vigor |
 | Vigor atual | vigor_atual |
 | Vigor máximo | vigor_maximo |
-| Vigor temporário | vigor_temporario |
+| Pontos de Vida Temporários | vigor_temporario |
 | Mana | mana |
 | Mana atual | mana_atual |
 | Mana máxima | mana_maxima |
@@ -346,6 +346,10 @@ Arquivos com nomes obrigatórios deverão ser preservados.
 | Descanso Curto | descanso_curto |
 | Descanso Longo | descanso_longo |
 | Exaustão | exaustao |
+
+O identificador técnico `vigor_temporario` representa os Pontos de Vida Temporários estabelecidos pelas regras oficiais do sistema.
+
+Essa nomenclatura técnica não representa um recurso distinto e não modifica sua denominação oficial nas regras ou na interface apresentada ao usuário.
 
 ### 12.3. Combate
 
