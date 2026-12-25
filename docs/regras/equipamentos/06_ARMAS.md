@@ -200,7 +200,9 @@ Sempre consulte a descrição específica da arma para compreender seu funcionam
 
 Após realizar um disparo, uma arma com esta propriedade deverá ser recarregada antes de realizar outro disparo.
 
-O tipo de ação necessária para a recarga deverá respeitar a descrição específica da arma ou característica utilizada.
+Salvo quando uma regra específica estabelecer uma exceção, a recarga exige uma Ação.
+
+O tipo de ação necessária para a recarga poderá ser modificado pela descrição específica da arma ou por características do personagem.
 
 A recarga exige munição compatível disponível e o atendimento aos requisitos físicos de utilização da arma.
 
