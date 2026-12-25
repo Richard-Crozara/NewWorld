@@ -196,6 +196,14 @@ Armas classificadas como Especiais seguem regras próprias descritas individualm
 
 Sempre consulte a descrição específica da arma para compreender seu funcionamento.
 
+Quando um efeito especial de equipamento exigir um teste de resistência, deverá ser utilizada a Classe de Dificuldade (CD) estabelecida por sua descrição.
+
+Caso nenhuma Classe de Dificuldade esteja estabelecida, o Mestre deverá determiná-la antes da realização do teste, considerando a natureza e a intensidade do efeito.
+
+A ausência de uma Classe de Dificuldade definida não implica sucesso ou falha automática.
+
+A Classe de Dificuldade das magias não se aplica automaticamente aos efeitos especiais de equipamentos.
+
 ### 2.9. Recarga
 
 Após realizar um disparo, uma arma com esta propriedade deverá ser recarregada antes de realizar outro disparo.
@@ -440,9 +448,13 @@ Requer duas mãos quando não estiver montado.
 
 ### 9.1. Rede
 
-Uma criatura Grande ou menor atingida pela rede fica Contida.
+Uma criatura Grande ou menor atingida pela rede fica Restringida.
 
 Ela pode usar uma ação para realizar um teste de Força CD 10 ou causar 5 pontos de dano cortante à rede (CA 10) para destruí-la e escapar.
+
+A condição provocada pela rede é encerrada quando a criatura consegue se libertar ou quando a rede é destruída.
+
+As regras universais da condição Restringido permanecem aplicáveis.
 
 ### 9.2. Zarabatana
 
@@ -451,6 +463,10 @@ Embora cause pouco dano, é perfeita para aplicar venenos e outros efeitos espec
 ### 9.3. Arco Composto
 
 Requer Força 13 para ser utilizado sem penalidades.
+
+Um personagem que não atenda a esse requisito sofre desvantagem em suas jogadas de ataque realizadas com a arma.
+
+As demais propriedades e requisitos da arma permanecem aplicáveis.
 
 Sua construção permite disparos extremamente potentes.
 
