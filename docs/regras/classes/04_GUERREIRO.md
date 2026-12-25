@@ -654,6 +654,46 @@ Você pode manter uma das seguintes combinações:
 
 Os efeitos de runas diferentes podem coexistir quando a combinação for válida, respeitando as regras universais de acúmulo de efeitos.
 
+#### Classificação das Manifestações Rúnicas
+
+As categorias Runa Menor e Runa Maior pertencem ao sistema próprio de progressão e manutenção do arquétipo.
+
+Essas categorias não são equivalentes às classificações universais de efeito convencional e efeito maior.
+
+As runas possuem as seguintes classificações:
+
+| Runa | Classificação Universal |
+|---|---|
+| Runa da Lâmina Antiga | Convencional |
+| Runa da Pedra Firme | Convencional |
+| Runa da Âncora | Convencional |
+| Runa do Caçador | Convencional |
+| Runa do Sussurro | Convencional |
+| Runa da Égide | Convencional |
+| Runa do Vendaval | Convencional |
+| Runa do Reflexo | Convencional instantâneo |
+| Runa da Corrente | Convencional |
+| Runa do Elo | Convencional |
+| Runa do Bastião | Maior |
+| Runa da Ruptura | Convencional |
+| Runa do Guardião | Convencional |
+| Runa do Julgamento | Convencional |
+| Runa do Colosso | Convencional |
+
+A classificação universal não modifica a categoria original de uma runa.
+
+Os limites próprios de ativação e coexistência de Runas Menores e Runas Maiores permanecem aplicáveis.
+
+A Runa do Bastião ocupa uma posição no limite universal de efeitos maiores enquanto estiver ativa.
+
+As demais runas não ocupam essa posição.
+
+Nenhuma dessas runas exige Concentração ou pagamentos periódicos de Sustentação.
+
+Características que concedem benefícios adicionais durante a ativação de runas não ocupam automaticamente posições independentes de efeitos maiores.
+
+A ativação e a substituição de runas devem respeitar simultaneamente os limites próprios do arquétipo e os limites universais aplicáveis.
+
 ### Escrita de Batalha
 
 **Nível:** 3º.
@@ -1159,6 +1199,26 @@ Despertar Elemental não concede uma nova afinidade elemental.
 A aquisição posterior de outra afinidade não altera automaticamente o elemento escolhido para o arquétipo.
 
 Esta característica também não concede automaticamente acesso a outros elementos, magias completas ou capacidades elementais não previstas pelas habilidades do personagem.
+
+#### Classificação das Manifestações Elementais
+
+Forma Elemental, Forma Avançada e Avatar Elemental são classificados como efeitos maiores.
+
+Essas manifestações não exigem Concentração ou pagamentos de Sustentação.
+
+Sua ativação e manutenção devem respeitar o limite universal de efeitos maiores, além das regras próprias de exclusividade entre formas elementais.
+
+A substituição de uma forma não permite ignorar suas consequências específicas de encerramento, incluindo Esgotamento Elemental.
+
+Canalizações elementais de aplicação imediata são consideradas efeitos convencionais.
+
+Técnicas e construções elementais personalizadas deverão possuir classificação individual, conforme suas propriedades, intensidade, duração e impacto.
+
+A classificação dessas manifestações deverá ser estabelecida durante sua criação e aprovação pelo Mestre.
+
+Uma construção elemental classificada como efeito maior não pode coexistir com uma forma elemental ativa, salvo exceção expressamente estabelecida.
+
+As manifestações convencionais podem coexistir com as formas elementais, respeitando seus demais requisitos e limitações.
 
 ### Canalização Elemental
 
