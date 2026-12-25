@@ -1116,3 +1116,11 @@ Escolha o tipo de dano:
 **Módulos de Cura:** uma vez por descanso longo, pode restaurar 1d6 pontos de vida em si ou em um aliado adjacente.
 
 **Interface Técnica:** proficiência em uma ferramenta técnica à escolha.
+
+---
+
+## Navegação
+
+- [Capítulo anterior — Criação de Personagens](01_CRIACAO_DE_PERSONAGENS.md)
+- [Índice Geral](../INDICE.md)
+- [Próximo capítulo — Classes](03_CLASSES.md)
