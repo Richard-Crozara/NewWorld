@@ -163,6 +163,22 @@ Não é possível ativar novamente Forma Selvagem enquanto já estiver transform
 
 Todas as utilizações são recuperadas após a conclusão de um Descanso Longo.
 
+#### Classificação e Coexistência
+
+Forma Selvagem é classificada como um efeito maior.
+
+A transformação não exige Concentração ou pagamentos de Sustentação.
+
+Sua ativação deve respeitar o limite universal de efeitos maiores e as regras de substituição de manifestações estabelecidas no Capítulo 5 — Magia.
+
+A transformação pode coexistir com magias e efeitos convencionais, incluindo manifestações anteriormente conjuradas que exijam Concentração, desde que seus respectivos requisitos permaneçam atendidos.
+
+A possibilidade de manter Concentração durante Forma Selvagem não constitui uma exceção ao limite de efeitos maiores.
+
+Características que aprimoram diretamente Forma Selvagem, incluindo Espírito Alfa e Caçada Ancestral, não ocupam posições adicionais de efeitos maiores.
+
+Seus benefícios permanecem sujeitos às condições e limitações específicas de cada característica.
+
 #### Formas de Besta
 
 | Nível | ND Máximo | Limitações | Exemplo |
@@ -313,6 +329,22 @@ Você recebe as habilidades do Círculo escolhido nos níveis 2, 6, 14 e 18.
 A escolha é permanente, salvo quando uma regra específica de reformulação de personagem permitir sua alteração.
 
 Essa escolha define como a natureza falará através de você.
+
+#### Classificação das Características dos Círculos
+
+Características passivas dos Círculos Druídicos não ocupam posições no limite de efeitos maiores exclusivamente por concederem benefícios sobrenaturais.
+
+Coração do Bosque, Abraço da Terra e Fortaleza Natural constituem auras passivas de classe.
+
+Avatar da Tormenta constitui uma característica passiva de resistência e absorção elemental, não uma transformação independente.
+
+Essas características não ocupam posições no limite de efeitos maiores e podem coexistir com Forma Selvagem, respeitando seus respectivos requisitos.
+
+Muralha Viva é classificada como um efeito convencional que não exige Concentração ou Sustentação.
+
+Características que aprimoram magias ou outras manifestações não ocupam automaticamente posições adicionais de manutenção.
+
+Manifestações mágicas personalizadas seguem as regras universais de classificação, coexistência e manutenção estabelecidas no Capítulo 5 — Magia.
 
 ### 2.6. Caminho Elemental
 
