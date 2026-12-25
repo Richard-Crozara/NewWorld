@@ -3691,7 +3691,7 @@ Esses efeitos podem incluir:
 
 - Dano.
 - Cura.
-- Vigor Temporário.
+- Pontos de Vida Temporários.
 - Condições.
 - Deslocamentos.
 - Alterações ambientais.
@@ -3825,7 +3825,7 @@ Características dependentes de causar ou sofrer dano exigem a ocorrência de da
 
 O dano efetivo deverá considerar as defesas, resistências, imunidades, reduções e demais regras aplicáveis.
 
-Dano absorvido por Vigor Temporário continua sendo considerado dano efetivo.
+Dano absorvido por Pontos de Vida Temporários continua sendo considerado dano efetivo.
 
 Um ataque cujo dano tenha sido integralmente evitado ou reduzido a zero não ativa efeitos dependentes de causar ou sofrer dano.
 
