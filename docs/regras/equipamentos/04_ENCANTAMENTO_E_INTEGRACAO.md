@@ -4,7 +4,9 @@ O poder não pertence a uma única fonte.
 
 Ele pode nascer da natureza, da Essência Arcana… ou da mente daqueles que ousam moldar o mundo com suas próprias mãos.
 
-Armas, armaduras e artefatos podem ser aprimorados com essas forças, tornando-se mais do que simples ferramentas.
+Armas, armaduras e outros equipamentos convencionais podem ser aprimorados com essas forças, tornando-se mais do que simples ferramentas.
+
+Artefatos transcendentais possuem natureza própria e seguem as regras estabelecidas no Capítulo 9.
 
 No entanto, combinar poder exige controle.
 
@@ -58,6 +60,12 @@ Esses componentes devem seguir as seguintes regras:
 - Arcano + Tecnológico.
 
 Tentar forçar três fontes no mesmo item resulta em instabilidade total.
+
+Os limites de integração estabelecidos nesta seção são aplicáveis aos componentes convencionais.
+
+Poderes transcendentais concedidos por Artefatos não constituem automaticamente componentes ativos de integração.
+
+A possibilidade de integrar componentes convencionais à forma física de um Artefato segue suas regras individuais e o Capítulo 9.
 
 ---
 
@@ -196,9 +204,19 @@ A manifestação de Fogo pertence ao encantamento do item, não à afinidade nat
 
 ### 6.3. Artefatos
 
-As regras gerais de desgaste dos itens mágicos convencionais não são automaticamente aplicadas aos Artefatos.
+Artefatos possuem natureza distinta dos itens mágicos convencionais.
 
-Artefatos possuem natureza própria e seguem as regras estabelecidas no Capítulo 9.
+Seus poderes são concedidos através do vínculo transcendental estabelecido entre o portador e a entidade.
+
+As regras convencionais de desgaste, quebra, slots de encantamento, componentes e intensidade não são automaticamente aplicadas aos poderes transcendentais.
+
+Artefatos não podem ser criados através dos procedimentos convencionais de encantamento ou integração.
+
+A integração de componentes convencionais à forma física de um Artefato somente poderá ocorrer quando compatível com suas propriedades individuais e mediante aprovação do Mestre.
+
+Essa integração não representa automaticamente uma evolução do vínculo transcendental.
+
+A evolução dos poderes concedidos pela entidade segue exclusivamente as regras estabelecidas no Capítulo 9 — Artefatos.
 
 ---
 
@@ -247,7 +265,7 @@ Eles possuem identidade.
 
 Uma espada com presa de criatura pode vibrar com instinto predador.
 
-Um artefato arcano pode pulsar como um coração mágico.
+Uma relíquia encantada pode pulsar como um coração mágico.
 
 Um implante tecnológico pode alterar a própria percepção do usuário.
 
