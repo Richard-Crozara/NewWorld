@@ -43,6 +43,45 @@ Caso utilize uma arma na qual não possua proficiência, o personagem ainda pode
 
 O domínio de uma arma não representa apenas força física, mas também conhecimento de postura, distância ideal, ritmo de combate e precisão.
 
+### 1.1. Aplicação da Proficiência
+
+A ausência de proficiência com uma arma não impede automaticamente sua utilização.
+
+Um personagem que não possua proficiência com a arma utilizada:
+
+- Não adiciona seu Bônus de Proficiência à jogada de ataque.
+- Continua utilizando o modificador de atributo aplicável.
+- Continua utilizando os dados de dano e propriedades da arma.
+- Não sofre desvantagem exclusivamente pela ausência de proficiência.
+
+O Bônus de Proficiência não é adicionado automaticamente às rolagens de dano.
+
+Características específicas podem estabelecer requisitos, benefícios ou penalidades adicionais.
+
+### 1.2. Atributos dos Ataques
+
+O atributo utilizado em um ataque depende da modalidade de utilização da arma.
+
+| Modalidade | Atributo |
+|---|---|
+| Corpo a corpo convencional | Força |
+| Corpo a corpo com Acuidade | Força ou Destreza |
+| À distância convencional | Destreza |
+| Arremesso de arma corpo a corpo | Atributo aplicável ao ataque corpo a corpo |
+| Arremesso de arma originalmente à distância | Destreza |
+| Arma de fogo | Destreza |
+| Ataque especial | Conforme sua descrição |
+
+A propriedade Acuidade permite escolher entre Força e Destreza, inclusive quando a arma for arremessada.
+
+O atributo escolhido deverá ser utilizado tanto na jogada de ataque quanto no cálculo do dano, quando a modalidade permitir adicionar esse modificador.
+
+A escolha deverá ocorrer antes da jogada de ataque.
+
+Regras específicas podem estabelecer atributos ou fórmulas diferentes.
+
+As regras completas de cálculo de ataque e dano estão disponíveis no Capítulo 7 — Combate.
+
 ---
 
 ## 2. Propriedades das Armas
@@ -57,25 +96,65 @@ Uma mesma arma pode possuir múltiplas propriedades simultaneamente.
 
 Uma arma com a propriedade Acuidade permite que seu usuário escolha entre utilizar Força ou Destreza para realizar as jogadas de ataque e dano.
 
-Essa escolha é feita individualmente a cada ataque.
+Essa escolha é feita individualmente a cada ataque, antes de sua jogada de ataque.
+
+O mesmo atributo deverá ser utilizado no ataque e no dano, quando o modificador de atributo for aplicável.
+
+A propriedade não permite somar simultaneamente os modificadores de Força e Destreza.
+
+O personagem não é obrigado a utilizar o maior modificador disponível.
 
 ### 2.2. Alcance
 
 Armas com Alcance aumentam a distância na qual o usuário pode atingir seus alvos.
 
-Salvo indicação contrária, uma arma com essa propriedade permite atacar criaturas até 3 metros de distância.
+Salvo indicação contrária, uma arma corpo a corpo com essa propriedade permite atacar criaturas até 3 metros de distância.
+
+Quando uma arma apresentar dois valores de alcance, o primeiro representa seu alcance normal e o segundo representa seu alcance máximo.
+
+Ataques realizados dentro do alcance normal não sofrem penalidades exclusivamente pela distância.
+
+Ataques realizados além do alcance normal, mas dentro do alcance máximo, sofrem desvantagem.
+
+Ataques convencionais não podem atingir alvos além do alcance máximo da arma.
+
+A propriedade Alcance não permite ignorar obstáculos, cobertura, percepção ou demais requisitos de acessibilidade.
+
+Regras específicas podem modificar essas limitações.
 
 ### 2.3. Arremesso
 
-Uma arma com Arremesso pode ser utilizada tanto em combate corpo a corpo quanto lançada contra um inimigo distante.
+Uma arma com Arremesso pode ser lançada contra um alvo distante, utilizando os valores de alcance normal e máximo registrados em sua descrição.
 
-Quando arremessada, utiliza seu alcance curto e longo descritos na tabela de armas.
+Armas originalmente classificadas como corpo a corpo utilizam, quando arremessadas, o atributo aplicável à sua modalidade de ataque corpo a corpo.
+
+Armas originalmente classificadas como armas à distância utilizam Destreza, salvo regra específica.
+
+A propriedade Acuidade permanece aplicável quando presente.
+
+O arremesso constitui um ataque à distância, mesmo quando realizado com uma arma originalmente classificada como corpo a corpo.
+
+Após o arremesso, a arma deixa de estar empunhada pelo personagem.
+
+Sua reutilização exige recuperação, retorno ou disponibilidade de outra unidade da arma.
+
+Armas que possuam mecanismos de retorno seguem suas respectivas regras.
+
+A recuperação ou empunhadura de outra arma deverá respeitar as regras de movimentação, interação com objetos e economia de ações.
 
 ### 2.4. Duas Mãos
 
-Uma arma com esta propriedade exige o uso simultâneo das duas mãos para ser utilizada durante um ataque.
+Uma arma com esta propriedade exige o uso simultâneo das duas mãos durante a realização de um ataque.
 
-Mesmo que possa ser carregada com apenas uma mão fora de combate, ela não pode ser utilizada para atacar dessa forma.
+A arma pode ser segurada com apenas uma mão quando não estiver sendo utilizada para atacar.
+
+O personagem deverá possuir ambas as mãos disponíveis no momento da realização do ataque.
+
+Uma mão ocupada por um escudo, outra arma, uma criatura agarrada ou outro objeto incompatível não poderá ser utilizada simultaneamente para empunhar a arma.
+
+A alteração da empunhadura não concede interações gratuitas adicionais com outros equipamentos.
+
+Regras específicas podem estabelecer exceções.
 
 ### 2.5. Leve
 
@@ -85,11 +164,25 @@ Elas podem ser utilizadas para combate com duas armas, desde que as demais regra
 
 ### 2.6. Munição
 
-Armas com esta propriedade necessitam de munição apropriada para realizar ataques à distância.
+Armas com esta propriedade necessitam de munição apropriada para realizar seus ataques.
 
-Cada disparo consome uma unidade de munição.
+A disponibilidade da munição deverá ser verificada antes da realização do ataque.
+
+Cada disparo convencional consome uma unidade de munição, salvo quando a modalidade de ataque estabelecer uma quantidade diferente.
+
+A munição é consumida quando o disparo é efetivamente realizado, independentemente de acertar ou errar o alvo.
+
+Ataques que afetem múltiplas criaturas não consomem automaticamente uma unidade de munição para cada criatura afetada.
+
+Rajadas, ataques especiais e características de classe seguem seus respectivos custos de munição.
+
+Quando uma arma possuir capacidade de armazenamento interno, a munição disponível para disparo deverá ser controlada separadamente da munição de reserva.
+
+Uma arma sem munição disponível para disparo não poderá realizar ataques que dependam dessa munição.
 
 Recuperar munições após um combate fica a critério do Mestre.
+
+A preparação de ataques segue os momentos de consumo estabelecidos pelas regras da Ação Preparar.
 
 ### 2.7. Pesada
 
@@ -105,15 +198,35 @@ Sempre consulte a descrição específica da arma para compreender seu funcionam
 
 ### 2.9. Recarga
 
-Após realizar um disparo, a arma deve ser recarregada antes de ser utilizada novamente.
+Após realizar um disparo, uma arma com esta propriedade deverá ser recarregada antes de realizar outro disparo.
 
-O tipo de ação necessária para recarga é definido na descrição da arma.
+O tipo de ação necessária para a recarga deverá respeitar a descrição específica da arma ou característica utilizada.
+
+A recarga exige munição compatível disponível e o atendimento aos requisitos físicos de utilização da arma.
+
+A existência de ataques adicionais não elimina automaticamente a necessidade de recarga.
+
+Características específicas podem modificar ou dispensar determinados requisitos de recarga.
+
+A propriedade Recarga não é equivalente à propriedade Recarregável.
 
 ### 2.10. Versátil
 
 Uma arma versátil pode ser utilizada com uma ou duas mãos.
 
-Quando empunhada com ambas as mãos, utiliza o dado de dano alternativo indicado na tabela.
+Quando utilizada com uma mão, utiliza os dados de dano base registrados em sua descrição.
+
+Quando utilizada com ambas as mãos em um ataque corpo a corpo, utiliza os dados de dano alternativos indicados pela propriedade Versátil.
+
+A empunhadura deverá ser definida antes da realização do ataque.
+
+A utilização com duas mãos exige que ambas estejam disponíveis.
+
+A propriedade Versátil não concede automaticamente seu dano alternativo aos ataques realizados por arremesso.
+
+A alteração da empunhadura não modifica automaticamente o atributo utilizado, a proficiência, o tipo de dano ou as demais propriedades da arma.
+
+Regras específicas podem estabelecer exceções.
 
 ---
 
@@ -155,7 +268,21 @@ O dano causado é considerado mágico e energético, podendo afetar criaturas re
 
 ### 3.8. Recarregável
 
-A arma exige uma ação (ou ação bônus, caso uma habilidade permita) para substituir o carregador ou inserir nova munição quando estiver vazia.
+Uma arma com esta propriedade pode realizar múltiplos disparos conforme sua capacidade de armazenamento de munição.
+
+Quando sua munição disponível para disparo for esgotada, a arma deverá ser recarregada antes de realizar novos disparos.
+
+A recarga exige uma ação, salvo quando uma característica específica permitir sua realização através de outra modalidade de ação.
+
+A quantidade de munição inserida não poderá ultrapassar a capacidade da arma ou a quantidade de munição compatível disponível.
+
+A munição inserida deverá ser descontada da reserva do personagem.
+
+A propriedade Recarregável não exige automaticamente uma recarga após cada disparo.
+
+Armas que também possuam a propriedade Recarga deverão respeitar ambos os requisitos.
+
+Regras específicas podem estabelecer procedimentos diferentes.
 
 ### 3.9. Curto Alcance
 
@@ -170,6 +297,26 @@ A arma mantém boa precisão em distâncias elevadas, utilizando normalmente as 
 Os impactos da arma são extremamente violentos.
 
 Sempre que uma criatura falhar em um teste contra um efeito da arma, ela também pode ser empurrada ou derrubada, conforme descrito na arma.
+
+### 3.12. Capacidade de Munição
+
+Valores numéricos de munição expressos em tiros, cargas, virotes ou outras unidades de disparo representam a capacidade de armazenamento da arma, quando aplicável.
+
+Esses valores não representam automaticamente a quantidade total de munição pertencente ao personagem.
+
+Armas com capacidade de armazenamento deverão controlar separadamente:
+
+- Capacidade máxima.
+- Munição disponível para disparo.
+- Munição de reserva.
+
+A ausência da propriedade Recarregável não concede recargas gratuitas ou munição ilimitada.
+
+Salvo regra específica, a reposição da munição de uma arma com capacidade de armazenamento exige uma ação.
+
+Armas que não possuam armazenamento interno seguem seus respectivos procedimentos de utilização e recarga.
+
+Armas de utilização única seguem suas regras específicas e não podem ser reutilizadas exclusivamente pela reposição de munição.
 
 ---
 
