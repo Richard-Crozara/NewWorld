@@ -344,7 +344,7 @@ O sistema deverá permitir registrar essas decisões sem tentar substituir a aut
 ### 10.6. Recursos e Descansos
 
 - Vigor.
-- Vigor temporário.
+- Pontos de Vida Temporários.
 - Mana.
 - Cargas.
 - Utilizações limitadas.
