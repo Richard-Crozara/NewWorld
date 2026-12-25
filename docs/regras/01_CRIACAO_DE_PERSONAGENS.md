@@ -1242,3 +1242,10 @@ Nem toda evolução está ligada ao nível.
 Durante a campanha, personagens podem desenvolver novas técnicas, fortalecer vínculos, conquistar aliados, dominar Artefatos, aprimorar Contratos Espirituais, despertar poderes ocultos ou sofrer mudanças permanentes causadas pelos acontecimentos da história.
 
 Essas evoluções fazem parte da narrativa e podem ocorrer independentemente do nível do personagem, sempre a critério do Mestre.
+
+---
+
+## Navegação
+
+- [Índice Geral](../INDICE.md)
+- [Próximo capítulo — Raças](02_RACAS.md)
