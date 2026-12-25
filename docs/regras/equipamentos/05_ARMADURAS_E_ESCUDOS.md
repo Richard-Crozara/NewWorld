@@ -39,6 +39,33 @@ As armaduras são divididas em três categorias:
 | Armaduras Médias | Equilíbrio entre defesa e movimento |
 | Armaduras Pesadas | Resistência máxima e pouca mobilidade |
 
+### 1.1. Cálculo da Classe de Armadura
+
+A Classe de Armadura é determinada pela fórmula aplicável ao personagem e pelos bônus adicionais compatíveis.
+
+| Categoria | Fórmula |
+|---|---|
+| Sem armadura | 10 + modificador de Destreza |
+| Armadura leve | CA base + modificador de Destreza |
+| Armadura média | CA base + modificador de Destreza, limitado a +2 |
+| Armadura pesada | CA fixa registrada no equipamento |
+
+O limite de Destreza das armaduras médias representa um limite máximo para o modificador aplicado.
+
+Modificadores negativos de Destreza continuam sendo aplicados às armaduras leves e médias.
+
+Armaduras pesadas não adicionam modificadores positivos ou negativos de Destreza à sua fórmula de CA.
+
+Quando um personagem possuir acesso a múltiplas fórmulas válidas de Classe de Armadura, deverá utilizar apenas uma delas.
+
+Fórmulas alternativas concedidas por características de classe, raça, transformação ou outros efeitos seguem seus respectivos requisitos.
+
+A utilização de uma fórmula alternativa não elimina automaticamente as propriedades, penalidades ou requisitos do equipamento utilizado.
+
+Bônus adicionais de Classe de Armadura podem ser aplicados quando forem compatíveis com a fórmula escolhida e com as demais regras do sistema.
+
+As regras de acúmulo de efeitos permanecem aplicáveis.
+
 ---
 
 ## 2. Armaduras Leves
@@ -49,9 +76,13 @@ Usuários de armaduras leves dependem da própria habilidade para sobreviver, de
 
 ### 2.1. Benefícios
 
-- Soma total da Destreza na CA.
-- Sem penalidade de movimentação.
-- Sem penalidade em Furtividade.
+- Aplicação integral do modificador de Destreza na CA.
+- Normalmente não impõem penalidades de movimentação.
+- Normalmente não impõem penalidades em Furtividade.
+
+Propriedades específicas de uma armadura podem estabelecer penalidades ou limitações adicionais.
+
+Essas propriedades prevalecem sobre os benefícios gerais da categoria.
 
 ### 2.2. Exemplos
 
@@ -72,8 +103,12 @@ São comuns entre guerreiros versáteis, patrulheiros e combatentes de linha de 
 
 ### 3.1. Benefícios
 
-- Soma até +2 de Destreza na CA.
-- Boa resistência física.
+- Aplicação do modificador de Destreza na CA, limitado a um máximo de +2.
+- Equilíbrio entre proteção física e mobilidade.
+
+A proteção física representada pela Classe de Armadura não concede automaticamente resistência ou redução de dano.
+
+Esses benefícios somente são aplicados quando expressamente estabelecidos pelo equipamento ou por outra característica.
 
 ### 3.2. Limitações
 
@@ -99,14 +134,28 @@ Apenas guerreiros treinados conseguem lutar adequadamente usando esse tipo de eq
 ### 4.1. Benefícios
 
 - Alta Classe de Armadura.
-- Resistência superior contra dano físico.
+- Proteção física independente do modificador de Destreza.
 - Excelente para combate direto.
+
+A proteção física oferecida por uma armadura pesada não concede automaticamente resistência, imunidade ou redução de dano.
+
+Esses benefícios somente são aplicados quando expressamente estabelecidos pelo equipamento ou por outra característica.
 
 ### 4.2. Limitações
 
-- Não adiciona Destreza na CA.
-- Desvantagem em Furtividade.
-- Pode reduzir deslocamento caso o usuário não tenha Força suficiente.
+- Não adicionam o modificador de Destreza à CA.
+- Impõem desvantagem em Furtividade, salvo indicação contrária.
+- Podem reduzir o deslocamento quando o usuário não atender ao requisito de Força.
+
+O requisito de Força utiliza o valor do atributo, não seu modificador.
+
+A ausência do valor de Força necessário não impede automaticamente que o personagem vista a armadura.
+
+Quando uma armadura possuir requisito de Força e o usuário não o atender, seu deslocamento será reduzido em 3 metros, respeitando o mínimo de zero.
+
+Essa penalidade permanece enquanto a armadura estiver sendo utilizada e seu requisito não for atendido.
+
+Características específicas podem estabelecer exceções.
 
 ### 4.3. Exemplos
 
@@ -120,13 +169,29 @@ Apenas guerreiros treinados conseguem lutar adequadamente usando esse tipo de eq
 
 Escudos podem ser feitos de madeira, aço ou materiais arcanos.
 
-Empunhar um escudo concede:
+Empunhar um escudo convencional concede:
 
 **+2 CA.**
 
-Apenas um escudo pode ser utilizado por vez.
+Escudos especiais podem possuir valores ou propriedades diferentes, conforme suas descrições.
 
-Algumas habilidades ou magias podem exigir uma mão livre, impedindo o uso de certos escudos.
+Apenas um escudo pode conceder seus benefícios convencionais ao personagem simultaneamente.
+
+O escudo deverá estar devidamente empunhado para conceder seus benefícios.
+
+Carregar um escudo no inventário, nas costas ou em outra posição que não permita sua utilização não concede automaticamente seu bônus de CA.
+
+Um escudo convencional ocupa uma das mãos do usuário.
+
+Essa mão não poderá ser utilizada simultaneamente para empunhar outra arma, agarrar uma criatura ou realizar atividades que exijam uma mão livre.
+
+A utilização de escudos deverá respeitar os requisitos das fórmulas alternativas de Classe de Armadura.
+
+Benefícios adicionais relacionados ao Bloqueio seguem as regras do Capítulo 7 — Combate e as características específicas do equipamento.
+
+A proficiência com escudos é independente da proficiência com armaduras.
+
+Regras específicas podem estabelecer exceções.
 
 ---
 
@@ -134,11 +199,50 @@ Algumas habilidades ou magias podem exigir uma mão livre, impedindo o uso de ce
 
 Vestir uma armadura sem treinamento adequado é extremamente perigoso.
 
-Se um personagem usar uma armadura sem proficiência:
+A proficiência em armaduras representa o treinamento necessário para utilizar determinada categoria de proteção sem comprometer o desempenho do personagem.
 
-- Sofre desvantagem em testes envolvendo Força ou Destreza.
-- Sofre desvantagem em ataques físicos.
-- Não pode conjurar magias adequadamente.
+### 6.1. Utilização sem Proficiência
+
+Um personagem pode vestir uma armadura com a qual não possua proficiência, desde que atenda aos requisitos físicos necessários para sua utilização.
+
+Enquanto estiver utilizando essa armadura, o personagem:
+
+- Sofre desvantagem em testes de habilidade que utilizem Força ou Destreza.
+- Sofre desvantagem em testes de resistência que utilizem Força ou Destreza.
+- Sofre desvantagem em jogadas de ataque físico.
+- Não pode conjurar magias convencionais, salvo exceção expressa.
+
+A ausência de proficiência não elimina automaticamente a Classe de Armadura concedida pelo equipamento.
+
+As propriedades, requisitos e demais penalidades da armadura permanecem aplicáveis.
+
+### 6.2. Proficiência em Escudos
+
+A proficiência em escudos representa o treinamento necessário para empunhar e utilizar esse equipamento adequadamente.
+
+Um personagem que utilize um escudo sem possuir proficiência sofre as mesmas penalidades estabelecidas na subseção 6.1.
+
+O escudo continua concedendo seus benefícios convencionais enquanto estiver sendo utilizado validamente.
+
+A proficiência em uma categoria de armadura não concede automaticamente proficiência em escudos.
+
+### 6.3. Características de Classe e Mana
+
+A impossibilidade de conjurar magias convencionais por ausência de proficiência não impede automaticamente a utilização de todas as características de classe.
+
+Características marciais, estados de combate e técnicas que consumam Pontos de Mana permanecem disponíveis quando seus próprios requisitos forem atendidos e não constituírem conjurações impedidas pela penalidade.
+
+Manifestações mágicas e técnicas especiais deverão respeitar suas respectivas regras de utilização.
+
+### 6.4. Acúmulo de Penalidades
+
+Utilizar simultaneamente uma armadura e um escudo sem proficiência não multiplica as desvantagens aplicadas.
+
+As regras universais de Vantagem e Desvantagem permanecem aplicáveis.
+
+Penalidades diferentes, como redução de deslocamento ou limitações específicas de utilização, continuam sendo aplicadas quando seus respectivos requisitos forem atendidos.
+
+Regras específicas podem estabelecer exceções.
 
 ---
 
@@ -151,6 +255,14 @@ A Essência Arcana interage de maneira diferente com cada tipo de armadura.
 - Armaduras pesadas dificultam conjuração refinada, mas suportam melhor impactos.
 
 Algumas magias e habilidades podem ignorar parcialmente defesas físicas, especialmente em círculos mais altos.
+
+As características narrativas de interação entre armaduras e Essência Arcana não estabelecem automaticamente modificadores mecânicos de conjuração.
+
+Utilizar uma armadura pesada não impede automaticamente a conjuração de magias quando o personagem possui a proficiência necessária e atende aos demais requisitos.
+
+Penalidades de conjuração, custos adicionais de Mana e outras restrições somente são aplicados quando expressamente estabelecidos pelas regras do sistema.
+
+As penalidades decorrentes da ausência de proficiência seguem a seção 6 deste documento.
 
 ---
 
