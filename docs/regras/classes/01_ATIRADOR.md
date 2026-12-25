@@ -133,6 +133,18 @@ O Atirador não conjura magia de maneira tradicional.
 - Manipulação pesada de campo.
 - Efeitos mágicos sem relação com disparos.
 
+#### Classificação das Manifestações Balísticas
+
+As manifestações mágicas desenvolvidas através de Canalização Balística seguem as regras universais de classificação, Concentração, Sustentação e coexistência estabelecidas no Capítulo 5 — Magia.
+
+Características marciais e técnicas balísticas próprias da classe não constituem automaticamente manifestações mágicas independentes por consumirem Pontos de Mana.
+
+Zona de Supressão e Campo de Terror constituem técnicas de combate próprias do Atirador e não ocupam posições no limite de efeitos maiores.
+
+Essas características permanecem sujeitas aos seus respectivos custos, durações, requisitos e limitações.
+
+Manifestações mágicas personalizadas desenvolvidas pelo personagem deverão possuir classificação e requisitos de manutenção expressamente definidos.
+
 ### 3.2. Precisão Mortal
 
 **Nível:** 1º.
