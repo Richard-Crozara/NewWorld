@@ -261,6 +261,20 @@ Canalização Marcial não estabelece uma progressão independente de círculos 
 
 A classificação de cada Técnica Marcial como conjuração de magia ou manifestação arcana de classe deve respeitar suas características específicas e as regras universais.
 
+#### Classificação das Técnicas Marciais
+
+Características marciais próprias do Lutador não constituem automaticamente manifestações mágicas independentes por concederem capacidades extraordinárias ou utilizarem Pontos de Mana.
+
+Defesa Marcial, Pressão Marcial, Surto Marcial e Presença Dominante não ocupam posições no limite de efeitos maiores.
+
+Os aprimoramentos diretamente associados a essas características também não ocupam posições adicionais de efeitos maiores.
+
+Técnicas mágicas desenvolvidas através de Canalização Marcial deverão possuir classificação individual, conforme suas propriedades e efeitos.
+
+Técnica Assinatura também deverá possuir classificação, requisitos de Concentração, Sustentação e limitações de coexistência expressamente definidos durante sua criação.
+
+As regras universais de manutenção permanecem aplicáveis às manifestações mágicas independentes.
+
 ### 2.5. Incremento no Valor de Habilidade
 
 **Níveis:** 4º, 8º, 10º, 12º, 16º e 19º.
