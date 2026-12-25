@@ -154,6 +154,20 @@ O número de vezes que você pode entrar em Fúria está indicado na coluna Fúr
 
 Você recupera todos os usos gastos após concluir um Descanso Longo.
 
+#### Classificação da Fúria
+
+Fúria constitui um estado de combate próprio do Bárbaro e não ocupa uma posição no limite de efeitos maiores.
+
+Os benefícios concedidos por características que aprimoram diretamente a Fúria integram esse estado e não constituem automaticamente manifestações mágicas independentes.
+
+Essa regra inclui os benefícios de Totem Espiritual e Sintonia Totêmica que dependam da manutenção da Fúria.
+
+O pagamento de Mana para manter benefícios específicos não transforma automaticamente a Fúria em uma manifestação que exige Concentração ou ocupa uma posição de efeito maior.
+
+Os custos, requisitos, condições de encerramento e demais limitações dessas características permanecem aplicáveis.
+
+Manifestações mágicas independentes eventualmente desenvolvidas pelo personagem seguem as regras universais de classificação e manutenção.
+
 ### 3.2. Impulso Primordial
 
 Enquanto estiver em Fúria, você pode gastar Pontos de Mana para ultrapassar seus próprios limites físicos.
