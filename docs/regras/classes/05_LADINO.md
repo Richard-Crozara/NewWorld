@@ -1126,6 +1126,18 @@ Você pode possuir apenas um Eco do Algoz ativo simultaneamente.
 
 A utilização e o custo inicial são consumidos no momento da ativação.
 
+#### Classificação e Manutenção
+
+Eco do Algoz é classificado como um efeito convencional.
+
+A manifestação não exige Concentração e possui os requisitos próprios de Sustentação estabelecidos nesta característica.
+
+O Eco não ocupa uma posição no limite de efeitos maiores.
+
+Sua manutenção permanece sujeita aos limites de quantidade, duração, custos e condições de encerramento estabelecidos nesta habilidade.
+
+A dispensa temporária de Sustentação concedida por Domínio do Algoz não modifica a classificação do Eco.
+
 #### Características do Eco
 
 O eco possui:
@@ -1459,6 +1471,20 @@ Você se torna um predador arcano completo, misturando ilusão, deslocamento e i
 - **Duração:** 1 minuto (10 rodadas).
 - **Limite de usos:** uma utilização por Descanso Longo.
 
+#### Classificação e Coexistência
+
+Domínio do Algoz é classificado como um efeito maior.
+
+A manifestação não exige Concentração ou pagamentos próprios de Sustentação.
+
+Sua ativação deve respeitar o limite universal de efeitos maiores e as regras de substituição de manifestações.
+
+Domínio do Algoz pode coexistir com Eco do Algoz, pois o Eco é classificado como um efeito convencional.
+
+A coexistência não modifica automaticamente os limites, custos de criação, duração ou condições de encerramento do Eco.
+
+A dispensa de Sustentação permanece restrita ao benefício expressamente concedido por Domínio do Algoz.
+
 #### Benefícios
 
 Enquanto Domínio do Algoz estiver ativo, você recebe os seguintes benefícios:
@@ -1532,6 +1558,18 @@ Domínio do Algoz constitui uma manifestação arcana persistente de classe.
 Sua classificação e compatibilidade com outros efeitos seguem as regras universais do Capítulo 5 — Magia.
 
 Você recupera sua utilização ao concluir um Descanso Longo válido.
+
+#### Classificação das Demais Manifestações
+
+Precisão Sobrenatural e Passos entre Fendas são classificados como manifestações convencionais de aplicação imediata.
+
+Os benefícios temporários decorrentes dessas características não ocupam posições de efeitos maiores.
+
+O dano elemental imediato de Golpe Imbuído constitui um efeito convencional.
+
+Efeitos secundários persistentes desenvolvidos através de Golpe Imbuído deverão possuir classificação e requisitos de manutenção definidos durante sua aprovação.
+
+Técnicas personalizadas deverão respeitar as regras universais de classificação, Concentração, Sustentação e coexistência de efeitos.
 
 ### Técnica Assinatura
 
