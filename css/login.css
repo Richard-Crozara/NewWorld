@@ -2,7 +2,7 @@
    LOGIN
    ========================= */
 
-.login-page {
+.pagina-login {
     min-height: 100vh;
 
     display: flex;
@@ -27,7 +27,7 @@
    CARD
    ========================= */
 
-.login-card {
+.painel-login {
     width: min(420px, 100%);
 
     padding: 45px 42px;
@@ -53,7 +53,7 @@
    MARCA
    ========================= */
 
-.login-brand {
+.marca-login {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -67,7 +67,7 @@
     margin-bottom: 40px;
 }
 
-.login-brand img {
+.marca-login img {
     width: 58px;
     height: 58px;
 
@@ -81,7 +81,7 @@
         );
 }
 
-.login-brand span {
+.marca-login span {
     font-size: 14px;
 
     letter-spacing: 5px;
@@ -94,13 +94,13 @@
    TÍTULO
    ========================= */
 
-.login-heading {
+.cabecalho-login {
     text-align: center;
 
     margin-bottom: 32px;
 }
 
-.login-overline {
+.rotulo-login {
     display: block;
 
     margin-bottom: 10px;
@@ -112,7 +112,7 @@
     color: var(--cor-essencia-clara);
 }
 
-.login-heading h1 {
+.cabecalho-login h1 {
     margin: 0;
 
     font-size: 30px;
@@ -124,7 +124,7 @@
     color: var(--cor-texto);
 }
 
-.login-heading p {
+.cabecalho-login p {
     margin: 12px 0 0;
 
     font-size: 13px;
@@ -137,21 +137,21 @@
    FORMULÁRIO
    ========================= */
 
-.login-form {
+.formulario-login {
     display: flex;
     flex-direction: column;
 
     gap: 22px;
 }
 
-.form-field {
+.campo-formulario {
     display: flex;
     flex-direction: column;
 
     gap: 8px;
 }
 
-.form-field label {
+.campo-formulario label {
     font-size: 11px;
 
     letter-spacing: 1.5px;
@@ -159,7 +159,7 @@
     color: var(--cor-texto-secundario);
 }
 
-.form-field input {
+.campo-formulario input {
     width: 100%;
 
     height: 46px;
@@ -185,11 +185,11 @@
         box-shadow 0.2s ease;
 }
 
-.form-field input::placeholder {
+.campo-formulario input::placeholder {
     color: rgba(220, 220, 230, 0.35);
 }
 
-.form-field input:focus {
+.campo-formulario input:focus {
     border-color: var(--cor-essencia);
 
     box-shadow:
@@ -202,7 +202,7 @@
    BOTÃO
    ========================= */
 
-.login-button {
+.botao-formulario {
     width: 100%;
 
     height: 48px;
@@ -229,14 +229,14 @@
         transform 0.2s ease;
 }
 
-.login-button:hover {
+.botao-formulario:hover {
     background: rgba(117, 103, 217, 0.16);
 
     box-shadow:
         0 0 20px rgba(117, 103, 217, 0.18);
 }
 
-.login-button:active {
+.botao-formulario:active {
     transform: translateY(1px);
 }
 
@@ -245,7 +245,7 @@
    CRIAR CONTA
    ========================= */
 
-.login-register {
+.links-login {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -259,7 +259,7 @@
     color: var(--cor-texto-secundario);
 }
 
-.login-register a {
+.links-login a {
     color: var(--cor-dourado);
 
     text-decoration: none;
@@ -269,7 +269,7 @@
         text-shadow 0.2s ease;
 }
 
-.login-register a:hover {
+.links-login a:hover {
     color: var(--cor-dourado-claro);
 
     text-shadow:
@@ -283,19 +283,19 @@
 
 @media (max-width: 600px) {
 
-    .login-page {
+    .pagina-login {
         padding: 25px 16px;
     }
 
-    .login-card {
+    .painel-login {
         padding: 35px 24px;
     }
 
-    .login-brand {
+    .marca-login {
         margin-bottom: 32px;
     }
 
-    .login-heading h1 {
+    .cabecalho-login h1 {
         font-size: 26px;
     }
 
