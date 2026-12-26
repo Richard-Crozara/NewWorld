@@ -57,28 +57,27 @@
 
         </nav>
 
-        <a href="#" class="login-link" id="logout-button">
+        <a href="#" class="login-link" id="botao-sair">
             Sair
         </a>
 
     </header>
 
-
     <main class="dashboard">
 
-    <section class="dashboard-header">
+        <section class="cabecalho-dashboard">
 
-        <span class="dashboard-overline">
-            NEW WORLD
-        </span>
+            <span class="rotulo-dashboard">
+                NEW WORLD
+            </span>
 
-        <span id="logged-user">
-            Carregando...
-        </span>
+            <span id="usuario-logado">
+                Carregando...
+            </span>
 
-        <h1>
-            Suas campanhas
-        </h1>
+            <h1>
+                Suas campanhas
+            </h1>
 
             <p>
                 Escolha uma aventura ou comece uma nova jornada.
@@ -86,19 +85,17 @@
 
         </section>
 
+        <section class="grade-cartoes">
 
-        <section class="campaign-grid">
-
-        <!-- campanhas reais aparecerão aqui -->
-
+            <!-- Campanhas reais aparecerão aqui -->
 
             <button
                 type="button"
-                class="create-campaign"
-                id="open-create-campaign"
+                class="botao-criar-item"
+                id="abrir-criacao-campanha"
             >
 
-                <span class="create-symbol">
+                <span class="simbolo-criacao">
                     +
                 </span>
 
@@ -112,14 +109,13 @@
 
             </button>
 
-
             <button
                 type="button"
-                class="join-campaign"
-                id="open-join-campaign"
+                class="botao-entrar-campanha"
+                id="abrir-entrada-campanha"
             >
 
-                <span class="create-symbol">
+                <span class="simbolo-criacao">
                     ◇
                 </span>
 
@@ -138,136 +134,140 @@
     </main>
 
     <div
-    class="campaign-modal"
-    id="create-campaign-modal"
-    hidden
->
-    <div class="campaign-modal-content">
+        class="modal-formulario"
+        id="modal-criar-campanha"
+        hidden
+    >
 
-        <button
-            type="button"
-            class="campaign-modal-close"
-            id="close-create-campaign"
-            aria-label="Fechar"
-        >
-            ×
-        </button>
-
-        <span class="dashboard-overline">
-            NEW WORLD
-        </span>
-
-        <h2>
-            Criar campanha
-        </h2>
-
-        <p>
-            Dê um nome à sua nova aventura.
-        </p>
-
-        <form id="create-campaign-form">
-
-            <div class="campo-formulario">
-
-                <label for="campaign-name">
-                    Nome da campanha
-                </label>
-
-                <input
-                    type="text"
-                    id="campaign-name"
-                    maxlength="100"
-                    required
-                >
-
-            </div>
-
-            <div class="campo-formulario">
-
-                <label for="campaign-description">
-                    Descrição
-                </label>
-
-                <textarea
-                    id="campaign-description"
-                    rows="4"
-                    placeholder="Opcional"
-                ></textarea>
-
-            </div>
+        <div class="conteudo-modal-formulario">
 
             <button
-                type="submit"
-                class="botao-formulario"
+                type="button"
+                class="botao-fechar-modal-formulario"
+                id="fechar-criacao-campanha"
+                aria-label="Fechar"
             >
-                CRIAR CAMPANHA
+                ×
             </button>
 
-        </form>
+            <span class="rotulo-dashboard">
+                NEW WORLD
+            </span>
+
+            <h2>
+                Criar campanha
+            </h2>
+
+            <p>
+                Dê um nome à sua nova aventura.
+            </p>
+
+            <form id="formulario-criar-campanha">
+
+                <div class="campo-formulario">
+
+                    <label for="nome-campanha">
+                        Nome da campanha
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nome-campanha"
+                        maxlength="100"
+                        required
+                    >
+
+                </div>
+
+                <div class="campo-formulario">
+
+                    <label for="descricao-campanha">
+                        Descrição
+                    </label>
+
+                    <textarea
+                        id="descricao-campanha"
+                        rows="4"
+                        placeholder="Opcional"
+                    ></textarea>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="botao-formulario"
+                >
+                    CRIAR CAMPANHA
+                </button>
+
+            </form>
+
+        </div>
 
     </div>
-</div>
 
-<div
-    class="campaign-modal"
-    id="join-campaign-modal"
-    hidden
->
-    <div class="campaign-modal-content">
+    <div
+        class="modal-formulario"
+        id="modal-entrar-campanha"
+        hidden
+    >
 
-        <button
-            type="button"
-            class="campaign-modal-close"
-            id="close-join-campaign"
-            aria-label="Fechar"
-        >
-            ×
-        </button>
-
-        <span class="dashboard-overline">
-            NEW WORLD
-        </span>
-
-        <h2>
-            Entrar em campanha
-        </h2>
-
-        <p>
-            Digite o código de convite fornecido pelo mestre.
-        </p>
-
-        <form id="join-campaign-form">
-
-            <div class="campo-formulario">
-
-                <label for="invite-code">
-                    Código de convite
-                </label>
-
-                <input
-                    type="text"
-                    id="invite-code"
-                    maxlength="20"
-                    placeholder="Ex: NW7K9X"
-                    required
-                >
-
-            </div>
+        <div class="conteudo-modal-formulario">
 
             <button
-                type="submit"
-                class="botao-formulario"
+                type="button"
+                class="botao-fechar-modal-formulario"
+                id="fechar-entrada-campanha"
+                aria-label="Fechar"
             >
-                ENTRAR NA CAMPANHA
+                ×
             </button>
 
-        </form>
+            <span class="rotulo-dashboard">
+                NEW WORLD
+            </span>
+
+            <h2>
+                Entrar em campanha
+            </h2>
+
+            <p>
+                Digite o código de convite fornecido pelo mestre.
+            </p>
+
+            <form id="formulario-entrar-campanha">
+
+                <div class="campo-formulario">
+
+                    <label for="codigo-convite">
+                        Código de convite
+                    </label>
+
+                    <input
+                        type="text"
+                        id="codigo-convite"
+                        maxlength="20"
+                        placeholder="Ex: NW7K9X"
+                        required
+                    >
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="botao-formulario"
+                >
+                    ENTRAR NA CAMPANHA
+                </button>
+
+            </form>
+
+        </div>
 
     </div>
-</div>
 
     <script src="js/app.js"></script>
-    <script src="js/dashboard.js"></script> 
+    <script src="js/dashboard.js"></script>
 
 </body>
 
