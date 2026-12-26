@@ -1,42 +1,38 @@
-const loginForm = document.getElementById("login-form");
+const formularioLogin = document.getElementById("login-form");
 
-loginForm.addEventListener("submit", async (event) => {
-    event.preventDefault();
+formularioLogin.addEventListener("submit", async (evento) => {
+    evento.preventDefault();
 
     const email = document.getElementById("email").value;
-    const password = document.getElementById("password").value;
+    const senha = document.getElementById("password").value;
 
     try {
-        const response = await fetch("http://localhost:3000/api/login", {
+        const resposta = await fetch("http://localhost:3000/api/login", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
                 email,
-                password
+                password: senha
             })
         });
 
-        const data = await response.json();
+        const dados = await resposta.json();
 
-        if (!response.ok) {
-            alert(data.erro || "Não foi possível realizar o login.");
+        if (!resposta.ok) {
+            alert(dados.erro || "Não foi possível realizar o login.");
             return;
         }
 
-        localStorage.setItem("newworld_token", data.token);
+        localStorage.setItem("newworld_token", dados.token);
 
-alert("Login realizado com sucesso!");
+        alert("Login realizado com sucesso!");
 
-window.location.href = "dashboard.html";
+        window.location.href = "dashboard.html";
 
-alert("Login realizado com sucesso!");
-
-window.location.href = "dashboard.html";
-
-    } catch (error) {
-        console.error("Erro ao fazer login:", error);
+    } catch (erro) {
+        console.error("Erro ao fazer login:", erro);
 
         alert("Não foi possível conectar ao servidor.");
     }
