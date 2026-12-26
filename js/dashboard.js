@@ -1,51 +1,50 @@
 const token = localStorage.getItem("newworld_token");
 
-const loggedUser = document.getElementById("logged-user");
-const logoutButton = document.getElementById("logout-button");
-const campaignGrid = document.querySelector(".campaign-grid");
+const usuarioLogado = document.getElementById("logged-user");
+const botaoSair = document.getElementById("logout-button");
+const gradeCampanhas = document.querySelector(".campaign-grid");
 
-const openCreateCampaignButton =
+const botaoAbrirCriacaoCampanha =
     document.getElementById("open-create-campaign");
 
-const createCampaignModal =
+const modalCriarCampanha =
     document.getElementById("create-campaign-modal");
 
-const closeCreateCampaignButton =
+const botaoFecharCriacaoCampanha =
     document.getElementById("close-create-campaign");
 
-const createCampaignForm =
+const formularioCriarCampanha =
     document.getElementById("create-campaign-form");
 
-const campaignNameInput =
+const campoNomeCampanha =
     document.getElementById("campaign-name");
 
-const campaignDescriptionInput =
+const campoDescricaoCampanha =
     document.getElementById("campaign-description");
 
-const openJoinCampaignButton =
+const botaoAbrirEntradaCampanha =
     document.getElementById("open-join-campaign");
 
-const joinCampaignModal =
+const modalEntrarCampanha =
     document.getElementById("join-campaign-modal");
 
-const closeJoinCampaignButton =
+const botaoFecharEntradaCampanha =
     document.getElementById("close-join-campaign");
 
-const joinCampaignForm =
+const formularioEntrarCampanha =
     document.getElementById("join-campaign-form");
 
-const inviteCodeInput =
+const campoCodigoConvite =
     document.getElementById("invite-code");
 
-createCampaignForm.addEventListener("submit", async (event) => {
-    event.preventDefault();
+formularioCriarCampanha.addEventListener("submit", async (evento) => {
+    evento.preventDefault();
 
-    const name = campaignNameInput.value.trim();
-    const description =
-        campaignDescriptionInput.value.trim();
+    const nome = campoNomeCampanha.value.trim();
+    const descricao = campoDescricaoCampanha.value.trim();
 
     try {
-        const response = await fetch(
+        const resposta = await fetch(
             "http://localhost:3000/api/campaigns",
             {
                 method: "POST",
@@ -54,17 +53,17 @@ createCampaignForm.addEventListener("submit", async (event) => {
                     Authorization: `Bearer ${token}`
                 },
                 body: JSON.stringify({
-                    name,
-                    description
+                    name: nome,
+                    description: descricao
                 })
             }
         );
 
-        const data = await response.json();
+        const dados = await resposta.json();
 
-        if (!response.ok) {
+        if (!resposta.ok) {
             alert(
-                data.erro ||
+                dados.erro ||
                 "Não foi possível criar a campanha."
             );
 
@@ -73,14 +72,13 @@ createCampaignForm.addEventListener("submit", async (event) => {
 
         alert("Campanha criada com sucesso!");
 
-        createCampaignForm.reset();
+        formularioCriarCampanha.reset();
+        modalCriarCampanha.hidden = true;
 
-        createCampaignModal.hidden = true;
+        carregarCampanhas();
 
-        loadCampaigns();
-
-    } catch (error) {
-        console.error("Erro ao criar campanha:", error);
+    } catch (erro) {
+        console.error("Erro ao criar campanha:", erro);
 
         alert("Não foi possível conectar ao servidor.");
     }
@@ -89,40 +87,40 @@ createCampaignForm.addEventListener("submit", async (event) => {
 if (!token) {
     window.location.href = "login.html";
 } else {
-    loadUser();
-    loadCampaigns();
+    carregarUsuario();
+    carregarCampanhas();
 }
 
-async function loadUser() {
+async function carregarUsuario() {
     try {
-        const response = await fetch("http://localhost:3000/api/me", {
+        const resposta = await fetch("http://localhost:3000/api/me", {
             headers: {
                 Authorization: `Bearer ${token}`
             }
         });
 
-        if (!response.ok) {
+        if (!resposta.ok) {
             localStorage.removeItem("newworld_token");
             window.location.href = "login.html";
             return;
         }
 
-        const data = await response.json();
+        const dados = await resposta.json();
 
-        loggedUser.textContent =
-            `Conectado como: ${data.user.username}`;
+        usuarioLogado.textContent =
+            `Conectado como: ${dados.user.username}`;
 
-    } catch (error) {
-        console.error("Erro ao verificar autenticação:", error);
+    } catch (erro) {
+        console.error("Erro ao verificar autenticação:", erro);
 
         localStorage.removeItem("newworld_token");
         window.location.href = "login.html";
     }
 }
 
-async function loadCampaigns() {
+async function carregarCampanhas() {
     try {
-        const response = await fetch(
+        const resposta = await fetch(
             "http://localhost:3000/api/campaigns",
             {
                 headers: {
@@ -131,33 +129,33 @@ async function loadCampaigns() {
             }
         );
 
-        if (!response.ok) {
+        if (!resposta.ok) {
             throw new Error("Não foi possível buscar campanhas.");
         }
 
-        const data = await response.json();
+        const dados = await resposta.json();
 
-        renderCampaigns(data.campaigns);
+        exibirCampanhas(dados.campaigns);
 
-    } catch (error) {
-        console.error("Erro ao carregar campanhas:", error);
+    } catch (erro) {
+        console.error("Erro ao carregar campanhas:", erro);
     }
 }
 
-function renderCampaigns(campaigns) {
-    const existingCampaigns =
-        campaignGrid.querySelectorAll(".campaign-card");
+function exibirCampanhas(campanhas) {
+    const campanhasExistentes =
+        gradeCampanhas.querySelectorAll(".campaign-card");
 
-    existingCampaigns.forEach((campaign) => {
-        campaign.remove();
+    campanhasExistentes.forEach((campanha) => {
+        campanha.remove();
     });
 
-    campaigns.forEach((campaign) => {
-        const campaignCard = document.createElement("article");
+    campanhas.forEach((campanha) => {
+        const cartaoCampanha = document.createElement("article");
 
-        campaignCard.classList.add("campaign-card");
+        cartaoCampanha.classList.add("campaign-card");
 
-        campaignCard.innerHTML = `
+        cartaoCampanha.innerHTML = `
             <div class="campaign-card-top">
 
                 <span class="campaign-status">
@@ -165,26 +163,21 @@ function renderCampaigns(campaigns) {
                 </span>
 
                 <span class="campaign-members">
-                    ${campaign.role === "MASTER"
+                    ${campanha.role === "MASTER"
                         ? "Mestre"
                         : "Jogador"}
                 </span>
 
             </div>
 
-            <h2>
-                ${campaign.name}
-            </h2>
+            <h2></h2>
 
-            <p>
-                ${campaign.description ||
-                    "Sem descrição."}
-            </p>
+            <p></p>
 
             <div class="campaign-footer">
 
                 <span>
-                    ${campaign.role === "MASTER"
+                    ${campanha.role === "MASTER"
                         ? "Você é o mestre"
                         : "Você é jogador"}
                 </span>
@@ -192,7 +185,6 @@ function renderCampaigns(campaigns) {
                 <button
                     type="button"
                     class="enter-campaign-button"
-                    data-campaign-id="${campaign.id}"
                 >
                     ENTRAR
                 </button>
@@ -200,23 +192,32 @@ function renderCampaigns(campaigns) {
             </div>
         `;
 
-        const createCampaignButton =
-            campaignGrid.querySelector(".create-campaign");
+        cartaoCampanha.querySelector("h2").textContent =
+            campanha.name;
 
-        campaignGrid.insertBefore(
-            campaignCard,
-            createCampaignButton
+        cartaoCampanha.querySelector("p").textContent =
+            campanha.description || "Sem descrição.";
+
+        cartaoCampanha.querySelector(".enter-campaign-button")
+            .dataset.campaignId = campanha.id;
+
+        const botaoCriarCampanha =
+            gradeCampanhas.querySelector(".create-campaign");
+
+        gradeCampanhas.insertBefore(
+            cartaoCampanha,
+            botaoCriarCampanha
         );
     });
 }
 
-joinCampaignForm.addEventListener("submit", async (event) => {
-    event.preventDefault();
+formularioEntrarCampanha.addEventListener("submit", async (evento) => {
+    evento.preventDefault();
 
-    const inviteCode = inviteCodeInput.value.trim();
+    const codigoConvite = campoCodigoConvite.value.trim();
 
     try {
-        const response = await fetch(
+        const resposta = await fetch(
             "http://localhost:3000/api/campaigns/join",
             {
                 method: "POST",
@@ -225,71 +226,69 @@ joinCampaignForm.addEventListener("submit", async (event) => {
                     Authorization: `Bearer ${token}`
                 },
                 body: JSON.stringify({
-                    inviteCode
+                    inviteCode: codigoConvite
                 })
             }
         );
 
-        const data = await response.json();
+        const dados = await resposta.json();
 
-        if (!response.ok) {
+        if (!resposta.ok) {
             alert(
-                data.erro ||
+                dados.erro ||
                 "Não foi possível entrar na campanha."
             );
 
             return;
         }
 
-        alert(data.mensagem);
+        alert(dados.mensagem);
 
-        joinCampaignForm.reset();
+        formularioEntrarCampanha.reset();
+        modalEntrarCampanha.hidden = true;
 
-        joinCampaignModal.hidden = true;
+        carregarCampanhas();
 
-        loadCampaigns();
-
-    } catch (error) {
-        console.error("Erro ao entrar na campanha:", error);
+    } catch (erro) {
+        console.error("Erro ao entrar na campanha:", erro);
 
         alert("Não foi possível conectar ao servidor.");
     }
 });
 
-openCreateCampaignButton.addEventListener("click", () => {
-    createCampaignModal.hidden = false;
+botaoAbrirCriacaoCampanha.addEventListener("click", () => {
+    modalCriarCampanha.hidden = false;
 });
 
-closeCreateCampaignButton.addEventListener("click", () => {
-    createCampaignModal.hidden = true;
+botaoFecharCriacaoCampanha.addEventListener("click", () => {
+    modalCriarCampanha.hidden = true;
 });
 
-openJoinCampaignButton.addEventListener("click", () => {
-    joinCampaignModal.hidden = false;
+botaoAbrirEntradaCampanha.addEventListener("click", () => {
+    modalEntrarCampanha.hidden = false;
 });
 
-closeJoinCampaignButton.addEventListener("click", () => {
-    joinCampaignModal.hidden = true;
+botaoFecharEntradaCampanha.addEventListener("click", () => {
+    modalEntrarCampanha.hidden = true;
 });
 
-campaignGrid.addEventListener("click", (event) => {
-    const enterButton = event.target.closest(
+gradeCampanhas.addEventListener("click", (evento) => {
+    const botaoEntrar = evento.target.closest(
         ".enter-campaign-button"
     );
 
-    if (!enterButton) {
+    if (!botaoEntrar) {
         return;
     }
 
-    const campaignId =
-        enterButton.dataset.campaignId;
+    const idCampanha = botaoEntrar.dataset.campaignId;
 
     window.location.href =
-        `campaign.html?id=${campaignId}`;
+        `campaign.html?id=${idCampanha}`;
 });
 
-logoutButton.addEventListener("click", (event) => {
-    event.preventDefault();
+botaoSair.addEventListener("click", (evento) => {
+    evento.preventDefault();
 
     localStorage.removeItem("newworld_token");
 
