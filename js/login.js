@@ -1,10 +1,10 @@
-const formularioLogin = document.getElementById("login-form");
+const formularioLogin = document.getElementById("formulario-login");
 
 formularioLogin.addEventListener("submit", async (evento) => {
     evento.preventDefault();
 
     const email = document.getElementById("email").value;
-    const senha = document.getElementById("password").value;
+    const senha = document.getElementById("senha").value;
 
     try {
         const resposta = await fetch("http://localhost:3000/api/login", {
