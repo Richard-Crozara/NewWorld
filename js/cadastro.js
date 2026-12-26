@@ -1,12 +1,12 @@
-const formularioCadastro = document.getElementById("register-form");
+const formularioCadastro = document.getElementById("formulario-cadastro");
 
 formularioCadastro.addEventListener("submit", async (evento) => {
     evento.preventDefault();
 
-    const nomeUsuario = document.getElementById("name").value;
+    const nomeUsuario = document.getElementById("nome").value;
     const email = document.getElementById("email").value;
-    const senha = document.getElementById("password").value;
-    const confirmacaoSenha = document.getElementById("password-confirm").value;
+    const senha = document.getElementById("senha").value;
+    const confirmacaoSenha = document.getElementById("confirmacao-senha").value;
 
     if (senha !== confirmacaoSenha) {
         alert("As senhas não coincidem.");
