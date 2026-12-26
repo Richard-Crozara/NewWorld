@@ -23,13 +23,13 @@
    CABEÇALHO
    ========================= */
 
-.dashboard-header {
+.cabecalho-dashboard {
     max-width: 1100px;
 
     margin: 0 auto 45px;
 }
 
-.dashboard-overline {
+.rotulo-dashboard {
     display: block;
 
     margin-bottom: 10px;
@@ -41,7 +41,7 @@
     color: var(--cor-essencia-clara);
 }
 
-.dashboard-header h1 {
+.cabecalho-dashboard h1 {
     margin: 0;
 
     font-size: 38px;
@@ -53,7 +53,7 @@
     color: var(--cor-texto);
 }
 
-.dashboard-header p {
+.cabecalho-dashboard p {
     margin: 12px 0 0;
 
     font-size: 14px;
@@ -63,10 +63,10 @@
 
 
 /* =========================
-   GRID
+   GRADE DE CARTÕES
    ========================= */
 
-.campaign-grid {
+.grade-cartoes {
     max-width: 1100px;
 
     margin: 0 auto;
@@ -81,10 +81,10 @@
 
 
 /* =========================
-   CARD DA CAMPANHA
+   CARTÃO DE LISTAGEM
    ========================= */
 
-.campaign-card {
+.cartao-listagem {
     min-height: 230px;
 
     padding: 25px;
@@ -109,7 +109,7 @@
         transform 0.2s ease;
 }
 
-.campaign-card:hover {
+.cartao-listagem:hover {
     border-color: rgba(117, 103, 217, 0.55);
 
     box-shadow:
@@ -121,10 +121,10 @@
 
 
 /* =========================
-   PARTE SUPERIOR DO CARD
+   CABEÇALHO DO CARTÃO
    ========================= */
 
-.campaign-card-top {
+.cabecalho-cartao {
     display: flex;
 
     align-items: center;
@@ -133,7 +133,7 @@
     margin-bottom: 28px;
 }
 
-.campaign-status {
+.rotulo-cartao {
     padding: 5px 9px;
 
     border: 1px solid rgba(117, 103, 217, 0.45);
@@ -145,7 +145,7 @@
     color: var(--cor-essencia-clara);
 }
 
-.campaign-members {
+.papel-campanha {
     font-size: 10px;
 
     color: var(--cor-texto-secundario);
@@ -156,7 +156,7 @@
    CONTEÚDO
    ========================= */
 
-.campaign-card h2 {
+.cartao-listagem h2 {
     margin: 0;
 
     font-size: 21px;
@@ -166,7 +166,7 @@
     color: var(--cor-texto);
 }
 
-.campaign-card p {
+.cartao-listagem p {
     margin: 12px 0;
 
     font-size: 12px;
@@ -178,10 +178,10 @@
 
 
 /* =========================
-   RODAPÉ
+   RODAPÉ DO CARTÃO
    ========================= */
 
-.campaign-footer {
+.rodape-cartao {
     margin-top: auto;
 
     padding-top: 20px;
@@ -194,13 +194,13 @@
     border-top: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-.campaign-footer span {
+.rodape-cartao span {
     font-size: 10px;
 
     color: var(--cor-texto-secundario);
 }
 
-.campaign-footer button {
+.rodape-cartao button {
     padding: 8px 14px;
 
     border: 1px solid var(--cor-dourado);
@@ -223,8 +223,8 @@
    AÇÕES
    ========================= */
 
-.create-campaign,
-.join-campaign {
+.botao-criar-item,
+.botao-entrar-campanha {
     min-height: 230px;
 
     padding: 25px;
@@ -254,8 +254,8 @@
         color 0.2s ease;
 }
 
-.create-campaign:hover,
-.join-campaign:hover {
+.botao-criar-item:hover,
+.botao-entrar-campanha:hover {
     border-color: var(--cor-dourado);
 
     background:
@@ -264,14 +264,14 @@
     color: var(--cor-texto);
 }
 
-.create-symbol {
+.simbolo-criacao {
     font-size: 25px;
 
     color: var(--cor-dourado);
 }
 
-.create-campaign strong,
-.join-campaign strong {
+.botao-criar-item strong,
+.botao-entrar-campanha strong {
     font-size: 13px;
 
     font-weight: 500;
@@ -279,8 +279,8 @@
     letter-spacing: 1px;
 }
 
-.create-campaign span:last-child,
-.join-campaign span:last-child {
+.botao-criar-item span:last-child,
+.botao-entrar-campanha span:last-child {
     font-size: 11px;
 
     color: var(--cor-texto-secundario);
@@ -297,11 +297,11 @@
         padding: 45px 20px 70px;
     }
 
-    .dashboard-header h1 {
+    .cabecalho-dashboard h1 {
         font-size: 30px;
     }
 
-    .campaign-grid {
+    .grade-cartoes {
         grid-template-columns: 1fr;
     }
 
