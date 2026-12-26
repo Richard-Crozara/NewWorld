@@ -2,7 +2,7 @@
    PÁGINA DA CAMPANHA
    ========================= */
 
-.campaign-page {
+.pagina-campanha {
     min-height: calc(100vh - 72px);
 
     padding: 70px 50px 100px;
@@ -23,13 +23,13 @@
    CABEÇALHO DA CAMPANHA
    ========================= */
 
-.campaign-header {
+.cabecalho-campanha {
     max-width: 1100px;
 
     margin: 0 auto 35px;
 }
 
-.campaign-overline {
+.rotulo-campanha {
     display: block;
 
     margin-bottom: 10px;
@@ -41,7 +41,7 @@
     color: var(--cor-essencia-clara);
 }
 
-.campaign-header h1 {
+.cabecalho-campanha h1 {
     margin: 0;
 
     font-size: 42px;
@@ -53,7 +53,7 @@
     color: var(--cor-texto);
 }
 
-.campaign-header p {
+.cabecalho-campanha p {
     max-width: 700px;
 
     margin: 14px 0 0;
@@ -70,7 +70,7 @@
    ÁREA PRINCIPAL
    ========================= */
 
-.campaign-layout {
+.grade-campanha {
     max-width: 1100px;
 
     margin: 0 auto;
@@ -91,7 +91,7 @@
    PAINÉIS
    ========================= */
 
-.campaign-panel {
+.painel-campanha {
     padding: 28px;
 
     box-sizing: border-box;
@@ -106,7 +106,7 @@
     border: 1px solid var(--cor-borda);
 }
 
-.campaign-panel-overline {
+.rotulo-painel-campanha {
     display: block;
 
     margin-bottom: 10px;
@@ -118,7 +118,7 @@
     color: var(--cor-essencia-clara);
 }
 
-.campaign-panel h2 {
+.painel-campanha h2 {
     margin: 0;
 
     font-size: 22px;
@@ -128,7 +128,7 @@
     color: var(--cor-texto);
 }
 
-.campaign-panel p {
+.painel-campanha p {
     margin: 12px 0 0;
 
     font-size: 13px;
@@ -143,7 +143,7 @@
    ÁREA CENTRAL / EM BREVE
    ========================= */
 
-.campaign-content-placeholder {
+.espaco-conteudo-campanha {
     min-height: 330px;
 
     display: flex;
@@ -170,7 +170,7 @@
         );
 }
 
-.campaign-content-placeholder .placeholder-symbol {
+.espaco-conteudo-campanha .simbolo-espaco-reservado {
     margin-bottom: 18px;
 
     font-size: 32px;
@@ -178,7 +178,7 @@
     color: var(--cor-dourado);
 }
 
-.campaign-content-placeholder h2 {
+.espaco-conteudo-campanha h2 {
     margin: 0;
 
     font-size: 20px;
@@ -188,7 +188,7 @@
     color: var(--cor-texto);
 }
 
-.campaign-content-placeholder p {
+.espaco-conteudo-campanha p {
     max-width: 400px;
 
     margin: 12px 0 0;
@@ -205,7 +205,7 @@
    CÓDIGO DE CONVITE
    ========================= */
 
-.invite-section {
+.secao-convite {
     padding: 28px;
 
     box-sizing: border-box;
@@ -220,11 +220,11 @@
     border: 1px solid var(--cor-borda);
 }
 
-.invite-section .campaign-overline {
+.secao-convite .rotulo-campanha {
     margin-bottom: 10px;
 }
 
-.invite-section h2 {
+.secao-convite h2 {
     margin: 0;
 
     font-size: 21px;
@@ -234,7 +234,7 @@
     color: var(--cor-texto);
 }
 
-.invite-section p {
+.secao-convite p {
     margin: 12px 0 20px;
 
     font-size: 12px;
@@ -244,7 +244,7 @@
     color: var(--cor-texto-secundario);
 }
 
-.invite-code-box {
+.caixa-codigo-convite {
     display: flex;
 
     flex-direction: column;
@@ -252,7 +252,7 @@
     gap: 12px;
 }
 
-.invite-code-box strong {
+.caixa-codigo-convite strong {
     display: block;
 
     padding: 14px;
@@ -273,7 +273,7 @@
     letter-spacing: 3px;
 }
 
-.invite-code-box button {
+.caixa-codigo-convite button {
     width: 100%;
 
     padding: 11px 15px;
@@ -298,7 +298,7 @@
         box-shadow 0.2s ease;
 }
 
-.invite-code-box button:hover {
+.caixa-codigo-convite button:hover {
     background:
         rgba(201, 166, 97, 0.08);
 
@@ -306,11 +306,12 @@
         0 0 18px rgba(201, 166, 97, 0.08);
 }
 
+
 /* =========================
    PARTICIPANTES
    ========================= */
 
-.members-list {
+.lista-participantes {
     display: flex;
 
     flex-direction: column;
@@ -318,7 +319,7 @@
     gap: 10px;
 }
 
-.member-item {
+.item-participante {
     padding: 14px 16px;
 
     border: 1px solid rgba(255, 255, 255, 0.06);
@@ -327,7 +328,7 @@
         rgba(255, 255, 255, 0.02);
 }
 
-.member-info {
+.informacoes-participante {
     display: flex;
 
     align-items: center;
@@ -336,13 +337,13 @@
     gap: 15px;
 }
 
-.member-name {
+.nome-participante {
     font-size: 13px;
 
     color: var(--cor-texto);
 }
 
-.member-role {
+.papel-participante {
     padding: 4px 8px;
 
     border: 1px solid rgba(117, 103, 217, 0.35);
@@ -354,8 +355,8 @@
     letter-spacing: 1.5px;
 }
 
-.empty-message,
-.members-loading {
+.mensagem-vazia,
+.carregando-participantes {
     margin: 0;
 
     padding: 20px 0;
@@ -365,21 +366,22 @@
     color: var(--cor-texto-secundario);
 }
 
+
 /* =========================
    RESPONSIVIDADE
    ========================= */
 
 @media (max-width: 850px) {
 
-    .campaign-page {
+    .pagina-campanha {
         padding: 45px 20px 70px;
     }
 
-    .campaign-header h1 {
+    .cabecalho-campanha h1 {
         font-size: 32px;
     }
 
-    .campaign-layout {
+    .grade-campanha {
         grid-template-columns: 1fr;
     }
 
