@@ -284,7 +284,7 @@ gradeCampanhas.addEventListener("click", (evento) => {
     const idCampanha = botaoEntrar.dataset.idCampanha;
 
     window.location.href =
-        `campaign.html?id=${idCampanha}`;
+        `campanha.html?id=${idCampanha}`;
 });
 
 botaoSair.addEventListener("click", (evento) => {
