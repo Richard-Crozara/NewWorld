@@ -1,36 +1,35 @@
+const formularioCadastro = document.getElementById("register-form");
 
-const registerForm = document.getElementById("register-form");
+formularioCadastro.addEventListener("submit", async (evento) => {
+    evento.preventDefault();
 
-registerForm.addEventListener("submit", async (event) => {
-    event.preventDefault();
-
-    const username = document.getElementById("name").value;
+    const nomeUsuario = document.getElementById("name").value;
     const email = document.getElementById("email").value;
-    const password = document.getElementById("password").value;
-    const passwordConfirm = document.getElementById("password-confirm").value;
+    const senha = document.getElementById("password").value;
+    const confirmacaoSenha = document.getElementById("password-confirm").value;
 
-    if (password !== passwordConfirm) {
+    if (senha !== confirmacaoSenha) {
         alert("As senhas não coincidem.");
         return;
     }
 
     try {
-        const response = await fetch("http://localhost:3000/api/register", {
+        const resposta = await fetch("http://localhost:3000/api/register", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
-                username,
+                username: nomeUsuario,
                 email,
-                password
+                password: senha
             })
         });
 
-        const data = await response.json();
+        const dados = await resposta.json();
 
-        if (!response.ok) {
-            alert(data.erro || "Não foi possível criar a conta.");
+        if (!resposta.ok) {
+            alert(dados.erro || "Não foi possível criar a conta.");
             return;
         }
 
@@ -38,8 +37,8 @@ registerForm.addEventListener("submit", async (event) => {
 
         window.location.href = "login.html";
 
-    } catch (error) {
-        console.error("Erro ao registrar:", error);
+    } catch (erro) {
+        console.error("Erro ao registrar:", erro);
 
         alert("Não foi possível conectar ao servidor.");
     }
