@@ -91,13 +91,13 @@ function renderCharacters(characters) {
         const characterCard =
             document.createElement("article");
 
-        characterCard.classList.add("campaign-card");
+        characterCard.classList.add("cartao-listagem");
         characterCard.classList.add("character-card");
 
         characterCard.innerHTML = `
-            <div class="campaign-card-top">
+            <div class="cabecalho-cartao">
 
-                <span class="campaign-status">
+                <span class="rotulo-cartao">
                     PERSONAGEM
                 </span>
 
@@ -111,7 +111,7 @@ function renderCharacters(characters) {
                 Personagem em criação.
             </p>
 
-            <div class="campaign-footer">
+            <div class="rodape-cartao">
 
                 <span>
                     New World
