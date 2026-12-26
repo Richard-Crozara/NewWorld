@@ -1,41 +1,41 @@
 const token = localStorage.getItem("newworld_token");
 
-const usuarioLogado = document.getElementById("logged-user");
-const botaoSair = document.getElementById("logout-button");
-const gradeCampanhas = document.querySelector(".campaign-grid");
+const usuarioLogado = document.getElementById("usuario-logado");
+const botaoSair = document.getElementById("botao-sair");
+const gradeCampanhas = document.querySelector(".grade-cartoes");
 
 const botaoAbrirCriacaoCampanha =
-    document.getElementById("open-create-campaign");
+    document.getElementById("abrir-criacao-campanha");
 
 const modalCriarCampanha =
-    document.getElementById("create-campaign-modal");
+    document.getElementById("modal-criar-campanha");
 
 const botaoFecharCriacaoCampanha =
-    document.getElementById("close-create-campaign");
+    document.getElementById("fechar-criacao-campanha");
 
 const formularioCriarCampanha =
-    document.getElementById("create-campaign-form");
+    document.getElementById("formulario-criar-campanha");
 
 const campoNomeCampanha =
-    document.getElementById("campaign-name");
+    document.getElementById("nome-campanha");
 
 const campoDescricaoCampanha =
-    document.getElementById("campaign-description");
+    document.getElementById("descricao-campanha");
 
 const botaoAbrirEntradaCampanha =
-    document.getElementById("open-join-campaign");
+    document.getElementById("abrir-entrada-campanha");
 
 const modalEntrarCampanha =
-    document.getElementById("join-campaign-modal");
+    document.getElementById("modal-entrar-campanha");
 
 const botaoFecharEntradaCampanha =
-    document.getElementById("close-join-campaign");
+    document.getElementById("fechar-entrada-campanha");
 
 const formularioEntrarCampanha =
-    document.getElementById("join-campaign-form");
+    document.getElementById("formulario-entrar-campanha");
 
 const campoCodigoConvite =
-    document.getElementById("invite-code");
+    document.getElementById("codigo-convite");
 
 formularioCriarCampanha.addEventListener("submit", async (evento) => {
     evento.preventDefault();
@@ -144,7 +144,7 @@ async function carregarCampanhas() {
 
 function exibirCampanhas(campanhas) {
     const campanhasExistentes =
-        gradeCampanhas.querySelectorAll(".campaign-card");
+        gradeCampanhas.querySelectorAll(".cartao-listagem");
 
     campanhasExistentes.forEach((campanha) => {
         campanha.remove();
@@ -153,16 +153,16 @@ function exibirCampanhas(campanhas) {
     campanhas.forEach((campanha) => {
         const cartaoCampanha = document.createElement("article");
 
-        cartaoCampanha.classList.add("campaign-card");
+        cartaoCampanha.classList.add("cartao-listagem");
 
         cartaoCampanha.innerHTML = `
-            <div class="campaign-card-top">
+            <div class="cabecalho-cartao">
 
-                <span class="campaign-status">
+                <span class="rotulo-cartao">
                     ATIVA
                 </span>
 
-                <span class="campaign-members">
+                <span class="papel-campanha">
                     ${campanha.role === "MASTER"
                         ? "Mestre"
                         : "Jogador"}
@@ -174,7 +174,7 @@ function exibirCampanhas(campanhas) {
 
             <p></p>
 
-            <div class="campaign-footer">
+            <div class="rodape-cartao">
 
                 <span>
                     ${campanha.role === "MASTER"
@@ -184,7 +184,7 @@ function exibirCampanhas(campanhas) {
 
                 <button
                     type="button"
-                    class="enter-campaign-button"
+                    class="botao-acessar-campanha"
                 >
                     ENTRAR
                 </button>
@@ -198,11 +198,11 @@ function exibirCampanhas(campanhas) {
         cartaoCampanha.querySelector("p").textContent =
             campanha.description || "Sem descrição.";
 
-        cartaoCampanha.querySelector(".enter-campaign-button")
-            .dataset.campaignId = campanha.id;
+        cartaoCampanha.querySelector(".botao-acessar-campanha")
+            .dataset.idCampanha = campanha.id;
 
         const botaoCriarCampanha =
-            gradeCampanhas.querySelector(".create-campaign");
+            gradeCampanhas.querySelector(".botao-criar-item");
 
         gradeCampanhas.insertBefore(
             cartaoCampanha,
@@ -274,14 +274,14 @@ botaoFecharEntradaCampanha.addEventListener("click", () => {
 
 gradeCampanhas.addEventListener("click", (evento) => {
     const botaoEntrar = evento.target.closest(
-        ".enter-campaign-button"
+        ".botao-acessar-campanha"
     );
 
     if (!botaoEntrar) {
         return;
     }
 
-    const idCampanha = botaoEntrar.dataset.campaignId;
+    const idCampanha = botaoEntrar.dataset.idCampanha;
 
     window.location.href =
         `campaign.html?id=${idCampanha}`;
