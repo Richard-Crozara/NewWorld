@@ -1402,7 +1402,7 @@ Uma manifestação concedida por essas fontes não ocupa automaticamente uma pos
 
 #### 17.2.2. Disponibilidade das Magias
 
-As magias conhecidas encontram-se disponíveis para conjuração sempre que seus respectivos requisitos forem atendidos.
+As magias conhecidas encontram-se disponíveis para conjuração sempre que seus respectivos requisitos forem atendidos e respeitarem as regras de disponibilidade estabelecidas na subseção 17.2.4.
 
 O personagem não precisa selecionar diariamente um conjunto separado de magias para utilização.
 
@@ -1418,9 +1418,36 @@ A preparação de uma magia não ocupa uma posição adicional no limite de magi
 
 As regras da Ação Preparar permanecem aplicáveis conforme a subseção 16.1 deste capítulo e o Capítulo 7 — Combate.
 
+#### 17.2.4. Alterações no Limite de Magias Conhecidas
+
+O limite de magias conhecidas considera o modificador de Inteligência resultante do valor permanente do atributo.
+
+Modificações temporárias de Inteligência não alteram esse limite.
+
+Quando uma alteração permanente modificar o valor de Inteligência do personagem, seu limite de magias conhecidas deverá ser recalculado.
+
+Caso o novo limite seja inferior à quantidade de magias conhecidas, o personagem deverá escolher quais manifestações permanecerão disponíveis, respeitando o novo limite.
+
+As magias excedentes:
+
+- Permanecem registradas como parte do conhecimento adquirido pelo personagem.
+- Tornam-se indisponíveis para conjuração convencional.
+- Não são consideradas abandonadas exclusivamente pela redução do limite.
+- Não precisam ser reaprendidas caso recuperem sua disponibilidade.
+
+Enquanto a quantidade total de magias conhecidas for igual ou superior ao limite, o personagem não poderá acrescentar novas magias sem respeitar as regras de substituição.
+
+Quando o limite aumentar, as posições disponíveis poderão ser utilizadas para restaurar a disponibilidade de magias anteriormente excedentes.
+
+O personagem também poderá reorganizar suas magias disponíveis mediante uma oportunidade válida de desenvolvimento, respeitando as restrições estabelecidas na seção 17.3.
+
+A indisponibilidade de uma magia não concede automaticamente o direito de substituí-la livremente durante o combate ou após um descanso.
+
+As manifestações concedidas por características de classe, itens mágicos, Artefatos e outras fontes independentes continuam respeitando suas próprias regras de aquisição e contabilização.
+
 ### 17.3. Regra de Substituição
 
-Ao alcançar seu limite de magias conhecidas, o personagem não pode acrescentar uma nova magia sem liberar uma posição disponível.
+Quando a quantidade de magias conhecidas for igual ou superior ao limite do personagem, ele não poderá acrescentar uma nova magia sem liberar uma posição disponível, respeitando as regras da subseção 17.2.4.
 
 Diante de uma oportunidade válida de desenvolvimento, o personagem pode:
 
@@ -1431,7 +1458,7 @@ Diante de uma oportunidade válida de desenvolvimento, o personagem pode:
 
 Ao abandonar uma magia, o personagem deixa de mantê-la como parte de seu conhecimento mágico disponível para conjuração convencional.
 
-A magia abandonada libera uma posição no limite de magias conhecidas.
+O abandono reduz a quantidade de magias conhecidas, liberando uma posição quando houver capacidade disponível dentro do limite vigente.
 
 O abandono não concede automaticamente uma nova magia.
 
