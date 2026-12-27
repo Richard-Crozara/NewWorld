@@ -174,7 +174,7 @@ if (!token) {
 }
 
 if (!characterId) {
-    window.location.href = "characters.html";
+    window.location.href = "personagens.html";
 }
 
 
@@ -3200,7 +3200,7 @@ if (backButton) {
         () => {
 
             window.location.href =
-                "characters.html";
+                "personagens.html";
 
         }
     );
