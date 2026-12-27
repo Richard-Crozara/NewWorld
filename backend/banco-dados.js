@@ -1,8 +1,9 @@
+// Pool de conexões PostgreSQL. As variáveis de ambiente permanecem as mesmas.
 require("dotenv").config();
 
 const { Pool } = require("pg");
 
-const pool = new Pool({
+const conexoesBanco = new Pool({
     host: process.env.DB_HOST,
     port: process.env.DB_PORT,
     database: process.env.DB_NAME,
@@ -10,4 +11,4 @@ const pool = new Pool({
     password: process.env.DB_PASSWORD
 });
 
-module.exports = pool;
+module.exports = conexoesBanco;
