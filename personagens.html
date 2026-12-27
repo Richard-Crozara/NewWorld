@@ -48,7 +48,7 @@
             </a>
 
             <a
-                href="characters.html"
+                href="personagens.html"
                 class="nav-link active"
             >
                 Personagens
@@ -63,7 +63,7 @@
         <a
             href="#"
             class="login-link"
-            id="logout-button"
+            id="botao-sair"
         >
             Sair
         </a>
@@ -90,7 +90,7 @@
 
         <section
             class="grade-cartoes"
-            id="characters-grid"
+            id="grade-personagens"
         >
 
             <!-- Personagens reais aparecerão aqui -->
@@ -98,7 +98,7 @@
             <button
                 type="button"
                 class="botao-criar-item"
-                id="open-create-character"
+                id="abrir-criacao-personagem"
             >
 
                 <span class="simbolo-criacao">
@@ -123,7 +123,7 @@
 
     <div
         class="modal-formulario"
-        id="create-character-modal"
+        id="modal-criar-personagem"
         hidden
     >
 
@@ -132,7 +132,7 @@
             <button
                 type="button"
                 class="botao-fechar-modal-formulario"
-                id="close-create-character"
+                id="fechar-criacao-personagem"
                 aria-label="Fechar"
             >
                 ×
@@ -150,17 +150,17 @@
                 Dê um nome ao seu novo personagem.
             </p>
 
-            <form id="create-character-form">
+            <form id="formulario-criar-personagem">
 
                 <div class="campo-formulario">
 
-                    <label for="character-name">
+                    <label for="nome-personagem">
                         Nome do personagem
                     </label>
 
                     <input
                         type="text"
-                        id="character-name"
+                        id="nome-personagem"
                         maxlength="100"
                         required
                     >
@@ -181,7 +181,7 @@
     </div>
 
     <script src="js/app.js"></script>
-    <script src="js/characters.js"></script>
+    <script src="js/personagens.js"></script>
 
 </body>
 
