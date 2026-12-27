@@ -1,18 +1,19 @@
 // Cadastro, login e consulta do usuário autenticado.
-// As rotas, campos da API e consultas SQL mantêm os contratos existentes.
+// A API usa português; as consultas SQL mantêm o esquema atual.
 
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
 const conexoesBanco = require("../banco-dados");
+const { serializarUsuario } = require("../contratos/api");
 const obterUsuarioAutenticado = require("../autenticacao/verificar-token");
 
-// POST /api/register
+// POST /api/cadastro
 async function cadastrarUsuario(requisicao, resposta) {
     try {
         const {
-            username: nomeUsuario,
+            nome_usuario: nomeUsuario,
             email,
-            password: senha
+            senha
         } = requisicao.body;
 
         if (
@@ -72,7 +73,7 @@ async function cadastrarUsuario(requisicao, resposta) {
         return resposta.status(201).json({
             mensagem: "Usuário criado com sucesso!",
 
-            user: resultado.rows[0]
+            usuario: serializarUsuario(resultado.rows[0])
         });
     } catch (erro) {
         console.error(
@@ -99,7 +100,7 @@ async function realizarLogin(requisicao, resposta) {
     try {
         const {
             email,
-            password: senha
+            senha
         } = requisicao.body;
 
         if (
@@ -163,11 +164,11 @@ async function realizarLogin(requisicao, resposta) {
 
             token,
 
-            user: {
+            usuario: serializarUsuario({
                 id: usuario.id,
                 username: usuario.username,
                 email: usuario.email
-            }
+            })
         });
     } catch (erro) {
         console.error(
@@ -181,16 +182,16 @@ async function realizarLogin(requisicao, resposta) {
     }
 }
 
-// GET /api/me
+// GET /api/usuario-logado
 function consultarUsuarioLogado(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
         return resposta.status(200).json({
-            user: {
+            usuario: serializarUsuario({
                 id: usuarioAutenticado.id,
                 username: usuarioAutenticado.username
-            }
+            })
         });
     } catch (erro) {
         return resposta.status(401).json({

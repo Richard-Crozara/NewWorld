@@ -21,7 +21,7 @@ export function configurarAtaques(carregarArmas) {
         const elementoIdArma = document.getElementById("adicionar-ataque-id-arma");
         if (elementoIdArma) {
             elementoIdArma.value =
-                arma.weapon_id;
+                arma.arma_id;
         }
         secaoAdicionarAtaque.style.display =
             "block";
@@ -57,31 +57,31 @@ export function configurarAtaques(carregarArmas) {
                     return;
                 }
                 const corpo = {
-                    name: obterValor("adicionar-ataque-nome"),
-                    attack_type: obterValor("adicionar-ataque-tipo"),
-                    attribute_rule: obterValor("adicionar-ataque-regra-atributo"),
-                    damage_dice_count: Number(
+                    nome: obterValor("adicionar-ataque-nome"),
+                    tipo_ataque: obterValor("adicionar-ataque-tipo"),
+                    regra_atributo: obterValor("adicionar-ataque-regra-atributo"),
+                    quantidade_dados: Number(
                             obterValor("adicionar-ataque-quantidade-dados")
                         ),
-                    damage_dice_sides: Number(
+                    faces_dados: Number(
                             obterValor("adicionar-ataque-faces-dados")
                         ),
-                    damage_bonus: Number(
+                    bonus_dano: Number(
                             obterValor("adicionar-ataque-bonus-dano") || 0
                         ),
-                    damage_type: obterValor("adicionar-ataque-tipo-dano"),
-                    range_value: obterValor("adicionar-ataque-alcance")
+                    tipo_dano: obterValor("adicionar-ataque-tipo-dano"),
+                    alcance: obterValor("adicionar-ataque-alcance")
                             ? Number(
                                 obterValor("adicionar-ataque-alcance")
                             )
                             : null,
-                    is_proficient: obterMarcacao("adicionar-ataque-proficiente"),
-                    uses_attribute_for_damage: obterMarcacao("adicionar-ataque-usa-atributo-no-dano"),
-                    description: obterValor("adicionar-ataque-descricao")
+                    possui_proficiencia: obterMarcacao("adicionar-ataque-proficiente"),
+                    usa_atributo_no_dano: obterMarcacao("adicionar-ataque-usa-atributo-no-dano"),
+                    descricao: obterValor("adicionar-ataque-descricao")
                 };
                 try {
                     await requisitarApi(
-                        `/api/weapons/${idArma}/attacks`,
+                        `/api/armas/${idArma}/ataques`,
                         { method: "POST", body: JSON.stringify(corpo) },
                         "Erro ao adicionar ataque."
                     );
@@ -110,58 +110,58 @@ export function configurarAtaques(carregarArmas) {
         fecharFormulariosArmas();
         definirValor(
             "editar-ataque-id-arma",
-            arma.weapon_id
+            arma.arma_id
         );
         definirValor(
             "id-editar-ataque",
-            ataque.attack_id ||
+            ataque.ataque_id ||
             ataque.id
         );
         definirValor(
             "editar-ataque-nome",
-            ataque.attack_name ||
-            ataque.name
+            ataque.nome_ataque ||
+            ataque.nome
         );
         definirValor(
             "editar-ataque-tipo",
-            ataque.attack_type
+            ataque.tipo_ataque
         );
         definirValor(
             "editar-ataque-regra-atributo",
-            ataque.attribute_rule
+            ataque.regra_atributo
         );
         definirValor(
             "editar-ataque-quantidade-dados",
-            ataque.damage_dice_count
+            ataque.quantidade_dados
         );
         definirValor(
             "editar-ataque-faces-dados",
-            ataque.damage_dice_sides
+            ataque.faces_dados
         );
         definirValor(
             "editar-ataque-bonus-dano",
-            ataque.damage_bonus ?? 0
+            ataque.bonus_dano ?? 0
         );
         definirValor(
             "editar-ataque-tipo-dano",
-            ataque.damage_type
+            ataque.tipo_dano
         );
         definirValor(
             "editar-ataque-alcance",
-            ataque.range_value ?? ""
+            ataque.alcance ?? ""
         );
         definirMarcacao(
             "editar-ataque-proficiente",
-            ataque.is_proficient
+            ataque.possui_proficiencia
         );
         definirMarcacao(
             "editar-ataque-usa-atributo-no-dano",
-            ataque.uses_attribute_for_damage
+            ataque.usa_atributo_no_dano
         );
         definirValor(
             "editar-ataque-descricao",
-            ataque.attack_description ||
-            ataque.description ||
+            ataque.descricao_ataque ||
+            ataque.descricao ||
             ""
         );
         secaoEditarAtaque.style.display =
@@ -202,31 +202,31 @@ export function configurarAtaques(carregarArmas) {
                     return;
                 }
                 const corpo = {
-                    name: obterValor("editar-ataque-nome"),
-                    attack_type: obterValor("editar-ataque-tipo"),
-                    attribute_rule: obterValor("editar-ataque-regra-atributo"),
-                    damage_dice_count: Number(
+                    nome: obterValor("editar-ataque-nome"),
+                    tipo_ataque: obterValor("editar-ataque-tipo"),
+                    regra_atributo: obterValor("editar-ataque-regra-atributo"),
+                    quantidade_dados: Number(
                             obterValor("editar-ataque-quantidade-dados")
                         ),
-                    damage_dice_sides: Number(
+                    faces_dados: Number(
                             obterValor("editar-ataque-faces-dados")
                         ),
-                    damage_bonus: Number(
+                    bonus_dano: Number(
                             obterValor("editar-ataque-bonus-dano") || 0
                         ),
-                    damage_type: obterValor("editar-ataque-tipo-dano"),
-                    range_value: obterValor("editar-ataque-alcance")
+                    tipo_dano: obterValor("editar-ataque-tipo-dano"),
+                    alcance: obterValor("editar-ataque-alcance")
                             ? Number(
                                 obterValor("editar-ataque-alcance")
                             )
                             : null,
-                    is_proficient: obterMarcacao("editar-ataque-proficiente"),
-                    uses_attribute_for_damage: obterMarcacao("editar-ataque-usa-atributo-no-dano"),
-                    description: obterValor("editar-ataque-descricao")
+                    possui_proficiencia: obterMarcacao("editar-ataque-proficiente"),
+                    usa_atributo_no_dano: obterMarcacao("editar-ataque-usa-atributo-no-dano"),
+                    descricao: obterValor("editar-ataque-descricao")
                 };
                 try {
                     await requisitarApi(
-                        `/api/weapons/${idArma}/attacks/${idAtaque}`,
+                        `/api/armas/${idArma}/ataques/${idAtaque}`,
                         { method: "PUT", body: JSON.stringify(corpo) },
                         "Erro ao editar ataque."
                     );
@@ -249,15 +249,15 @@ export function configurarAtaques(carregarArmas) {
         arma,
         ataque
     ) {
-        const idAtaque = ataque.attack_id ||
+        const idAtaque = ataque.ataque_id ||
             ataque.id;
-        const confirmado = confirm(`Deseja realmente excluir o ataque "${ataque.attack_name || ataque.name}"?`);
+        const confirmado = confirm(`Deseja realmente excluir o ataque "${ataque.nome_ataque || ataque.nome}"?`);
         if (!confirmado) {
             return;
         }
         try {
             await requisitarApi(
-                `/api/weapons/${arma.weapon_id}/attacks/${idAtaque}`,
+                `/api/armas/${arma.arma_id}/ataques/${idAtaque}`,
                 { method: "DELETE" },
                 "Erro ao excluir ataque."
             );
@@ -281,15 +281,15 @@ export function configurarAtaques(carregarArmas) {
         elementoAtaque.className =
             "ataque-arma";
         const rotulosTiposAtaque = {
-            MELEE: "Corpo a corpo",
-            RANGED: "À distância",
-            THROWN: "Arremesso"
+            CORPO_A_CORPO: "Corpo a corpo",
+            A_DISTANCIA: "À distância",
+            ARREMESSO: "Arremesso"
         };
         const rotulosAtributos = {
-            STRENGTH: "Força",
-            DEXTERITY: "Destreza",
-            FINESSE: "Acuidade",
-            NONE: "Nenhum"
+            FORCA: "Força",
+            DESTREZA: "Destreza",
+            ACUIDADE: "Acuidade",
+            NENHUM: "Nenhum"
         };
         elementoAtaque.innerHTML = `
 
@@ -297,8 +297,8 @@ export function configurarAtaques(carregarArmas) {
 
                 <h4>
                     ${escaparHtml(
-                        ataque.attack_name ||
-                        ataque.name ||
+                        ataque.nome_ataque ||
+                        ataque.nome ||
                         "Ataque"
                     )}
                 </h4>
@@ -312,9 +312,9 @@ export function configurarAtaques(carregarArmas) {
                     <strong>Tipo:</strong>
                     ${escaparHtml(
                         rotulosTiposAtaque[
-                            ataque.attack_type
+                            ataque.tipo_ataque
                         ] ||
-                        ataque.attack_type ||
+                        ataque.tipo_ataque ||
                         "—"
                     )}
                 </p>
@@ -324,9 +324,9 @@ export function configurarAtaques(carregarArmas) {
                     <strong>Atributo:</strong>
                     ${escaparHtml(
                         rotulosAtributos[
-                            ataque.attribute_rule
+                            ataque.regra_atributo
                         ] ||
-                        ataque.attribute_rule ||
+                        ataque.regra_atributo ||
                         "—"
                     )}
                 </p>
@@ -334,14 +334,14 @@ export function configurarAtaques(carregarArmas) {
 
                 <p>
                     <strong>Dano:</strong>
-                    ${ataque.damage_dice_count || 1}d${ataque.damage_dice_sides || 1}
+                    ${ataque.quantidade_dados || 1}d${ataque.faces_dados || 1}
                     ${formatarBonus(
-                        ataque.damage_bonus || 0
+                        ataque.bonus_dano || 0
                     )}
                     ${
-                        ataque.damage_type
+                        ataque.tipo_dano
                             ? ` ${escaparHtml(
-                                ataque.damage_type
+                                ataque.tipo_dano
                             )}`
                             : ""
                     }
@@ -351,9 +351,9 @@ export function configurarAtaques(carregarArmas) {
                 <p>
                     <strong>Alcance:</strong>
                     ${
-                        ataque.range_value !== null &&
-                        ataque.range_value !== undefined
-                            ? `${ataque.range_value}`
+                        ataque.alcance !== null &&
+                        ataque.alcance !== undefined
+                            ? `${ataque.alcance}`
                             : "—"
                     }
                 </p>
@@ -362,7 +362,7 @@ export function configurarAtaques(carregarArmas) {
                 <p>
                     <strong>Proficiência:</strong>
                     ${
-                        ataque.is_proficient
+                        ataque.possui_proficiencia
                             ? "Sim"
                             : "Não"
                     }
@@ -370,12 +370,12 @@ export function configurarAtaques(carregarArmas) {
 
 
                 ${
-                    ataque.attack_description
+                    ataque.descricao_ataque
                         ? `
                             <p>
                                 <strong>Descrição:</strong>
                                 ${escaparHtml(
-                                    ataque.attack_description
+                                    ataque.descricao_ataque
                                 )}
                             </p>
                         `

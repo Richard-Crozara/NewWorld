@@ -53,33 +53,35 @@ export function configurarArmas(carregarArmas) {
             async evento => {
                 evento.preventDefault();
                 const corpo = {
-                    name: obterValor("nome-arma"),
-                    description: obterValor("descricao-arma"),
-                    attack_name: obterValor("nome-ataque-arma"),
-                    attack_type: obterValor("tipo-ataque-arma"),
-                    attribute_rule: obterValor("regra-atributo-arma"),
-                    damage_dice_count: Number(
-                            obterValor("quantidade-dados-arma")
-                        ),
-                    damage_dice_sides: Number(
-                            obterValor("faces-dados-arma")
-                        ),
-                    damage_bonus: Number(
-                            obterValor("bonus-dano-arma") || 0
-                        ),
-                    damage_type: obterValor("tipo-dano-arma"),
-                    range_value: obterValor("alcance-arma")
-                            ? Number(
-                                obterValor("alcance-arma")
-                            )
-                            : null,
-                    is_proficient: obterMarcacao("arma-proficiente"),
-                    uses_attribute_for_damage: obterMarcacao("arma-usa-atributo-no-dano"),
-                    attack_description: obterValor("descricao-ataque-arma")
+                    nome: obterValor("nome-arma"),
+                    descricao: obterValor("descricao-arma"),
+                    ataque_inicial: {
+                        nome: obterValor("nome-ataque-arma"),
+                        tipo_ataque: obterValor("tipo-ataque-arma"),
+                        regra_atributo: obterValor("regra-atributo-arma"),
+                        quantidade_dados: Number(
+                                obterValor("quantidade-dados-arma")
+                            ),
+                        faces_dados: Number(
+                                obterValor("faces-dados-arma")
+                            ),
+                        bonus_dano: Number(
+                                obterValor("bonus-dano-arma") || 0
+                            ),
+                        tipo_dano: obterValor("tipo-dano-arma"),
+                        alcance: obterValor("alcance-arma")
+                                ? Number(
+                                    obterValor("alcance-arma")
+                                )
+                                : null,
+                        possui_proficiencia: obterMarcacao("arma-proficiente"),
+                        usa_atributo_no_dano: obterMarcacao("arma-usa-atributo-no-dano"),
+                        descricao: obterValor("descricao-ataque-arma")
+                    }
                 };
                 try {
                     await requisitarApi(
-                        `/api/characters/${idPersonagem}/weapons`,
+                        `/api/personagens/${idPersonagem}/armas`,
                         { method: "POST", body: JSON.stringify(corpo) },
                         "Erro ao adicionar arma."
                     );
@@ -105,15 +107,15 @@ export function configurarArmas(carregarArmas) {
         fecharFormulariosArmas();
         definirValor(
             "id-editar-arma",
-            arma.weapon_id
+            arma.arma_id
         );
         definirValor(
             "editar-nome-arma",
-            arma.weapon_name
+            arma.nome_arma
         );
         definirValor(
             "editar-descricao-arma",
-            arma.weapon_description
+            arma.descricao_arma
         );
         secaoEditarArma.style.display =
             "block";
@@ -149,12 +151,12 @@ export function configurarArmas(carregarArmas) {
                     return;
                 }
                 const corpo = {
-                    name: obterValor("editar-nome-arma"),
-                    description: obterValor("editar-descricao-arma")
+                    nome: obterValor("editar-nome-arma"),
+                    descricao: obterValor("editar-descricao-arma")
                 };
                 try {
                     await requisitarApi(
-                        `/api/characters/${idPersonagem}/weapons/${idArma}`,
+                        `/api/personagens/${idPersonagem}/armas/${idArma}`,
                         { method: "PUT", body: JSON.stringify(corpo) },
                         "Erro ao editar arma."
                     );
@@ -174,13 +176,13 @@ export function configurarArmas(carregarArmas) {
 
     // EXCLUIR ARMA
     async function excluirArma(arma) {
-        const confirmado = confirm(`Deseja realmente excluir a arma "${arma.weapon_name}"?`);
+        const confirmado = confirm(`Deseja realmente excluir a arma "${arma.nome_arma}"?`);
         if (!confirmado) {
             return;
         }
         try {
             await requisitarApi(
-                `/api/characters/${idPersonagem}/weapons/${arma.weapon_id}`,
+                `/api/personagens/${idPersonagem}/armas/${arma.arma_id}`,
                 { method: "DELETE" },
                 "Erro ao excluir arma."
             );

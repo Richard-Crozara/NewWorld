@@ -14,7 +14,7 @@ formularioLogin.addEventListener("submit", async (evento) => {
             },
             body: JSON.stringify({
                 email,
-                password: senha
+                senha: senha
             })
         });
 

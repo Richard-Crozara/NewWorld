@@ -14,15 +14,15 @@ formularioCadastro.addEventListener("submit", async (evento) => {
     }
 
     try {
-        const resposta = await fetch("http://localhost:3000/api/register", {
+        const resposta = await fetch("http://localhost:3000/api/cadastro", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
-                username: nomeUsuario,
+                nome_usuario: nomeUsuario,
                 email,
-                password: senha
+                senha: senha
             })
         });
 

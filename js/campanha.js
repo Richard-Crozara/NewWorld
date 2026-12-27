@@ -40,7 +40,7 @@ if (!token) {
 async function carregarCampanha() {
     try {
         const resposta = await fetch(
-            `http://localhost:3000/api/campaigns/${idCampanha}`,
+            `http://localhost:3000/api/campanhas/${idCampanha}`,
             {
                 headers: {
                     Authorization: `Bearer ${token}`
@@ -60,20 +60,20 @@ async function carregarCampanha() {
             return;
         }
 
-        nomeCampanha.textContent = dados.campaign.name;
+        nomeCampanha.textContent = dados.campanha.nome;
 
         descricaoCampanha.textContent =
-            dados.campaign.description ||
+            dados.campanha.descricao ||
             "Sem descrição.";
 
         document.title =
-            `${dados.campaign.name} — New World`;
+            `${dados.campanha.nome} — New World`;
 
-        if (dados.campaign.role === "MASTER") {
+        if (dados.campanha.papel === "MESTRE") {
             secaoConvite.hidden = false;
 
             codigoConvite.textContent =
-                dados.campaign.invite_code;
+                dados.campanha.codigo_convite;
         }
 
     } catch (erro) {
@@ -88,7 +88,7 @@ async function carregarCampanha() {
 async function carregarParticipantes() {
     try {
         const resposta = await fetch(
-            `http://localhost:3000/api/campaigns/${idCampanha}/members`,
+            `http://localhost:3000/api/campanhas/${idCampanha}/participantes`,
             {
                 headers: {
                     Authorization: `Bearer ${token}`
@@ -105,7 +105,7 @@ async function carregarParticipantes() {
             );
         }
 
-        exibirParticipantes(dados.members);
+        exibirParticipantes(dados.participantes);
 
     } catch (erro) {
         console.error(
@@ -135,7 +135,7 @@ function exibirParticipantes(participantes) {
         elementoParticipante.classList.add("item-participante");
 
         const papel =
-            participante.role === "MASTER"
+            participante.papel === "MESTRE"
                 ? "MESTRE"
                 : "JOGADOR";
 
@@ -151,7 +151,7 @@ function exibirParticipantes(participantes) {
 
         elementoParticipante
             .querySelector(".nome-participante")
-            .textContent = participante.username;
+            .textContent = participante.nome_usuario;
 
         elementoParticipante
             .querySelector(".papel-participante")

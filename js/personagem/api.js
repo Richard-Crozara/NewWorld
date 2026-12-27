@@ -1,8 +1,8 @@
-// Comunicação com o backend. Rotas e campos da API ainda usam o contrato original.
+// Comunicação com o backend. Rotas e campos da API em português.
 
 import { token } from "./estado.js";
 
-// Ponto único de comunicação da ficha com o backend. Contrato atual preservado.
+// Ponto único de comunicação da ficha com o backend. O esquema do banco é tratado pelo backend.
 const URL_API = "http://localhost:3000";
 
 export async function requisitarApi(caminho, opcoes, mensagemPadrao) {

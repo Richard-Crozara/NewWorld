@@ -12,20 +12,17 @@ function obterModificadorAtributoArma(
     }
     const regra = String(regraAtributo).toUpperCase();
     if (
-        regra === "STRENGTH" ||
+        regra === "FORCA" ||
         regra === "FORÇA"
     ) {
-        return calcularModificador(personagem.strength);
+        return calcularModificador(personagem.forca);
     }
-    if (
-        regra === "DEXTERITY" ||
-        regra === "DESTREZA"
-    ) {
-        return calcularModificador(personagem.dexterity);
+    if (regra === "DESTREZA") {
+        return calcularModificador(personagem.destreza);
     }
-    if (regra === "FINESSE") {
-        const modificadorForca = calcularModificador(personagem.strength);
-        const modificadorDestreza = calcularModificador(personagem.dexterity);
+    if (regra === "ACUIDADE") {
+        const modificadorForca = calcularModificador(personagem.forca);
+        const modificadorDestreza = calcularModificador(personagem.destreza);
         return Math.max(
             modificadorForca,
             modificadorDestreza
@@ -43,17 +40,17 @@ export function rolarAtaqueArma(
     }
     const d20 = rolarDado(20);
     const modificadorAtributo = obterModificadorAtributoArma(
-            ataque.attribute_rule,
+            ataque.regra_atributo,
             personagemAtual
         );
-    const proficiencia = ataque.is_proficient
-            ? Number(personagemAtual.proficiency_bonus || 0)
+    const proficiencia = ataque.possui_proficiencia
+            ? Number(personagemAtual.bonus_proficiencia || 0)
             : 0;
     const total = d20 +
         modificadorAtributo +
         proficiencia;
     alert(
-        `${ataque.attack_name}\n\n` +
+        `${ataque.nome_ataque}\n\n` +
         `D20: ${d20}\n` +
         `Modificador: ${formatarBonus(
             modificadorAtributo
@@ -73,8 +70,8 @@ export function rolarDanoArma(
     if (!personagemAtual) {
         return;
     }
-    const quantidadeDados = Number(ataque.damage_dice_count || 1);
-    const facesDados = Number(ataque.damage_dice_sides || 1);
+    const quantidadeDados = Number(ataque.quantidade_dados || 1);
+    const facesDados = Number(ataque.faces_dados || 1);
     let totalDados = 0;
     for (
         let i = 0;
@@ -84,25 +81,25 @@ export function rolarDanoArma(
         totalDados +=
             rolarDado(facesDados);
     }
-    const bonusDano = Number(ataque.damage_bonus || 0);
+    const bonusDano = Number(ataque.bonus_dano || 0);
     let modificadorAtributo = 0;
     if (
-        ataque.uses_attribute_for_damage
+        ataque.usa_atributo_no_dano
     ) {
         modificadorAtributo =
             obterModificadorAtributoArma(
-                ataque.attribute_rule,
+                ataque.regra_atributo,
                 personagemAtual
             );
     }
     const total = totalDados +
         bonusDano +
         modificadorAtributo;
-    const tipoDano = ataque.damage_type
-            ? ` ${ataque.damage_type}`
+    const tipoDano = ataque.tipo_dano
+            ? ` ${ataque.tipo_dano}`
             : "";
     alert(
-        `${ataque.attack_name}\n\n` +
+        `${ataque.nome_ataque}\n\n` +
         `Dados: ${quantidadeDados}d${facesDados}\n` +
         `Resultado dos dados: ${totalDados}\n` +
         `Bônus: ${formatarBonus(

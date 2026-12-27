@@ -1,11 +1,15 @@
 // Cadastro, consulta, atualização e exclusão de armas.
-// As rotas, campos da API e consultas SQL mantêm os contratos existentes.
+// A API usa português; as consultas SQL mantêm o esquema atual.
 
 const conexoesBanco = require("../banco-dados");
+const { serializarArma, serializarLinhaArmaAtaque, serializarAtaque } = require("../contratos/api");
+const { validarDadosAtaque, inserirAtaque } = require("../servicos/ataques");
 const obterUsuarioAutenticado = require("../autenticacao/verificar-token");
 
-// POST /api/characters/:id/weapons
+// POST /api/personagens/:id/armas
 async function adicionarArma(requisicao, resposta) {
+    let cliente;
+    let transacaoAberta = false;
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
@@ -21,8 +25,9 @@ async function adicionarArma(requisicao, resposta) {
         }
 
         const {
-            name: nome,
-            description: descricao
+            nome,
+            descricao,
+            ataque_inicial: ataqueInicial
         } = requisicao.body;
 
         if (
@@ -34,12 +39,23 @@ async function adicionarArma(requisicao, resposta) {
             });
         }
 
+        // O ataque inicial é opcional para a API; quando enviado, é gravado junto à arma.
+        if (ataqueInicial != null) {
+            const erroValidacao = validarDadosAtaque(ataqueInicial);
+            if (erroValidacao) return resposta.status(400).json({ erro: erroValidacao });
+
+            cliente = await conexoesBanco.connect();
+            await cliente.query("BEGIN");
+            transacaoAberta = true;
+        }
+        const conexao = cliente || conexoesBanco;
+
         /* =========================
            VERIFICAR PERSONAGEM
            E PROPRIETÁRIO
         ========================= */
 
-        const resultadoPersonagem = await conexoesBanco.query(
+        const resultadoPersonagem = await conexao.query(
                 `SELECT id
                  FROM characters
                  WHERE id = $1
@@ -53,6 +69,10 @@ async function adicionarArma(requisicao, resposta) {
         if (
             resultadoPersonagem.rows.length === 0
         ) {
+            if (transacaoAberta) {
+                await cliente.query("ROLLBACK");
+                transacaoAberta = false;
+            }
             return resposta.status(404).json({
                 erro: "Personagem não encontrado."
             });
@@ -62,7 +82,7 @@ async function adicionarArma(requisicao, resposta) {
            CRIAR ARMA
         ========================= */
 
-        const resultadoArma = await conexoesBanco.query(
+        const resultadoArma = await conexao.query(
                 `INSERT INTO character_weapons (
                     character_id,
                     name,
@@ -80,12 +100,26 @@ async function adicionarArma(requisicao, resposta) {
                 ]
             );
 
+        let ataqueCriado;
+        if (transacaoAberta) {
+            const resultadoAtaque = await inserirAtaque(cliente, resultadoArma.rows[0].id, ataqueInicial);
+            if (!resultadoAtaque.rows[0]) throw new Error("O ataque inicial não foi gravado.");
+            ataqueCriado = serializarAtaque(resultadoAtaque.rows[0]);
+            await cliente.query("COMMIT");
+            transacaoAberta = false;
+        }
+
         return resposta.status(201).json({
             mensagem: "Arma adicionada com sucesso!",
 
-            weapon: resultadoArma.rows[0]
+            arma: serializarArma(resultadoArma.rows[0]),
+            ...(ataqueCriado ? { ataque_inicial: ataqueCriado } : {})
         });
     } catch (erro) {
+        if (transacaoAberta) {
+            try { await cliente.query("ROLLBACK"); }
+            catch (erroRollback) { console.error("Erro ao desfazer a criação da arma:", erroRollback); }
+        }
         console.error(
             "Erro ao adicionar arma:",
             erro
@@ -94,10 +128,12 @@ async function adicionarArma(requisicao, resposta) {
         return resposta.status(500).json({
             erro: "Não foi possível adicionar a arma."
         });
+    } finally {
+        if (cliente) cliente.release();
     }
 }
 
-// GET /api/characters/:id/weapons
+// GET /api/personagens/:id/armas
 async function listarArmas(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
@@ -172,7 +208,7 @@ async function listarArmas(requisicao, resposta) {
             );
 
         return resposta.status(200).json({
-            weapons: resultado.rows
+            armas: resultado.rows.map(serializarLinhaArmaAtaque)
         });
     } catch (erro) {
         console.error(
@@ -186,14 +222,14 @@ async function listarArmas(requisicao, resposta) {
     }
 }
 
-// PUT /api/characters/:id/weapons/:weaponId
+// PUT /api/personagens/:id/armas/:idArma
 async function atualizarArma(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
         const idPersonagem = parseInt(requisicao.params.id);
 
-        const idArma = parseInt(requisicao.params.weaponId);
+        const idArma = parseInt(requisicao.params.idArma);
 
         if (
             !Number.isInteger(idPersonagem) ||
@@ -214,8 +250,8 @@ async function atualizarArma(requisicao, resposta) {
         }
 
         const {
-            name: nome,
-            description: descricao
+            nome,
+            descricao
         } = requisicao.body;
 
         if (
@@ -280,7 +316,7 @@ async function atualizarArma(requisicao, resposta) {
         return resposta.status(200).json({
             mensagem: "Arma atualizada com sucesso!",
 
-            weapon: resultado.rows[0]
+            arma: serializarArma(resultado.rows[0])
         });
     } catch (erro) {
         console.error(
@@ -294,7 +330,7 @@ async function atualizarArma(requisicao, resposta) {
     }
 }
 
-// DELETE /api/characters/:id/weapons/:weaponId
+// DELETE /api/personagens/:id/armas/:idArma
 async function excluirArma(requisicao, resposta) {
     let cliente;
 
@@ -303,7 +339,7 @@ async function excluirArma(requisicao, resposta) {
 
         const idPersonagem = parseInt(requisicao.params.id);
 
-        const idArma = parseInt(requisicao.params.weaponId);
+        const idArma = parseInt(requisicao.params.idArma);
 
         if (
             !Number.isInteger(idPersonagem) ||

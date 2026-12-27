@@ -40,7 +40,7 @@ if (!token) {
 async function carregarPersonagens() {
     try {
         const resposta = await fetch(
-            "http://localhost:3000/api/characters",
+            "http://localhost:3000/api/personagens",
             {
                 headers: {
                     Authorization: `Bearer ${token}`
@@ -59,7 +59,7 @@ async function carregarPersonagens() {
             return;
         }
 
-        exibirPersonagens(dados.characters);
+        exibirPersonagens(dados.personagens);
 
     } catch (erro) {
         console.error(
@@ -126,7 +126,7 @@ function exibirPersonagens(personagens) {
         `;
 
         cartaoPersonagem.querySelector("h2").textContent =
-            personagem.name;
+            personagem.nome;
 
         cartaoPersonagem
             .querySelector(".botao-acessar-personagem")
@@ -154,7 +154,7 @@ formularioCriarPersonagem.addEventListener(
 
         try {
             const resposta = await fetch(
-                "http://localhost:3000/api/characters",
+                "http://localhost:3000/api/personagens",
                 {
                     method: "POST",
 
@@ -167,7 +167,7 @@ formularioCriarPersonagem.addEventListener(
                     },
 
                     body: JSON.stringify({
-                        name: nome
+                        nome: nome
                     })
                 }
             );

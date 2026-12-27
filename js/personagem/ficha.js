@@ -39,57 +39,57 @@ const botaoEditarPersonagem = document.getElementById("botao-editar-personagem")
 export async function carregarPersonagem() {
     try {
         const dados = await requisitarApi(
-            `/api/characters/${idPersonagem}`,
+            `/api/personagens/${idPersonagem}`,
             {},
             "Erro ao carregar personagem."
         );
-        definirPersonagemAtual(dados.character || dados);
+        definirPersonagemAtual(dados.personagem || dados);
 
         // INFORMAÇÕES BÁSICAS
         if (elementoNomePersonagem) {
             elementoNomePersonagem.textContent =
-                personagemAtual.name || "—";
+                personagemAtual.nome || "—";
         }
         if (elementoClassePersonagem) {
             elementoClassePersonagem.textContent =
-                personagemAtual.character_class || "—";
+                personagemAtual.classe || "—";
         }
         if (elementoNivelPersonagem) {
             elementoNivelPersonagem.textContent =
-                personagemAtual.level ?? 1;
+                personagemAtual.nivel ?? 1;
         }
         if (elementoAntecedentePersonagem) {
             elementoAntecedentePersonagem.textContent =
-                personagemAtual.background || "—";
+                personagemAtual.antecedente || "—";
         }
         if (elementoExperienciaPersonagem) {
             elementoExperienciaPersonagem.textContent =
-                personagemAtual.experience ?? 0;
+                personagemAtual.experiencia ?? 0;
         }
 
         // ATRIBUTOS
         const atributos = {
-            strength: {
+            forca: {
                 valor: elementoValorForca,
                 modificador: elementoModificadorForca
             },
-            dexterity: {
+            destreza: {
                 valor: elementoValorDestreza,
                 modificador: elementoModificadorDestreza
             },
-            constitution: {
+            constituicao: {
                 valor: elementoValorConstituicao,
                 modificador: elementoModificadorConstituicao
             },
-            intelligence: {
+            inteligencia: {
                 valor: elementoValorInteligencia,
                 modificador: elementoModificadorInteligencia
             },
-            wisdom: {
+            sabedoria: {
                 valor: elementoValorSabedoria,
                 modificador: elementoModificadorSabedoria
             },
-            charisma: {
+            carisma: {
                 valor: elementoValorCarisma,
                 modificador: elementoModificadorCarisma
             }
@@ -113,35 +113,35 @@ export async function carregarPersonagem() {
         // RECURSOS
         if (elementoVigorAtual) {
             elementoVigorAtual.textContent =
-                personagemAtual.current_hp ?? 0;
+                personagemAtual.vigor_atual ?? 0;
         }
         if (elementoVigorMaximo) {
             elementoVigorMaximo.textContent =
-                personagemAtual.max_hp ?? 0;
+                personagemAtual.vigor_maximo ?? 0;
         }
         if (elementoManaAtual) {
             elementoManaAtual.textContent =
-                personagemAtual.current_mana ?? 0;
+                personagemAtual.mana_atual ?? 0;
         }
         if (elementoManaMaxima) {
             elementoManaMaxima.textContent =
-                personagemAtual.max_mana ?? 0;
+                personagemAtual.mana_maxima ?? 0;
         }
         if (elementoClasseArmadura) {
             elementoClasseArmadura.textContent =
-                personagemAtual.armor_class ?? 0;
+                personagemAtual.classe_armadura ?? 0;
         }
         if (elementoBonusProficiencia) {
             elementoBonusProficiencia.textContent =
-                formatarBonus(personagemAtual.proficiency_bonus);
+                formatarBonus(personagemAtual.bonus_proficiencia);
         }
         if (elementoBonusIniciativa) {
             elementoBonusIniciativa.textContent =
-                formatarBonus(personagemAtual.initiative_bonus);
+                formatarBonus(personagemAtual.bonus_iniciativa);
         }
         if (elementoPercepcaoPassiva) {
             elementoPercepcaoPassiva.textContent =
-                personagemAtual.passive_perception ?? 0;
+                personagemAtual.percepcao_passiva ?? 0;
         }
 
         // SALVAGUARDAS
@@ -166,105 +166,105 @@ function abrirEdicaoPersonagem() {
     // INFORMAÇÕES BÁSICAS
     definirValor(
         "editar-classe-personagem",
-        personagemAtual.character_class
+        personagemAtual.classe
     );
     definirValor(
         "editar-nivel-personagem",
-        personagemAtual.level
+        personagemAtual.nivel
     );
     definirValor(
         "editar-antecedente-personagem",
-        personagemAtual.background
+        personagemAtual.antecedente
     );
     definirValor(
         "editar-experiencia-personagem",
-        personagemAtual.experience
+        personagemAtual.experiencia
     );
 
     // ATRIBUTOS
     definirValor(
         "editar-forca",
-        personagemAtual.strength
+        personagemAtual.forca
     );
     definirValor(
         "editar-destreza",
-        personagemAtual.dexterity
+        personagemAtual.destreza
     );
     definirValor(
         "editar-constituicao",
-        personagemAtual.constitution
+        personagemAtual.constituicao
     );
     definirValor(
         "editar-inteligencia",
-        personagemAtual.intelligence
+        personagemAtual.inteligencia
     );
     definirValor(
         "editar-sabedoria",
-        personagemAtual.wisdom
+        personagemAtual.sabedoria
     );
     definirValor(
         "editar-carisma",
-        personagemAtual.charisma
+        personagemAtual.carisma
     );
 
     // PROFICIÊNCIAS
     definirMarcacao(
         "editar-forca-proficiente",
-        personagemAtual.strength_proficient
+        personagemAtual.forca_proficiente
     );
     definirMarcacao(
         "editar-destreza-proficiente",
-        personagemAtual.dexterity_proficient
+        personagemAtual.destreza_proficiente
     );
     definirMarcacao(
         "editar-constituicao-proficiente",
-        personagemAtual.constitution_proficient
+        personagemAtual.constituicao_proficiente
     );
     definirMarcacao(
         "editar-inteligencia-proficiente",
-        personagemAtual.intelligence_proficient
+        personagemAtual.inteligencia_proficiente
     );
     definirMarcacao(
         "editar-sabedoria-proficiente",
-        personagemAtual.wisdom_proficient
+        personagemAtual.sabedoria_proficiente
     );
     definirMarcacao(
         "editar-carisma-proficiente",
-        personagemAtual.charisma_proficient
+        personagemAtual.carisma_proficiente
     );
 
     // RECURSOS
     definirValor(
         "editar-vigor-atual",
-        personagemAtual.current_hp
+        personagemAtual.vigor_atual
     );
     definirValor(
         "editar-vigor-maximo",
-        personagemAtual.max_hp
+        personagemAtual.vigor_maximo
     );
     definirValor(
         "editar-mana-atual",
-        personagemAtual.current_mana
+        personagemAtual.mana_atual
     );
     definirValor(
         "editar-mana-maxima",
-        personagemAtual.max_mana
+        personagemAtual.mana_maxima
     );
     definirValor(
         "editar-classe-armadura",
-        personagemAtual.armor_class
+        personagemAtual.classe_armadura
     );
     definirValor(
         "editar-bonus-proficiencia",
-        personagemAtual.proficiency_bonus
+        personagemAtual.bonus_proficiencia
     );
     definirValor(
         "editar-bonus-iniciativa",
-        personagemAtual.initiative_bonus
+        personagemAtual.bonus_iniciativa
     );
     definirValor(
         "editar-percepcao-passiva",
-        personagemAtual.passive_perception
+        personagemAtual.percepcao_passiva
     );
     secaoEditarPersonagem.style.display =
         "block";
@@ -305,66 +305,66 @@ export function configurarFicha() {
 
                 // CORPO EXATAMENTE COMPATÍVEL COM O PUT DO BACKEND
                 const corpo = {
-                    character_class: obterValor("editar-classe-personagem"),
-                    level: Number(
+                    classe: obterValor("editar-classe-personagem"),
+                    nivel: Number(
                             obterValor("editar-nivel-personagem")
                         ),
-                    background: obterValor("editar-antecedente-personagem"),
-                    experience: Number(
+                    antecedente: obterValor("editar-antecedente-personagem"),
+                    experiencia: Number(
                             obterValor("editar-experiencia-personagem")
                         ),
-                    strength: Number(
+                    forca: Number(
                             obterValor("editar-forca")
                         ),
-                    dexterity: Number(
+                    destreza: Number(
                             obterValor("editar-destreza")
                         ),
-                    constitution: Number(
+                    constituicao: Number(
                             obterValor("editar-constituicao")
                         ),
-                    intelligence: Number(
+                    inteligencia: Number(
                             obterValor("editar-inteligencia")
                         ),
-                    wisdom: Number(
+                    sabedoria: Number(
                             obterValor("editar-sabedoria")
                         ),
-                    charisma: Number(
+                    carisma: Number(
                             obterValor("editar-carisma")
                         ),
-                    strength_proficient: obterMarcacao("editar-forca-proficiente"),
-                    dexterity_proficient: obterMarcacao("editar-destreza-proficiente"),
-                    constitution_proficient: obterMarcacao("editar-constituicao-proficiente"),
-                    intelligence_proficient: obterMarcacao("editar-inteligencia-proficiente"),
-                    wisdom_proficient: obterMarcacao("editar-sabedoria-proficiente"),
-                    charisma_proficient: obterMarcacao("editar-carisma-proficiente"),
-                    current_hp: Number(
+                    forca_proficiente: obterMarcacao("editar-forca-proficiente"),
+                    destreza_proficiente: obterMarcacao("editar-destreza-proficiente"),
+                    constituicao_proficiente: obterMarcacao("editar-constituicao-proficiente"),
+                    inteligencia_proficiente: obterMarcacao("editar-inteligencia-proficiente"),
+                    sabedoria_proficiente: obterMarcacao("editar-sabedoria-proficiente"),
+                    carisma_proficiente: obterMarcacao("editar-carisma-proficiente"),
+                    vigor_atual: Number(
                             obterValor("editar-vigor-atual")
                         ),
-                    max_hp: Number(
+                    vigor_maximo: Number(
                             obterValor("editar-vigor-maximo")
                         ),
-                    current_mana: Number(
+                    mana_atual: Number(
                             obterValor("editar-mana-atual")
                         ),
-                    max_mana: Number(
+                    mana_maxima: Number(
                             obterValor("editar-mana-maxima")
                         ),
-                    armor_class: Number(
+                    classe_armadura: Number(
                             obterValor("editar-classe-armadura")
                         ),
-                    proficiency_bonus: Number(
+                    bonus_proficiencia: Number(
                             obterValor("editar-bonus-proficiencia")
                         ),
-                    initiative_bonus: Number(
+                    bonus_iniciativa: Number(
                             obterValor("editar-bonus-iniciativa")
                         ),
-                    passive_perception: Number(
+                    percepcao_passiva: Number(
                             obterValor("editar-percepcao-passiva")
                         )
                 };
                 try {
                     await requisitarApi(
-                        `/api/characters/${idPersonagem}`,
+                        `/api/personagens/${idPersonagem}`,
                         { method: "PUT", body: JSON.stringify(corpo) },
                         "Erro ao atualizar personagem."
                     );

@@ -1,5 +1,5 @@
 // Diagnóstico da conexão do backend com o banco de dados.
-// As rotas, campos da API e consultas SQL mantêm os contratos existentes.
+// A API usa português; as consultas SQL mantêm o esquema atual.
 
 const conexoesBanco = require("../banco-dados");
 
@@ -13,7 +13,7 @@ async function verificarConexaoBanco(requisicao, resposta) {
         return resposta.json({
             mensagem: "New World backend conectado ao PostgreSQL!",
 
-            horarioDoBanco: resultado.rows[0].now
+            horario_do_banco: resultado.rows[0].now
         });
     } catch (erro) {
         console.error(

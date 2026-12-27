@@ -1,15 +1,17 @@
 // Cadastro, consulta, atualização e exclusão dos ataques das armas.
-// As rotas, campos da API e consultas SQL mantêm os contratos existentes.
+// A API usa português; as consultas SQL mantêm o esquema atual.
 
 const conexoesBanco = require("../banco-dados");
+const { serializarAtaque, tipoAtaqueParaBanco, regraAtributoParaBanco } = require("../contratos/api");
+const { validarDadosAtaque, inserirAtaque } = require("../servicos/ataques");
 const obterUsuarioAutenticado = require("../autenticacao/verificar-token");
 
-// POST /api/weapons/:weaponId/attacks
+// POST /api/armas/:idArma/ataques
 async function adicionarAtaque(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
-        const idArma = parseInt(requisicao.params.weaponId);
+        const idArma = parseInt(requisicao.params.idArma);
 
         if (
             !Number.isInteger(idArma) ||
@@ -49,112 +51,17 @@ async function adicionarAtaque(requisicao, resposta) {
             });
         }
 
-        const {
-            name: nome,
-            attack_type: tipoAtaque,
-            attribute_rule: regraAtributo,
-
-            damage_dice_count: quantidadeDadosDano,
-            damage_dice_sides: facesDadosDano,
-
-            damage_type: tipoDano,
-            damage_bonus: bonusDano,
-
-            is_proficient: possuiProficiencia,
-
-            description: descricao,
-            range_value: alcance,
-
-            uses_attribute_for_damage: usaAtributoNoDano
-        } = requisicao.body;
-
-        if (
-            !nome ||
-            !nome.trim()
-        ) {
-            return resposta.status(400).json({
-                erro: "O nome do ataque é obrigatório."
-            });
+        const erroValidacao = validarDadosAtaque(requisicao.body);
+        if (erroValidacao) {
+            return resposta.status(400).json({ erro: erroValidacao });
         }
 
-        const quantidadeDados = Number(quantidadeDadosDano);
-
-        const facesDados = Number(facesDadosDano);
-
-        if (
-            !Number.isInteger(quantidadeDados) ||
-            quantidadeDados <= 0
-        ) {
-            return resposta.status(400).json({
-                erro: "Quantidade de dados inválida."
-            });
-        }
-
-        if (
-            !Number.isInteger(facesDados) ||
-            facesDados <= 0
-        ) {
-            return resposta.status(400).json({
-                erro: "Tipo de dado inválido."
-            });
-        }
-
-        const resultado = await conexoesBanco.query(
-                `INSERT INTO weapon_attacks (
-                        weapon_id,
-                        name,
-                        attack_type,
-                        attribute_rule,
-                        damage_dice_count,
-                        damage_dice_sides,
-                        damage_type,
-                        is_proficient,
-                        description,
-                        range_value,
-                        damage_bonus,
-                        uses_attribute_for_damage
-                    )
-                    VALUES (
-                        $1, $2, $3, $4,
-                        $5, $6, $7, $8,
-                        $9, $10, $11, $12
-                    )
-                    RETURNING *`,
-                [
-                    idArma,
-
-                    nome.trim(),
-
-                    tipoAtaque?.trim() ||
-                        null,
-
-                    regraAtributo?.trim() ||
-                        null,
-
-                    quantidadeDados,
-
-                    facesDados,
-
-                    tipoDano?.trim() ||
-                        null,
-
-                    Boolean(possuiProficiencia),
-
-                    descricao?.trim() ||
-                        null,
-
-                    Number(alcance) || 0,
-
-                    Number(bonusDano) || 0,
-
-                    Boolean(usaAtributoNoDano)
-                ]
-            );
+        const resultado = await inserirAtaque(conexoesBanco, idArma, requisicao.body);
 
         return resposta.status(201).json({
             mensagem: "Ataque adicionado com sucesso!",
 
-            attack: resultado.rows[0]
+            ataque: serializarAtaque(resultado.rows[0])
         });
     } catch (erro) {
         console.error(
@@ -168,12 +75,12 @@ async function adicionarAtaque(requisicao, resposta) {
     }
 }
 
-// GET /api/weapons/:weaponId/attacks
+// GET /api/armas/:idArma/ataques
 async function listarAtaques(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
-        const idArma = parseInt(requisicao.params.weaponId);
+        const idArma = parseInt(requisicao.params.idArma);
 
         if (
             !Number.isInteger(idArma) ||
@@ -235,7 +142,7 @@ async function listarAtaques(requisicao, resposta) {
             );
 
         return resposta.status(200).json({
-            attacks: resultado.rows
+            ataques: resultado.rows.map(serializarAtaque)
         });
     } catch (erro) {
         console.error(
@@ -249,14 +156,14 @@ async function listarAtaques(requisicao, resposta) {
     }
 }
 
-// PUT /api/weapons/:weaponId/attacks/:attackId
+// PUT /api/armas/:idArma/ataques/:idAtaque
 async function atualizarAtaque(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
-        const idArma = parseInt(requisicao.params.weaponId);
+        const idArma = parseInt(requisicao.params.idArma);
 
-        const idAtaque = parseInt(requisicao.params.attackId);
+        const idAtaque = parseInt(requisicao.params.idAtaque);
 
         if (
             !Number.isInteger(idArma) ||
@@ -277,17 +184,17 @@ async function atualizarAtaque(requisicao, resposta) {
         }
 
         const {
-            name: nome,
-            attack_type: tipoAtaque,
-            attribute_rule: regraAtributo,
-            damage_dice_count: quantidadeDadosDano,
-            damage_dice_sides: facesDadosDano,
-            damage_type: tipoDano,
-            is_proficient: possuiProficiencia,
-            description: descricao,
-            range_value: alcance,
-            damage_bonus: bonusDano,
-            uses_attribute_for_damage: usaAtributoNoDano
+            nome,
+            tipo_ataque: tipoAtaque,
+            regra_atributo: regraAtributo,
+            quantidade_dados: quantidadeDadosDano,
+            faces_dados: facesDadosDano,
+            tipo_dano: tipoDano,
+            possui_proficiencia: possuiProficiencia,
+            descricao,
+            alcance,
+            bonus_dano: bonusDano,
+            usa_atributo_no_dano: usaAtributoNoDano
         } = requisicao.body;
 
         if (
@@ -328,11 +235,9 @@ async function atualizarAtaque(requisicao, resposta) {
                 [
                     nome.trim(),
 
-                    tipoAtaque?.trim() ||
-                        null,
+                    tipoAtaqueParaBanco(tipoAtaque),
 
-                    regraAtributo?.trim() ||
-                        null,
+                    regraAtributoParaBanco(regraAtributo),
 
                     Number(quantidadeDadosDano),
 
@@ -369,7 +274,7 @@ async function atualizarAtaque(requisicao, resposta) {
         return resposta.status(200).json({
             mensagem: "Ataque atualizado com sucesso!",
 
-            attack: resultado.rows[0]
+            ataque: serializarAtaque(resultado.rows[0])
         });
     } catch (erro) {
         console.error(
@@ -383,14 +288,14 @@ async function atualizarAtaque(requisicao, resposta) {
     }
 }
 
-// DELETE /api/weapons/:weaponId/attacks/:attackId
+// DELETE /api/armas/:idArma/ataques/:idAtaque
 async function excluirAtaque(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
-        const idArma = parseInt(requisicao.params.weaponId);
+        const idArma = parseInt(requisicao.params.idArma);
 
-        const idAtaque = parseInt(requisicao.params.attackId);
+        const idAtaque = parseInt(requisicao.params.idAtaque);
 
         const resultado = await conexoesBanco.query(
                 `DELETE FROM weapon_attacks wa

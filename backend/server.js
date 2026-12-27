@@ -23,28 +23,28 @@ aplicacao.use(cors({
 
 aplicacao.use(express.json());
 
-// Registro das rotas (mesma ordem e mesmos caminhos da API original).
+// Registro das rotas (nomes em português, mantendo a ordem e os métodos).
 aplicacao.get("/", sistema.verificarConexaoBanco);
-aplicacao.post("/api/register", usuarios.cadastrarUsuario);
+aplicacao.post("/api/cadastro", usuarios.cadastrarUsuario);
 aplicacao.post("/api/login", usuarios.realizarLogin);
-aplicacao.get("/api/me", usuarios.consultarUsuarioLogado);
-aplicacao.post("/api/campaigns", campanhas.criarCampanha);
-aplicacao.get("/api/campaigns", campanhas.listarCampanhas);
-aplicacao.get("/api/campaigns/:id", campanhas.buscarCampanha);
-aplicacao.post("/api/campaigns/join", campanhas.entrarCampanha);
-aplicacao.get("/api/campaigns/:id/members", campanhas.listarParticipantes);
-aplicacao.get("/api/characters", personagens.listarPersonagens);
-aplicacao.post("/api/characters", personagens.criarPersonagem);
-aplicacao.get("/api/characters/:id", personagens.buscarPersonagem);
-aplicacao.put("/api/characters/:id", personagens.atualizarPersonagem);
-aplicacao.post("/api/characters/:id/weapons", armas.adicionarArma);
-aplicacao.get("/api/characters/:id/weapons", armas.listarArmas);
-aplicacao.post("/api/weapons/:weaponId/attacks", ataques.adicionarAtaque);
-aplicacao.get("/api/weapons/:weaponId/attacks", ataques.listarAtaques);
-aplicacao.put("/api/characters/:id/weapons/:weaponId", armas.atualizarArma);
-aplicacao.delete("/api/characters/:id/weapons/:weaponId", armas.excluirArma);
-aplicacao.put("/api/weapons/:weaponId/attacks/:attackId", ataques.atualizarAtaque);
-aplicacao.delete("/api/weapons/:weaponId/attacks/:attackId", ataques.excluirAtaque);
+aplicacao.get("/api/usuario-logado", usuarios.consultarUsuarioLogado);
+aplicacao.post("/api/campanhas", campanhas.criarCampanha);
+aplicacao.get("/api/campanhas", campanhas.listarCampanhas);
+aplicacao.get("/api/campanhas/:id", campanhas.buscarCampanha);
+aplicacao.post("/api/campanhas/entrar", campanhas.entrarCampanha);
+aplicacao.get("/api/campanhas/:id/participantes", campanhas.listarParticipantes);
+aplicacao.get("/api/personagens", personagens.listarPersonagens);
+aplicacao.post("/api/personagens", personagens.criarPersonagem);
+aplicacao.get("/api/personagens/:id", personagens.buscarPersonagem);
+aplicacao.put("/api/personagens/:id", personagens.atualizarPersonagem);
+aplicacao.post("/api/personagens/:id/armas", armas.adicionarArma);
+aplicacao.get("/api/personagens/:id/armas", armas.listarArmas);
+aplicacao.post("/api/armas/:idArma/ataques", ataques.adicionarAtaque);
+aplicacao.get("/api/armas/:idArma/ataques", ataques.listarAtaques);
+aplicacao.put("/api/personagens/:id/armas/:idArma", armas.atualizarArma);
+aplicacao.delete("/api/personagens/:id/armas/:idArma", armas.excluirArma);
+aplicacao.put("/api/armas/:idArma/ataques/:idAtaque", ataques.atualizarAtaque);
+aplicacao.delete("/api/armas/:idArma/ataques/:idAtaque", ataques.excluirAtaque);
 
 aplicacao.listen(PORTA, () => {
     console.log(`Servidor rodando em http://localhost:${PORTA}`);

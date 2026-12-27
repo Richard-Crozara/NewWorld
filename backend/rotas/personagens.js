@@ -1,10 +1,11 @@
 // Criação, consulta e atualização de fichas de personagem.
-// As rotas, campos da API e consultas SQL mantêm os contratos existentes.
+// A API usa português; as consultas SQL mantêm o esquema atual.
 
 const conexoesBanco = require("../banco-dados");
+const { serializarPersonagem } = require("../contratos/api");
 const obterUsuarioAutenticado = require("../autenticacao/verificar-token");
 
-// GET /api/characters
+// GET /api/personagens
 async function listarPersonagens(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
@@ -27,7 +28,7 @@ async function listarPersonagens(requisicao, resposta) {
             );
 
         return resposta.status(200).json({
-            characters: resultado.rows
+            personagens: resultado.rows.map(serializarPersonagem)
         });
     } catch (erro) {
         console.error(
@@ -41,7 +42,7 @@ async function listarPersonagens(requisicao, resposta) {
     }
 }
 
-// POST /api/characters
+// POST /api/personagens
 async function criarPersonagem(requisicao, resposta) {
     let cliente;
 
@@ -49,7 +50,7 @@ async function criarPersonagem(requisicao, resposta) {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
         const {
-            name: nome
+            nome
         } = requisicao.body;
 
         if (
@@ -130,7 +131,7 @@ async function criarPersonagem(requisicao, resposta) {
         return resposta.status(201).json({
             mensagem: "Personagem criado com sucesso!",
 
-            character: personagem
+            personagem: serializarPersonagem(personagem)
         });
     } catch (erro) {
         if (cliente) {
@@ -152,7 +153,7 @@ async function criarPersonagem(requisicao, resposta) {
     }
 }
 
-// GET /api/characters/:id
+// GET /api/personagens/:id
 async function buscarPersonagem(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
@@ -261,7 +262,7 @@ async function buscarPersonagem(requisicao, resposta) {
         }
 
         return resposta.status(200).json({
-            character: resultado.rows[0]
+            personagem: serializarPersonagem(resultado.rows[0])
         });
     } catch (erro) {
         console.error(
@@ -275,7 +276,7 @@ async function buscarPersonagem(requisicao, resposta) {
     }
 }
 
-// PUT /api/characters/:id
+// PUT /api/personagens/:id
 async function atualizarPersonagem(requisicao, resposta) {
     let cliente;
 
@@ -294,35 +295,35 @@ async function atualizarPersonagem(requisicao, resposta) {
         }
 
         const {
-            character_class: classePersonagem,
-            level: nivel,
-            background: antecedente,
-            experience: experiencia,
+            classe: classePersonagem,
+            nivel,
+            antecedente,
+            experiencia,
 
-            strength: forca,
-            dexterity: destreza,
-            constitution: constituicao,
-            intelligence: inteligencia,
-            wisdom: sabedoria,
-            charisma: carisma,
+            forca,
+            destreza,
+            constituicao,
+            inteligencia,
+            sabedoria,
+            carisma,
 
-            strength_proficient: forcaProficiente,
-            dexterity_proficient: destrezaProficiente,
-            constitution_proficient: constituicaoProficiente,
-            intelligence_proficient: inteligenciaProficiente,
-            wisdom_proficient: sabedoriaProficiente,
-            charisma_proficient: carismaProficiente,
+            forca_proficiente: forcaProficiente,
+            destreza_proficiente: destrezaProficiente,
+            constituicao_proficiente: constituicaoProficiente,
+            inteligencia_proficiente: inteligenciaProficiente,
+            sabedoria_proficiente: sabedoriaProficiente,
+            carisma_proficiente: carismaProficiente,
 
-            current_hp: vigorAtual,
-            max_hp: vigorMaximo,
+            vigor_atual: vigorAtual,
+            vigor_maximo: vigorMaximo,
 
-            current_mana: manaAtual,
-            max_mana: manaMaxima,
+            mana_atual: manaAtual,
+            mana_maxima: manaMaxima,
 
-            armor_class: classeArmadura,
-            proficiency_bonus: bonusProficiencia,
-            initiative_bonus: bonusIniciativa,
-            passive_perception: percepcaoPassiva
+            classe_armadura: classeArmadura,
+            bonus_proficiencia: bonusProficiencia,
+            bonus_iniciativa: bonusIniciativa,
+            percepcao_passiva: percepcaoPassiva
         } = requisicao.body;
 
         cliente =

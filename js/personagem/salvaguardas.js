@@ -16,9 +16,9 @@ function rolarSalvaguarda(nomeAtributo) {
     }
     const valorAtributo = Number(personagemAtual[nomeAtributo] || 0);
     const proficiente = personagemAtual[
-            `${nomeAtributo}_proficient`
+            `${nomeAtributo}_proficiente`
         ] === true;
-    const bonusProficiencia = Number(personagemAtual.proficiency_bonus || 0);
+    const bonusProficiencia = Number(personagemAtual.bonus_proficiencia || 0);
     const modificador = calcularModificador(valorAtributo);
     const bonus = proficiente
             ? modificador + bonusProficiencia
@@ -26,12 +26,12 @@ function rolarSalvaguarda(nomeAtributo) {
     const d20 = Math.floor(Math.random() * 20) + 1;
     const total = d20 + bonus;
     const nomesAtributos = {
-        strength: "Força",
-        dexterity: "Destreza",
-        constitution: "Constituição",
-        intelligence: "Inteligência",
-        wisdom: "Sabedoria",
-        charisma: "Carisma"
+        forca: "Força",
+        destreza: "Destreza",
+        constituicao: "Constituição",
+        inteligencia: "Inteligência",
+        sabedoria: "Sabedoria",
+        carisma: "Carisma"
     };
     let mensagem = `${nomesAtributos[nomeAtributo] || nomeAtributo}\n\n`;
     if (d20 === 20) {
@@ -55,31 +55,31 @@ export function atualizarSalvaguardas() {
     if (!personagemAtual) {
         return;
     }
-    const bonusProficiencia = Number(personagemAtual.proficiency_bonus || 0);
+    const bonusProficiencia = Number(personagemAtual.bonus_proficiencia || 0);
     const salvaguardas = {
-        strength: {
+        forca: {
             elemento: elementoSalvaguardaForca,
-            proficiente: personagemAtual.strength_proficient
+            proficiente: personagemAtual.forca_proficiente
         },
-        dexterity: {
+        destreza: {
             elemento: elementoSalvaguardaDestreza,
-            proficiente: personagemAtual.dexterity_proficient
+            proficiente: personagemAtual.destreza_proficiente
         },
-        constitution: {
+        constituicao: {
             elemento: elementoSalvaguardaConstituicao,
-            proficiente: personagemAtual.constitution_proficient
+            proficiente: personagemAtual.constituicao_proficiente
         },
-        intelligence: {
+        inteligencia: {
             elemento: elementoSalvaguardaInteligencia,
-            proficiente: personagemAtual.intelligence_proficient
+            proficiente: personagemAtual.inteligencia_proficiente
         },
-        wisdom: {
+        sabedoria: {
             elemento: elementoSalvaguardaSabedoria,
-            proficiente: personagemAtual.wisdom_proficient
+            proficiente: personagemAtual.sabedoria_proficiente
         },
-        charisma: {
+        carisma: {
             elemento: elementoSalvaguardaCarisma,
-            proficiente: personagemAtual.charisma_proficient
+            proficiente: personagemAtual.carisma_proficiente
         }
     };
     Object.entries(salvaguardas)

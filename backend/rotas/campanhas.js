@@ -1,10 +1,11 @@
 // Criação, consulta, ingresso e participantes de campanhas.
-// As rotas, campos da API e consultas SQL mantêm os contratos existentes.
+// A API usa português; as consultas SQL mantêm o esquema atual.
 
 const conexoesBanco = require("../banco-dados");
+const { serializarCampanha, serializarParticipante } = require("../contratos/api");
 const obterUsuarioAutenticado = require("../autenticacao/verificar-token");
 
-// POST /api/campaigns
+// POST /api/campanhas
 async function criarCampanha(requisicao, resposta) {
     let cliente;
 
@@ -12,8 +13,8 @@ async function criarCampanha(requisicao, resposta) {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
         const {
-            name: nome,
-            description: descricao
+            nome,
+            descricao
         } = requisicao.body;
 
         if (
@@ -81,7 +82,7 @@ async function criarCampanha(requisicao, resposta) {
         return resposta.status(201).json({
             mensagem: "Campanha criada com sucesso!",
 
-            campaign: campanha
+            campanha: serializarCampanha(campanha)
         });
     } catch (erro) {
         if (cliente) {
@@ -103,7 +104,7 @@ async function criarCampanha(requisicao, resposta) {
     }
 }
 
-// GET /api/campaigns
+// GET /api/campanhas
 async function listarCampanhas(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
@@ -132,7 +133,7 @@ async function listarCampanhas(requisicao, resposta) {
             );
 
         return resposta.status(200).json({
-            campaigns: resultado.rows
+            campanhas: resultado.rows.map(serializarCampanha)
         });
     } catch (erro) {
         console.error(
@@ -146,7 +147,7 @@ async function listarCampanhas(requisicao, resposta) {
     }
 }
 
-// GET /api/campaigns/:id
+// GET /api/campanhas/:id
 async function buscarCampanha(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
@@ -195,7 +196,7 @@ async function buscarCampanha(requisicao, resposta) {
         }
 
         return resposta.status(200).json({
-            campaign: resultado.rows[0]
+            campanha: serializarCampanha(resultado.rows[0])
         });
     } catch (erro) {
         console.error(
@@ -209,13 +210,13 @@ async function buscarCampanha(requisicao, resposta) {
     }
 }
 
-// POST /api/campaigns/join
+// POST /api/campanhas/entrar
 async function entrarCampanha(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
 
         const {
-            inviteCode: codigoConvite
+            codigo_convite: codigoConvite
         } = requisicao.body;
 
         if (
@@ -287,10 +288,10 @@ async function entrarCampanha(requisicao, resposta) {
         return resposta.status(200).json({
             mensagem: "Você entrou na campanha com sucesso!",
 
-            campaign: {
+            campanha: serializarCampanha({
                 id: campanha.id,
                 name: campanha.name
-            }
+            })
         });
     } catch (erro) {
         console.error(
@@ -304,7 +305,7 @@ async function entrarCampanha(requisicao, resposta) {
     }
 }
 
-// GET /api/campaigns/:id/members
+// GET /api/campanhas/:id/participantes
 async function listarParticipantes(requisicao, resposta) {
     try {
         const usuarioAutenticado = obterUsuarioAutenticado(requisicao);
@@ -366,7 +367,7 @@ async function listarParticipantes(requisicao, resposta) {
             );
 
         return resposta.status(200).json({
-            members: resultadoParticipantes.rows
+            participantes: resultadoParticipantes.rows.map(serializarParticipante)
         });
     } catch (erro) {
         console.error(

@@ -45,7 +45,7 @@ formularioCriarCampanha.addEventListener("submit", async (evento) => {
 
     try {
         const resposta = await fetch(
-            "http://localhost:3000/api/campaigns",
+            "http://localhost:3000/api/campanhas",
             {
                 method: "POST",
                 headers: {
@@ -53,8 +53,8 @@ formularioCriarCampanha.addEventListener("submit", async (evento) => {
                     Authorization: `Bearer ${token}`
                 },
                 body: JSON.stringify({
-                    name: nome,
-                    description: descricao
+                    nome: nome,
+                    descricao: descricao
                 })
             }
         );
@@ -93,7 +93,7 @@ if (!token) {
 
 async function carregarUsuario() {
     try {
-        const resposta = await fetch("http://localhost:3000/api/me", {
+        const resposta = await fetch("http://localhost:3000/api/usuario-logado", {
             headers: {
                 Authorization: `Bearer ${token}`
             }
@@ -108,7 +108,7 @@ async function carregarUsuario() {
         const dados = await resposta.json();
 
         usuarioLogado.textContent =
-            `Conectado como: ${dados.user.username}`;
+            `Conectado como: ${dados.usuario.nome_usuario}`;
 
     } catch (erro) {
         console.error("Erro ao verificar autenticação:", erro);
@@ -121,7 +121,7 @@ async function carregarUsuario() {
 async function carregarCampanhas() {
     try {
         const resposta = await fetch(
-            "http://localhost:3000/api/campaigns",
+            "http://localhost:3000/api/campanhas",
             {
                 headers: {
                     Authorization: `Bearer ${token}`
@@ -135,7 +135,7 @@ async function carregarCampanhas() {
 
         const dados = await resposta.json();
 
-        exibirCampanhas(dados.campaigns);
+        exibirCampanhas(dados.campanhas);
 
     } catch (erro) {
         console.error("Erro ao carregar campanhas:", erro);
@@ -163,7 +163,7 @@ function exibirCampanhas(campanhas) {
                 </span>
 
                 <span class="papel-campanha">
-                    ${campanha.role === "MASTER"
+                    ${campanha.papel === "MESTRE"
                         ? "Mestre"
                         : "Jogador"}
                 </span>
@@ -177,7 +177,7 @@ function exibirCampanhas(campanhas) {
             <div class="rodape-cartao">
 
                 <span>
-                    ${campanha.role === "MASTER"
+                    ${campanha.papel === "MESTRE"
                         ? "Você é o mestre"
                         : "Você é jogador"}
                 </span>
@@ -193,10 +193,10 @@ function exibirCampanhas(campanhas) {
         `;
 
         cartaoCampanha.querySelector("h2").textContent =
-            campanha.name;
+            campanha.nome;
 
         cartaoCampanha.querySelector("p").textContent =
-            campanha.description || "Sem descrição.";
+            campanha.descricao || "Sem descrição.";
 
         cartaoCampanha.querySelector(".botao-acessar-campanha")
             .dataset.idCampanha = campanha.id;
@@ -218,7 +218,7 @@ formularioEntrarCampanha.addEventListener("submit", async (evento) => {
 
     try {
         const resposta = await fetch(
-            "http://localhost:3000/api/campaigns/join",
+            "http://localhost:3000/api/campanhas/entrar",
             {
                 method: "POST",
                 headers: {
@@ -226,7 +226,7 @@ formularioEntrarCampanha.addEventListener("submit", async (evento) => {
                     Authorization: `Bearer ${token}`
                 },
                 body: JSON.stringify({
-                    inviteCode: codigoConvite
+                    codigo_convite: codigoConvite
                 })
             }
         );
