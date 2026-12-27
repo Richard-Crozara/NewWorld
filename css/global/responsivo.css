@@ -1,0 +1,73 @@
+/* =========================
+   RESPONSIVIDADE — CELULAR
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .barra-superior {
+        height: 64px;
+        padding: 0 20px;
+    }
+
+    .simbolo-marca {
+        width: 32px;
+        height: 32px;
+        font-size: 18px;
+    }
+
+    .nome-marca strong {
+        font-size: 17px;
+    }
+
+    .secao-inicial {
+        min-height: calc(100vh - 64px);
+        padding: 30px 20px 120px;
+    }
+
+    .rotulo-inicial {
+        font-size: 11px;
+        letter-spacing: 4px;
+    }
+
+    .secao-inicial h1 {
+        font-size: clamp(38px, 13vw, 64px);
+        letter-spacing: 5px;
+    }
+
+    .subtitulo-inicial {
+        margin: 18px 0 28px;
+        font-size: 15px;
+    }
+
+    .botao-inicial {
+        padding: 14px 26px;
+        font-size: 12px;
+    }
+
+    .atalhos-rapidos {
+        bottom: 25px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        width: calc(100% - 40px);
+    }
+
+    .atalho-rapido {
+        width: 100%;
+        height: 58px;
+        font-size: 11px;
+    }
+
+    .icone-atalho {
+        font-size: 16px;
+    }
+
+      .navegacao-principal {
+        display: none;
+    }
+
+      .link-login {
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+}
