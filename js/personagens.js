@@ -242,7 +242,7 @@ gradePersonagens.addEventListener(
             botaoAcessarPersonagem.dataset.idPersonagem;
 
         window.location.href =
-            `character.html?id=${idPersonagem}`;
+            `personagem.html?id=${idPersonagem}`;
     }
 );
 

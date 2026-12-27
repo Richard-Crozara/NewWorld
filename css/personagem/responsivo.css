@@ -1,0 +1,97 @@
+/* =========================
+   RESPONSIVIDADE — TABLET
+   ========================= */
+
+@media (max-width: 1000px) {
+
+    .pagina-personagem {
+        padding: 40px 25px 80px;
+    }
+
+    .cabecalho-personagem {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    #voltar-personagens,
+    #botao-editar-personagem {
+        justify-self: center;
+    }
+
+    .grade-atributos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .grade-recursos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #formulario-editar-personagem {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =========================
+   RESPONSIVIDADE — CELULAR
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .pagina-personagem {
+        padding: 25px 15px 60px;
+    }
+
+    .cabecalho-personagem {
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+    }
+
+    .cabecalho-personagem h1 {
+        font-size: 27px;
+    }
+
+    .cabecalho-personagem span {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .secao-editar-personagem,
+    .secao-personagem {
+        padding: 20px;
+    }
+
+    #formulario-editar-personagem {
+        grid-template-columns: 1fr;
+    }
+
+    #formulario-editar-personagem button[type="submit"] {
+        grid-column: auto;
+    }
+
+    .informacoes-basicas-personagem {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grade-atributos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grade-salvaguardas {
+        grid-template-columns: 1fr;
+    }
+
+    .grade-recursos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cabecalho-secao {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #botao-adicionar-arma {
+        width: 100%;
+    }
+
+}

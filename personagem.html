@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Ficha do Personagem | New World</title>
+    <link rel="stylesheet" href="css/style.css" >
+    <link rel="stylesheet" href="css/personagem.css" >
+</head>
+<body>
+    <main class="pagina-personagem">
+        <!-- CABEÇALHO -->
+        <header class="cabecalho-personagem">
+            <button type="button" id="voltar-personagens" >
+                ← VOLTAR
+            </button>
+            <div>
+                <span>
+                    NEW WORLD RPG
+                </span>
+                <h1 id="nome-personagem">
+                    Carregando personagem...
+                </h1>
+            </div>
+            <button type="button" id="botao-editar-personagem" >
+                ✏ EDITAR PERSONAGEM
+            </button>
+        </header>
+        <!-- EDITAR PERSONAGEM -->
+        <section id="secao-editar-personagem" class="secao-editar-personagem" hidden >
+            <h2>EDITAR PERSONAGEM</h2>
+            <form id="formulario-editar-personagem">
+                <!-- INFORMAÇÕES BÁSICAS -->
+                <h3>Informações Básicas</h3>
+                <label>
+                    Classe
+                    <input type="text" id="editar-classe-personagem" >
+                </label>
+                <label>
+                    Nível
+                    <input type="number" id="editar-nivel-personagem" min="1" >
+                </label>
+                <label>
+                    Antecedente
+                    <input type="text" id="editar-antecedente-personagem" >
+                </label>
+                <label>
+                    XP
+                    <input type="number" id="editar-experiencia-personagem" min="0" >
+                </label>
+                <!-- ATRIBUTOS -->
+                <h3>Atributos</h3>
+                <label>
+                    Força
+                    <input type="number" id="editar-forca" >
+                </label>
+                <label>
+                    Destreza
+                    <input type="number" id="editar-destreza" >
+                </label>
+                <label>
+                    Constituição
+                    <input type="number" id="editar-constituicao" >
+                </label>
+                <label>
+                    Inteligência
+                    <input type="number" id="editar-inteligencia" >
+                </label>
+                <label>
+                    Sabedoria
+                    <input type="number" id="editar-sabedoria" >
+                </label>
+                <label>
+                    Carisma
+                    <input type="number" id="editar-carisma" >
+                </label>
+                <!-- PROFICIÊNCIA EM SALVAGUARDAS -->
+                <h3>Proficiência em Salvaguardas</h3>
+                <label>
+                    <input type="checkbox" id="editar-forca-proficiente" >
+                    Força
+                </label>
+                <label>
+                    <input type="checkbox" id="editar-destreza-proficiente" >
+                    Destreza
+                </label>
+                <label>
+                    <input type="checkbox" id="editar-constituicao-proficiente" >
+                    Constituição
+                </label>
+                <label>
+                    <input type="checkbox" id="editar-inteligencia-proficiente" >
+                    Inteligência
+                </label>
+                <label>
+                    <input type="checkbox" id="editar-sabedoria-proficiente" >
+                    Sabedoria
+                </label>
+                <label>
+                    <input type="checkbox" id="editar-carisma-proficiente" >
+                    Carisma
+                </label>
+                <!-- RECURSOS -->
+                <h3>Recursos</h3>
+                <label>
+                    Vida Atual
+                    <input type="number" id="editar-vigor-atual" min="0" >
+                </label>
+                <label>
+                    Vida Máxima
+                    <input type="number" id="editar-vigor-maximo" min="1" >
+                </label>
+                <label>
+                    Mana Atual
+                    <input type="number" id="editar-mana-atual" min="0" >
+                </label>
+                <label>
+                    Mana Máxima
+                    <input type="number" id="editar-mana-maxima" min="0" >
+                </label>
+                <label>
+                    CA
+                    <input type="number" id="editar-classe-armadura" min="0" >
+                </label>
+                <label>
+                    Bônus de Proficiência
+                    <input type="number" id="editar-bonus-proficiencia" >
+                </label>
+                <label>
+                    Iniciativa
+                    <input type="number" id="editar-bonus-iniciativa" >
+                </label>
+                <label>
+                    Percepção Passiva
+                    <input type="number" id="editar-percepcao-passiva" min="0" >
+                </label>
+                <!-- BOTÕES -->
+                <button type="submit" >
+                    SALVAR ALTERAÇÕES
+                </button>
+                <button type="button" id="cancelar-edicao-personagem" >
+                    CANCELAR
+                </button>
+            </form>
+        </section>
+        <!-- CONTEÚDO DA FICHA -->
+        <section class="conteudo-personagem">
+            <!-- INFORMAÇÕES BÁSICAS -->
+            <section class="secao-personagem">
+                <h2>PERSONAGEM</h2>
+                <div class="informacoes-basicas-personagem">
+                    <div class="item-informacao">
+                        <span>CLASSE</span>
+                        <strong id="classe-personagem">
+                            —
+                        </strong>
+                    </div>
+                    <div class="item-informacao">
+                        <span>NÍVEL</span>
+                        <strong id="nivel-personagem">
+                            1
+                        </strong>
+                    </div>
+                    <div class="item-informacao">
+                        <span>ANTECEDENTE</span>
+                        <strong id="antecedente-personagem">
+                            —
+                        </strong>
+                    </div>
+                    <div class="item-informacao">
+                        <span>XP</span>
+                        <strong id="experiencia-personagem">
+                            0
+                        </strong>
+                    </div>
+                </div>
+            </section>
+            <!-- ATRIBUTOS -->
+            <section class="secao-personagem">
+                <h2>ATRIBUTOS</h2>
+                <div class="grade-atributos">
+                    <article class="cartao-atributo">
+                        <span>FORÇA</span>
+                        <strong class="valor-atributo" id="forca-valor" >
+                            10
+                        </strong>
+                        <span class="modificador-atributo" id="forca-modificador" >
+                            +0
+                        </span>
+                    </article>
+                    <article class="cartao-atributo">
+                        <span>DESTREZA</span>
+                        <strong class="valor-atributo" id="destreza-valor" >
+                            10
+                        </strong>
+                        <span class="modificador-atributo" id="destreza-modificador" >
+                            +0
+                        </span>
+                    </article>
+                    <article class="cartao-atributo">
+                        <span>CONSTITUIÇÃO</span>
+                        <strong class="valor-atributo" id="constituicao-valor" >
+                            10
+                        </strong>
+                        <span class="modificador-atributo" id="constituicao-modificador" >
+                            +0
+                        </span>
+                    </article>
+                    <article class="cartao-atributo">
+                        <span>INTELIGÊNCIA</span>
+                        <strong class="valor-atributo" id="inteligencia-valor" >
+                            10
+                        </strong>
+                        <span class="modificador-atributo" id="inteligencia-modificador" >
+                            +0
+                        </span>
+                    </article>
+                    <article class="cartao-atributo">
+                        <span>SABEDORIA</span>
+                        <strong class="valor-atributo" id="sabedoria-valor" >
+                            10
+                        </strong>
+                        <span class="modificador-atributo" id="sabedoria-modificador" >
+                            +0
+                        </span>
+                    </article>
+                    <article class="cartao-atributo">
+                        <span>CARISMA</span>
+                        <strong class="valor-atributo" id="carisma-valor" >
+                            10
+                        </strong>
+                        <span class="modificador-atributo" id="carisma-modificador" >
+                            +0
+                        </span>
+                    </article>
+                </div>
+            </section>
+            <!-- SALVAGUARDAS -->
+            <section class="secao-personagem">
+                <h2>SALVAGUARDAS</h2>
+                <div class="grade-salvaguardas">
+                    <article class="cartao-salvaguarda">
+                        <span>FORÇA</span>
+                        <strong id="forca-salvaguarda">
+                            +0
+                        </strong>
+                        <button type="button" class="botao-salvaguarda" data-atributo="strength" >
+                            🎲 ROLAR
+                        </button>
+                    </article>
+                    <article class="cartao-salvaguarda">
+                        <span>DESTREZA</span>
+                        <strong id="destreza-salvaguarda">
+                            +0
+                        </strong>
+                        <button type="button" class="botao-salvaguarda" data-atributo="dexterity" >
+                            🎲 ROLAR
+                        </button>
+                    </article>
+                    <article class="cartao-salvaguarda">
+                        <span>CONSTITUIÇÃO</span>
+                        <strong id="constituicao-salvaguarda">
+                            +0
+                        </strong>
+                        <button type="button" class="botao-salvaguarda" data-atributo="constitution" >
+                            🎲 ROLAR
+                        </button>
+                    </article>
+                    <article class="cartao-salvaguarda">
+                        <span>INTELIGÊNCIA</span>
+                        <strong id="inteligencia-salvaguarda">
+                            +0
+                        </strong>
+                        <button type="button" class="botao-salvaguarda" data-atributo="intelligence" >
+                            🎲 ROLAR
+                        </button>
+                    </article>
+                    <article class="cartao-salvaguarda">
+                        <span>SABEDORIA</span>
+                        <strong id="sabedoria-salvaguarda">
+                            +0
+                        </strong>
+                        <button type="button" class="botao-salvaguarda" data-atributo="wisdom" >
+                            🎲 ROLAR
+                        </button>
+                    </article>
+                    <article class="cartao-salvaguarda">
+                        <span>CARISMA</span>
+                        <strong id="carisma-salvaguarda">
+                            +0
+                        </strong>
+                        <button type="button" class="botao-salvaguarda" data-atributo="charisma" >
+                            🎲 ROLAR
+                        </button>
+                    </article>
+                </div>
+            </section>
+            <!-- RECURSOS -->
+            <section class="secao-personagem">
+                <h2>RECURSOS</h2>
+                <div class="grade-recursos">
+                    <article class="cartao-recurso">
+                        <span>VIDA</span>
+                        <strong>
+                            <span id="vigor-atual">
+                                1
+                            </span>
+                            /
+                            <span id="vigor-maximo">
+                                1
+                            </span>
+                        </strong>
+                    </article>
+                    <article class="cartao-recurso">
+                        <span>MANA</span>
+                        <strong>
+                            <span id="mana-atual">
+                                0
+                            </span>
+                            /
+                            <span id="mana-maxima">
+                                0
+                            </span>
+                        </strong>
+                    </article>
+                    <article class="cartao-recurso">
+                        <span>CA</span>
+                        <strong id="classe-armadura">
+                            10
+                        </strong>
+                    </article>
+                    <article class="cartao-recurso">
+                        <span>PROFICIÊNCIA</span>
+                        <strong id="bonus-proficiencia">
+                            +0
+                        </strong>
+                    </article>
+                    <article class="cartao-recurso">
+                        <span>INICIATIVA</span>
+                        <strong id="bonus-iniciativa">
+                            +0
+                        </strong>
+                    </article>
+                    <article class="cartao-recurso">
+                        <span>PERCEPÇÃO PASSIVA</span>
+                        <strong id="percepcao-passiva">
+                            10
+                        </strong>
+                    </article>
+                </div>
+            </section>
+            <!-- ARMAS E ATAQUES -->
+            <section class="secao-personagem">
+                <div class="cabecalho-secao">
+                    <h2>ARMAS E ATAQUES</h2>
+                    <button type="button" id="botao-adicionar-arma" >
+                        + ADICIONAR ARMA
+                    </button>
+                </div>
+                <div id="lista-armas" class="lista-armas" >
+                    <p class="armas-vazias">
+                        Nenhuma arma cadastrada.
+                    </p>
+                </div>
+            </section>
+        </section>
+        <!-- ADICIONAR ARMA -->
+        <section id="secao-adicionar-arma" class="secao-editar-personagem" hidden >
+            <h2>ADICIONAR ARMA</h2>
+            <form id="formulario-adicionar-arma">
+                <label>
+                    Nome da Arma
+                    <input type="text" id="nome-arma" required >
+                </label>
+                <label>
+                    Descrição da Arma
+                    <textarea id="descricao-arma" rows="4" placeholder="Informações adicionais sobre a arma..." ></textarea>
+                </label>
+                <h3>ATAQUE INICIAL</h3>
+                <label>
+                    Nome do Ataque
+                    <input type="text" id="nome-ataque-arma" value="Ataque" required >
+                </label>
+                <label>
+                    Tipo de Ataque
+                    <select id="tipo-ataque-arma">
+                        <option value="MELEE">
+                            Corpo a corpo
+                        </option>
+                        <option value="RANGED">
+                            À distância
+                        </option>
+                        <option value="THROWN">
+                            Arremesso
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Regra do Atributo
+                    <select id="regra-atributo-arma">
+                        <option value="STRENGTH">
+                            Força
+                        </option>
+                        <option value="DEXTERITY">
+                            Destreza
+                        </option>
+                        <option value="FINESSE">
+                            Acuidade (Força ou Destreza)
+                        </option>
+                        <option value="NONE">
+                            Nenhum atributo
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Quantidade de Dados
+                    <select id="quantidade-dados-arma">
+                        <option value="1">
+                            1
+                        </option>
+                        <option value="2">
+                            2
+                        </option>
+                        <option value="3">
+                            3
+                        </option>
+                        <option value="4">
+                            4
+                        </option>
+                        <option value="5">
+                            5
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Dado de Dano
+                    <select id="faces-dados-arma">
+                        <option value="4">
+                            d4
+                        </option>
+                        <option value="6">
+                            d6
+                        </option>
+                        <option value="8" selected >
+                            d8
+                        </option>
+                        <option value="10">
+                            d10
+                        </option>
+                        <option value="12">
+                            d12
+                        </option>
+                        <option value="20">
+                            d20
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Bônus de Dano
+                    <input type="number" id="bonus-dano-arma" value="0" >
+                </label>
+                <label>
+                    Tipo de Dano
+                    <input type="text" id="tipo-dano-arma" placeholder="Ex: Cortante" >
+                </label>
+                <label>
+                    Alcance
+                    <input type="number" id="alcance-arma" min="0" value="0" >
+                </label>
+                <label>
+                    <input type="checkbox" id="arma-proficiente" checked >
+                    Possui proficiência
+                </label>
+                <label>
+                    <input type="checkbox" id="arma-usa-atributo-no-dano" checked >
+                    Usar modificador do atributo no dano
+                </label>
+                <label>
+                    Descrição do Ataque
+                    <textarea
+                        id="descricao-ataque-arma"
+                        rows="4"
+                        placeholder="Informações adicionais sobre o ataque..."
+                    ></textarea>
+                </label>
+                <button type="submit">
+                    ADICIONAR ARMA
+                </button>
+                <button type="button" id="cancelar-adicao-arma" >
+                    CANCELAR
+                </button>
+            </form>
+        </section>
+        <!-- EDITAR ARMA -->
+        <section id="secao-editar-arma" class="secao-editar-personagem" hidden >
+            <h2>EDITAR ARMA</h2>
+            <form id="formulario-editar-arma">
+                <input type="hidden" id="id-editar-arma" >
+                <label>
+                    Nome da Arma
+                    <input type="text" id="editar-nome-arma" required >
+                </label>
+                <label>
+                    Descrição da Arma
+                    <textarea
+                        id="editar-descricao-arma"
+                        rows="4"
+                        placeholder="Informações adicionais sobre a arma..."
+                    ></textarea>
+                </label>
+                <button type="submit">
+                    SALVAR ARMA
+                </button>
+                <button type="button" id="cancelar-edicao-arma" >
+                    CANCELAR
+                </button>
+            </form>
+        </section>
+        <!-- ADICIONAR ATAQUE -->
+        <section id="secao-adicionar-ataque" class="secao-editar-personagem" hidden >
+            <h2>ADICIONAR ATAQUE</h2>
+            <form id="formulario-adicionar-ataque">
+                <input type="hidden" id="adicionar-ataque-id-arma" >
+                <label>
+                    Nome do Ataque
+                    <input type="text" id="adicionar-ataque-nome" required >
+                </label>
+                <label>
+                    Tipo de Ataque
+                    <select id="adicionar-ataque-tipo">
+                        <option value="MELEE">
+                            Corpo a corpo
+                        </option>
+                        <option value="RANGED">
+                            À distância
+                        </option>
+                        <option value="THROWN">
+                            Arremesso
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Regra do Atributo
+                    <select id="adicionar-ataque-regra-atributo">
+                        <option value="STRENGTH">
+                            Força
+                        </option>
+                        <option value="DEXTERITY">
+                            Destreza
+                        </option>
+                        <option value="FINESSE">
+                            Acuidade (Força ou Destreza)
+                        </option>
+                        <option value="NONE">
+                            Nenhum atributo
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Quantidade de Dados
+                    <select id="adicionar-ataque-quantidade-dados">
+                        <option value="1">
+                            1
+                        </option>
+                        <option value="2">
+                            2
+                        </option>
+                        <option value="3">
+                            3
+                        </option>
+                        <option value="4">
+                            4
+                        </option>
+                        <option value="5">
+                            5
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Dado de Dano
+                    <select id="adicionar-ataque-faces-dados">
+                        <option value="4">
+                            d4
+                        </option>
+                        <option value="6">
+                            d6
+                        </option>
+                        <option value="8" selected >
+                            d8
+                        </option>
+                        <option value="10">
+                            d10
+                        </option>
+                        <option value="12">
+                            d12
+                        </option>
+                        <option value="20">
+                            d20
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Bônus de Dano
+                    <input type="number" id="adicionar-ataque-bonus-dano" value="0" >
+                </label>
+                <label>
+                    Tipo de Dano
+                    <input type="text" id="adicionar-ataque-tipo-dano" placeholder="Ex: Cortante" >
+                </label>
+                <label>
+                    Alcance
+                    <input type="number" id="adicionar-ataque-alcance" min="0" value="0" >
+                </label>
+                <label>
+                    <input type="checkbox" id="adicionar-ataque-proficiente" checked >
+                    Possui proficiência
+                </label>
+                <label>
+                    <input type="checkbox" id="adicionar-ataque-usa-atributo-no-dano" checked >
+                    Usar modificador do atributo no dano
+                </label>
+                <label>
+                    Descrição
+                    <textarea
+                        id="adicionar-ataque-descricao"
+                        rows="4"
+                        placeholder="Informações adicionais sobre o ataque..."
+                    ></textarea>
+                </label>
+                <button type="submit">
+                    ADICIONAR ATAQUE
+                </button>
+                <button type="button" id="cancelar-adicao-ataque" >
+                    CANCELAR
+                </button>
+            </form>
+        </section>
+        <!-- EDITAR ATAQUE -->
+        <section id="secao-editar-ataque" class="secao-editar-personagem" hidden >
+            <h2>EDITAR ATAQUE</h2>
+            <form id="formulario-editar-ataque">
+                <input type="hidden" id="editar-ataque-id-arma" >
+                <input type="hidden" id="id-editar-ataque" >
+                <label>
+                    Nome do Ataque
+                    <input type="text" id="editar-ataque-nome" required >
+                </label>
+                <label>
+                    Tipo de Ataque
+                    <select id="editar-ataque-tipo">
+                        <option value="MELEE">
+                            Corpo a corpo
+                        </option>
+                        <option value="RANGED">
+                            À distância
+                        </option>
+                        <option value="THROWN">
+                            Arremesso
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Regra do Atributo
+                    <select id="editar-ataque-regra-atributo">
+                        <option value="STRENGTH">
+                            Força
+                        </option>
+                        <option value="DEXTERITY">
+                            Destreza
+                        </option>
+                        <option value="FINESSE">
+                            Acuidade (Força ou Destreza)
+                        </option>
+                        <option value="NONE">
+                            Nenhum atributo
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Quantidade de Dados
+                    <select id="editar-ataque-quantidade-dados">
+                        <option value="1">
+                            1
+                        </option>
+                        <option value="2">
+                            2
+                        </option>
+                        <option value="3">
+                            3
+                        </option>
+                        <option value="4">
+                            4
+                        </option>
+                        <option value="5">
+                            5
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Dado de Dano
+                    <select id="editar-ataque-faces-dados">
+                        <option value="4">
+                            d4
+                        </option>
+                        <option value="6">
+                            d6
+                        </option>
+                        <option value="8" selected >
+                            d8
+                        </option>
+                        <option value="10">
+                            d10
+                        </option>
+                        <option value="12">
+                            d12
+                        </option>
+                        <option value="20">
+                            d20
+                        </option>
+                    </select>
+                </label>
+                <label>
+                    Bônus de Dano
+                    <input type="number" id="editar-ataque-bonus-dano" value="0" >
+                </label>
+                <label>
+                    Tipo de Dano
+                    <input type="text" id="editar-ataque-tipo-dano" placeholder="Ex: Cortante" >
+                </label>
+                <label>
+                    Alcance
+                    <input type="number" id="editar-ataque-alcance" min="0" value="0" >
+                </label>
+                <label>
+                    <input type="checkbox" id="editar-ataque-proficiente" >
+                    Possui proficiência
+                </label>
+                <label>
+                    <input type="checkbox" id="editar-ataque-usa-atributo-no-dano" >
+                    Usar modificador do atributo no dano
+                </label>
+                <label>
+                    Descrição
+                    <textarea
+                        id="editar-ataque-descricao"
+                        rows="4"
+                        placeholder="Informações adicionais sobre o ataque..."
+                    ></textarea>
+                </label>
+                <button type="submit">
+                    SALVAR ATAQUE
+                </button>
+                <button type="button" id="cancelar-edicao-ataque" >
+                    CANCELAR
+                </button>
+            </form>
+        </section>
+    </main>
+    <script type="module" src="js/personagem.js"></script>
+</body>
+</html>

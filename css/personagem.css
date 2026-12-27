@@ -1,0 +1,6 @@
+/* Estilos da ficha, na ordem da cascata original. */
+@import url("./personagem/estrutura.css");
+@import url("./personagem/formularios.css");
+@import url("./personagem/paineis.css");
+@import url("./personagem/armas.css");
+@import url("./personagem/responsivo.css");
