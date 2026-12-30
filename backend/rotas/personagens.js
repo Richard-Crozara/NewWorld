@@ -1,5 +1,5 @@
 // Criação, consulta e atualização de fichas de personagem.
-// A API usa português; as consultas SQL mantêm o esquema atual.
+// Consultas SQL adaptadas ao esquema em português.
 
 const conexoesBanco = require("../banco-dados");
 const { serializarPersonagem } = require("../contratos/api");
@@ -13,15 +13,15 @@ async function listarPersonagens(requisicao, resposta) {
         const resultado = await conexoesBanco.query(
                 `SELECT
                     id,
-                    name,
-                    created_at,
-                    updated_at
+                    nome,
+                    criado_em,
+                    atualizado_em
 
-                 FROM characters
+                 FROM public.personagens
 
-                 WHERE user_id = $1
+                 WHERE usuario_id = $1
 
-                 ORDER BY created_at DESC`,
+                 ORDER BY criado_em DESC`,
                 [
                     usuarioAutenticado.id
                 ]
@@ -70,24 +70,24 @@ async function criarPersonagem(requisicao, resposta) {
         await cliente.query("BEGIN");
 
         const resultadoPersonagem = await cliente.query(
-                `INSERT INTO characters (
-                    user_id,
-                    name
+                `INSERT INTO public.personagens (
+                    usuario_id,
+                    nome
                 )
                 VALUES ($1, $2)
 
                 RETURNING
                     id,
-                    user_id,
-                    name,
-                    character_class,
-                    background,
-                    level,
-                    experience,
-                    description,
-                    image_url,
-                    created_at,
-                    updated_at`,
+                    usuario_id,
+                    nome,
+                    classe,
+                    antecedente,
+                    nivel,
+                    experiencia,
+                    descricao,
+                    url_imagem,
+                    criado_em,
+                    atualizado_em`,
                 [
                     usuarioAutenticado.id,
                     nomeNormalizado
@@ -97,8 +97,8 @@ async function criarPersonagem(requisicao, resposta) {
         const personagem = resultadoPersonagem.rows[0];
 
         await cliente.query(
-            `INSERT INTO character_attributes (
-                character_id
+            `INSERT INTO public.atributos_personagens (
+                personagem_id
             )
             VALUES ($1)`,
             [
@@ -107,8 +107,8 @@ async function criarPersonagem(requisicao, resposta) {
         );
 
         await cliente.query(
-            `INSERT INTO character_resources (
-                character_id
+            `INSERT INTO public.recursos_personagens (
+                personagem_id
             )
             VALUES ($1)`,
             [
@@ -117,8 +117,8 @@ async function criarPersonagem(requisicao, resposta) {
         );
 
         await cliente.query(
-            `INSERT INTO character_saving_throws (
-                character_id
+            `INSERT INTO public.salvaguardas_personagens (
+                personagem_id
             )
             VALUES ($1)`,
             [
@@ -173,80 +173,80 @@ async function buscarPersonagem(requisicao, resposta) {
                 `SELECT
 
                     c.id,
-                    c.user_id,
-                    c.name,
+                    c.usuario_id,
+                    c.nome,
 
-                    c.character_class,
-                    c.background,
-                    c.level,
-                    c.experience,
-                    c.description,
-                    c.image_url,
+                    c.classe,
+                    c.antecedente,
+                    c.nivel,
+                    c.experiencia,
+                    c.descricao,
+                    c.url_imagem,
 
-                    ca.strength,
-                    ca.dexterity,
-                    ca.constitution,
-                    ca.intelligence,
-                    ca.wisdom,
-                    ca.charisma,
+                    ca.forca,
+                    ca.destreza,
+                    ca.constituicao,
+                    ca.inteligencia,
+                    ca.sabedoria,
+                    ca.carisma,
 
-                    cr.current_hp,
-                    cr.max_hp,
+                    cr.vigor_atual,
+                    cr.vigor_maximo,
 
-                    cr.current_mana,
-                    cr.max_mana,
+                    cr.mana_atual,
+                    cr.mana_maxima,
 
-                    cr.armor_class,
-                    cr.proficiency_bonus,
-                    cr.initiative_bonus,
-                    cr.passive_perception,
-
-                    COALESCE(
-                        cs.strength_proficient,
-                        false
-                    ) AS strength_proficient,
+                    cr.classe_armadura,
+                    cr.bonus_proficiencia,
+                    cr.bonus_iniciativa,
+                    cr.percepcao_passiva,
 
                     COALESCE(
-                        cs.dexterity_proficient,
+                        cs.forca_proficiente,
                         false
-                    ) AS dexterity_proficient,
+                    ) AS forca_proficiente,
 
                     COALESCE(
-                        cs.constitution_proficient,
+                        cs.destreza_proficiente,
                         false
-                    ) AS constitution_proficient,
+                    ) AS destreza_proficiente,
 
                     COALESCE(
-                        cs.intelligence_proficient,
+                        cs.constituicao_proficiente,
                         false
-                    ) AS intelligence_proficient,
+                    ) AS constituicao_proficiente,
 
                     COALESCE(
-                        cs.wisdom_proficient,
+                        cs.inteligencia_proficiente,
                         false
-                    ) AS wisdom_proficient,
+                    ) AS inteligencia_proficiente,
 
                     COALESCE(
-                        cs.charisma_proficient,
+                        cs.sabedoria_proficiente,
                         false
-                    ) AS charisma_proficient,
+                    ) AS sabedoria_proficiente,
 
-                    c.created_at,
-                    c.updated_at
+                    COALESCE(
+                        cs.carisma_proficiente,
+                        false
+                    ) AS carisma_proficiente,
 
-                 FROM characters c
+                    c.criado_em,
+                    c.atualizado_em
 
-                 LEFT JOIN character_attributes ca
-                    ON ca.character_id = c.id
+                 FROM public.personagens c
 
-                 LEFT JOIN character_resources cr
-                    ON cr.character_id = c.id
+                 LEFT JOIN public.atributos_personagens ca
+                    ON ca.personagem_id = c.id
 
-                 LEFT JOIN character_saving_throws cs
-                    ON cs.character_id = c.id
+                 LEFT JOIN public.recursos_personagens cr
+                    ON cr.personagem_id = c.id
+
+                 LEFT JOIN public.salvaguardas_personagens cs
+                    ON cs.personagem_id = c.id
 
                  WHERE c.id = $1
-                 AND c.user_id = $2`,
+                 AND c.usuario_id = $2`,
                 [
                     idPersonagem,
                     usuarioAutenticado.id
@@ -333,9 +333,9 @@ async function atualizarPersonagem(requisicao, resposta) {
 
         const resultadoPersonagem = await cliente.query(
                 `SELECT id
-                 FROM characters
+                 FROM public.personagens
                  WHERE id = $1
-                 AND user_id = $2`,
+                 AND usuario_id = $2`,
                 [
                     idPersonagem,
                     usuarioAutenticado.id
@@ -353,17 +353,17 @@ async function atualizarPersonagem(requisicao, resposta) {
         }
 
         await cliente.query(
-            `UPDATE characters
+            `UPDATE public.personagens
 
              SET
-                character_class = $1,
-                level = $2,
-                background = $3,
-                experience = $4,
-                updated_at = CURRENT_TIMESTAMP
+                classe = $1,
+                nivel = $2,
+                antecedente = $3,
+                experiencia = $4,
+                atualizado_em = CURRENT_TIMESTAMP
 
              WHERE id = $5
-             AND user_id = $6`,
+             AND usuario_id = $6`,
             [
                 classePersonagem,
                 nivel,
@@ -376,17 +376,17 @@ async function atualizarPersonagem(requisicao, resposta) {
         );
 
         await cliente.query(
-            `UPDATE character_attributes
+            `UPDATE public.atributos_personagens
 
              SET
-                strength = $1,
-                dexterity = $2,
-                constitution = $3,
-                intelligence = $4,
-                wisdom = $5,
-                charisma = $6
+                forca = $1,
+                destreza = $2,
+                constituicao = $3,
+                inteligencia = $4,
+                sabedoria = $5,
+                carisma = $6
 
-             WHERE character_id = $7`,
+             WHERE personagem_id = $7`,
             [
                 forca,
                 destreza,
@@ -400,17 +400,17 @@ async function atualizarPersonagem(requisicao, resposta) {
         );
 
         await cliente.query(
-            `UPDATE character_saving_throws
+            `UPDATE public.salvaguardas_personagens
 
              SET
-                strength_proficient = $1,
-                dexterity_proficient = $2,
-                constitution_proficient = $3,
-                intelligence_proficient = $4,
-                wisdom_proficient = $5,
-                charisma_proficient = $6
+                forca_proficiente = $1,
+                destreza_proficiente = $2,
+                constituicao_proficiente = $3,
+                inteligencia_proficiente = $4,
+                sabedoria_proficiente = $5,
+                carisma_proficiente = $6
 
-             WHERE character_id = $7`,
+             WHERE personagem_id = $7`,
             [
                 forcaProficiente,
                 destrezaProficiente,
@@ -424,21 +424,21 @@ async function atualizarPersonagem(requisicao, resposta) {
         );
 
         await cliente.query(
-            `UPDATE character_resources
+            `UPDATE public.recursos_personagens
 
              SET
-                current_hp = $1,
-                max_hp = $2,
+                vigor_atual = $1,
+                vigor_maximo = $2,
 
-                current_mana = $3,
-                max_mana = $4,
+                mana_atual = $3,
+                mana_maxima = $4,
 
-                armor_class = $5,
-                proficiency_bonus = $6,
-                initiative_bonus = $7,
-                passive_perception = $8
+                classe_armadura = $5,
+                bonus_proficiencia = $6,
+                bonus_iniciativa = $7,
+                percepcao_passiva = $8
 
-             WHERE character_id = $9`,
+             WHERE personagem_id = $9`,
             [
                 vigorAtual,
                 vigorMaximo,

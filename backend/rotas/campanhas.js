@@ -1,5 +1,5 @@
 // Criação, consulta, ingresso e participantes de campanhas.
-// A API usa português; as consultas SQL mantêm o esquema atual.
+// Consultas SQL adaptadas ao esquema em português.
 
 const conexoesBanco = require("../banco-dados");
 const { serializarCampanha, serializarParticipante } = require("../contratos/api");
@@ -43,18 +43,18 @@ async function criarCampanha(requisicao, resposta) {
         await cliente.query("BEGIN");
 
         const resultadoCampanha = await cliente.query(
-                `INSERT INTO campaigns (
-                    name,
-                    description,
-                    invite_code
+                `INSERT INTO public.campanhas (
+                    nome,
+                    descricao,
+                    codigo_convite
                 )
                 VALUES ($1, $2, $3)
                 RETURNING
                     id,
-                    name,
-                    description,
-                    invite_code,
-                    created_at`,
+                    nome,
+                    descricao,
+                    codigo_convite,
+                    criado_em`,
                 [
                     nomeNormalizado,
                     descricaoNormalizada,
@@ -65,12 +65,12 @@ async function criarCampanha(requisicao, resposta) {
         const campanha = resultadoCampanha.rows[0];
 
         await cliente.query(
-            `INSERT INTO campaign_members (
-                campaign_id,
-                user_id,
-                role
+            `INSERT INTO public.participantes_campanhas (
+                campanha_id,
+                usuario_id,
+                papel
             )
-            VALUES ($1, $2, 'MASTER')`,
+            VALUES ($1, $2, 'MESTRE')`,
             [
                 campanha.id,
                 usuarioAutenticado.id
@@ -111,22 +111,22 @@ async function listarCampanhas(requisicao, resposta) {
 
         const resultado = await conexoesBanco.query(
                 `SELECT
-                    campaigns.id,
-                    campaigns.name,
-                    campaigns.description,
-                    campaigns.invite_code,
-                    campaigns.created_at,
-                    campaign_members.role
+                    campanhas.id,
+                    campanhas.nome,
+                    campanhas.descricao,
+                    campanhas.codigo_convite,
+                    campanhas.criado_em,
+                    participantes_campanhas.papel
 
-                 FROM campaigns
+                 FROM public.campanhas
 
-                 INNER JOIN campaign_members
-                    ON campaigns.id =
-                    campaign_members.campaign_id
+                 INNER JOIN public.participantes_campanhas
+                    ON campanhas.id =
+                    participantes_campanhas.campanha_id
 
-                 WHERE campaign_members.user_id = $1
+                 WHERE participantes_campanhas.usuario_id = $1
 
-                 ORDER BY campaigns.created_at DESC`,
+                 ORDER BY campanhas.criado_em DESC`,
                 [
                     usuarioAutenticado.id
                 ]
@@ -165,22 +165,22 @@ async function buscarCampanha(requisicao, resposta) {
 
         const resultado = await conexoesBanco.query(
                 `SELECT
-                    campaigns.id,
-                    campaigns.name,
-                    campaigns.description,
-                    campaigns.invite_code,
-                    campaigns.created_at,
-                    campaign_members.role
+                    campanhas.id,
+                    campanhas.nome,
+                    campanhas.descricao,
+                    campanhas.codigo_convite,
+                    campanhas.criado_em,
+                    participantes_campanhas.papel
 
-                 FROM campaigns
+                 FROM public.campanhas
 
-                 INNER JOIN campaign_members
-                    ON campaigns.id =
-                    campaign_members.campaign_id
+                 INNER JOIN public.participantes_campanhas
+                    ON campanhas.id =
+                    participantes_campanhas.campanha_id
 
-                 WHERE campaigns.id = $1
+                 WHERE campanhas.id = $1
 
-                 AND campaign_members.user_id = $2`,
+                 AND participantes_campanhas.usuario_id = $2`,
                 [
                     idCampanha,
                     usuarioAutenticado.id
@@ -235,9 +235,9 @@ async function entrarCampanha(requisicao, resposta) {
         const resultadoCampanha = await conexoesBanco.query(
                 `SELECT
                     id,
-                    name
-                 FROM campaigns
-                 WHERE invite_code = $1`,
+                    nome
+                 FROM public.campanhas
+                 WHERE codigo_convite = $1`,
                 [
                     codigoConviteNormalizado
                 ]
@@ -254,10 +254,10 @@ async function entrarCampanha(requisicao, resposta) {
         const campanha = resultadoCampanha.rows[0];
 
         const participanteExistente = await conexoesBanco.query(
-                `SELECT id
-                 FROM campaign_members
-                 WHERE campaign_id = $1
-                 AND user_id = $2`,
+                `SELECT 1
+                 FROM public.participantes_campanhas
+                 WHERE campanha_id = $1
+                 AND usuario_id = $2`,
                 [
                     campanha.id,
                     usuarioAutenticado.id
@@ -273,12 +273,12 @@ async function entrarCampanha(requisicao, resposta) {
         }
 
         await conexoesBanco.query(
-            `INSERT INTO campaign_members (
-                campaign_id,
-                user_id,
-                role
+            `INSERT INTO public.participantes_campanhas (
+                campanha_id,
+                usuario_id,
+                papel
             )
-            VALUES ($1, $2, 'PLAYER')`,
+            VALUES ($1, $2, 'JOGADOR')`,
             [
                 campanha.id,
                 usuarioAutenticado.id
@@ -290,7 +290,7 @@ async function entrarCampanha(requisicao, resposta) {
 
             campanha: serializarCampanha({
                 id: campanha.id,
-                name: campanha.name
+                nome: campanha.nome
             })
         });
     } catch (erro) {
@@ -322,10 +322,10 @@ async function listarParticipantes(requisicao, resposta) {
         }
 
         const resultadoAcesso = await conexoesBanco.query(
-                `SELECT id
-                     FROM campaign_members
-                     WHERE campaign_id = $1
-                     AND user_id = $2`,
+                `SELECT 1
+                     FROM public.participantes_campanhas
+                     WHERE campanha_id = $1
+                     AND usuario_id = $2`,
                 [
                     idCampanha,
                     usuarioAutenticado.id
@@ -342,25 +342,25 @@ async function listarParticipantes(requisicao, resposta) {
 
         const resultadoParticipantes = await conexoesBanco.query(
                 `SELECT
-                        users.id,
-                        users.username,
-                        campaign_members.role
+                        usuarios.id,
+                        usuarios.nome_usuario,
+                        participantes_campanhas.papel
 
-                     FROM campaign_members
+                     FROM public.participantes_campanhas
 
-                     INNER JOIN users
-                        ON users.id =
-                        campaign_members.user_id
+                     INNER JOIN public.usuarios
+                        ON usuarios.id =
+                        participantes_campanhas.usuario_id
 
-                     WHERE campaign_members.campaign_id = $1
+                     WHERE participantes_campanhas.campanha_id = $1
 
                      ORDER BY
-                        CASE campaign_members.role
-                            WHEN 'MASTER' THEN 1
+                        CASE participantes_campanhas.papel
+                            WHEN 'MESTRE' THEN 1
                             ELSE 2
                         END,
 
-                        users.username ASC`,
+                        usuarios.nome_usuario ASC`,
                 [
                     idCampanha
                 ]

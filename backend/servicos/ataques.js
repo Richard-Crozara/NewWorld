@@ -34,19 +34,19 @@ async function inserirAtaque(conexao, idArma, dados) {
     const quantidadeDados = Number(quantidadeDadosDano);
     const facesDados = Number(facesDadosDano);
     return conexao.query(
-                `INSERT INTO weapon_attacks (
-                        weapon_id,
-                        name,
-                        attack_type,
-                        attribute_rule,
-                        damage_dice_count,
-                        damage_dice_sides,
-                        damage_type,
-                        is_proficient,
-                        description,
-                        range_value,
-                        damage_bonus,
-                        uses_attribute_for_damage
+                `INSERT INTO public.ataques_armas (
+                        arma_id,
+                        nome,
+                        tipo_ataque,
+                        regra_atributo,
+                        quantidade_dados,
+                        faces_dados,
+                        tipo_dano,
+                        possui_proficiencia,
+                        descricao,
+                        alcance,
+                        bonus_dano,
+                        usa_atributo_no_dano
                     )
                     VALUES (
                         $1, $2, $3, $4,

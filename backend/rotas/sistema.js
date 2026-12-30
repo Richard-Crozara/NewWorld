@@ -1,5 +1,5 @@
 // Diagnóstico da conexão do backend com o banco de dados.
-// A API usa português; as consultas SQL mantêm o esquema atual.
+// A consulta NOW() usa a função nativa do PostgreSQL.
 
 const conexoesBanco = require("../banco-dados");
 

@@ -1,5 +1,5 @@
 // Cadastro, login e consulta do usuário autenticado.
-// A API usa português; as consultas SQL mantêm o esquema atual.
+// Consultas SQL adaptadas ao esquema em português.
 
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
@@ -52,17 +52,17 @@ async function cadastrarUsuario(requisicao, resposta) {
             );
 
         const resultado = await conexoesBanco.query(
-                `INSERT INTO users (
-                    username,
+                `INSERT INTO public.usuarios (
+                    nome_usuario,
                     email,
-                    password
+                    senha_hash
                 )
                 VALUES ($1, $2, $3)
                 RETURNING
                     id,
-                    username,
+                    nome_usuario,
                     email,
-                    created_at`,
+                    criado_em`,
                 [
                     nomeUsuarioNormalizado,
                     emailNormalizado,
@@ -117,10 +117,10 @@ async function realizarLogin(requisicao, resposta) {
         const resultado = await conexoesBanco.query(
                 `SELECT
                     id,
-                    username,
+                    nome_usuario,
                     email,
-                    password
-                 FROM users
+                    senha_hash
+                 FROM public.usuarios
                  WHERE email = $1`,
                 [
                     emailNormalizado
@@ -139,7 +139,7 @@ async function realizarLogin(requisicao, resposta) {
 
         const senhaCorresponde = await bcrypt.compare(
                 senha,
-                usuario.password
+                usuario.senha_hash
             );
 
         if (!senhaCorresponde) {
@@ -148,10 +148,11 @@ async function realizarLogin(requisicao, resposta) {
             });
         }
 
+        // Mantém a claim username para sessões já emitidas.
         const token = jwt.sign(
                 {
                     id: usuario.id,
-                    username: usuario.username
+                    username: usuario.nome_usuario
                 },
                 process.env.JWT_SECRET,
                 {
@@ -166,7 +167,7 @@ async function realizarLogin(requisicao, resposta) {
 
             usuario: serializarUsuario({
                 id: usuario.id,
-                username: usuario.username,
+                nome_usuario: usuario.nome_usuario,
                 email: usuario.email
             })
         });
@@ -190,7 +191,7 @@ function consultarUsuarioLogado(requisicao, resposta) {
         return resposta.status(200).json({
             usuario: serializarUsuario({
                 id: usuarioAutenticado.id,
-                username: usuarioAutenticado.username
+                nome_usuario: usuarioAutenticado.username
             })
         });
     } catch (erro) {

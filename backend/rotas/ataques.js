@@ -1,5 +1,5 @@
 // Cadastro, consulta, atualização e exclusão dos ataques das armas.
-// A API usa português; as consultas SQL mantêm o esquema atual.
+// Consultas SQL adaptadas ao esquema em português.
 
 const conexoesBanco = require("../banco-dados");
 const { serializarAtaque, tipoAtaqueParaBanco, regraAtributoParaBanco } = require("../contratos/api");
@@ -30,13 +30,13 @@ async function adicionarAtaque(requisicao, resposta) {
         const resultadoArma = await conexoesBanco.query(
                 `SELECT cw.id
 
-                     FROM character_weapons cw
+                     FROM public.armas_personagens cw
 
-                     INNER JOIN characters c
-                        ON c.id = cw.character_id
+                     INNER JOIN public.personagens c
+                        ON c.id = cw.personagem_id
 
                      WHERE cw.id = $1
-                     AND c.user_id = $2`,
+                     AND c.usuario_id = $2`,
                 [
                     idArma,
                     usuarioAutenticado.id
@@ -94,13 +94,13 @@ async function listarAtaques(requisicao, resposta) {
         const resultadoArma = await conexoesBanco.query(
                 `SELECT cw.id
 
-                     FROM character_weapons cw
+                     FROM public.armas_personagens cw
 
-                     INNER JOIN characters c
-                        ON c.id = cw.character_id
+                     INNER JOIN public.personagens c
+                        ON c.id = cw.personagem_id
 
                      WHERE cw.id = $1
-                     AND c.user_id = $2`,
+                     AND c.usuario_id = $2`,
                 [
                     idArma,
                     usuarioAutenticado.id
@@ -118,22 +118,22 @@ async function listarAtaques(requisicao, resposta) {
         const resultado = await conexoesBanco.query(
                 `SELECT
                         id,
-                        weapon_id,
-                        name,
-                        attack_type,
-                        attribute_rule,
-                        damage_dice_count,
-                        damage_dice_sides,
-                        damage_type,
-                        is_proficient,
-                        description,
-                        range_value,
-                        damage_bonus,
-                        uses_attribute_for_damage
+                        arma_id,
+                        nome,
+                        tipo_ataque,
+                        regra_atributo,
+                        quantidade_dados,
+                        faces_dados,
+                        tipo_dano,
+                        possui_proficiencia,
+                        descricao,
+                        alcance,
+                        bonus_dano,
+                        usa_atributo_no_dano
 
-                     FROM weapon_attacks
+                     FROM public.ataques_armas
 
-                     WHERE weapon_id = $1
+                     WHERE arma_id = $1
 
                      ORDER BY id ASC`,
                 [
@@ -207,29 +207,29 @@ async function atualizarAtaque(requisicao, resposta) {
         }
 
         const resultado = await conexoesBanco.query(
-                `UPDATE weapon_attacks wa
+                `UPDATE public.ataques_armas wa
 
                      SET
-                        name = $1,
-                        attack_type = $2,
-                        attribute_rule = $3,
-                        damage_dice_count = $4,
-                        damage_dice_sides = $5,
-                        damage_type = $6,
-                        is_proficient = $7,
-                        description = $8,
-                        range_value = $9,
-                        damage_bonus = $10,
-                        uses_attribute_for_damage = $11
+                        nome = $1,
+                        tipo_ataque = $2,
+                        regra_atributo = $3,
+                        quantidade_dados = $4,
+                        faces_dados = $5,
+                        tipo_dano = $6,
+                        possui_proficiencia = $7,
+                        descricao = $8,
+                        alcance = $9,
+                        bonus_dano = $10,
+                        usa_atributo_no_dano = $11
 
-                     FROM character_weapons cw
-                     INNER JOIN characters c
-                        ON c.id = cw.character_id
+                     FROM public.armas_personagens cw
+                     INNER JOIN public.personagens c
+                        ON c.id = cw.personagem_id
 
                      WHERE wa.id = $12
-                     AND wa.weapon_id = cw.id
+                     AND wa.arma_id = cw.id
                      AND cw.id = $13
-                     AND c.user_id = $14
+                     AND c.usuario_id = $14
 
                      RETURNING wa.*`,
                 [
@@ -298,17 +298,17 @@ async function excluirAtaque(requisicao, resposta) {
         const idAtaque = parseInt(requisicao.params.idAtaque);
 
         const resultado = await conexoesBanco.query(
-                `DELETE FROM weapon_attacks wa
+                `DELETE FROM public.ataques_armas wa
 
-                     USING character_weapons cw,
-                           characters c
+                     USING public.armas_personagens cw,
+                           public.personagens c
 
                      WHERE wa.id = $1
-                     AND wa.weapon_id = $2
+                     AND wa.arma_id = $2
 
-                     AND cw.id = wa.weapon_id
-                     AND c.id = cw.character_id
-                     AND c.user_id = $3
+                     AND cw.id = wa.arma_id
+                     AND c.id = cw.personagem_id
+                     AND c.usuario_id = $3
 
                      RETURNING wa.*`,
                 [

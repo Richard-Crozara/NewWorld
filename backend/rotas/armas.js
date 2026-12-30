@@ -1,5 +1,5 @@
 // Cadastro, consulta, atualização e exclusão de armas.
-// A API usa português; as consultas SQL mantêm o esquema atual.
+// Consultas SQL adaptadas ao esquema em português.
 
 const conexoesBanco = require("../banco-dados");
 const { serializarArma, serializarLinhaArmaAtaque, serializarAtaque } = require("../contratos/api");
@@ -57,9 +57,9 @@ async function adicionarArma(requisicao, resposta) {
 
         const resultadoPersonagem = await conexao.query(
                 `SELECT id
-                 FROM characters
+                 FROM public.personagens
                  WHERE id = $1
-                 AND user_id = $2`,
+                 AND usuario_id = $2`,
                 [
                     idPersonagem,
                     usuarioAutenticado.id
@@ -83,10 +83,10 @@ async function adicionarArma(requisicao, resposta) {
         ========================= */
 
         const resultadoArma = await conexao.query(
-                `INSERT INTO character_weapons (
-                    character_id,
-                    name,
-                    description
+                `INSERT INTO public.armas_personagens (
+                    personagem_id,
+                    nome,
+                    descricao
                 )
                 VALUES ($1, $2, $3)
                 RETURNING *`,
@@ -151,9 +151,9 @@ async function listarArmas(requisicao, resposta) {
 
         const resultadoPersonagem = await conexoesBanco.query(
                 `SELECT id
-                     FROM characters
+                     FROM public.personagens
                      WHERE id = $1
-                     AND user_id = $2`,
+                     AND usuario_id = $2`,
                 [
                     idPersonagem,
                     usuarioAutenticado.id
@@ -168,36 +168,33 @@ async function listarArmas(requisicao, resposta) {
             });
         }
 
-        /* CORREÇÃO:
-           FROM character_weapons
-           e não FROM weapons
-        */
+        /* Consulta as armas e os ataques vinculados ao personagem. */
 
         const resultado = await conexoesBanco.query(
                 `SELECT
-                        cw.id AS weapon_id,
-                        cw.name AS weapon_name,
-                        cw.description AS weapon_description,
+                        cw.id AS arma_id,
+                        cw.nome AS nome_arma,
+                        cw.descricao AS descricao_arma,
 
-                        wa.id AS attack_id,
-                        wa.name AS attack_name,
-                        wa.attack_type,
-                        wa.attribute_rule,
-                        wa.damage_dice_count,
-                        wa.damage_dice_sides,
-                        wa.damage_type,
-                        wa.is_proficient,
-                        wa.description AS attack_description,
-                        wa.range_value,
-                        wa.damage_bonus,
-                        wa.uses_attribute_for_damage
+                        wa.id AS ataque_id,
+                        wa.nome AS nome_ataque,
+                        wa.tipo_ataque,
+                        wa.regra_atributo,
+                        wa.quantidade_dados,
+                        wa.faces_dados,
+                        wa.tipo_dano,
+                        wa.possui_proficiencia,
+                        wa.descricao AS descricao_ataque,
+                        wa.alcance,
+                        wa.bonus_dano,
+                        wa.usa_atributo_no_dano
 
-                     FROM character_weapons cw
+                     FROM public.armas_personagens cw
 
-                     LEFT JOIN weapon_attacks wa
-                        ON wa.weapon_id = cw.id
+                     LEFT JOIN public.ataques_armas wa
+                        ON wa.arma_id = cw.id
 
-                     WHERE cw.character_id = $1
+                     WHERE cw.personagem_id = $1
 
                      ORDER BY
                         cw.id ASC,
@@ -265,9 +262,9 @@ async function atualizarArma(requisicao, resposta) {
 
         const resultadoPersonagem = await conexoesBanco.query(
                 `SELECT id
-                     FROM characters
+                     FROM public.personagens
                      WHERE id = $1
-                     AND user_id = $2`,
+                     AND usuario_id = $2`,
                 [
                     idPersonagem,
                     usuarioAutenticado.id
@@ -283,14 +280,14 @@ async function atualizarArma(requisicao, resposta) {
         }
 
         const resultado = await conexoesBanco.query(
-                `UPDATE character_weapons
+                `UPDATE public.armas_personagens
 
                      SET
-                        name = $1,
-                        description = $2
+                        nome = $1,
+                        descricao = $2
 
                      WHERE id = $3
-                     AND character_id = $4
+                     AND personagem_id = $4
 
                      RETURNING *`,
                 [
@@ -367,14 +364,14 @@ async function excluirArma(requisicao, resposta) {
         const resultadoArma = await cliente.query(
                 `SELECT cw.id
 
-                     FROM character_weapons cw
+                     FROM public.armas_personagens cw
 
-                     INNER JOIN characters c
-                        ON c.id = cw.character_id
+                     INNER JOIN public.personagens c
+                        ON c.id = cw.personagem_id
 
                      WHERE cw.id = $1
-                     AND cw.character_id = $2
-                     AND c.user_id = $3`,
+                     AND cw.personagem_id = $2
+                     AND c.usuario_id = $3`,
                 [
                     idArma,
                     idPersonagem,
@@ -395,8 +392,8 @@ async function excluirArma(requisicao, resposta) {
         /* Remove primeiro os ataques */
 
         await cliente.query(
-            `DELETE FROM weapon_attacks
-                 WHERE weapon_id = $1`,
+            `DELETE FROM public.ataques_armas
+                 WHERE arma_id = $1`,
             [
                 idArma
             ]
@@ -405,9 +402,9 @@ async function excluirArma(requisicao, resposta) {
         /* Depois remove a arma */
 
         await cliente.query(
-            `DELETE FROM character_weapons
+            `DELETE FROM public.armas_personagens
                  WHERE id = $1
-                 AND character_id = $2`,
+                 AND personagem_id = $2`,
             [
                 idArma,
                 idPersonagem
